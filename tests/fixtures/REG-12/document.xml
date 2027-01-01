@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/></w:rPr><w:t>KeepBody</w:t></w:r><w:ins w:author="tester" w:date="2020-01-01T00:00:00Z" w:id="1"><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:color w:val="FF0000"/></w:rPr><w:t>InsertedRed</w:t></w:r></w:ins><w:del w:author="tester" w:date="2020-01-01T00:00:00Z" w:id="2"><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:color w:val="0000FF"/></w:rPr><w:delText>DeletedBlue</w:delText></w:r></w:del></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

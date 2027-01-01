@@ -1,0 +1,24 @@
+{
+  "id": "FONT-02",
+  "file": "hansi-extended-greek.docx",
+  "variable": "Latin extended + Greek + symbols with ascii vs hAnsi slots",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "hansi-run": {
+      "sourceObjectId": "hansi-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "caféΑβ±",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Arial",
+        "rFonts.eastAsia": "宋体",
+        "sz.val": "24"
+      }
+    }
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "id": "REG-10",
+  "file": "images-and-captions.docx",
+  "variable": "image with before/after captions, alt text, and a repeated embed",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "cap-before": {
+      "sourceObjectId": "cap-before",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "CaptionBefore",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "cap-after": {
+      "sourceObjectId": "cap-after",
+      "part": "word/document.xml",
+      "text": "CaptionAfter",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

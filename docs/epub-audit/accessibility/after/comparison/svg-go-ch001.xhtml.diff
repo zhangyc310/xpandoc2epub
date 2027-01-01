@@ -1,0 +1,17 @@
+--- before/unpacked/svg-go/EPUB/text/ch001.xhtml
++++ after/unpacked/svg-go/EPUB/text/ch001.xhtml
+@@ -21 +21 @@
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">图例</span><span class="docx-normalized-run docx-s-505d1db4">02</span> <img src="../media/file1.svg" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="" /></p>
++<p><span class="docx-normalized-run docx-s-3ba2af0a">图例</span><span class="docx-normalized-run docx-s-505d1db4">02</span> <img src="../media/file1.svg" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="色卡 — 蓝色矩形" /></p>
+@@ -24 +24 @@
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">图例</span><span class="docx-normalized-run docx-s-505d1db4">03</span> <img src="../media/file2.svg" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="" /></p>
++<p><span class="docx-normalized-run docx-s-3ba2af0a">图例</span><span class="docx-normalized-run docx-s-505d1db4">03</span> <img src="../media/file2.svg" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="蓝色方块" /></p>
+@@ -27 +27 @@
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">图例</span><span class="docx-normalized-run docx-s-505d1db4">04</span> <img src="../media/file3.svg" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="" /></p>
++<p><span class="docx-normalized-run docx-s-3ba2af0a">图例</span><span class="docx-normalized-run docx-s-505d1db4">04</span> <img src="../media/file3.svg" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
+@@ -30 +30 @@
+-<p><a href="ch001.xhtml#xp-footnote-1" id="xp-ref-1" class="xp-note-ref" aria-label="脚注1" epub:type="noteref" data-xp-kind="footnote" role="doc-noteref" data-xp-section="1">1</a></p>
++<p><a href="ch001.xhtml#xp-footnote-1" id="xp-ref-1" class="xp-note-ref" data-xp-section="1" role="doc-noteref" data-xp-kind="footnote" aria-label="脚注1" epub:type="noteref">1</a></p>
+@@ -33 +33 @@
+-<p><a href="ch001.xhtml#xp-endnote-2" id="xp-ref-2" class="xp-note-ref xp-roman" aria-label="尾注i" epub:type="noteref" data-xp-kind="endnote" role="doc-noteref" data-xp-section="1">i</a></p>
++<p><a href="ch001.xhtml#xp-endnote-2" id="xp-ref-2" class="xp-note-ref xp-roman" data-xp-section="1" role="doc-noteref" data-xp-kind="endnote" aria-label="尾注i" epub:type="noteref">i</a></p>

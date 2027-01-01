@@ -1,0 +1,4397 @@
+{
+ "version": "159.0.8154.113",
+ "rows": [
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "shot": "empty-go-body-320-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     16,
+     63,
+     33
+    ],
+    [
+     "日本語",
+     8,
+     52,
+     56,
+     68
+    ],
+    [
+     "Retour",
+     8,
+     334,
+     56,
+     351
+    ],
+    [
+     "image",
+     8,
+     84,
+     56,
+     148
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     249,
+     56,
+     313
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "shot": "empty-go-body-320-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     64,
+     68,
+     84
+    ],
+    [
+     "Retour",
+     8,
+     369,
+     68,
+     391
+    ],
+    [
+     "image",
+     8,
+     105,
+     56,
+     169
+    ],
+    [
+     "image",
+     8,
+     192,
+     56,
+     256
+    ],
+    [
+     "image",
+     8,
+     279,
+     56,
+     343
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "shot": "empty-go-body-320-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     76,
+     80,
+     100
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "shot": "empty-go-body-320-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     102,
+     104,
+     134
+    ],
+    [
+     "Retour",
+     8,
+     476,
+     104,
+     512
+    ],
+    [
+     "image",
+     8,
+     167,
+     56,
+     231
+    ],
+    [
+     "image",
+     8,
+     269,
+     56,
+     333
+    ],
+    [
+     "image",
+     8,
+     370,
+     56,
+     434
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "shot": "empty-go-body-390-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     16,
+     63,
+     33
+    ],
+    [
+     "日本語",
+     8,
+     52,
+     56,
+     68
+    ],
+    [
+     "Retour",
+     8,
+     334,
+     56,
+     351
+    ],
+    [
+     "image",
+     8,
+     84,
+     56,
+     148
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     249,
+     56,
+     313
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "shot": "empty-go-body-390-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     64,
+     68,
+     84
+    ],
+    [
+     "Retour",
+     8,
+     369,
+     68,
+     391
+    ],
+    [
+     "image",
+     8,
+     105,
+     56,
+     169
+    ],
+    [
+     "image",
+     8,
+     192,
+     56,
+     256
+    ],
+    [
+     "image",
+     8,
+     279,
+     56,
+     343
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "shot": "empty-go-body-390-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     76,
+     80,
+     100
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "shot": "empty-go-body-390-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     102,
+     104,
+     134
+    ],
+    [
+     "Retour",
+     8,
+     476,
+     104,
+     512
+    ],
+    [
+     "image",
+     8,
+     167,
+     56,
+     231
+    ],
+    [
+     "image",
+     8,
+     269,
+     56,
+     333
+    ],
+    [
+     "image",
+     8,
+     370,
+     56,
+     434
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "shot": "empty-go-body-768-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     16,
+     63,
+     33
+    ],
+    [
+     "日本語",
+     8,
+     52,
+     56,
+     68
+    ],
+    [
+     "Retour",
+     8,
+     334,
+     56,
+     351
+    ],
+    [
+     "image",
+     8,
+     84,
+     56,
+     148
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     249,
+     56,
+     313
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "shot": "empty-go-body-768-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     64,
+     68,
+     84
+    ],
+    [
+     "Retour",
+     8,
+     369,
+     68,
+     391
+    ],
+    [
+     "image",
+     8,
+     105,
+     56,
+     169
+    ],
+    [
+     "image",
+     8,
+     192,
+     56,
+     256
+    ],
+    [
+     "image",
+     8,
+     279,
+     56,
+     343
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "shot": "empty-go-body-768-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     76,
+     80,
+     100
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "shot": "empty-go-body-768-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     102,
+     104,
+     134
+    ],
+    [
+     "Retour",
+     8,
+     476,
+     104,
+     512
+    ],
+    [
+     "image",
+     8,
+     167,
+     56,
+     231
+    ],
+    [
+     "image",
+     8,
+     269,
+     56,
+     333
+    ],
+    [
+     "image",
+     8,
+     370,
+     56,
+     434
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "shot": "empty-js-body-320-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "shot": "empty-js-body-320-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "shot": "empty-js-body-320-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "shot": "empty-js-body-320-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "shot": "empty-js-body-390-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "shot": "empty-js-body-390-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "shot": "empty-js-body-390-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "shot": "empty-js-body-390-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "shot": "empty-js-body-768-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "shot": "empty-js-body-768-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "shot": "empty-js-body-768-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "empty-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "shot": "empty-js-body-768-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "shot": "override-go-body-320-100.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     24,
+     132,
+     61
+    ],
+    [
+     "Bonjour",
+     8,
+     90,
+     63,
+     107
+    ],
+    [
+     "日本語",
+     8,
+     126,
+     56,
+     142
+    ],
+    [
+     "Retour",
+     8,
+     411,
+     56,
+     428
+    ],
+    [
+     "image",
+     8,
+     159,
+     56,
+     223
+    ],
+    [
+     "image",
+     8,
+     242,
+     56,
+     306
+    ],
+    [
+     "image",
+     8,
+     325,
+     56,
+     389
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "shot": "override-go-body-320-125.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     32,
+     164,
+     78
+    ],
+    [
+     "Bonjour",
+     8,
+     113,
+     77,
+     135
+    ],
+    [
+     "日本語",
+     8,
+     159,
+     68,
+     179
+    ],
+    [
+     "Retour",
+     8,
+     468,
+     68,
+     490
+    ],
+    [
+     "image",
+     8,
+     201,
+     56,
+     265
+    ],
+    [
+     "image",
+     8,
+     289,
+     56,
+     353
+    ],
+    [
+     "image",
+     8,
+     377,
+     56,
+     441
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "shot": "override-go-body-320-150.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     38,
+     195,
+     93
+    ],
+    [
+     "Bonjour",
+     8,
+     135,
+     91,
+     162
+    ],
+    [
+     "日本語",
+     8,
+     189,
+     80,
+     213
+    ],
+    [
+     "Retour",
+     8,
+     520,
+     80,
+     547
+    ],
+    [
+     "image",
+     8,
+     239,
+     56,
+     303
+    ],
+    [
+     "image",
+     8,
+     332,
+     56,
+     396
+    ],
+    [
+     "image",
+     8,
+     425,
+     56,
+     489
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "shot": "override-go-body-320-200.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     50,
+     257,
+     124
+    ],
+    [
+     "Bonjour",
+     8,
+     179,
+     118,
+     215
+    ],
+    [
+     "日本語",
+     8,
+     253,
+     104,
+     285
+    ],
+    [
+     "Retour",
+     8,
+     630,
+     104,
+     666
+    ],
+    [
+     "image",
+     8,
+     319,
+     56,
+     383
+    ],
+    [
+     "image",
+     8,
+     422,
+     56,
+     486
+    ],
+    [
+     "image",
+     8,
+     524,
+     56,
+     588
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "shot": "override-go-body-390-100.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     24,
+     132,
+     61
+    ],
+    [
+     "Bonjour",
+     8,
+     90,
+     63,
+     107
+    ],
+    [
+     "日本語",
+     8,
+     126,
+     56,
+     142
+    ],
+    [
+     "Retour",
+     8,
+     411,
+     56,
+     428
+    ],
+    [
+     "image",
+     8,
+     159,
+     56,
+     223
+    ],
+    [
+     "image",
+     8,
+     242,
+     56,
+     306
+    ],
+    [
+     "image",
+     8,
+     325,
+     56,
+     389
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "shot": "override-go-body-390-125.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     32,
+     164,
+     78
+    ],
+    [
+     "Bonjour",
+     8,
+     113,
+     77,
+     135
+    ],
+    [
+     "日本語",
+     8,
+     159,
+     68,
+     179
+    ],
+    [
+     "Retour",
+     8,
+     468,
+     68,
+     490
+    ],
+    [
+     "image",
+     8,
+     201,
+     56,
+     265
+    ],
+    [
+     "image",
+     8,
+     289,
+     56,
+     353
+    ],
+    [
+     "image",
+     8,
+     377,
+     56,
+     441
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "shot": "override-go-body-390-150.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     38,
+     195,
+     93
+    ],
+    [
+     "Bonjour",
+     8,
+     135,
+     91,
+     162
+    ],
+    [
+     "日本語",
+     8,
+     189,
+     80,
+     213
+    ],
+    [
+     "Retour",
+     8,
+     520,
+     80,
+     547
+    ],
+    [
+     "image",
+     8,
+     239,
+     56,
+     303
+    ],
+    [
+     "image",
+     8,
+     332,
+     56,
+     396
+    ],
+    [
+     "image",
+     8,
+     425,
+     56,
+     489
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "shot": "override-go-body-390-200.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     50,
+     257,
+     124
+    ],
+    [
+     "Bonjour",
+     8,
+     179,
+     118,
+     215
+    ],
+    [
+     "日本語",
+     8,
+     253,
+     104,
+     285
+    ],
+    [
+     "Retour",
+     8,
+     630,
+     104,
+     666
+    ],
+    [
+     "image",
+     8,
+     319,
+     56,
+     383
+    ],
+    [
+     "image",
+     8,
+     422,
+     56,
+     486
+    ],
+    [
+     "image",
+     8,
+     524,
+     56,
+     588
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "shot": "override-go-body-768-100.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     24,
+     132,
+     61
+    ],
+    [
+     "Bonjour",
+     8,
+     90,
+     63,
+     107
+    ],
+    [
+     "日本語",
+     8,
+     126,
+     56,
+     142
+    ],
+    [
+     "Retour",
+     8,
+     411,
+     56,
+     428
+    ],
+    [
+     "image",
+     8,
+     159,
+     56,
+     223
+    ],
+    [
+     "image",
+     8,
+     242,
+     56,
+     306
+    ],
+    [
+     "image",
+     8,
+     325,
+     56,
+     389
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "shot": "override-go-body-768-125.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     32,
+     164,
+     78
+    ],
+    [
+     "Bonjour",
+     8,
+     113,
+     77,
+     135
+    ],
+    [
+     "日本語",
+     8,
+     159,
+     68,
+     179
+    ],
+    [
+     "Retour",
+     8,
+     468,
+     68,
+     490
+    ],
+    [
+     "image",
+     8,
+     201,
+     56,
+     265
+    ],
+    [
+     "image",
+     8,
+     289,
+     56,
+     353
+    ],
+    [
+     "image",
+     8,
+     377,
+     56,
+     441
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "shot": "override-go-body-768-150.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     38,
+     195,
+     93
+    ],
+    [
+     "Bonjour",
+     8,
+     135,
+     91,
+     162
+    ],
+    [
+     "日本語",
+     8,
+     189,
+     80,
+     213
+    ],
+    [
+     "Retour",
+     8,
+     520,
+     80,
+     547
+    ],
+    [
+     "image",
+     8,
+     239,
+     56,
+     303
+    ],
+    [
+     "image",
+     8,
+     332,
+     56,
+     396
+    ],
+    [
+     "image",
+     8,
+     425,
+     56,
+     489
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "shot": "override-go-body-768-200.png",
+   "boxes": [
+    [
+     "Override",
+     8,
+     50,
+     257,
+     124
+    ],
+    [
+     "Bonjour",
+     8,
+     179,
+     118,
+     215
+    ],
+    [
+     "日本語",
+     8,
+     253,
+     104,
+     285
+    ],
+    [
+     "Retour",
+     8,
+     630,
+     104,
+     666
+    ],
+    [
+     "image",
+     8,
+     319,
+     56,
+     383
+    ],
+    [
+     "image",
+     8,
+     422,
+     56,
+     486
+    ],
+    [
+     "image",
+     8,
+     524,
+     56,
+     588
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 320,
+   "scale": 100,
+   "shot": "override-go-cover-320-100.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     312,
+     413
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 320,
+   "scale": 125,
+   "shot": "override-go-cover-320-125.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     312,
+     413
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 320,
+   "scale": 150,
+   "shot": "override-go-cover-320-150.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     312,
+     413
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 320,
+   "scale": 200,
+   "shot": "override-go-cover-320-200.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     312,
+     413
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 390,
+   "scale": 100,
+   "shot": "override-go-cover-390-100.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     382,
+     507
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 390,
+   "scale": 125,
+   "shot": "override-go-cover-390-125.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     382,
+     507
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 390,
+   "scale": 150,
+   "shot": "override-go-cover-390-150.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     382,
+     507
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 390,
+   "scale": 200,
+   "shot": "override-go-cover-390-200.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     382,
+     507
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 768,
+   "scale": 100,
+   "shot": "override-go-cover-768-100.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     760,
+     1011
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 768,
+   "scale": 125,
+   "shot": "override-go-cover-768-125.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     760,
+     1011
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 768,
+   "scale": 150,
+   "shot": "override-go-cover-768-150.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     760,
+     1011
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-go",
+   "file": "EPUB/text/cover.xhtml",
+   "width": 768,
+   "scale": 200,
+   "shot": "override-go-cover-768-200.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     8,
+     760,
+     1011
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "shot": "override-js-body-320-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "shot": "override-js-body-320-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "shot": "override-js-body-320-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "shot": "override-js-body-320-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "shot": "override-js-body-390-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "shot": "override-js-body-390-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "shot": "override-js-body-390-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "shot": "override-js-body-390-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "shot": "override-js-body-768-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "shot": "override-js-body-768-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "shot": "override-js-body-768-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "shot": "override-js-body-768-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 320,
+   "scale": 100,
+   "shot": "override-js-cover-320-100.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     19,
+     104,
+     147
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 320,
+   "scale": 125,
+   "shot": "override-js-cover-320-125.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     24,
+     104,
+     152
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 320,
+   "scale": 150,
+   "shot": "override-js-cover-320-150.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     29,
+     104,
+     157
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 320,
+   "scale": 200,
+   "shot": "override-js-cover-320-200.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     38,
+     104,
+     166
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 390,
+   "scale": 100,
+   "shot": "override-js-cover-390-100.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     19,
+     104,
+     147
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 390,
+   "scale": 125,
+   "shot": "override-js-cover-390-125.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     24,
+     104,
+     152
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 390,
+   "scale": 150,
+   "shot": "override-js-cover-390-150.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     29,
+     104,
+     157
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 390,
+   "scale": 200,
+   "shot": "override-js-cover-390-200.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     38,
+     104,
+     166
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 768,
+   "scale": 100,
+   "shot": "override-js-cover-768-100.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     19,
+     104,
+     147
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 768,
+   "scale": 125,
+   "shot": "override-js-cover-768-125.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     24,
+     104,
+     152
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 768,
+   "scale": 150,
+   "shot": "override-js-cover-768-150.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     29,
+     104,
+     157
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "override-js",
+   "file": "EPUB/Text/cover.xhtml",
+   "width": 768,
+   "scale": 200,
+   "shot": "override-js-cover-768-200.png",
+   "boxes": [
+    [
+     "image",
+     8,
+     38,
+     104,
+     166
+    ]
+   ],
+   "bad": []
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "shot": "海岸-go-body-320-100.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     24,
+     151,
+     61
+    ],
+    [
+     "Bonjour",
+     8,
+     90,
+     63,
+     107
+    ],
+    [
+     "日本語",
+     8,
+     126,
+     56,
+     142
+    ],
+    [
+     "Retour",
+     8,
+     411,
+     56,
+     428
+    ],
+    [
+     "image",
+     8,
+     159,
+     56,
+     223
+    ],
+    [
+     "image",
+     8,
+     242,
+     56,
+     306
+    ],
+    [
+     "image",
+     8,
+     325,
+     56,
+     389
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "shot": "海岸-go-body-320-125.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     32,
+     187,
+     78
+    ],
+    [
+     "Bonjour",
+     8,
+     113,
+     77,
+     135
+    ],
+    [
+     "日本語",
+     8,
+     159,
+     68,
+     179
+    ],
+    [
+     "Retour",
+     8,
+     468,
+     68,
+     490
+    ],
+    [
+     "image",
+     8,
+     201,
+     56,
+     265
+    ],
+    [
+     "image",
+     8,
+     289,
+     56,
+     353
+    ],
+    [
+     "image",
+     8,
+     377,
+     56,
+     441
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "shot": "海岸-go-body-320-150.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     38,
+     223,
+     93
+    ],
+    [
+     "Bonjour",
+     8,
+     135,
+     91,
+     162
+    ],
+    [
+     "日本語",
+     8,
+     189,
+     80,
+     213
+    ],
+    [
+     "Retour",
+     8,
+     520,
+     80,
+     547
+    ],
+    [
+     "image",
+     8,
+     239,
+     56,
+     303
+    ],
+    [
+     "image",
+     8,
+     332,
+     56,
+     396
+    ],
+    [
+     "image",
+     8,
+     425,
+     56,
+     489
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "shot": "海岸-go-body-320-200.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     50,
+     294,
+     124
+    ],
+    [
+     "Bonjour",
+     8,
+     179,
+     118,
+     215
+    ],
+    [
+     "日本語",
+     8,
+     253,
+     104,
+     285
+    ],
+    [
+     "Retour",
+     8,
+     630,
+     104,
+     666
+    ],
+    [
+     "image",
+     8,
+     319,
+     56,
+     383
+    ],
+    [
+     "image",
+     8,
+     422,
+     56,
+     486
+    ],
+    [
+     "image",
+     8,
+     524,
+     56,
+     588
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "shot": "海岸-go-body-390-100.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     24,
+     151,
+     61
+    ],
+    [
+     "Bonjour",
+     8,
+     90,
+     63,
+     107
+    ],
+    [
+     "日本語",
+     8,
+     126,
+     56,
+     142
+    ],
+    [
+     "Retour",
+     8,
+     411,
+     56,
+     428
+    ],
+    [
+     "image",
+     8,
+     159,
+     56,
+     223
+    ],
+    [
+     "image",
+     8,
+     242,
+     56,
+     306
+    ],
+    [
+     "image",
+     8,
+     325,
+     56,
+     389
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "shot": "海岸-go-body-390-125.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     32,
+     187,
+     78
+    ],
+    [
+     "Bonjour",
+     8,
+     113,
+     77,
+     135
+    ],
+    [
+     "日本語",
+     8,
+     159,
+     68,
+     179
+    ],
+    [
+     "Retour",
+     8,
+     468,
+     68,
+     490
+    ],
+    [
+     "image",
+     8,
+     201,
+     56,
+     265
+    ],
+    [
+     "image",
+     8,
+     289,
+     56,
+     353
+    ],
+    [
+     "image",
+     8,
+     377,
+     56,
+     441
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "shot": "海岸-go-body-390-150.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     38,
+     223,
+     93
+    ],
+    [
+     "Bonjour",
+     8,
+     135,
+     91,
+     162
+    ],
+    [
+     "日本語",
+     8,
+     189,
+     80,
+     213
+    ],
+    [
+     "Retour",
+     8,
+     520,
+     80,
+     547
+    ],
+    [
+     "image",
+     8,
+     239,
+     56,
+     303
+    ],
+    [
+     "image",
+     8,
+     332,
+     56,
+     396
+    ],
+    [
+     "image",
+     8,
+     425,
+     56,
+     489
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "shot": "海岸-go-body-390-200.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     50,
+     294,
+     124
+    ],
+    [
+     "Bonjour",
+     8,
+     179,
+     118,
+     215
+    ],
+    [
+     "日本語",
+     8,
+     253,
+     104,
+     285
+    ],
+    [
+     "Retour",
+     8,
+     630,
+     104,
+     666
+    ],
+    [
+     "image",
+     8,
+     319,
+     56,
+     383
+    ],
+    [
+     "image",
+     8,
+     422,
+     56,
+     486
+    ],
+    [
+     "image",
+     8,
+     524,
+     56,
+     588
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "shot": "海岸-go-body-768-100.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     24,
+     151,
+     61
+    ],
+    [
+     "Bonjour",
+     8,
+     90,
+     63,
+     107
+    ],
+    [
+     "日本語",
+     8,
+     126,
+     56,
+     142
+    ],
+    [
+     "Retour",
+     8,
+     411,
+     56,
+     428
+    ],
+    [
+     "image",
+     8,
+     159,
+     56,
+     223
+    ],
+    [
+     "image",
+     8,
+     242,
+     56,
+     306
+    ],
+    [
+     "image",
+     8,
+     325,
+     56,
+     389
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "shot": "海岸-go-body-768-125.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     32,
+     187,
+     78
+    ],
+    [
+     "Bonjour",
+     8,
+     113,
+     77,
+     135
+    ],
+    [
+     "日本語",
+     8,
+     159,
+     68,
+     179
+    ],
+    [
+     "Retour",
+     8,
+     468,
+     68,
+     490
+    ],
+    [
+     "image",
+     8,
+     201,
+     56,
+     265
+    ],
+    [
+     "image",
+     8,
+     289,
+     56,
+     353
+    ],
+    [
+     "image",
+     8,
+     377,
+     56,
+     441
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "shot": "海岸-go-body-768-150.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     38,
+     223,
+     93
+    ],
+    [
+     "Bonjour",
+     8,
+     135,
+     91,
+     162
+    ],
+    [
+     "日本語",
+     8,
+     189,
+     80,
+     213
+    ],
+    [
+     "Retour",
+     8,
+     520,
+     80,
+     547
+    ],
+    [
+     "image",
+     8,
+     239,
+     56,
+     303
+    ],
+    [
+     "image",
+     8,
+     332,
+     56,
+     396
+    ],
+    [
+     "image",
+     8,
+     425,
+     56,
+     489
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-go",
+   "file": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "shot": "海岸-go-body-768-200.png",
+   "boxes": [
+    [
+     "海岸 Atlas",
+     8,
+     50,
+     294,
+     124
+    ],
+    [
+     "Bonjour",
+     8,
+     179,
+     118,
+     215
+    ],
+    [
+     "日本語",
+     8,
+     253,
+     104,
+     285
+    ],
+    [
+     "Retour",
+     8,
+     630,
+     104,
+     666
+    ],
+    [
+     "image",
+     8,
+     319,
+     56,
+     383
+    ],
+    [
+     "image",
+     8,
+     422,
+     56,
+     486
+    ],
+    [
+     "image",
+     8,
+     524,
+     56,
+     588
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "shot": "海岸-js-body-320-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "shot": "海岸-js-body-320-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "shot": "海岸-js-body-320-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "shot": "海岸-js-body-320-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "shot": "海岸-js-body-390-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "shot": "海岸-js-body-390-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "shot": "海岸-js-body-390-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "shot": "海岸-js-body-390-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "shot": "海岸-js-body-768-100.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     15,
+     63,
+     32
+    ],
+    [
+     "日本語",
+     8,
+     50,
+     56,
+     67
+    ],
+    [
+     "Retour",
+     8,
+     335,
+     56,
+     352
+    ],
+    [
+     "image",
+     8,
+     83,
+     56,
+     147
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     250,
+     56,
+     314
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "shot": "海岸-js-body-768-125.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     19,
+     77,
+     41
+    ],
+    [
+     "日本語",
+     8,
+     63,
+     68,
+     85
+    ],
+    [
+     "Retour",
+     8,
+     368,
+     68,
+     390
+    ],
+    [
+     "image",
+     8,
+     104,
+     56,
+     168
+    ],
+    [
+     "image",
+     8,
+     191,
+     56,
+     255
+    ],
+    [
+     "image",
+     8,
+     278,
+     56,
+     342
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "shot": "海岸-js-body-768-150.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     22,
+     91,
+     49
+    ],
+    [
+     "日本語",
+     8,
+     75,
+     80,
+     102
+    ],
+    [
+     "Retour",
+     8,
+     403,
+     80,
+     430
+    ],
+    [
+     "image",
+     8,
+     125,
+     56,
+     189
+    ],
+    [
+     "image",
+     8,
+     217,
+     56,
+     281
+    ],
+    [
+     "image",
+     8,
+     308,
+     56,
+     372
+    ]
+   ],
+   "bad": [],
+   "click": true
+  },
+  {
+   "book": "海岸-js",
+   "file": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "shot": "海岸-js-body-768-200.png",
+   "boxes": [
+    [
+     "Bonjour",
+     8,
+     30,
+     118,
+     66
+    ],
+    [
+     "日本語",
+     8,
+     100,
+     104,
+     136
+    ],
+    [
+     "Retour",
+     8,
+     475,
+     104,
+     511
+    ],
+    [
+     "image",
+     8,
+     166,
+     56,
+     230
+    ],
+    [
+     "image",
+     8,
+     268,
+     56,
+     332
+    ],
+    [
+     "image",
+     8,
+     369,
+     56,
+     433
+    ]
+   ],
+   "bad": [],
+   "click": true
+  }
+ ]
+}

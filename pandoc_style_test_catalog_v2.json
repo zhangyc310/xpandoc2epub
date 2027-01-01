@@ -1,0 +1,2900 @@
+{
+  "schema": "pandoc-style-test-catalog",
+  "schema_version": "1.0",
+  "document_version": "2.0",
+  "date": "2026-09-07",
+  "status": "specification-not-executed",
+  "primary_engine": "release pandoc.wasm in pinned local WASI runtime",
+  "browser_tests": false,
+  "cases_count": 140,
+  "note": "这是待实现测试目录，不包含已生成的DOCX fixture、可执行断言或已运行结果。参数化用例应展开为独立报告项。",
+  "cases": [
+    {
+      "id": "CAP-01",
+      "category": "采集、开关与协议",
+      "title": "增强关闭",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "相同 DOCX、相同修订/样式选项，分别使用未打补丁上游与补丁引擎，均关闭增强。",
+      "assertions": [
+        "语义 AST 相同",
+        "不存在项目 source Meta/Attr",
+        "原有警告不被吞掉"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-02",
+      "category": "采集、开关与协议",
+      "title": "直接字体颜色字号",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "一个 run 指定 Times New Roman、FF0000、sz=24。",
+      "assertions": [
+        "raw AST 精确保留字体名、RGB 原值和半磅字符串 24",
+        "文本不变",
+        "没有 em/rem/CSS"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-03",
+      "category": "采集、开关与协议",
+      "title": "只有继承格式",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "run 没有 rPr，只引用含字号、颜色的段落/字符样式。",
+      "assertions": [
+        "该 run 仍有可解析上下文引用",
+        "关联样式声明完整",
+        "不错误解释为无格式"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-04",
+      "category": "采集、开关与协议",
+      "title": "扩展不加 Filter",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "开启 docx_style_data，输出 JSON，不执行 Lua。",
+      "assertions": [
+        "只包含源属性和上下文",
+        "不选择正文基准",
+        "不生成业务 CSS"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-05",
+      "category": "采集、开关与协议",
+      "title": "错误引擎握手",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "把未打补丁的官方 WASM 配给请求 preserve 的 Wrapper。",
+      "assertions": [
+        "请求在能力检查或 Reader 阶段明确失败",
+        "无静默降级",
+        "报告实际引擎 hash"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-06",
+      "category": "采集、开关与协议",
+      "title": "单位与双字号",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "同一个 run 同时声明 sz=24、szCs=28。",
+      "assertions": [
+        "两个原值独立存在且单位明确",
+        "不互相覆盖",
+        "字段缺失不填 0"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-07",
+      "category": "采集、开关与协议",
+      "title": "命名空间前缀改变",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "将 w、m 前缀替换为不同前缀但保持 namespace URI。",
+      "assertions": [
+        "源属性及标准结构结果与原样本等价",
+        "无硬编码前缀导致漏采集"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-08",
+      "category": "采集、开关与协议",
+      "title": "部件关联发现",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "使用合法但非典型的主题/样式关系目标路径。",
+      "assertions": [
+        "按关系找到资源或明确报告上游限制",
+        "不得读取同名错误文件",
+        "源 part 可追踪"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-09",
+      "category": "采集、开关与协议",
+      "title": "不同位置相同文本",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "三段均为 Hello，但各自字体/颜色不同。",
+      "assertions": [
+        "按来源引用关联属性",
+        "不能按文本搜索错配",
+        "每位置预期正确"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-10",
+      "category": "采集、开关与协议",
+      "title": "XML run 拆分",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "把一个相同样式 run 拆成多个 run，内容和属性保持不变。",
+      "assertions": [
+        "删除源注解后的语义一致",
+        "内容不重复",
+        "等效样式不变"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-11",
+      "category": "采集、开关与协议",
+      "title": "现有属性保留",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "输入自定义样式、书签、已有语义 Span，再开启 +styles 与采集。",
+      "assertions": [
+        "不覆盖 custom-style、ID 或原有 Attr",
+        "项目使用独立命名空间"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-12",
+      "category": "采集、开关与协议",
+      "title": "版本缺失与未知版本",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "分别输入无 schema、已支持 schema、新 major schema 的 enriched JSON。",
+      "assertions": [
+        "按配置报告普通 AST或协议错误",
+        "未知 major 不盲目解析",
+        "不生成似是而非 CSS"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-13",
+      "category": "采集、开关与协议",
+      "title": "保留与忽略分界",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "正文、表格、脚注、尾注、删除修订内均放置不同样式。",
+      "assertions": [
+        "按已选择修订策略保留对应来源",
+        "不在忽略区提取后错误回填正文"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "CAP-14",
+      "category": "采集、开关与协议",
+      "title": "源元数据伪装",
+      "priority": "P0",
+      "layer": "L1",
+      "status": "planned",
+      "input_and_action": "DOCX 用户 metadata 中伪造 docx-style-source 字段。",
+      "assertions": [
+        "内部来源标记不能被用户 metadata 覆盖",
+        "冲突诊断明确",
+        "增强能力不可伪造"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-01",
+      "category": "样式继承与上下文",
+      "title": "文档默认",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "只在 docDefaults 中设 11pt、正文字体与色。",
+      "assertions": [
+        "有效值为对应默认值",
+        "provenance 指向 docDefaults",
+        "无固定 12pt 假设"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-02",
+      "category": "样式继承与上下文",
+      "title": "段落样式 rPr",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "段落样式规定 14pt，run 无直接字号。",
+      "assertions": [
+        "有效字号 14pt",
+        "来源为段落样式，不是段落标记"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-03",
+      "category": "样式继承与上下文",
+      "title": "多层 basedOn",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "正文样式 A→B→C 分别提供字体、字号、颜色。",
+      "assertions": [
+        "逐属性取得正确最近声明",
+        "三个属性的 provenance 可不同"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-04",
+      "category": "样式继承与上下文",
+      "title": "字符样式覆盖",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "段落红色 12pt，字符样式蓝色但未声明字号。",
+      "assertions": [
+        "颜色来自字符样式",
+        "字号继续为 12pt",
+        "不整对象替换导致字号丢失"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-05",
+      "category": "样式继承与上下文",
+      "title": "直接格式优先",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "字符样式 14pt 蓝色，run 直接声明 10pt 红色。",
+      "assertions": [
+        "有效值 10pt 红色",
+        "来源均为直接格式",
+        "未声明的字体仍继承"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-06",
+      "category": "样式继承与上下文",
+      "title": "显式清除",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "上层有高亮，下层显式 none。",
+      "assertions": [
+        "下层结果无高亮",
+        "none 不当作 missing",
+        "trace 记录清除"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-07",
+      "category": "样式继承与上下文",
+      "title": "段落标记反例",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "pPr/rPr 设 30pt，段落正文有效字号为 12pt。",
+      "assertions": [
+        "段落文字不无条件变 30pt",
+        "源段落标记信息与文字属性分离"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-08",
+      "category": "样式继承与上下文",
+      "title": "编号符号反例",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "编号级别 rPr 设 24pt 红色，条目正文 12pt 黑色。",
+      "assertions": [
+        "正文不被编号符号样式污染",
+        "列表起始编号和层级不变"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-09",
+      "category": "样式继承与上下文",
+      "title": "linked 不作为 basedOn",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "段落/字符 linked 样式提供冲突属性。",
+      "assertions": [
+        "只按正确 linked 语义解释",
+        "不能当普通继承链连接",
+        "无循环误判"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-10",
+      "category": "样式继承与上下文",
+      "title": "缺失父样式",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "样式的 basedOn 指向不存在 ID。",
+      "assertions": [
+        "有稳定诊断",
+        "已有直接值仍可使用",
+        "严格模式失败/宽松降级符合规则"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-11",
+      "category": "样式继承与上下文",
+      "title": "循环与深度",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "构造 A→B→A 以及超过配置深度的链。",
+      "assertions": [
+        "有限时间终止",
+        "来源链可定位",
+        "不栈溢出或无限循环"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-12",
+      "category": "样式继承与上下文",
+      "title": "常用表格条件",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "整表、首行、末行、首列、末列和直接格式冲突，分别参数化。",
+      "assertions": [
+        "每个单元格文字按已审核规则选值",
+        "不靠 HTML nth-child 猜测"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-13",
+      "category": "样式继承与上下文",
+      "title": "条纹与四角",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "行列条纹和角单元格规则，包含 tblLook/cnfStyle 不同组合。",
+      "assertions": [
+        "开启/关闭及优先级匹配独立预期",
+        "不支持组合明确 unresolved"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-14",
+      "category": "样式继承与上下文",
+      "title": "合并和嵌套表格",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "横纵合并单元格与嵌套表格使用不同文字条件样式。",
+      "assertions": [
+        "网格位置和作用域正确",
+        "内表不继承外表不应适用的条件"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-15",
+      "category": "样式继承与上下文",
+      "title": "注释独立上下文",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "正文与脚注/尾注有相同 style ID 引用和不同直接格式。",
+      "assertions": [
+        "作用域、来源 part 和文字有效值正确",
+        "不按正文顺序错配"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "ST-16",
+      "category": "样式继承与上下文",
+      "title": "跨文档缓存隔离",
+      "priority": "P0",
+      "layer": "L2",
+      "status": "planned",
+      "input_and_action": "连续转换 A/B，两个文件的同名样式定义不同。",
+      "assertions": [
+        "B 不复用 A 的有效值",
+        "缓存 key 包含文档身份与协议/profile 版本"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-01",
+      "category": "字体与文字完整性",
+      "title": "ASCII 与中文混排",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "同一 run 写 Hello中文，ascii=Times New Roman、eastAsia=楷体。",
+      "assertions": [
+        "字体槽位与分段规则正确",
+        "原字符序列完整",
+        "不能仅检查有两个字体名"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-02",
+      "category": "字体与文字完整性",
+      "title": "hAnsi 与扩展字符",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "拉丁扩展、希腊字符及常用符号配不同槽位。",
+      "assertions": [
+        "已声明支持的字符路由匹配预期",
+        "不支持细节有声明",
+        "不丢符号"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-03",
+      "category": "字体与文字完整性",
+      "title": "cs 与语言提示",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "阿拉伯文字及强制 cs/hint 参数化样本。",
+      "assertions": [
+        "源 hint/lang/cs 不丢",
+        "选择规则符合覆盖范围",
+        "不拆坏文本"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-04",
+      "category": "字体与文字完整性",
+      "title": "主题字体 major/minor",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "主题字体与直接字体属性同时存在，包含中文主题语言。",
+      "assertions": [
+        "按核实的 OOXML 优先级解析",
+        "不采用显式属性永远优先的简化"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-05",
+      "category": "字体与文字完整性",
+      "title": "主题字体缺失",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "主题 token 无目标字体或主题部件缺失。",
+      "assertions": [
+        "保留未解析源引用",
+        "使用有记录的回退",
+        "不伪造原字体已保留"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-06",
+      "category": "字体与文字完整性",
+      "title": "reader 字体模式",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "同一文件运行 source 和 reader 两种模式。",
+      "assertions": [
+        "source 保留受控原字体",
+        "reader 不强制原字体",
+        "内容及字号不变"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-07",
+      "category": "字体与文字完整性",
+      "title": "字素完整",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "包含组合重音、emoji ZWJ、变体选择符和 CJK 扩展字符。",
+      "assertions": [
+        "字体分段不拆字素或丢代理对",
+        "代码点序列与源相同"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-08",
+      "category": "字体与文字完整性",
+      "title": "连续脚本文字",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "复杂文字连写与中西文切换位置测试。",
+      "assertions": [
+        "连续文字尽量保持同段",
+        "不逐字符生成破坏整形的结构",
+        "能力限制明确"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-09",
+      "category": "字体与文字完整性",
+      "title": "字体名转义",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "字体名包含引号、反斜杠、分号及 CSS 注入片段。",
+      "assertions": [
+        "CSS parser 只看到预期 font-family 声明",
+        "无新增规则、url 或事件内容"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-10",
+      "category": "字体与文字完整性",
+      "title": "字体文件缺失",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "声明本机不存在的字体，不提供字体文件。",
+      "assertions": [
+        "输出合法回退链",
+        "报告仅保留名称",
+        "不宣称实际渲染字体已验证"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-11",
+      "category": "字体与文字完整性",
+      "title": "字体嵌入禁用",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "DOCX 包含嵌入字体关系和数据。",
+      "assertions": [
+        "默认不分发字体",
+        "报告策略",
+        "无未授权 @font-face 或字体拷贝"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "FONT-12",
+      "category": "字体与文字完整性",
+      "title": "样式合并边界",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "相邻同字体但不同链接/书签/注释范围。",
+      "assertions": [
+        "去重不合并语义边界",
+        "ID、链接目标、文本顺序不变"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-01",
+      "category": "字号与相对缩放",
+      "title": "半磅换算",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "sz=21，指定正文基准 12pt。",
+      "assertions": [
+        "有效字号 10.5pt",
+        "ratio=0.875",
+        "原值保持 21"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-02",
+      "category": "字号与相对缩放",
+      "title": "用户示例 1.2 倍",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "sz=24，指定正文基准 10pt。",
+      "assertions": [
+        "有效字号 12pt",
+        "ratio=1.2",
+        "只在 Filter 生成相对值"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-03",
+      "category": "字号与相对缩放",
+      "title": "18pt 标题",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "18pt 标题，基准 12pt，root-rem。",
+      "assertions": [
+        "Header 语义保留",
+        "ratio=1.5",
+        "CSS=1.5rem"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-04",
+      "category": "字号与相对缩放",
+      "title": "同字号嵌套",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "正文12pt、标题18pt、标题内run仍18pt，container-em。",
+      "assertions": [
+        "标题1.5倍，内部相对父级1倍",
+        "最终不是2.25倍"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-05",
+      "category": "字号与相对缩放",
+      "title": "嵌套缩小",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "18pt 标题内部12pt片段，container-em。",
+      "assertions": [
+        "内部为2/3em（允许序列化误差）",
+        "相对正文最终1倍"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-06",
+      "category": "字号与相对缩放",
+      "title": "根字号四档",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "12/16/20/24px 根字号，比例1.5与0.875。",
+      "assertions": [
+        "数值模型得到规定四组值",
+        "误差≤0.0001 ratio",
+        "报告不称浏览器渲染"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-07",
+      "category": "字号与相对缩放",
+      "title": "rem 与 body 分离",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "root-rem 输出，模型只改变 body 而不改变 html。",
+      "assertions": [
+        "测试明确证明 rem 不随 body 变化",
+        "Wrapper/profile 不错误选择缩放入口"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-08",
+      "category": "字号与相对缩放",
+      "title": "自动基准抗封面",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "正文12pt，封面48pt，标题18pt。",
+      "assertions": [
+        "auto选择正文候选12pt",
+        "封面/标题不主导",
+        "输出置信度和候选统计"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-09",
+      "category": "字号与相对缩放",
+      "title": "run 拆分不变性",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "同段12pt正文拆成1、10、100个run。",
+      "assertions": [
+        "auto基准和有效样式不变",
+        "统计按字符而不是run个数"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-10",
+      "category": "字号与相对缩放",
+      "title": "候选不足回退",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "只有公式/图片或没有可判定字号的文档。",
+      "assertions": [
+        "使用配置明确的fallback并告警",
+        "不把估计值写成源属性"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-11",
+      "category": "字号与相对缩放",
+      "title": "非法字号",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "0、负数、非数字、超预算值、缺失值分别输入。",
+      "assertions": [
+        "分清缺失与非法",
+        "无NaN/Infinity CSS",
+        "严格/宽松按策略处理"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-12",
+      "category": "字号与相对缩放",
+      "title": "不同脚本字号",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "sz=24、szCs=28的混排run。",
+      "assertions": [
+        "相关脚本选用12pt/14pt",
+        "不把szCs当全段字号",
+        "来源正确"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-13",
+      "category": "字号与相对缩放",
+      "title": "上下标避免双缩",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "正文上标/下标与显式小字号组合。",
+      "assertions": [
+        "保留Superscript/Subscript",
+        "样式包裹不重复缩小",
+        "输出规则模型符合金样"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-14",
+      "category": "字号与相对缩放",
+      "title": "表格与标题基础CSS",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "表格内标题、小字注释和外层不同字号。",
+      "assertions": [
+        "项目基础CSS与生成层级协调",
+        "未遗漏UA/默认模板字号影响的受控项"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-15",
+      "category": "字号与相对缩放",
+      "title": "关闭与绝对模式",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "同一输入运行 relative、absolute、off。",
+      "assertions": [
+        "相对模式无未经允许的pt/px",
+        "absolute明确标识",
+        "off不生成字号覆盖"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SIZE-16",
+      "category": "字号与相对缩放",
+      "title": "插件幂等",
+      "priority": "P0",
+      "layer": "L3",
+      "status": "planned",
+      "input_and_action": "相同profile对已规范化AST再运行一次插件。",
+      "assertions": [
+        "没有重复样式/Span",
+        "字号不再乘比例",
+        "稳定CSS hash"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-01",
+      "category": "颜色、主题与背景",
+      "title": "直接 RGB",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "FF0000、00FF00、0000FF及大小写变体。",
+      "assertions": [
+        "source原值可追踪",
+        "effective规范为等效RGB",
+        "source模式不任意调整"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-02",
+      "category": "颜色、主题与背景",
+      "title": "继承前景色",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "默认/段落/字符/直接颜色逐层冲突。",
+      "assertions": [
+        "逐属性按优先级得到独立预期",
+        "provenance指出最终来源"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-03",
+      "category": "颜色、主题与背景",
+      "title": "themeColor 与 val",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "主题引用和直接 val 同时存在。",
+      "assertions": [
+        "按规范优先级解析",
+        "保留两种源信息",
+        "不盲目只读val"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-04",
+      "category": "颜色、主题与背景",
+      "title": "主题 tint",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "选用独立审核的已知色板与 tint 参数。",
+      "assertions": [
+        "effective RGB精确匹配独立金样",
+        "不能用生产算法生成expected"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-05",
+      "category": "颜色、主题与背景",
+      "title": "主题 shade",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "已知主题色与 shade 参数。",
+      "assertions": [
+        "effective RGB匹配金样",
+        "边界值及舍入固定"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-06",
+      "category": "颜色、主题与背景",
+      "title": "主题映射与系统色",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "颜色映射、sysClr/lastClr 等受控样本。",
+      "assertions": [
+        "映射解析或明确限制",
+        "不会选错色板槽",
+        "缺失有诊断"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-07",
+      "category": "颜色、主题与背景",
+      "title": "缺失主题回退",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "themeColor存在但主题部件损坏/缺失，同时有或无val。",
+      "assertions": [
+        "分别走记录过的显式回退或unresolved",
+        "不静默设黑"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-08",
+      "category": "颜色、主题与背景",
+      "title": "auto 覆盖红色",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "父级红色，子级显式auto。",
+      "assertions": [
+        "auto不是missing",
+        "按reader正文前景色策略处理",
+        "不直接inherit父级红色"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-09",
+      "category": "颜色、主题与背景",
+      "title": "未声明颜色",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "整个run不声明颜色，只有正常继承来源。",
+      "assertions": [
+        "继续按有效作用域继承",
+        "不擅自生成auto或固定黑色"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-10",
+      "category": "颜色、主题与背景",
+      "title": "高亮与none",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "父层yellow高亮，子层none与缺失分别测试。",
+      "assertions": [
+        "none清除，缺失继承",
+        "不能混同"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-11",
+      "category": "颜色、主题与背景",
+      "title": "纯色底纹",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "run底纹有fill，另有themeFill及显式清除的参数化样本。",
+      "assertions": [
+        "保留源声明",
+        "输出已支持纯色",
+        "显式清除不重新继承"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-12",
+      "category": "颜色、主题与背景",
+      "title": "高亮底纹叠加",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "同一片段同时存在高亮和底纹。",
+      "assertions": [
+        "按明确层叠规则输出",
+        "source分别保留",
+        "不能只留一个无来源background"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-13",
+      "category": "颜色、主题与背景",
+      "title": "reader配色策略",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "同一文件输出source和reader颜色模式，含图片。",
+      "assertions": [
+        "源数据不变",
+        "reader模式按配置",
+        "图片不被invert/filter反色"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "COLOR-14",
+      "category": "颜色、主题与背景",
+      "title": "非法颜色/不支持图案",
+      "priority": "P0",
+      "layer": "L2-L3",
+      "status": "planned",
+      "input_and_action": "恶意CSS色值、非法hex、复杂底纹图案。",
+      "assertions": [
+        "不注入CSS",
+        "支持外特征有unresolved/unsupported",
+        "严格模式不算成功"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-01",
+      "category": "上游文档语义回归",
+      "title": "标题与段落",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "Heading1/2、正文及自定义段落样式并带源字体。",
+      "assertions": [
+        "标题级别和文本顺序与同选项上游一致",
+        "不降级成普通Div"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-02",
+      "category": "上游文档语义回归",
+      "title": "复杂列表编号",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "起始3、续号、重启、嵌套与罗马数字样本。",
+      "assertions": [
+        "新增样式不改变上游列表语义/起始/层级",
+        "已知上游限制单独记录"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-03",
+      "category": "上游文档语义回归",
+      "title": "脚注与尾注",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "正文多个引用，注释内含样式、链接和公式。",
+      "assertions": [
+        "Note内容、引用顺序、目标关系不变",
+        "注释样式有正确来源"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-04",
+      "category": "上游文档语义回归",
+      "title": "行内公式",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "句中分数前后有空格、标点和字体Span。",
+      "assertions": [
+        "Math仍为行内",
+        "分子分母正确",
+        "前后文本/空白不丢"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-05",
+      "category": "上游文档语义回归",
+      "title": "独立公式",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "独立OMML含根式与上下标。",
+      "assertions": [
+        "Math显示类型不变",
+        "没有重复登记oMathPara内部oMath",
+        "结构匹配金样"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-06",
+      "category": "上游文档语义回归",
+      "title": "矩阵与积分",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "受控矩阵、积分、求和、带括号复杂公式。",
+      "assertions": [
+        "MathML矩阵行列及运算结构正确",
+        "不能只检查存在math标签"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-07",
+      "category": "上游文档语义回归",
+      "title": "数学内部样式边界",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "公式外围正文带字体/颜色/字号。",
+      "assertions": [
+        "不对MathML所有后代强制正文CSS",
+        "未支持公式内部源着色有准确能力说明"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-08",
+      "category": "上游文档语义回归",
+      "title": "旧 OLE/MTEF",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "含旧式公式对象及可用或缺失预览图。",
+      "assertions": [
+        "不伪装成OMML成功",
+        "记录对象来源与降级/警告",
+        "不自动OCR"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-09",
+      "category": "上游文档语义回归",
+      "title": "合并表格",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "rowspan/colspan、表头、嵌套段落。",
+      "assertions": [
+        "单元格合并和文本结构与上游一致",
+        "样式包装不打乱表格"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-10",
+      "category": "上游文档语义回归",
+      "title": "图片与题注",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "图片前后题注、alt文字、嵌入图片、重复图片。",
+      "assertions": [
+        "图片/题注结构不退化",
+        "资源可用",
+        "去重不丢任何显示位置"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-11",
+      "category": "上游文档语义回归",
+      "title": "超链接书签",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "内部外部链接、书签跨段、同文字不同目标。",
+      "assertions": [
+        "href、ID及范围保持",
+        "字体切分不改变目标"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-12",
+      "category": "上游文档语义回归",
+      "title": "修订三模式",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "同一文档分别accept/reject/all，含带颜色的插入与删除。",
+      "assertions": [
+        "与相同模式上游一致",
+        "不丢all模式标记或把删除文本误计成正文"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-13",
+      "category": "上游文档语义回归",
+      "title": "引文与域",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "已有上游可识别的引文字段、REF与普通可见文字。",
+      "assertions": [
+        "原有Cite/Link/可见文字语义不退化",
+        "不新增未验证的引用解析承诺"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-14",
+      "category": "上游文档语义回归",
+      "title": "粗斜体等语义",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "粗体、斜体、删除线、下划线、代码和上下标。",
+      "assertions": [
+        "不重写上游toggle行为",
+        "去源注解后相关节点保持"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-15",
+      "category": "上游文档语义回归",
+      "title": "图表与特殊容器",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "图表/SmartArt/文本框/页眉页脚包含重要内容。",
+      "assertions": [
+        "依据上游能力盘点已保留与未输出内容",
+        "未支持对象不能无报告消失"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "REG-16",
+      "category": "上游文档语义回归",
+      "title": "可重复来源映射",
+      "priority": "P0",
+      "layer": "L4",
+      "status": "planned",
+      "input_and_action": "同一文件同一引擎/profile重复导入三次。",
+      "assertions": [
+        "来源与样式ID稳定",
+        "不承诺跨任意上游版本永久稳定",
+        "内容hash一致"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-01",
+      "category": "HTML、EPUB 与资源",
+      "title": "媒体跨JSON边界",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "DOCX→source JSON后关闭进程，再用新实例输出。",
+      "assertions": [
+        "媒体通过显式bundle恢复",
+        "图片不依赖旧实例内存",
+        "故意缺失媒体时明确失败"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-02",
+      "category": "HTML、EPUB 与资源",
+      "title": "CSS引用完整",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "多个样式类、多章节EPUB和外置HTML资源。",
+      "assertions": [
+        "所有类有对应声明",
+        "各章正确关联CSS",
+        "无孤立生成样式"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-03",
+      "category": "HTML、EPUB 与资源",
+      "title": "MathML输出",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "多种行内/独立公式输出HTML和EPUB。",
+      "assertions": [
+        "MathML命名空间与结构正确",
+        "可用TeX注释与表达一致",
+        "不是静默图片替代"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-04",
+      "category": "HTML、EPUB 与资源",
+      "title": "EPUB资源属性",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "某章节含MathML，另一个无MathML。",
+      "assertions": [
+        "OPF相关资源属性符合实际内容",
+        "EPUBCheck无对应错误"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-05",
+      "category": "HTML、EPUB 与资源",
+      "title": "EPUB结构",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "包含目录、标题、语言、多章、图片与注释。",
+      "assertions": [
+        "mimetype/container/manifest/spine/nav合规",
+        "EPUBCheck零error",
+        "warning分类"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-06",
+      "category": "HTML、EPUB 与资源",
+      "title": "跨章内部链接",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "引用目标在不同章节，含脚注与书签。",
+      "assertions": [
+        "href相对路径与fragment均有目标",
+        "不能只检查ID数量"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-07",
+      "category": "HTML、EPUB 与资源",
+      "title": "非法持久化路径",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "资源阶段使用临时目录和blob URL的负面输入。",
+      "assertions": [
+        "最终EPUB无宿主绝对路径、file/blob引用",
+        "负面样本明确被拒绝或修复"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-08",
+      "category": "HTML、EPUB 与资源",
+      "title": "调试数据不泄漏",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "source metadata包含内部路径、完整样式graph。",
+      "assertions": [
+        "生产HTML/EPUB不泄漏调试数据",
+        "允许ID/类保留",
+        "报告仍可追踪"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-09",
+      "category": "HTML、EPUB 与资源",
+      "title": "二进制输出",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "EPUB命令产生普通日志、警告和二进制。",
+      "assertions": [
+        "日志进入独立通道",
+        "EPUB ZIP无日志污染",
+        "哈希和校验通过"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-10",
+      "category": "HTML、EPUB 与资源",
+      "title": "原子写入",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "模拟Writer失败、磁盘满与输出目录不可写。",
+      "assertions": [
+        "不覆盖有效旧输出",
+        "不留下成功命名的半文件",
+        "退出码正确"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-11",
+      "category": "HTML、EPUB 与资源",
+      "title": "同源双输出",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "同一source bundle同时派生HTML/EPUB。",
+      "assertions": [
+        "相同profile下文字/数学/有效样式等价",
+        "DOCX只读取一次",
+        "资源manifest一致"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "OUT-12",
+      "category": "HTML、EPUB 与资源",
+      "title": "重复导出可比较",
+      "priority": "P0",
+      "layer": "L5",
+      "status": "planned",
+      "input_and_action": "相同输入与配置重复生成EPUB。",
+      "assertions": [
+        "解包语义与CSS稳定",
+        "时间戳/ZIP差异合理归类",
+        "不以ZIP不等误报语义回归"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-01",
+      "category": "本地运行时与生命周期",
+      "title": "最终产物hash",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "用发布目录WASM执行全部测试并生成分发包。",
+      "assertions": [
+        "测试与解压后的分发WASM SHA-256完全相同",
+        "不存在测试专用替代构建"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-02",
+      "category": "本地运行时与生命周期",
+      "title": "imports与功能探针",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "检查命令入口、WASI imports和所需异常处理特征。",
+      "assertions": [
+        "不支持时启动前给出可操作错误",
+        "不只使用--version作为兼容判据"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-03",
+      "category": "本地运行时与生命周期",
+      "title": "Lua真实执行",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "Filter读取Meta、遍历Span、输出CSS并写诊断。",
+      "assertions": [
+        "证明内嵌Lua执行",
+        "非仅传入脚本参数",
+        "JSON/CSS结果正确"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-04",
+      "category": "本地运行时与生命周期",
+      "title": "Lua错误路径",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "触发pcall与未捕获异常，含库加载失败。",
+      "assertions": [
+        "错误不导致运行时挂起",
+        "退出码/日志可定位",
+        "下一作业正常"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-05",
+      "category": "本地运行时与生命周期",
+      "title": "插件相对依赖",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "从不同cwd启动同一插件入口。",
+      "assertions": [
+        "require依赖按插件目录解析",
+        "不读取当前目录同名恶意文件"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-06",
+      "category": "本地运行时与生命周期",
+      "title": "中文空格路径",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "文件与输出目录含中文、空格、emoji。",
+      "assertions": [
+        "参数按数组传递",
+        "输入/输出一致",
+        "不发生shell展开"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-07",
+      "category": "本地运行时与生命周期",
+      "title": "参数顺序",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "运行时挂载参数与Pandoc参数分别记录。",
+      "assertions": [
+        "Wasmtime参数在WASM之前",
+        "程序参数在之后",
+        "--dir不会误交Pandoc"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-08",
+      "category": "本地运行时与生命周期",
+      "title": "隔离与新实例",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "连续运行A/B，每阶段新命令实例，可缓存编译模块。",
+      "assertions": [
+        "无上一次MediaBag/Meta/CSS残留",
+        "不重复调用已终止实例_start"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-09",
+      "category": "本地运行时与生命周期",
+      "title": "优化前后等价",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "同源码构建debug及最终optimized WASM。",
+      "assertions": [
+        "语义与插件行为一致",
+        "正式报告仍使用最终optimized hash"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-10",
+      "category": "本地运行时与生命周期",
+      "title": "原生WASM对照",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "同一source/profile分别原生和WASM转换。",
+      "assertions": [
+        "canonical AST/样式/资源语义等价",
+        "差异有解释",
+        "原生不能代替WASM门禁"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-11",
+      "category": "本地运行时与生命周期",
+      "title": "无HTTP与进程依赖",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "关闭网络，Filter/预检遇到外部资源或系统调用请求。",
+      "assertions": [
+        "主流程可离线完成",
+        "不隐式调用外部转换器",
+        "受限操作有诊断"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-12",
+      "category": "本地运行时与生命周期",
+      "title": "超时取消",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "注入超时任务并随后提交正常文档。",
+      "assertions": [
+        "任务被终止、目录回收、结果状态明确",
+        "正常文档仍可转换"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-13",
+      "category": "本地运行时与生命周期",
+      "title": "没有浏览器依赖",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "在未安装浏览器的本地/CI执行all套件。",
+      "assertions": [
+        "没有启动无头浏览器或要求安装Playwright",
+        "视觉项标not-evaluated"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "WASM-14",
+      "category": "本地运行时与生命周期",
+      "title": "本地跨平台冒烟",
+      "priority": "P0",
+      "layer": "L0-L5",
+      "status": "planned",
+      "input_and_action": "在声明支持的本机平台运行同WASM+各自运行时。",
+      "assertions": [
+        "路径、退出码、Lua与EPUB最小闭环通过",
+        "原生可执行文件按平台独立构建"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-01",
+      "category": "安全、隐私与批量恢复",
+      "title": "ZIP路径穿越",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "ZIP条目含../、绝对路径、重复歧义条目。",
+      "assertions": [
+        "解包前或过程中拒绝",
+        "暂存目录外文件不变",
+        "无覆盖输入"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-02",
+      "category": "安全、隐私与批量恢复",
+      "title": "解压预算",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "压缩炸弹、超条目数、超单文件大小。",
+      "assertions": [
+        "流式预算生效",
+        "未先完整展开",
+        "错误代码为预算/无效输入"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-03",
+      "category": "安全、隐私与批量恢复",
+      "title": "XML实体与深度",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "含DTD/外部实体、深层XML和超长属性。",
+      "assertions": [
+        "无外部读取/网络",
+        "受控终止",
+        "不崩溃宿主"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-04",
+      "category": "安全、隐私与批量恢复",
+      "title": "外部关系与SVG",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "外部图片关系、不安全SVG或脚本类链接。",
+      "assertions": [
+        "按安全策略拒绝/净化并记录",
+        "不发网络请求",
+        "不激活脚本"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-05",
+      "category": "安全、隐私与批量恢复",
+      "title": "命令与CSS注入",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "恶意文件名、字体名、profile值和未授权Filter路径。",
+      "assertions": [
+        "无shell/CSS/动态插件注入",
+        "Wrapper仅接受已授权路径及白名单选项"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-06",
+      "category": "安全、隐私与批量恢复",
+      "title": "损坏与加密输入",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "伪docx、二进制doc、加密OOXML、截断ZIP。",
+      "assertions": [
+        "识别类型/失败阶段明确",
+        "不作为普通文本成功输出"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-07",
+      "category": "安全、隐私与批量恢复",
+      "title": "源文件只读",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "对真实语料转换前后计算hash和必要时间/权限信息。",
+      "assertions": [
+        "源内容hash不变",
+        "不就地修复或保存",
+        "输出不覆盖输入"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-08",
+      "category": "安全、隐私与批量恢复",
+      "title": "目录扫描",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "语料含~$锁文件、符号链接、不可读文件、重复内容。",
+      "assertions": [
+        "每个跳过/去重有记录",
+        "默认不追踪符号链接",
+        "目录不存在非成功"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-09",
+      "category": "安全、隐私与批量恢复",
+      "title": "失败恢复与缓存",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "批次中间损坏文件；修正profile后resume。",
+      "assertions": [
+        "坏文件不阻止其余",
+        "批次失败状态保留",
+        "cache包含WASM/filter/profile hash"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "SEC-10",
+      "category": "安全、隐私与批量恢复",
+      "title": "私有数据不上云",
+      "priority": "P0",
+      "layer": "L6-L7",
+      "status": "planned",
+      "input_and_action": "真实语料报告生成并检查网络/版本控制范围。",
+      "assertions": [
+        "无自动上传",
+        "私有目录gitignore",
+        "stdout默认摘要",
+        "未跑真实文件标not-run"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "PERF-01",
+      "category": "性能、体积与预算",
+      "title": "冷启动和热执行",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "同机记录运行时首次编译与缓存后的转换。",
+      "assertions": [
+        "分别统计编译/实例化/解析/过滤/写入",
+        "不混合为一个不可解释平均值"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "PERF-02",
+      "category": "性能、体积与预算",
+      "title": "大量run",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "长文本拆成数万run，包含重复和少量变化样式。",
+      "assertions": [
+        "耗时/AST体积可测",
+        "无明显逐run重复样式全文",
+        "语义不变"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "PERF-03",
+      "category": "性能、体积与预算",
+      "title": "复杂样式图",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "大量共享basedOn和条件样式，包含合法深链。",
+      "assertions": [
+        "Resolver缓存有效",
+        "无指数展开",
+        "有效值正确",
+        "深度预算生效"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "PERF-04",
+      "category": "性能、体积与预算",
+      "title": "图片密集",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "大图片和重复图片，接近但不超过已冻结预算。",
+      "assertions": [
+        "峰值内存与媒体体积记录",
+        "完整图片输出",
+        "不是靠删图达标"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "PERF-05",
+      "category": "性能、体积与预算",
+      "title": "连续批处理",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "顺序执行至少100份小文档。",
+      "assertions": [
+        "完成后无持续增长的未释放job/进程",
+        "跨文档数据隔离",
+        "峰值有报告"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "PERF-06",
+      "category": "性能、体积与预算",
+      "title": "同机回归阈值",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "S/M/L基准在锁定机器多次运行，与已审批基线比较。",
+      "assertions": [
+        "中位耗时/峰值内存阈值执行",
+        "噪声策略透明",
+        "不拿原生数值比较WASM"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "PERF-07",
+      "category": "性能、体积与预算",
+      "title": "体积与去重",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "相同样式重复次数增加10倍。",
+      "assertions": [
+        "CSS类数量随独特样式而非run数量增长",
+        "source/normalized体积单列"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "PERF-08",
+      "category": "性能、体积与预算",
+      "title": "预算失败后恢复",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "超过单作业预算后立即运行正常样本。",
+      "assertions": [
+        "超限有明确原因、无半成品",
+        "下一作业成功",
+        "禁止整个批测永久挂起"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "UP-01",
+      "category": "升级、补丁与发布治理",
+      "title": "干净重放",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "在锁定上游新工作树按series重放补丁。",
+      "assertions": [
+        "无手工隐含改动",
+        "补丁顺序记录",
+        "产物来源完整"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "UP-02",
+      "category": "升级、补丁与发布治理",
+      "title": "重复应用拒绝",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "对已应用补丁的树再次执行升级脚本。",
+      "assertions": [
+        "明确失败且不破坏已有树",
+        "不采用rebase后再重复apply"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "UP-03",
+      "category": "升级、补丁与发布治理",
+      "title": "补丁范围预算",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "CI审计本次修改路径及业务字符串。",
+      "assertions": [
+        "只在批准边界修改",
+        "Reader无CSS/基准策略",
+        "例外必须有ADR"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "UP-04",
+      "category": "升级、补丁与发布治理",
+      "title": "四象限差异",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "比较旧上游/旧补丁、新上游/新补丁。",
+      "assertions": [
+        "上游变化与项目回归分开",
+        "链接/公式/编号等关键差异不可静默豁免"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "UP-05",
+      "category": "升级、补丁与发布治理",
+      "title": "只改插件不重编",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "修改字体映射或相对字号profile后重新导出。",
+      "assertions": [
+        "WASM hash不变",
+        "输出按新规则变化",
+        "源raw AST仍相同",
+        "测试覆盖新增策略"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "UP-06",
+      "category": "升级、补丁与发布治理",
+      "title": "协议兼容与回滚",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "新旧plugin/schema组合与旧发布包回滚。",
+      "assertions": [
+        "不兼容组合阻止运行",
+        "完整旧bundle可恢复",
+        "不能只回滚WASM留下新插件"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "UP-07",
+      "category": "升级、补丁与发布治理",
+      "title": "金样审查",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "制造源色或公式结构变化再运行golden测试。",
+      "assertions": [
+        "默认测试失败",
+        "更新金样需可审查diff与批准",
+        "无自动全量覆盖"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    },
+    {
+      "id": "UP-08",
+      "category": "升级、补丁与发布治理",
+      "title": "发布完整性",
+      "priority": "P0",
+      "layer": "L7",
+      "status": "planned",
+      "input_and_action": "检查最终包、源码/许可/版本清单和全套报告。",
+      "assertions": [
+        "hash及协议相符",
+        "已发布平台有冒烟证据",
+        "所有P0有passed或明确阻断，未测试不冒充通过"
+      ],
+      "execution": "local-cli; wasm-primary; no-browser",
+      "evidence_required": [
+        "build-manifest",
+        "assertions",
+        "diagnostics"
+      ],
+      "fixture_and_assertion_implementation": "to-be-implemented"
+    }
+  ]
+}

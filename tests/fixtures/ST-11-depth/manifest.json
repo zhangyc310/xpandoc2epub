@@ -1,0 +1,20 @@
+{
+  "id": "ST-11-depth",
+  "file": "style-chain-depth-130.docx",
+  "variable": "basedOn chain of 130 styles (over typical depth budget 128)",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "deep-run": {
+      "sourceObjectId": "deep-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "DeepChain",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

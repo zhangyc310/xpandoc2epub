@@ -1,0 +1,23 @@
+{
+  "id": "FONT-05",
+  "file": "theme-font-missing-part.docx",
+  "variable": "asciiTheme=minorAscii but package has no theme part",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "missing-theme-font": {
+      "sourceObjectId": "missing-theme-font",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "UnresolvedThemeFont",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Consolas",
+        "rFonts.asciiTheme": "minorAscii",
+        "sz.val": "24"
+      }
+    }
+  }
+}

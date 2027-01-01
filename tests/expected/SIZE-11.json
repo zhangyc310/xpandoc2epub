@@ -1,0 +1,59 @@
+{
+  "id": "SIZE-11",
+  "input": "tests/fixtures/SIZE-11/illegal-and-missing-size.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "sz 0, negative, non-numeric, over-budget, and missing as distinct cases",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "sz-zero"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "distinguishMissingFromIllegal": true,
+    "cssMustNotContainNaNOrInfinity": true,
+    "strictMode": "fail-on-illegal",
+    "lenientMode": "unresolved-with-diagnostic"
+  },
+  "expectByObjectId": {
+    "sz-zero": {
+      "text": "SizeZero",
+      "sourceSizeHalfPoints": "0",
+      "kind": "illegal",
+      "cssFontSize": null,
+      "unresolved": true
+    },
+    "sz-negative": {
+      "text": "SizeNegative",
+      "sourceSizeHalfPoints": "-4",
+      "kind": "illegal",
+      "cssFontSize": null,
+      "unresolved": true
+    },
+    "sz-nonnumeric": {
+      "text": "SizeNonNumeric",
+      "sourceSizeHalfPoints": "not-a-number",
+      "kind": "illegal",
+      "cssFontSize": null,
+      "unresolved": true
+    },
+    "sz-overbudget": {
+      "text": "SizeOverBudget",
+      "sourceSizeHalfPoints": "999999",
+      "kind": "illegal",
+      "cssFontSize": null,
+      "unresolved": true
+    },
+    "sz-missing": {
+      "text": "SizeMissing",
+      "sourceSizeHalfPoints": null,
+      "kind": "missing",
+      "cssFontSize": null,
+      "unresolved": true
+    }
+  }
+}

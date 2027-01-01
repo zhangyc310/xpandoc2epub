@@ -1,0 +1,27 @@
+[
+ {
+  "id": "word/document.xml#p1",
+  "p": {},
+  "cell": {
+   "textDirection": {
+    "val": "tbRlV"
+   }
+  },
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "繁體直書",
+    "props": {
+     "lang": {
+      "eastAsia": "zh-TW"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ }
+]

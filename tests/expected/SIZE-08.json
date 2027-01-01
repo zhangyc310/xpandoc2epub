@@ -1,0 +1,46 @@
+{
+  "id": "SIZE-08",
+  "input": "tests/fixtures/SIZE-08/cover-48-body-12-heading-18.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "cover 48pt + heading 18pt + long 12pt body; auto base must pick 12pt",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "cover-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "autoBasePt": 12,
+    "autoBaseHalfPoints": "24",
+    "coverMustNotWin": true,
+    "headingMustNotWin": true,
+    "candidatesByHalfPoints": {
+      "24": 336,
+      "36": 16,
+      "96": 17
+    },
+    "statisticsUseCharactersNotRuns": true,
+    "confidenceAndCandidateStatsRequired": true
+  },
+  "expectByObjectId": {
+    "cover-run": {
+      "effectiveSizePt": 48,
+      "relativeRatio": 4,
+      "cssFontSize": "4rem"
+    },
+    "heading-run": {
+      "effectiveSizePt": 18,
+      "relativeRatio": 1.5,
+      "cssFontSize": "1.5rem"
+    },
+    "body-run": {
+      "effectiveSizePt": 12,
+      "relativeRatio": 1,
+      "cssFontSize": "1rem"
+    }
+  }
+}

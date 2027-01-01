@@ -1,0 +1,40 @@
+{
+ "override-js": {
+  "cover": [
+   "cover"
+  ],
+  "private": [
+   "orphan",
+   "private"
+  ],
+  "mime": [
+   "mime"
+  ],
+  "unregistered": [
+   "unregistered"
+  ],
+  "control": [],
+  "url": [
+   "url"
+  ]
+ },
+ "override-go": {
+  "cover": [
+   "cover"
+  ],
+  "private": [
+   "orphan",
+   "private"
+  ],
+  "mime": [
+   "mime"
+  ],
+  "unregistered": [
+   "unregistered"
+  ],
+  "control": [],
+  "url": [
+   "url"
+  ]
+ }
+}

@@ -1,0 +1,49 @@
+{
+  "id": "ST-13-corners",
+  "input": "tests/fixtures/ST-13-corners/table-corners-nw.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "nwCell vs firstRow/firstCol; ISO corners override first/last row/col",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "nw"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "isoCornersWinOverFirstRowAndFirstCol": true
+  },
+  "expectByObjectId": {
+    "nw": {
+      "effectiveSizePt": 14,
+      "effectiveColorRgb": "FF0000",
+      "provenance": {
+        "color": {
+          "layer": "table-style-nwCell"
+        }
+      }
+    },
+    "first-row-mid": {
+      "effectiveSizePt": 14,
+      "effectiveColorRgb": "0000FF",
+      "provenance": {
+        "color": {
+          "layer": "table-style-firstRow"
+        }
+      }
+    },
+    "first-col-mid": {
+      "effectiveSizePt": 18,
+      "effectiveColorRgb": "FF0000",
+      "provenance": {
+        "color": {
+          "layer": "table-style-firstCol"
+        }
+      }
+    }
+  },
+  "parameterizedOf": "ST-13"
+}

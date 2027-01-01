@@ -1,0 +1,157 @@
+{
+  "$comment": "DRAFT — not a release lock. Null fields are UNLOCKED and block official pandoc-plus release (DEV-00). Generated 2026-09-07 from host evidence; official wasm lives in /tmp only.",
+  "schema": "xpandoc.build-lock.draft/v0",
+  "status": "draft",
+  "lockedAt": "2026-09-07T06:24:30Z",
+  "host": {
+    "os": "macOS",
+    "macos": "15.7.3",
+    "build": "24G419",
+    "arch": "arm64",
+    "cpu": "Apple M1 Max",
+    "ramGiB": 64
+  },
+  "pandoc": {
+    "tag": "3.11",
+    "commit": "b913622e1ff87c69ab8b1a606577122e220925cd",
+    "hackage": "https://hackage.haskell.org/package/pandoc-3.11",
+    "releaseUrl": "https://github.com/jgm/pandoc/releases/tag/3.11",
+    "releasedAt": "2026-08-29T00:52:49Z"
+  },
+  "pandocNative": {
+    "path": "/opt/homebrew/bin/pandoc",
+    "version": "3.11",
+    "features": "+server +lua",
+    "lua": "5.4",
+    "sha256": "fc85ab14569f4fe4213ec927800711d9758102b95f93d4f006f7c005d748eedc",
+    "source": "homebrew/core pandoc 3.11"
+  },
+  "pandocWasmOfficial": {
+    "assetName": "pandoc-3.11.wasm.zip",
+    "zipUrl": "https://github.com/jgm/pandoc/releases/download/3.11/pandoc-3.11.wasm.zip",
+    "zipBytes": 16415572,
+    "zipSha256": "bd856c19094f5333ee92f239dd93d288a05429f1d957efef1c37e7bb97ac14bd",
+    "zipInnerPath": "pandoc-wasm/pandoc.wasm",
+    "wasmBytes": 59163604,
+    "wasmSha256": "44829227ac8f74fb57387d12ac7e347e89fa851510e089263d27f5af2e266332",
+    "localTmpPath": "/tmp/pandoc.wasm",
+    "placedInDist": false,
+    "guestVersion": "pandoc 3.11",
+    "featuresLine": "-server -lua",
+    "scriptingEngine": "Lua 5.4",
+    "luaFilterProbe": "pass",
+    "luaCliProbe": "fail: Pandoc not compiled with Lua interpreter support.",
+    "wasiModule": "wasi_snapshot_preview1",
+    "wasiImportCount": 30,
+    "wasmtime48Compile": "pass"
+  },
+  "parentVendorWasm": {
+    "version": "3.10",
+    "path": "../vendor/pandoc-wasm/pandoc.wasm",
+    "sha256": "b47c9de52b5b45f103c2dac6fea52591aeafe3dd6cafed13331b67575233a2ff",
+    "wasmtime48Compile": "fail: legacy_exceptions feature required for try instruction"
+  },
+  "wasmtime": {
+    "version": "48.0.1",
+    "gitDescribe": "7bac2c277 2026-08-24",
+    "license": "Apache-2.0 WITH LLVM-exception",
+    "installMethod": "brew install wasmtime",
+    "brewPath": "/opt/homebrew/opt/wasmtime/bin/wasmtime",
+    "brewLink": "/opt/homebrew/bin/wasmtime",
+    "brewSha256": "754f2c11fba75ae06de291ad2d87f3c6d3d2140997228552490bf90cbd3b3ca0",
+    "pathShadow": {
+      "path": "/Users/zhangyingchun/.local/bin/wasmtime",
+      "sha256": "cbede0f97d776aa5f3f32617ef94e1e6ccf24a6c25678f43ac012501329db457",
+      "sameVersionString": true,
+      "note": "Default PATH prefers this binary. Scripts must use brewPath or hash-pin."
+    },
+    "githubAsset": "wasmtime-v48.0.1-aarch64-macos.tar.xz",
+    "githubUrl": "https://github.com/bytecodealliance/wasmtime/releases/download/v48.0.1/wasmtime-v48.0.1-aarch64-macos.tar.xz",
+    "githubSha256": "88cc08b395fbfb960b99f355a81224af975679b8a5f4b74a51d59e5e34b20dcd",
+    "docs": "https://docs.wasmtime.dev/cli-options.html"
+  },
+  "wasi": {
+    "preview": "preview1",
+    "importModule": "wasi_snapshot_preview1",
+    "wasmtimePreview2CompatDefault": true,
+    "dirFlag": "--dir <HOST_DIR[::GUEST_DIR]>",
+    "cliOrder": "wasmtime run [runtime flags] -- <wasm> [guest args]",
+    "runtimeFlagsBeforeWasm": true,
+    "doNotPutDoubleDashAfterWasm": true
+  },
+  "ghcWasm": {
+    "flavour": null,
+    "compilerVersion": null,
+    "bindistUrl": null,
+    "bindistHash": null,
+    "metaDefaultFlavourOnAuditDate": "9.14",
+    "recommendedFirstTry": "9.12",
+    "reason": "Not installed. Pandoc 3.11 tested-with ends at GHC 9.12.2; native CI uses 9.10. Official wasm CI job is commented out.",
+    "installNext": "curl https://gitlab.haskell.org/haskell-wasm/ghc-wasm-meta/-/raw/master/bootstrap.sh | FLAVOUR=9.12 sh"
+  },
+  "cabal": {
+    "installVersion": null,
+    "indexState": null,
+    "freezeSha256": null,
+    "allowUpdate": false,
+    "metaShips": "cabal-install-3.14.2.0",
+    "note": "pandoc 3.11 cabal.project has no index-state; Makefile runs wasm32-wasi-cabal update. ghc-wasm-meta warns against cabal 3.16."
+  },
+  "wasmOpt": {
+    "binaryenVersion": null,
+    "command": "wasm-opt -Oz",
+    "metaShipsToday": "version_132",
+    "metaDarwinArm64Url": "https://github.com/WebAssembly/binaryen/releases/download/version_132/binaryen-version_132-arm64-macos.tar.gz"
+  },
+  "wasiSdk": {
+    "version": null
+  },
+  "depsDeclared": {
+    "texmath": ">=0.13.2.2 && <0.14 (stack extra-dep 0.13.2.2)",
+    "pandocTypes": ">=1.23.1.2 && <1.24 (stack extra-dep 1.23.1.2)",
+    "citeproc": "0.13.0.1 (stack extra-dep)",
+    "luaGitTagWasm": "lua-2.3.4 (hslua repo, wasm source-repository-package)",
+    "stackResolver": "lts-24.51",
+    "stackResolverGhc": "9.10.3",
+    "testedWithGhc": ["9.6.7", "9.8.4", "9.10.3", "9.12.2"],
+    "nativeCiGhc": "9.10",
+    "nativeCiCabal": "3.14"
+  },
+  "epubcheck": {
+    "version": "5.3.0",
+    "zipUrl": "https://github.com/w3c/epubcheck/releases/download/v5.3.0/epubcheck-5.3.0.zip",
+    "zipSha256": "6c07e68584b2e2ce2f89fe06e1246dfead3eb36b46b340e7d93524f29dcff6c5",
+    "jarPathInZip": "epubcheck-5.3.0/epubcheck.jar",
+    "jarSha256": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+    "license": "BSD-3-Clause",
+    "javaHost": "openjdk 23.0.2",
+    "hostCommand": "java -jar epubcheck-5.3.0/epubcheck.jar --version",
+    "vendoredInRepo": false
+  },
+  "node": {
+    "hostVersion": "v25.1.0",
+    "hostChannel": "Current",
+    "enginesRangeSuggested": ">=20 <25",
+    "ciLtsSuggested": "24.20.0",
+    "lockedEngines": false
+  },
+  "unusedOnHost": {
+    "rustc": "1.95.0 (~/.cargo/bin)",
+    "llvmAt21": "21.1.8 (/opt/homebrew/opt/llvm@21) — not a GHC wasm toolchain"
+  },
+  "licenses": [
+    { "component": "pandoc / pandoc.wasm", "spdx": "GPL-2.0-or-later" },
+    { "component": "Lua filters (project)", "spdx": "MIT-or-project" },
+    { "component": "wasmtime", "spdx": "Apache-2.0 WITH LLVM-exception" },
+    { "component": "epubcheck", "spdx": "BSD-3-Clause" }
+  ],
+  "blockers": [
+    "ghcWasm.compilerVersion",
+    "ghcWasm.flavour",
+    "cabal.indexState",
+    "wasmOpt.binaryenVersion",
+    "no patched dist/pandoc.wasm",
+    "epubcheck not vendored",
+    "cannot reproduce official 3.11 wasm (CI wasm job commented out)"
+  ]
+}

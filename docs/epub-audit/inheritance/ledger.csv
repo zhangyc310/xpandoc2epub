@@ -1,0 +1,90 @@
+doc,source,property,oldWord,oldJS,oldGo,word,js,go,jsMatch,goMatch,category,evidence
+C01-字符格式,p23/r1,sz,6.2857,6.75,6.75,6.2857,6.75,6.75,!,!,小字号,根字号四倍折算 pt [6.2856]
+C01-字符格式,p23/r3,sz,6.2857,6.75,6.75,6.2857,6.75,6.75,!,!,小字号,根字号四倍折算 pt [6.2856]
+C01-字符格式,p23/r4,sz,6.2857,6.75,6.75,6.2857,6.75,6.75,!,!,小字号,根字号四倍折算 pt [6.2856]
+C01-字符格式,p24/r1,sz,5.7143,6.75,6.75,5.7143,6.75,6.75,!,!,小字号,根字号四倍折算 pt [5.7144]
+C01-字符格式,p24/r3,sz,5.7143,6.75,6.75,5.7143,6.75,6.75,!,!,小字号,根字号四倍折算 pt [5.7144]
+C01-字符格式,p24/r4,sz,5.7143,6.75,6.75,5.7143,6.75,6.75,!,!,小字号,根字号四倍折算 pt [5.7144]
+C01-字符格式,p25/r1,sz,5.7143,6.75,6.75,5.7143,6.75,6.75,!,!,小字号,根字号四倍折算 pt [5.7144]
+C01-字符格式,p25/r2,sz,5.7143,6.75,6.75,5.7143,6.75,6.75,!,!,小字号,根字号四倍折算 pt [5.7144]
+C01-字符格式,p25/r3,sz,5.7143,6.75,6.75,5.7143,6.75,6.75,!,!,小字号,根字号四倍折算 pt [5.7144]
+C01-字符格式,p47/r3,sz,12.0,9.999975,9.999975,12.0,9.999975,9.999975,!,!,上下标,sub
+C01-字符格式,p47/r7,sz,12.0,9.999975,9.999975,12.0,9.999975,9.999975,!,!,上下标,sup
+C02-段落,p214/r1,sz,50.2857,43.2,50.2857,50.2857,43.2,50.2857,!,=,首字下沉,JS 三行 × 1.2em，Go 按来源字号
+C02-段落,p217/r1,sz,50.2857,43.2,50.2857,50.2857,43.2,50.2857,!,=,首字下沉,JS 三行 × 1.2em，Go 按来源字号
+C03-样式,p7/r1,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r2,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r3,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r4,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r5,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r6,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r7,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r8,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r9,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r10,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r11,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r12,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r13,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r14,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r15,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r16,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r17,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r18,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r19,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r20,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p7/r21,b,True,False,False,False,False,False,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p19/r4,b,False,True,True,True,True,True,=,=,开关计算,同一 basedOn 链取最后声明
+C03-样式,p19/r4,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C03-样式,p21/r6,eastAsia,黑体,黑体,Arial,黑体,黑体,黑体,=,=,Go 中文字体,docDefaults=宋体 > character:20=黑体
+C03-样式,p22/r8,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C03-样式,p72/r6,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C03-样式,p74/r6,eastAsia,楷体,楷体,Times New Roman,楷体,楷体,楷体,=,=,Go 中文字体,docDefaults=宋体 > paragraph:11=楷体
+C08-图片与绘图,p47/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p47/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p48/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p48/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p49/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p49/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p50/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p50/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p52/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p52/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p53/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p53/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p65/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p65/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p67/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p67/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p80/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p92/r1,sz,41.1429,36,36,36.0,36.0,36.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p92/r1,color,C00000,"url(""#d_28-grad-1"")","url(""#d43-grad-1"")",C00000,"url(""#d_28-grad-1"")","url(""#d43-grad-1"")",!,!,渐变,"渐变方向与色标 [(0.0, 'FFC000'), (100.0, 'C00000')]"
+C08-图片与绘图,p92/r1,eastAsia,黑体,Arial Black,Arial Black,黑体,黑体,黑体,=,=,绘图字体,docDefaults=宋体 > direct:r=黑体
+C08-图片与绘图,p94/r1,sz,32.0,27.999975,27.999975,28.0,28.0,28.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p94/r1,eastAsia,黑体,Arial Black,Arial Black,黑体,黑体,黑体,=,=,绘图字体,docDefaults=宋体 > direct:r=黑体
+C08-图片与绘图,p96/r1,sz,34.2857,30,30,30.0,30.0,30.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p96/r1,eastAsia,黑体,Arial Black,Arial Black,黑体,黑体,黑体,=,=,绘图字体,docDefaults=宋体 > direct:r=黑体
+C08-图片与绘图,p102/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p102/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p103/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p103/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C08-图片与绘图,p104/r1,sz,10.2857,9,9,9.0,9.0,9.0,=,=,固定字号,SVG 或链接文本框使用原始 pt
+C08-图片与绘图,p104/r1,eastAsia,宋体,sans-serif,sans-serif,宋体,宋体,宋体,=,=,绘图字体,docDefaults=宋体
+C10-域与引用,p65/r1,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C10-域与引用,p66/r1,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C10-域与引用,p67/r1,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C10-域与引用,p105/r1,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C10-域与引用,p106/r1,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C10-域与引用,p130/r6,visibility,True,False,False,True,False,False,!,!,索引替代,"表格索引 2, 6 → [1] [2]，目标 docx-xe-3、7 各唯一"
+C12-审阅,p9/r2,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C12-审阅,p9/r4,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C12-审阅,p41/r8,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C14-中文特殊排版,p5/r5,sz,5.7143,6.75,6.75,5.7143,6.75,6.75,!,!,小字号,根字号四倍折算 pt [5.7144]
+C14-中文特殊排版,p18/r2,sz,12.0,6.75,6.75,12.0,6.75,6.75,!,!,双行合一,根字号四倍折算 pt [6]
+C14-中文特殊排版,p19/r2,sz,12.0,6.75,6.75,12.0,6.75,6.75,!,!,双行合一,根字号四倍折算 pt [6]
+C14-中文特殊排版,p20/r2,sz,12.0,6.75,6.75,12.0,6.75,6.75,!,!,双行合一,根字号四倍折算 pt [6]
+C14-中文特殊排版,p21/r2,sz,12.0,6.75,6.75,12.0,6.75,6.75,!,!,双行合一,根字号四倍折算 pt [6]
+C15-控件与对象,p4/r3,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C15-控件与对象,p12/r1,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C15-控件与对象,p13/r1,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体
+C16-国际化,p28/r1,jc,justify,start,start,justify,start,start,!,!,泰文对齐,th-TH，默认两端对齐转为起始对齐
+C17-文档级设置,p52/r1,eastAsia,宋体,宋体,Times New Roman,宋体,宋体,宋体,=,=,Go 中文字体,docDefaults=宋体

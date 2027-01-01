@@ -1,0 +1,1767 @@
+[
+  {
+    "paragraph": 4,
+    "caption": "簇状柱形图：三个地区四个季度，蓝、橙、灰三色并列。",
+    "xml": "word/charts/chart1.xml",
+    "xlsx": "word/embeddings/Microsoft_Excel____.xlsx",
+    "sha256": "71af3e979ff49cf854411f6e624b67f1f06f46ff6f570194a541007cd0643719",
+    "title": "各地区季度销售额（万元）",
+    "legend": "b",
+    "axes": {
+      "1": {
+        "kind": "catAx",
+        "side": "b",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "2",
+        "direction": "minMax"
+      },
+      "2": {
+        "kind": "valAx",
+        "side": "l",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "1",
+        "direction": "minMax"
+      }
+    },
+    "series": [
+      {
+        "label": "华东",
+        "kind": "barChart",
+        "order": 0,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "第一季度",
+          "第二季度",
+          "第三季度",
+          "第四季度"
+        ],
+        "y": [
+          "120",
+          "135",
+          "150",
+          "170"
+        ],
+        "color": "#4472C4",
+        "colors": {},
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": false,
+        "group": "clustered",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$B$1",
+            "cell": "B1",
+            "cache": "华东",
+            "excel": "华东"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "第一季度",
+            "excel": "第一季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "第二季度",
+            "excel": "第二季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "第三季度",
+            "excel": "第三季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "第四季度",
+            "excel": "第四季度"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B2",
+            "cache": "120",
+            "excel": "120"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B3",
+            "cache": "135",
+            "excel": "135"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B4",
+            "cache": "150",
+            "excel": "150"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B5",
+            "cache": "170",
+            "excel": "170"
+          }
+        ]
+      },
+      {
+        "label": "华南",
+        "kind": "barChart",
+        "order": 1,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "第一季度",
+          "第二季度",
+          "第三季度",
+          "第四季度"
+        ],
+        "y": [
+          "95",
+          "110",
+          "102",
+          "128"
+        ],
+        "color": "#ED7D31",
+        "colors": {},
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": false,
+        "group": "clustered",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$C$1",
+            "cell": "C1",
+            "cache": "华南",
+            "excel": "华南"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "第一季度",
+            "excel": "第一季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "第二季度",
+            "excel": "第二季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "第三季度",
+            "excel": "第三季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "第四季度",
+            "excel": "第四季度"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C2",
+            "cache": "95",
+            "excel": "95"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C3",
+            "cache": "110",
+            "excel": "110"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C4",
+            "cache": "102",
+            "excel": "102"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C5",
+            "cache": "128",
+            "excel": "128"
+          }
+        ]
+      },
+      {
+        "label": "华北",
+        "kind": "barChart",
+        "order": 2,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "第一季度",
+          "第二季度",
+          "第三季度",
+          "第四季度"
+        ],
+        "y": [
+          "80",
+          "92",
+          "105",
+          "99"
+        ],
+        "color": "#A5A5A5",
+        "colors": {},
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": false,
+        "group": "clustered",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$D$1",
+            "cell": "D1",
+            "cache": "华北",
+            "excel": "华北"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "第一季度",
+            "excel": "第一季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "第二季度",
+            "excel": "第二季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "第三季度",
+            "excel": "第三季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "第四季度",
+            "excel": "第四季度"
+          },
+          {
+            "formula": "Sheet1!$D$2:$D$5",
+            "cell": "D2",
+            "cache": "80",
+            "excel": "80"
+          },
+          {
+            "formula": "Sheet1!$D$2:$D$5",
+            "cell": "D3",
+            "cache": "92",
+            "excel": "92"
+          },
+          {
+            "formula": "Sheet1!$D$2:$D$5",
+            "cell": "D4",
+            "cache": "105",
+            "excel": "105"
+          },
+          {
+            "formula": "Sheet1!$D$2:$D$5",
+            "cell": "D5",
+            "cache": "99",
+            "excel": "99"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "paragraph": 6,
+    "caption": "堆积条形图：同一数据横向堆积，季度在纵轴，第一季度在最下方。",
+    "xml": "word/charts/chart2.xml",
+    "xlsx": "word/embeddings/Microsoft_Excel____1.xlsx",
+    "sha256": "71af3e979ff49cf854411f6e624b67f1f06f46ff6f570194a541007cd0643719",
+    "title": "季度销售额构成（万元）",
+    "legend": "b",
+    "axes": {
+      "1": {
+        "kind": "catAx",
+        "side": "l",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "2",
+        "direction": "minMax"
+      },
+      "2": {
+        "kind": "valAx",
+        "side": "b",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "1",
+        "direction": "minMax"
+      }
+    },
+    "series": [
+      {
+        "label": "华东",
+        "kind": "barChart",
+        "order": 0,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "第一季度",
+          "第二季度",
+          "第三季度",
+          "第四季度"
+        ],
+        "y": [
+          "120",
+          "135",
+          "150",
+          "170"
+        ],
+        "color": "#4472C4",
+        "colors": {},
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": false,
+        "group": "stacked",
+        "horizontal": true,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$B$1",
+            "cell": "B1",
+            "cache": "华东",
+            "excel": "华东"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "第一季度",
+            "excel": "第一季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "第二季度",
+            "excel": "第二季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "第三季度",
+            "excel": "第三季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "第四季度",
+            "excel": "第四季度"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B2",
+            "cache": "120",
+            "excel": "120"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B3",
+            "cache": "135",
+            "excel": "135"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B4",
+            "cache": "150",
+            "excel": "150"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B5",
+            "cache": "170",
+            "excel": "170"
+          }
+        ]
+      },
+      {
+        "label": "华南",
+        "kind": "barChart",
+        "order": 1,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "第一季度",
+          "第二季度",
+          "第三季度",
+          "第四季度"
+        ],
+        "y": [
+          "95",
+          "110",
+          "102",
+          "128"
+        ],
+        "color": "#ED7D31",
+        "colors": {},
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": false,
+        "group": "stacked",
+        "horizontal": true,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$C$1",
+            "cell": "C1",
+            "cache": "华南",
+            "excel": "华南"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "第一季度",
+            "excel": "第一季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "第二季度",
+            "excel": "第二季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "第三季度",
+            "excel": "第三季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "第四季度",
+            "excel": "第四季度"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C2",
+            "cache": "95",
+            "excel": "95"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C3",
+            "cache": "110",
+            "excel": "110"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C4",
+            "cache": "102",
+            "excel": "102"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C5",
+            "cache": "128",
+            "excel": "128"
+          }
+        ]
+      },
+      {
+        "label": "华北",
+        "kind": "barChart",
+        "order": 2,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "第一季度",
+          "第二季度",
+          "第三季度",
+          "第四季度"
+        ],
+        "y": [
+          "80",
+          "92",
+          "105",
+          "99"
+        ],
+        "color": "#A5A5A5",
+        "colors": {},
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": false,
+        "group": "stacked",
+        "horizontal": true,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$D$1",
+            "cell": "D1",
+            "cache": "华北",
+            "excel": "华北"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "第一季度",
+            "excel": "第一季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "第二季度",
+            "excel": "第二季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "第三季度",
+            "excel": "第三季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "第四季度",
+            "excel": "第四季度"
+          },
+          {
+            "formula": "Sheet1!$D$2:$D$5",
+            "cell": "D2",
+            "cache": "80",
+            "excel": "80"
+          },
+          {
+            "formula": "Sheet1!$D$2:$D$5",
+            "cell": "D3",
+            "cache": "92",
+            "excel": "92"
+          },
+          {
+            "formula": "Sheet1!$D$2:$D$5",
+            "cell": "D4",
+            "cache": "105",
+            "excel": "105"
+          },
+          {
+            "formula": "Sheet1!$D$2:$D$5",
+            "cell": "D5",
+            "cache": "99",
+            "excel": "99"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "paragraph": 10,
+    "caption": "带数据标记的折线图：访问量为蓝色实线圆点，注册量为橙色虚线方块。",
+    "xml": "word/charts/chart3.xml",
+    "xlsx": "word/embeddings/Microsoft_Excel____2.xlsx",
+    "sha256": "f6ca451915698d34c9f36a846f98cfe1f9bae6cde88a8f94ae99767c652e19ac",
+    "title": "上半年访问与注册",
+    "legend": "b",
+    "axes": {
+      "1": {
+        "kind": "catAx",
+        "side": "b",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "2",
+        "direction": "minMax"
+      },
+      "2": {
+        "kind": "valAx",
+        "side": "l",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "1",
+        "direction": "minMax"
+      }
+    },
+    "series": [
+      {
+        "label": "访问量",
+        "kind": "lineChart",
+        "order": 0,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "1月",
+          "2月",
+          "3月",
+          "4月",
+          "5月",
+          "6月"
+        ],
+        "y": [
+          "320",
+          "410",
+          "380",
+          "520",
+          "610",
+          "580"
+        ],
+        "color": "#4472C4",
+        "colors": {},
+        "marker": "circle",
+        "smooth": false,
+        "dash": "",
+        "line": true,
+        "group": "standard",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$B$1",
+            "cell": "B1",
+            "cache": "访问量",
+            "excel": "访问量"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A2",
+            "cache": "1月",
+            "excel": "1月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A3",
+            "cache": "2月",
+            "excel": "2月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A4",
+            "cache": "3月",
+            "excel": "3月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A5",
+            "cache": "4月",
+            "excel": "4月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A6",
+            "cache": "5月",
+            "excel": "5月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A7",
+            "cache": "6月",
+            "excel": "6月"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$7",
+            "cell": "B2",
+            "cache": "320",
+            "excel": "320"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$7",
+            "cell": "B3",
+            "cache": "410",
+            "excel": "410"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$7",
+            "cell": "B4",
+            "cache": "380",
+            "excel": "380"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$7",
+            "cell": "B5",
+            "cache": "520",
+            "excel": "520"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$7",
+            "cell": "B6",
+            "cache": "610",
+            "excel": "610"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$7",
+            "cell": "B7",
+            "cache": "580",
+            "excel": "580"
+          }
+        ]
+      },
+      {
+        "label": "注册量",
+        "kind": "lineChart",
+        "order": 1,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "1月",
+          "2月",
+          "3月",
+          "4月",
+          "5月",
+          "6月"
+        ],
+        "y": [
+          "45",
+          "62",
+          "51",
+          "80",
+          "96",
+          "90"
+        ],
+        "color": "#ED7D31",
+        "colors": {},
+        "marker": "square",
+        "smooth": false,
+        "dash": "dash",
+        "line": true,
+        "group": "standard",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$C$1",
+            "cell": "C1",
+            "cache": "注册量",
+            "excel": "注册量"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A2",
+            "cache": "1月",
+            "excel": "1月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A3",
+            "cache": "2月",
+            "excel": "2月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A4",
+            "cache": "3月",
+            "excel": "3月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A5",
+            "cache": "4月",
+            "excel": "4月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A6",
+            "cache": "5月",
+            "excel": "5月"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$7",
+            "cell": "A7",
+            "cache": "6月",
+            "excel": "6月"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$7",
+            "cell": "C2",
+            "cache": "45",
+            "excel": "45"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$7",
+            "cell": "C3",
+            "cache": "62",
+            "excel": "62"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$7",
+            "cell": "C4",
+            "cache": "51",
+            "excel": "51"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$7",
+            "cell": "C5",
+            "cache": "80",
+            "excel": "80"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$7",
+            "cell": "C6",
+            "cache": "96",
+            "excel": "96"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$7",
+            "cell": "C7",
+            "cache": "90",
+            "excel": "90"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "paragraph": 12,
+    "caption": "组合图：销售额为柱形（左轴），增长率为折线（右侧次坐标轴，百分比）。",
+    "xml": "word/charts/chart4.xml",
+    "xlsx": "word/embeddings/Microsoft_Excel____3.xlsx",
+    "sha256": "da8a148f5e9107f597518f2a269edaec84e76604759a2f2e3b17b8cf02f11680",
+    "title": "销售额与增长率",
+    "legend": "b",
+    "axes": {
+      "1": {
+        "kind": "catAx",
+        "side": "b",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "2",
+        "direction": "minMax"
+      },
+      "2": {
+        "kind": "valAx",
+        "side": "l",
+        "hidden": false,
+        "title": "销售额（万元）",
+        "fmt": "General",
+        "cross": "1",
+        "direction": "minMax"
+      },
+      "3": {
+        "kind": "catAx",
+        "side": "b",
+        "hidden": true,
+        "title": "",
+        "fmt": "General",
+        "cross": "4",
+        "direction": "minMax"
+      },
+      "4": {
+        "kind": "valAx",
+        "side": "r",
+        "hidden": false,
+        "title": "增长率",
+        "fmt": "0%",
+        "cross": "3",
+        "direction": "minMax"
+      }
+    },
+    "series": [
+      {
+        "label": "销售额（万元）",
+        "kind": "barChart",
+        "order": 0,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "第一季度",
+          "第二季度",
+          "第三季度",
+          "第四季度"
+        ],
+        "y": [
+          "120",
+          "135",
+          "150",
+          "170"
+        ],
+        "color": "#4472C4",
+        "colors": {},
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": false,
+        "group": "clustered",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$B$1",
+            "cell": "B1",
+            "cache": "销售额（万元）",
+            "excel": "销售额（万元）"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "第一季度",
+            "excel": "第一季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "第二季度",
+            "excel": "第二季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "第三季度",
+            "excel": "第三季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "第四季度",
+            "excel": "第四季度"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B2",
+            "cache": "120",
+            "excel": "120"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B3",
+            "cache": "135",
+            "excel": "135"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B4",
+            "cache": "150",
+            "excel": "150"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B5",
+            "cache": "170",
+            "excel": "170"
+          }
+        ]
+      },
+      {
+        "label": "同比增长率",
+        "kind": "lineChart",
+        "order": 1,
+        "axes": [
+          "3",
+          "4"
+        ],
+        "x": [
+          "第一季度",
+          "第二季度",
+          "第三季度",
+          "第四季度"
+        ],
+        "y": [
+          "0.08",
+          "0.12",
+          "0.1",
+          "0.15"
+        ],
+        "color": "#ED7D31",
+        "colors": {},
+        "marker": "diamond",
+        "smooth": false,
+        "dash": "",
+        "line": true,
+        "group": "standard",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$C$1",
+            "cell": "C1",
+            "cache": "同比增长率",
+            "excel": "同比增长率"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "第一季度",
+            "excel": "第一季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "第二季度",
+            "excel": "第二季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "第三季度",
+            "excel": "第三季度"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "第四季度",
+            "excel": "第四季度"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C2",
+            "cache": "0.08",
+            "excel": "0.08"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C3",
+            "cache": "0.12",
+            "excel": "0.12"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C4",
+            "cache": "0.1",
+            "excel": "0.1"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$5",
+            "cell": "C5",
+            "cache": "0.15",
+            "excel": "0.15"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "paragraph": 16,
+    "caption": "饼图：四个扇区，标签为“类别：百分比”，第一扇区从 12 点方向开始。",
+    "xml": "word/charts/chart5.xml",
+    "xlsx": "word/embeddings/Microsoft_Excel____4.xlsx",
+    "sha256": "a7c5cffa4414838b5f9f6323dd22e2c6f056f5105c6830fb1d3b42ec7c47ad12",
+    "title": "产品销售占比",
+    "legend": "r",
+    "axes": {},
+    "series": [
+      {
+        "label": "占比",
+        "kind": "pieChart",
+        "order": 0,
+        "axes": [],
+        "x": [
+          "产品甲",
+          "产品乙",
+          "产品丙",
+          "产品丁"
+        ],
+        "y": [
+          "42",
+          "26",
+          "18",
+          "14"
+        ],
+        "color": "#",
+        "colors": {
+          "0": "#4472C4",
+          "1": "#ED7D31",
+          "2": "#A5A5A5",
+          "3": "#FFC000"
+        },
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": true,
+        "group": "",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "1",
+          "showSerName": "0",
+          "showPercent": "1",
+          "showBubbleSize": "0",
+          "showLeaderLines": "1",
+          "numFmt": null,
+          "spPr": null,
+          "separator": "：",
+          "extLst": null
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$B$1",
+            "cell": "B1",
+            "cache": "占比",
+            "excel": "占比"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "产品甲",
+            "excel": "产品甲"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "产品乙",
+            "excel": "产品乙"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "产品丙",
+            "excel": "产品丙"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "产品丁",
+            "excel": "产品丁"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B2",
+            "cache": "42",
+            "excel": "42"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B3",
+            "cache": "26",
+            "excel": "26"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B4",
+            "cache": "18",
+            "excel": "18"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B5",
+            "cache": "14",
+            "excel": "14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "paragraph": 18,
+    "caption": "圆环图：同一数据，内孔为 50%。",
+    "xml": "word/charts/chart6.xml",
+    "xlsx": "word/embeddings/Microsoft_Excel____5.xlsx",
+    "sha256": "a7c5cffa4414838b5f9f6323dd22e2c6f056f5105c6830fb1d3b42ec7c47ad12",
+    "title": "产品销售占比（圆环）",
+    "legend": "r",
+    "axes": {},
+    "series": [
+      {
+        "label": "占比",
+        "kind": "doughnutChart",
+        "order": 0,
+        "axes": [],
+        "x": [
+          "产品甲",
+          "产品乙",
+          "产品丙",
+          "产品丁"
+        ],
+        "y": [
+          "42",
+          "26",
+          "18",
+          "14"
+        ],
+        "color": "#",
+        "colors": {
+          "0": "#4472C4",
+          "1": "#ED7D31",
+          "2": "#A5A5A5",
+          "3": "#FFC000"
+        },
+        "marker": "none",
+        "smooth": false,
+        "dash": "",
+        "line": true,
+        "group": "",
+        "horizontal": false,
+        "hole": 0.5,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "1",
+          "showSerName": "0",
+          "showPercent": "1",
+          "showBubbleSize": "0",
+          "showLeaderLines": "1",
+          "numFmt": null,
+          "spPr": null,
+          "separator": "：",
+          "extLst": null
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$B$1",
+            "cell": "B1",
+            "cache": "占比",
+            "excel": "占比"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A2",
+            "cache": "产品甲",
+            "excel": "产品甲"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A3",
+            "cache": "产品乙",
+            "excel": "产品乙"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A4",
+            "cache": "产品丙",
+            "excel": "产品丙"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$5",
+            "cell": "A5",
+            "cache": "产品丁",
+            "excel": "产品丁"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B2",
+            "cache": "42",
+            "excel": "42"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B3",
+            "cache": "26",
+            "excel": "26"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B4",
+            "cache": "18",
+            "excel": "18"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$5",
+            "cell": "B5",
+            "cache": "14",
+            "excel": "14"
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "paragraph": 22,
+    "caption": "散点图：十个蓝色圆点观测值，橙色平滑拟合线；横轴、纵轴均为数值轴。",
+    "xml": "word/charts/chart7.xml",
+    "xlsx": "word/embeddings/Microsoft_Excel____6.xlsx",
+    "sha256": "76b1d324d28613e02cee3fe9cf6bca6d0bfc861324484437f0bffdff60d9a195",
+    "title": "投入与产出",
+    "legend": "b",
+    "axes": {
+      "1": {
+        "kind": "valAx",
+        "side": "b",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "2",
+        "direction": "minMax"
+      },
+      "2": {
+        "kind": "valAx",
+        "side": "l",
+        "hidden": false,
+        "title": "",
+        "fmt": "General",
+        "cross": "1",
+        "direction": "minMax"
+      }
+    },
+    "series": [
+      {
+        "label": "观测值",
+        "kind": "scatterChart",
+        "order": 0,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "1",
+          "1.8",
+          "2.5",
+          "3.1",
+          "3.9",
+          "4.5999999999999996",
+          "5.2",
+          "6",
+          "6.8",
+          "7.5"
+        ],
+        "y": [
+          "2.1",
+          "3",
+          "3.4",
+          "4.8",
+          "5.0999999999999996",
+          "6.3",
+          "6.6",
+          "7.9",
+          "8.1999999999999993",
+          "9.6"
+        ],
+        "color": "#4472C4",
+        "colors": {},
+        "marker": "circle",
+        "smooth": false,
+        "dash": "",
+        "line": false,
+        "group": "",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$B$1",
+            "cell": "B1",
+            "cache": "观测值",
+            "excel": "观测值"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A2",
+            "cache": "1",
+            "excel": "1.0"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A3",
+            "cache": "1.8",
+            "excel": "1.8"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A4",
+            "cache": "2.5",
+            "excel": "2.5"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A5",
+            "cache": "3.1",
+            "excel": "3.1"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A6",
+            "cache": "3.9",
+            "excel": "3.9"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A7",
+            "cache": "4.5999999999999996",
+            "excel": "4.6"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A8",
+            "cache": "5.2",
+            "excel": "5.2"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A9",
+            "cache": "6",
+            "excel": "6.0"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A10",
+            "cache": "6.8",
+            "excel": "6.8"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A11",
+            "cache": "7.5",
+            "excel": "7.5"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B2",
+            "cache": "2.1",
+            "excel": "2.1"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B3",
+            "cache": "3",
+            "excel": "3.0"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B4",
+            "cache": "3.4",
+            "excel": "3.4"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B5",
+            "cache": "4.8",
+            "excel": "4.8"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B6",
+            "cache": "5.0999999999999996",
+            "excel": "5.1"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B7",
+            "cache": "6.3",
+            "excel": "6.3"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B8",
+            "cache": "6.6",
+            "excel": "6.6"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B9",
+            "cache": "7.9",
+            "excel": "7.9"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B10",
+            "cache": "8.1999999999999993",
+            "excel": "8.2"
+          },
+          {
+            "formula": "Sheet1!$B$2:$B$11",
+            "cell": "B11",
+            "cache": "9.6",
+            "excel": "9.6"
+          }
+        ]
+      },
+      {
+        "label": "拟合线",
+        "kind": "scatterChart",
+        "order": 1,
+        "axes": [
+          "1",
+          "2"
+        ],
+        "x": [
+          "1",
+          "1.8",
+          "2.5",
+          "3.1",
+          "3.9",
+          "4.5999999999999996",
+          "5.2",
+          "6",
+          "6.8",
+          "7.5"
+        ],
+        "y": [
+          "2.38",
+          "3.16",
+          "3.85",
+          "4.4400000000000004",
+          "5.22",
+          "5.91",
+          "6.5",
+          "7.28",
+          "8.06",
+          "8.75"
+        ],
+        "color": "#ED7D31",
+        "colors": {},
+        "marker": "none",
+        "smooth": true,
+        "dash": "",
+        "line": true,
+        "group": "",
+        "horizontal": false,
+        "hole": 0.0,
+        "angle": 0.0,
+        "labels": {
+          "showLegendKey": "0",
+          "showVal": "0",
+          "showCatName": "0",
+          "showSerName": "0",
+          "showPercent": "0",
+          "showBubbleSize": "0"
+        },
+        "cells": [
+          {
+            "formula": "Sheet1!$C$1",
+            "cell": "C1",
+            "cache": "拟合线",
+            "excel": "拟合线"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A2",
+            "cache": "1",
+            "excel": "1.0"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A3",
+            "cache": "1.8",
+            "excel": "1.8"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A4",
+            "cache": "2.5",
+            "excel": "2.5"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A5",
+            "cache": "3.1",
+            "excel": "3.1"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A6",
+            "cache": "3.9",
+            "excel": "3.9"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A7",
+            "cache": "4.5999999999999996",
+            "excel": "4.6"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A8",
+            "cache": "5.2",
+            "excel": "5.2"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A9",
+            "cache": "6",
+            "excel": "6.0"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A10",
+            "cache": "6.8",
+            "excel": "6.8"
+          },
+          {
+            "formula": "Sheet1!$A$2:$A$11",
+            "cell": "A11",
+            "cache": "7.5",
+            "excel": "7.5"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C2",
+            "cache": "2.38",
+            "excel": "2.38"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C3",
+            "cache": "3.16",
+            "excel": "3.16"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C4",
+            "cache": "3.85",
+            "excel": "3.85"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C5",
+            "cache": "4.4400000000000004",
+            "excel": "4.44"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C6",
+            "cache": "5.22",
+            "excel": "5.22"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C7",
+            "cache": "5.91",
+            "excel": "5.91"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C8",
+            "cache": "6.5",
+            "excel": "6.5"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C9",
+            "cache": "7.28",
+            "excel": "7.28"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C10",
+            "cache": "8.06",
+            "excel": "8.06"
+          },
+          {
+            "formula": "Sheet1!$C$2:$C$11",
+            "cell": "C11",
+            "cache": "8.75",
+            "excel": "8.75"
+          }
+        ]
+      }
+    ]
+  }
+]

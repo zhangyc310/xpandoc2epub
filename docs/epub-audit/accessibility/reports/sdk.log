@@ -1,0 +1,192 @@
+npm warn Unknown user config "python". This will stop working in the next major version of npm.
+
+> @xpandoc/docx-js-workspace@0.1.0 build
+> node scripts/build.mjs
+
+Built @docx-js/ir-schema -> packages/ir-schema/dist
+Built @docx-js/core-io -> packages/core-io/dist
+Built @docx-js/asset-pipeline -> packages/asset-pipeline/dist
+Built @docx-js/ooxml-reader -> packages/ooxml-reader/dist
+Built @docx-js/ir-style -> packages/ir-style/dist
+Built @docx-js/math-engine -> packages/math-engine/dist
+Built @docx-js/plugin-citations -> packages/plugin-citations/dist
+Built @docx-js/rich-objects -> packages/rich-objects/dist
+Built @docx-js/writers -> packages/writers/dist
+Built @docx-js/sdk -> packages/sdk/dist
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    harness/oracle/src/constants.ts:14:15:
+      14 │       : typeof import.meta !== 'undefined' && import.meta.url
+         ╵                ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    harness/oracle/src/constants.ts:14:46:
+      14 │       : typeof import.meta !== 'undefined' && import.meta.url
+         ╵                                               ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    harness/oracle/src/constants.ts:15:37:
+      15 │         ? path.dirname(fileURLToPath(import.meta.url))
+         ╵                                      ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+Built @docx-js/oracle -> harness/oracle/dist
+✔ pure-JS SHA-1, SHA-256, and Base64 match Node crypto exactly (1.355334ms)
+✔ ODTTF deobfuscation, OS/2 fsType permission checks, and IDPF obfuscation roundtrip (2.784042ms)
+✔ extractEmbeddedFonts respects enabled flag, deobfuscates ODTTF, and generates safe @font-face CSS (0.491291ms)
+✔ validateCoverImage accepts valid PNG/JPEG and rejects SVG/corrupt/oversized (0.157333ms)
+✔ compressImageBytes gracefully degrades without OffscreenCanvas and compresses with mock adapter (0.475333ms)
+✔ sanitizeSvgString strips script, foreignObject, event handlers, external hrefs, and unsafe url() (1.629041ms)
+✔ prepareAssetPipeline prunes unreferenced media and keeps zero-copy references for unchanged images (0.675459ms)
+✔ probe/C13-公式.docx: all 18 OMML formulas match Golden Oracle structure & TeX (76.395416ms)
+✔ omml-hard-suite.docx: all 55 hard OMML formulas convert cleanly (0 merror) (15.185834ms)
+✔ OMML properties (m:scr, w:rPr color, m:nor=0, m:d grow/sep, m:borderBoxPr) & TeX coverage (0.568167ms)
+✔ Prefix-independent OMML (m2: prefix) & hardened mathml-sanitizer XSS/depth defense (0.3335ms)
+✔ hydrateOmmlInIr hydrates OMML formulas inside section headers and footers (0.206583ms)
+✔ Zero-DOM & zero-Node-builtin check on @docx-js/math-engine dist/index.bundle.js (0.524458ms)
+✔ OMML inline and skewed fractions have distinct visible slash layouts (0.181416ms)
+✔ structures.docx: 26 legacy + 1 native OMML = 27 structured formulas, metafile renderer NOT loaded (112.276917ms)
+✔ public-samples.docx: all 37 public MTEF v3/v5 formulas convert cleanly (51.875708ms)
+✔ extensions.docx: all 15 controlled extension formulas convert cleanly (24.153333ms)
+✔ extensions-invalid.docx: all 5 invalid formulas fail explicitly with exact error codes (17.97675ms)
+✔ fallbacks.docx: 9 lazy-loaded SVG previews (WMF+EMF) + 2 explicit failures (39.836167ms)
+✔ End-to-end readDocxWithExtras -> hydrateOmmlInIr -> hydrateLegacyMathInIr on structures & fallbacks (61.281291ms)
+✔ WMF metafile-renderer: renders vector geometry and does not corrupt GDI font slots on META_SETTEXTALIGN (1.29525ms)
+✔ WMF extended vector renderer: SaveDC/RestoreDC, clip-path, dashed pen, RoundRect, Arc/Pie, and PolyPolygon (0.709167ms)
+✔ EMF extended vector renderer: Path bracket, cubic PolyBezierTo, Arc, RoundRect, SaveDC/RestoreDC, WorldTransform & stock objects (0.615667ms)
+✔ hydrateLegacyMathInIr hydrates legacy formulas inside section headers and footers (5.579334ms)
+✔ Unit guards: validateMetafileSvg rejects XSS/unmapped fonts; readWmfMtef/parseMtef reject invalid inputs (0.753041ms)
+✔ ST-01..ST-11 & ST-11-depth: styles, basedOn chains, toggle, cycle & 130-depth guard (128.350417ms)
+✔ probe/C03-样式.docx & probe/C04-编号与列表.docx + CAP-07/CAP-08/COLOR-06 (58.152625ms)
+✔ Symbols.hs JSON table completeness & PUA/raw resolution (0.567416ms)
+✔ probe/C01, C02, C12 (accept/reject/all), C17 produce valid DocumentIR (215.510917ms)
+✔ All 114 tests/fixtures/**/*.docx parse with zero crashes and pass validateDocumentIR (607.519542ms)
+✔ probe/C14 (ruby & eastAsianLayout), probe/C09 (charts), and legacy-math (structures & fallbacks) (74.08375ms)
+✔ ST-12*, ST-13*, ST-14: table conditionals, merges, and nested tables (114.186042ms)
+✔ probe/C05-页面与分节.docx & probe/C07-表格.docx (101.959625ms)
+✔ All 16 probe/C*.docx files parse cleanly and pass validateDocumentIR (368.256875ms)
+✔ Zero-DOM & zero-Node-builtin check on @docx-js/ooxml-reader dist/index.bundle.js (0.806583ms)
+✔ row revisions filter before layout while retaining unmarked empty rows (0.176916ms)
+✔ VML preview retains Word shape dimensions in CSS pixels (77.347208ms)
+✔ vMerge takes bottom edge from last matching continuation (0.192959ms)
+✔ legacy forms use cached values once and respect explicit false and zero-based selection (3.06875ms)
+✔ DJ-19: lazy chart engine splits into separate dist chunks without bloating main entry (1.771292ms)
+✔ DJ-19: chart renderer covers area, bubble, 100%-stacked bar, dual-axis combo, doughnut, and strict SVG allowlist sanitization (14.662917ms)
+✔ DJ-19: probe/C09-图表.docx passes all 7 charts, SVG allowlist sanitization, 0-BLOCKER Oracle parity, and EPUB3 validation (199.778459ms)
+✔ SVG description stays separate from visible chart text (0.381542ms)
+✔ DJ-18: DrawingML color, preset geometry, VML path, and sanitizer-clean SVG generation (5.631583ms)
+✔ DJ-18: synthetic IR handles cropped/rotated/wrapped pictures & linked textbox pairs (11.543458ms)
+✔ DJ-18: probe/C08-图片与绘图.docx passes image crop/wrap, shapes, connectors, groups, canvas, SmartArt, WordArt, textboxes, VML, 0-BLOCKER Oracle parity, and EPUB3 validation (295.084709ms)
+✔ SmartArt links with omitted viewports retain their local EMU path (0.335834ms)
+✔ Word organization labels fit short nodes in SVG coordinates (0.1525ms)
+✔ DJ-16: East Asian width table & EQ field instruction-run parser handle enclosure, stack, nested, and limit guards (2.979083ms)
+✔ DJ-16: effective non-empty section detection distinguishes mixed vs all-vertical books (0019) (0.550209ms)
+✔ DJ-16: probe/C14-中文特殊排版.docx passes ruby, combineChars, tateChuYoko, EQ, vertical textbox/section, and Oracle text-stream match (232.245625ms)
+✔ DJ-14: parseFieldInstruction covers TOC/INDEX/XE/REF/PAGEREF/STYLEREF/SEQ/DOCVARIABLE/IF/MERGEFIELD/= (1.149125ms)
+✔ DJ-14: dirty field fallback evaluates DOCVARIABLE, TITLE, SEQ, STYLEREF, IF, =, and preserves empty user bookmarks (1.940458ms)
+✔ DJ-14: probe/C10-域与引用.docx reflow & preserve modes pass internal-link closure, EPUB validation, and Oracle alignment (329.028208ms)
+✔ DJ-17: resolveLogicalBorders maps start/end to left/right in LTR and right/left in RTL (0020) (0.600417ms)
+✔ DJ-17: autoSpaceDE/DN, thaiDistribute, cs/lang slots, and RTL logical borders work on synthetic IR (9.477791ms)
+✔ DJ-17: probe/C16-国际化.docx passes RTL paragraphs/table, LTR isolation, lang/cs slots, autoSpace, Thai justification, and 0-BLOCKER Oracle parity (183.203667ms)
+✔ DJ-15: formatNoteNumber supports decimal, circled Chinese, Roman, letters, and Chicago marks (0.541042ms)
+✔ DJ-15: eachPage stays continuous within a section, restarts across sections, and docEnd places endnotes at book end (1.828625ms)
+✔ DJ-15: probe/C11-脚注与尾注.docx passes section footnotes, sectEnd endnotes, preview & script-free EPUB3 validation (300.873209ms)
+✔ parseCliArgs parses flags, aliases, and rejects invalid arguments (1.166125ms)
+✔ Node CLI bin (--help and --version) exits 0 with expected output (127.437875ms)
+✔ Node CLI converts DOCX -> Standalone HTML, Bundle ZIP, Scoped Fragment (--stdout), and EPUB3 with --cover & --report (514.644042ms)
+✔ Node CLI exit codes: usage(2), missing/unsafe input(4), strict fail(5), zip-bomb(7), abort(130) (505.545792ms)
+✔ CLI loads trusted local JS filters in order and preserves output on failure (214.896167ms)
+✔ Go event and SDK report aliases keep original codes and error severity (0.943041ms)
+✔ legacy hook, async filters, CSS and diagnostics reach EPUB and HTML (153.4695ms)
+✔ postorder, nested nodes, deletion and final document replacement (10.103583ms)
+✔ invalid filters and errors stop execution, cancellation keeps AbortError (16.936375ms)
+✔ filters add and replace image bytes in a single conversion without mutating the input (48.684625ms)
+✔ phase order precedes registration order, shares resources, and brackets transformIr (31.249625ms)
+✔ replaceRunText preserves styled suffixes and never consumes structural boundaries (8.698833ms)
+✔ all 39 visitor callbacks are reachable, including inline and block drawing (4.868416ms)
+✔ DJ-21: zero-build single-file bundles (ESM mindmap.bundle.js & IIFE mindmap.global.js) are 100% self-contained (213.752792ms)
+✔ DJ-21: convertDocxForMindmap directly outputs { epubBlob, html, css, formatMap, report } with validated EPUB3 (233.180125ms)
+✔ DJ-21: dark-mode color inversion meets WCAG AA (>= 4.5:1) and honors adaptive vs original backgroundPolicy (99.391959ms)
+✔ DJ-21: 19.4 font-size conservation hook preserves exact rem ratios across [12, 16, 20, 24]px root stops (80.946875ms)
+✔ DJ-21: convertDocxAcademic handles AbortSignal cancellation and missing/oversized inputs gracefully (1.381333ms)
+✔ hidden drawings do not leak their descriptions (87.734792ms)
+✔ labels belong to picture occurrences, including reused resources (32.551417ms)
+✔ chart title and data share an accessible SVG (70.837416ms)
+✔ explicit tree and directed feedback (46.565125ms)
+✔ hyperlink does not shift rotation to next table image (75.975792ms)
+✔ one named graphic per fallback, never a structured success (25.30825ms)
+✔ unknown labels remain distinguishable from explicit decoration (49.416417ms)
+✔ scrolling inline matrix wrappers receive keyboard focus (52.234917ms)
+✔ SVG label fallback, explicit priority and note contexts (18.595958ms)
+✔ convertDocxToHtml renders Standalone, Bundle ZIP, and Scoped Fragment end-to-end (104.9585ms)
+✔ convertDocxToEpub produces deterministic validated EPUB3 with OMML formulas and cover (85.253834ms)
+✔ SDK end-to-end legacy math (structures.docx & fallbacks.docx) and strict mode (245.212167ms)
+✔ convertDocx unified API, inspectDocx, and all DocxInput types (ArrayBuffer, DataView, Blob) (65.470458ms)
+✔ onProgress emits monotonic events covering io -> read -> math -> style -> assets -> write -> validate (18.51875ms)
+✔ AbortSignal hard cancellation: pre-aborted, mid-pipeline in onProgress, and immediate async abort in transformIr (28.990875ms)
+✔ CJS build (dist/index.cjs) and standalone neutral bundle (dist/index.bundle.js) work in Node and Worker threads (227.054917ms)
+✔ Probe audit fixes (C04/C05/C08/C09/C13/C14) pass end-to-end in convertDocxToEpub (253.551833ms)
+✔ DJ-22: contract.mjs settings validation supports EPUB, standalone HTML, and HTML ZIP while rejecting invalid options (1.190125ms)
+✔ DJ-22: convertSitesDocument exports EPUB3 + standalone HTML + HTML ZIP with rich objects and boundary guards (535.390583ms)
+✔ DJ-22: Web Worker protocol, real worker_threads bundle execution, progress, and AbortSignal cancellation (294.435375ms)
+✔ DJ-22: all 8 WebMCP tools enforce strict schema, read-only isolation, pagination, AbortSignal, and native fallback (93.288458ms)
+✔ sanitizeUrl allows safe links and blocks XSS / data / file / protocol-relative URLs (0.812541ms)
+✔ sanitizeCssText strips @import, external url(), expression(), </style>, and supports scoping (0.714334ms)
+✔ sanitizeMathMlString enforces MathML allowlist and strips scripts/handlers (0.706084ms)
+✔ renderDocumentToCanonical + serializeCanonicalSection produces strict XHTML and preserves 19.4 hooks in HTML5 (2.278166ms)
+✔ sanitizeCssText allows overscroll-behavior/scroll-behavior while stripping IE behavior: (0.204625ms)
+✔ renderDocumentToCanonical emits diagnostics for unrendered charts/EQ, renders image watermarks, tab-eq rows, and native nested lists (1.020916ms)
+✔ list markers reset hanging indents and leader rows leave room for margins (0.588083ms)
+✔ writeHtml standalone embeds base64 images, includes @media print, and triggers size threshold warning (6.894958ms)
+✔ writeHtml bundle-zip emits index.html, styles.css, and zero-copy assets/* inside ZIP (32.127209ms)
+✔ writeHtml scoped-fragment scopes CSS under .docx-js-scope and uses zero-copy Blob URLs with cleanup (1.596416ms)
+✔ F-corpus security attack suite (xss-links-and-fonts.docx & svg-xss.docx) passes with zero XSS and zero external fetches (22.875958ms)
+✔ F-corpus print-and-dark.docx renders cleanly with @media print and section/table markup (18.504708ms)
+✔ auditHtmlSecurity detects external subresources, inline handlers, and unsafe CSS (0.1545ms)
+✔ writeEpub splits chapters by splitLevel, rewrites cross-chapter anchors, declares MathML/SVG properties, embeds IDPF fonts, and passes validateEpub() (71.096ms)
+✔ writeEpub is 100% deterministic (identical SHA-256 across repeated runs) (28.306333ms)
+✔ validateEpub catches broken links, data-docx-* debug leakage, external CSS, and missing mathml properties (4.624959ms)
+✔ End-to-end F-corpus DOCX -> IR -> Style -> Math -> EPUB3 passes validateEpub() (159.592625ms)
+✔ All P0 basic fixtures (tests/fixtures/*/*.docx) convert to EPUB3 and pass validateEpub() with 0 errors (903.451834ms)
+✔ EPUB IDs are unique per document, including xml:id aliases (21.444542ms)
+✔ EPUB CSS resolves local URLs relative to each stylesheet or containing document (10.504792ms)
+✔ scaled runs reserve width and decimal tabs retain signed numbers (248.28775ms)
+✔ vertical cells retain a real table and text watermarks keep rotation (191.994917ms)
+✔ section endnotes appear once, native links remain and preview is opt-in (68.063875ms)
+✔ EPUB omits hidden text by default and supports explicit retention (107.598667ms)
+✔ only named emphasis character styles produce semantic elements (0.786958ms)
+✔ C07 horizontal hatch uses a point-based period and a solid background (83.345375ms)
+✔ C12-04 accepts only the inserted and unchanged rows after the header (23.245459ms)
+✔ C10 cached page references are opt-in and never nest anchors (82.487958ms)
+✔ EPUB excludes running declarations (8.558042ms)
+✔ hanging paragraphs reserve em space when the reader enlarges text (187.736ms)
+✔ table indent cannot consume unknown reader margins (141.424084ms)
+✔ scaled runs only activate inverse width and transform with calc-size (44.647417ms)
+✔ both diagonal borders paint without relying on private data attributes (118.074667ms)
+✔ vertical table text distinguishes upright, clockwise and counterclockwise flow (95.968125ms)
+✔ EPUB watermark declarations stay in reading order once per section (38.0565ms)
+✔ section endnotes display the exact reference label, including continued numbering (29.4615ms)
+✔ EPUB publishes only the selected DC fields and respects explicit overrides (57.890792ms)
+✔ ruby annotations apply their half-point ratio only once in container-em output (28.899ms)
+✔ reflow EPUB keeps foreground and background pictures clear of adjacent text (65.775792ms)
+✔ C02 framed initials stay inside the following paragraph, in both modes (43.916125ms)
+✔ public legacy formulas keep 37 MathML trees and valid phrasing containers (36.886625ms)
+✔ preserved underline blanks keep their width at paragraph end (21.391625ms)
+✔ inline math scrolls without clipping raised operands or nesting matrix scroll areas (16.696084ms)
+✔ a VML arrow stays in flow beside its anchor paragraph in EPUB (37.242417ms)
+✔ a floating textbox following prose starts below its last line (34.906917ms)
+ℹ tests 144
+ℹ suites 0
+ℹ pass 144
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 2040.597375

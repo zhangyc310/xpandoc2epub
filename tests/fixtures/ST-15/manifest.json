@@ -1,0 +1,35 @@
+{
+  "id": "ST-15",
+  "file": "body-and-footnote-same-style-id.docx",
+  "variable": "body and footnote both use SharedLook with different direct rPr",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "body-shared": {
+      "sourceObjectId": "body-shared",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "BodyFourteen",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "28",
+        "color.val": "AA0000"
+      }
+    },
+    "note-shared": {
+      "sourceObjectId": "note-shared",
+      "part": "word/footnotes.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "NoteTen",
+      "note": "footnote",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "20",
+        "color.val": "0000AA"
+      }
+    }
+  }
+}

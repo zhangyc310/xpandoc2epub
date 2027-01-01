@@ -1,0 +1,7 @@
+sample,engine,index,property,detected,missed,falsePositive
+Echo,js,5,color,1,0,0
+Echo,js,4,b,1,0,0
+Echo,js,6,i,1,0,0
+Echo,go,5,color,1,0,0
+Echo,go,4,b,1,0,0
+Echo,go,6,i,1,0,0

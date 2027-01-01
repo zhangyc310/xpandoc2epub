@@ -1,0 +1,153 @@
+--- empty-go/before/EPUB/content.opf
++++ empty-go/after/EPUB/content.opf
+@@ -2 +2 @@
+-<package version="3.0" xmlns="http://www.idpf.org/2007/opf" xml:lang="en-US" unique-identifier="epub-id-1" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
++<package version="3.0" xmlns="http://www.idpf.org/2007/opf" xml:lang="zh-CN" unique-identifier="epub-id-1" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
+@@ -4 +4 @@
+-    <dc:identifier id="epub-id-1">urn:uuid:cd12d97e-8e79-48aa-a4fd-09edb30aa8d5</dc:identifier>
++    <dc:identifier id="epub-id-1">urn:uuid:e608ab86-bb68-422e-a529-d64adcaf70c9</dc:identifier>
+@@ -6,3 +6,3 @@
+-    <dc:date id="epub-date">2026-12-29T08:31:13Z</dc:date>
+-    <dc:language>en-US</dc:language>
+-    <meta property="dcterms:modified">2026-12-29T08:31:13Z</meta>
++    <dc:date id="epub-date">2026-12-29T08:34:17Z</dc:date>
++    <dc:language>zh-CN</dc:language>
++    <meta property="dcterms:modified">2026-12-29T08:34:17Z</meta>
+@@ -16 +16 @@
+-  <meta property="schema:accessibilityHazard">unknown</meta></metadata>
++  <meta property="schema:accessMode">visual</meta><meta property="schema:accessibilityHazard">unknown</meta></metadata>
+@@ -23,0 +24,2 @@
++    <item id="file1_png" href="media/file1.png" media-type="image/png"/>
++    <item id="file0_png" href="media/file0.png" media-type="image/png"/>
+--- empty-go/before/EPUB/nav.xhtml
++++ empty-go/after/EPUB/nav.xhtml
+@@ -3 +3 @@
+-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
++<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="zh-CN" xml:lang="zh-CN">
+--- empty-go/before/EPUB/text/ch001.xhtml
++++ empty-go/after/EPUB/text/ch001.xhtml
+@@ -3 +3 @@
+-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
++<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="zh-CN" xml:lang="zh-CN">
+@@ -16 +16,4 @@
+-<p><span class="docx-normalized-run docx-s-6e277ef0">日本語</span></p>
++<p><span class="docx-normalized-run docx-s-6e277ef0" lang="ja-JP">日本語</span></p>
++<p><img src="../media/file0.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
++<p><img src="../media/file1.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
++<p><img src="../media/file0.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
+--- empty-go/before/EPUB/text/title_page.xhtml
++++ empty-go/after/EPUB/text/title_page.xhtml
+@@ -3 +3 @@
+-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
++<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="zh-CN" xml:lang="zh-CN">
+--- empty-go/before/EPUB/toc.ncx
++++ empty-go/after/EPUB/toc.ncx
+@@ -4 +4 @@
+-    <meta name="dtb:uid" content="urn:uuid:cd12d97e-8e79-48aa-a4fd-09edb30aa8d5" />
++    <meta name="dtb:uid" content="urn:uuid:e608ab86-bb68-422e-a529-d64adcaf70c9" />
+--- override-go/before/EPUB/content.opf
++++ override-go/after/EPUB/content.opf
+@@ -4 +4 @@
+-    <dc:identifier id="epub-id-1">urn:uuid:a9ec65ad-18bb-4157-a02c-df9e86ef00ba</dc:identifier>
++    <dc:identifier id="epub-id-1">urn:example:book12</dc:identifier>
+@@ -6 +6 @@
+-    <dc:date id="epub-date">2026-12-29T08:31:57Z</dc:date>
++    <dc:date id="epub-date">2026-12-29T08:34:24Z</dc:date>
+@@ -11,2 +11,3 @@
+-    <meta name="cover" content="file0_png"/>
+-    <meta property="dcterms:modified">2026-12-29T08:31:57Z</meta>
++    <dc:description>Sea &amp; land</dc:description>
++    <meta name="cover" content="file2_png"/>
++    <meta property="dcterms:modified">2026-12-29T08:34:24Z</meta>
+@@ -29 +30,3 @@
+-    <item properties="cover-image" id="file0_png" href="media/file0.png" media-type="image/png"/>
++    <item properties="cover-image" id="file2_png" href="media/file2.png" media-type="image/png"/>
++    <item id="file1_png" href="media/file1.png" media-type="image/png"/>
++    <item id="file0_png" href="media/file0.png" media-type="image/png"/>
+--- override-go/before/EPUB/text/ch001.xhtml
++++ override-go/after/EPUB/text/ch001.xhtml
+@@ -17 +17,4 @@
+-<p><span class="docx-normalized-run docx-s-6e277ef0">日本語</span></p>
++<p><span class="docx-normalized-run docx-s-6e277ef0" lang="ja-JP">日本語</span></p>
++<p><img src="../media/file0.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
++<p><img src="../media/file1.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
++<p><img src="../media/file0.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
+--- override-go/before/EPUB/text/cover.xhtml
++++ override-go/after/EPUB/text/cover.xhtml
+@@ -16 +16 @@
+-<image width="96" height="128" xlink:href="../media/file0.png" />
++<image width="96" height="128" xlink:href="../media/file2.png" />
+--- override-go/before/EPUB/toc.ncx
++++ override-go/after/EPUB/toc.ncx
+@@ -4 +4 @@
+-    <meta name="dtb:uid" content="urn:uuid:a9ec65ad-18bb-4157-a02c-df9e86ef00ba" />
++    <meta name="dtb:uid" content="urn:example:book12" />
+--- override-js/before/EPUB/content.opf
++++ override-js/after/EPUB/content.opf
+@@ -4 +4 @@
+-    <dc:identifier id="pub-id">urn:uuid:e4d01812-22ee-55cb-b9da-d057128b774a</dc:identifier>
++    <dc:identifier id="pub-id">urn:example:book12</dc:identifier>
+--- override-js/before/EPUB/toc.ncx
++++ override-js/after/EPUB/toc.ncx
+@@ -4 +4 @@
+-    <meta name="dtb:uid" content="urn:uuid:e4d01812-22ee-55cb-b9da-d057128b774a" />
++    <meta name="dtb:uid" content="urn:example:book12" />
+--- 海岸-go/before/EPUB/content.opf
++++ 海岸-go/after/EPUB/content.opf
+@@ -2 +2 @@
+-<package version="3.0" xmlns="http://www.idpf.org/2007/opf" xml:lang="en-US" unique-identifier="epub-id-1" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
++<package version="3.0" xmlns="http://www.idpf.org/2007/opf" xml:lang="fr-CA" unique-identifier="epub-id-1" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
+@@ -4 +4 @@
+-    <dc:identifier id="epub-id-1">urn:uuid:a6063fdd-1585-48cb-9376-18ca3bc3ed14</dc:identifier>
++    <dc:identifier id="epub-id-1">urn:example:book12</dc:identifier>
+@@ -6,2 +6,2 @@
+-    <dc:date id="epub-date">2026-12-29T08:31:13Z</dc:date>
+-    <dc:language>en-US</dc:language>
++    <dc:date id="epub-date">2026-12-29T08:34:17Z</dc:date>
++    <dc:language>fr-CA</dc:language>
+@@ -11 +11,2 @@
+-    <meta property="dcterms:modified">2026-12-29T08:31:13Z</meta>
++    <dc:description>Sea &amp; land</dc:description>
++    <meta property="dcterms:modified">2026-12-29T08:34:17Z</meta>
+@@ -19 +20 @@
+-  <meta property="schema:accessibilityHazard">unknown</meta></metadata>
++  <meta property="schema:accessMode">visual</meta><meta property="schema:accessibilityHazard">unknown</meta></metadata>
+@@ -26,0 +28,2 @@
++    <item id="file1_png" href="media/file1.png" media-type="image/png"/>
++    <item id="file0_png" href="media/file0.png" media-type="image/png"/>
+--- 海岸-go/before/EPUB/nav.xhtml
++++ 海岸-go/after/EPUB/nav.xhtml
+@@ -3 +3 @@
+-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
++<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="fr-CA" xml:lang="fr-CA">
+--- 海岸-go/before/EPUB/text/ch001.xhtml
++++ 海岸-go/after/EPUB/text/ch001.xhtml
+@@ -3 +3 @@
+-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
++<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="fr-CA" xml:lang="fr-CA">
+@@ -17 +17,4 @@
+-<p><span class="docx-normalized-run docx-s-6e277ef0">日本語</span></p>
++<p><span class="docx-normalized-run docx-s-6e277ef0" lang="ja-JP">日本語</span></p>
++<p><img src="../media/file0.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
++<p><img src="../media/file1.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
++<p><img src="../media/file0.png" style="width:36pt;height:auto;aspect-ratio:36 / 48;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
+--- 海岸-go/before/EPUB/text/title_page.xhtml
++++ 海岸-go/after/EPUB/text/title_page.xhtml
+@@ -3 +3 @@
+-<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="en-US" xml:lang="en-US">
++<html xmlns="http://www.w3.org/1999/xhtml" xmlns:epub="http://www.idpf.org/2007/ops" lang="fr-CA" xml:lang="fr-CA">
+--- 海岸-go/before/EPUB/toc.ncx
++++ 海岸-go/after/EPUB/toc.ncx
+@@ -4 +4 @@
+-    <meta name="dtb:uid" content="urn:uuid:a6063fdd-1585-48cb-9376-18ca3bc3ed14" />
++    <meta name="dtb:uid" content="urn:example:book12" />
+--- 海岸-js/before/EPUB/content.opf
++++ 海岸-js/after/EPUB/content.opf
+@@ -4 +4 @@
+-    <dc:identifier id="pub-id">urn:uuid:23ba63d3-3881-55ab-aab5-15617c23aa70</dc:identifier>
++    <dc:identifier id="pub-id">urn:example:book12</dc:identifier>
+--- 海岸-js/before/EPUB/toc.ncx
++++ 海岸-js/after/EPUB/toc.ncx
+@@ -4 +4 @@
+-    <meta name="dtb:uid" content="urn:uuid:23ba63d3-3881-55ab-aab5-15617c23aa70" />
++    <meta name="dtb:uid" content="urn:example:book12" />

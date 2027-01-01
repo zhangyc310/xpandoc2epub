@@ -1,0 +1,165 @@
+{
+  "id": "ST-12-whole-table",
+  "input": "tests/fixtures/ST-12-whole-table/table-whole.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "table style whole-table rPr only (conditionals disabled)",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "st-12-whole-table-r1c1"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "mustNotUseNthChild": true,
+    "tblLook": {
+      "firstRow": 0,
+      "lastRow": 0,
+      "firstColumn": 0,
+      "lastColumn": 0,
+      "noHBand": 1,
+      "noVBand": 1
+    }
+  },
+  "expectByObjectId": {
+    "st-12-whole-table-r1c1": {
+      "text": "R1C1",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    },
+    "st-12-whole-table-r1c2": {
+      "text": "R1C2",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    },
+    "st-12-whole-table-r1c3": {
+      "text": "R1C3",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    },
+    "st-12-whole-table-r2c1": {
+      "text": "R2C1",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    },
+    "st-12-whole-table-r2c2": {
+      "text": "R2C2",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    },
+    "st-12-whole-table-r2c3": {
+      "text": "R2C3",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    },
+    "st-12-whole-table-r3c1": {
+      "text": "R3C1",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    },
+    "st-12-whole-table-r3c2": {
+      "text": "R3C2",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    },
+    "st-12-whole-table-r3c3": {
+      "text": "R3C3",
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        },
+        "color": {
+          "layer": "table-style-whole"
+        }
+      },
+      "mustNotUseNthChild": true
+    }
+  },
+  "parameterizedOf": "ST-12"
+}

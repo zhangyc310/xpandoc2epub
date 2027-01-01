@@ -1,0 +1,26 @@
+{
+  "id": "COLOR-03",
+  "input": "tests/fixtures/COLOR-03/themecolor-and-val.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "themeColor accent1 with cached val FF0000; theme accent1 srgb 4F81BD",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "theme-val-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ThemeWinsValCached",
+    "sourceColorVal": "FF0000",
+    "sourceThemeColor": "accent1",
+    "sourceThemeRgb": "4F81BD",
+    "effectiveColorRgb": "4F81BD",
+    "isoIgnoresValWhenThemeColorPresent": true,
+    "keepBothSourceFields": true,
+    "mustNotReadOnlyVal": true
+  }
+}

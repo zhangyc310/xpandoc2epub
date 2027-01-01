@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/><w:color w:val="FF0000"/></w:rPr><w:t>Hello</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:rFonts w:ascii="Arial" w:hAnsi="Arial"/><w:sz w:val="28"/><w:color w:val="00FF00"/></w:rPr><w:t>Hello</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:rFonts w:ascii="Courier New" w:hAnsi="Courier New"/><w:sz w:val="32"/><w:color w:val="0000FF"/></w:rPr><w:t>Hello</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

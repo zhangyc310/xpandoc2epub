@@ -1,0 +1,38 @@
+{
+  "id": "COLOR-01",
+  "input": "tests/fixtures/COLOR-01/direct-rgb-case-variants.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "direct RGB FF0000/00FF00/0000FF and lowercase ff0000",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "red-upper"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "sourceModeMustNotRecolor": true
+  },
+  "expectByObjectId": {
+    "red-upper": {
+      "sourceColorVal": "FF0000",
+      "effectiveColorRgb": "FF0000"
+    },
+    "green-upper": {
+      "sourceColorVal": "00FF00",
+      "effectiveColorRgb": "00FF00"
+    },
+    "blue-upper": {
+      "sourceColorVal": "0000FF",
+      "effectiveColorRgb": "0000FF"
+    },
+    "red-lower": {
+      "sourceColorVal": "ff0000",
+      "effectiveColorRgb": "FF0000",
+      "sourcePreservesCase": true
+    }
+  }
+}

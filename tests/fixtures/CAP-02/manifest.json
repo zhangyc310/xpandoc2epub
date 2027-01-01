@@ -1,0 +1,24 @@
+{
+  "id": "CAP-02",
+  "file": "direct-font-color-size.docx",
+  "variable": "one run: Times New Roman + FF0000 + sz=24",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "direct-run": {
+      "sourceObjectId": "direct-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "Hello",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    }
+  }
+}

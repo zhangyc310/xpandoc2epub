@@ -1,0 +1,29 @@
+--- /dev/fd/11	2026-12-29 14:52:10
++++ /dev/fd/12	2026-12-29 14:52:10
+@@ -62,7 +62,7 @@
+ </p>
+ <p>
+ <span class="docx-normalized-run docx-s-505d1db4">v3-root</span>
+-<a href="ch001.xhtml#xp-footnote-1" id="xp-ref-1" class="xp-note-ref" role="doc-noteref" data-xp-section="1" epub:type="noteref" data-xp-kind="footnote" aria-label="脚注1">1</a>
++<a href="ch001.xhtml#xp-footnote-1" id="xp-ref-1" class="xp-note-ref" epub:type="noteref" data-xp-section="1" aria-label="脚注1" data-xp-kind="footnote" role="doc-noteref">1</a>
+ </p>
+ <p>
+ <span class="docx-normalized-run docx-s-505d1db4">v3-sum</span>
+@@ -285,7 +285,7 @@
+ </p>
+ <p>
+ <span class="docx-normalized-run docx-s-505d1db4">v5-root</span>
+-<a href="ch001.xhtml#xp-footnote-2" id="xp-ref-2" class="xp-note-ref" role="doc-noteref" data-xp-section="1" epub:type="noteref" data-xp-kind="footnote" aria-label="脚注2">2</a>
++<a href="ch001.xhtml#xp-footnote-2" id="xp-ref-2" class="xp-note-ref" epub:type="noteref" data-xp-section="1" aria-label="脚注2" data-xp-kind="footnote" role="doc-noteref">2</a>
+ </p>
+ <p>
+ <span class="docx-normalized-run docx-s-505d1db4">v5-sum</span>
+@@ -540,7 +540,7 @@
+ </semantics>
+ </math>
+ </p>
+-<div class="xp-notes" aria-label="脚注" epub:type="footnotes" role="group">
++<div class="xp-notes" aria-label="脚注" role="group" epub:type="footnotes">
+ <span class="xp-note-heading">脚注</span>
+ <div id="xp-footnote-1" class="xp-note xp-footnote" aria-label="脚注1" epub:type="footnote" role="doc-footnote">
+ <p>

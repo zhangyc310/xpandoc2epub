@@ -1,0 +1,103 @@
+engine,object,id,paragraph,name,placement,kind,dom,tag,geometry,arrows,text,left,right,media
+js,1,1,3,行内小图,inline,pic,0,img,,[],,Word一致行内小图,与文字处在同一行，图,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+js,2,2,5,居中大图,inline,pic,1,img,,[],,蓝色块，中央数字1：,带1磅深灰边框的嵌入,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+js,3,3,6,带边框图片,inline,pic,2,img,,[],,深灰边框的嵌入图片：,C08-02环绕方式,6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb
+js,4,4,9,四周型,anchor,pic,3,img,,[],,字下方、浮于文字上方,【四周型】排版引擎需,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+js,5,5,10,紧密型,anchor,pic,4,img,,[],,图片之间的距离是否与,【紧密型】排版引擎需,8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb
+js,6,6,11,穿越型,anchor,pic,5,img,,[],,图片之间的距离是否与,【穿越型】排版引擎需,8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb
+js,7,7,12,上下型,anchor,pic,6,img,,[],,图片之间的距离是否与,【上下型】排版引擎需,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+js,8,8,13,衬于文字下方,anchor,pic,7,img,,[],,图片之间的距离是否与,【衬于文字下方】排版,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+js,9,9,14,浮于文字上方,anchor,pic,8,img,,[],,图片之间的距离是否与,【浮于文字上方】排版,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+js,10,10,17,文本框,anchor,wsp,9,span,rect,[],水平相对页面1厘米，垂直相对页面24.5厘米,本段，位于页面底部。,排版引擎需要在图片周,
+js,11,11,17,文本框,anchor,wsp,10,span,rect,[],水平相对页边距右对齐，垂直相对页边距底对齐,本段，位于页面底部。,排版引擎需要在图片周,
+js,12,12,22,文本框,anchor,wsp,11,span,rect,[],水平相对栏居中，垂直相对段落0.2厘米,一行文字，行的起止位,排版引擎需要在图片周,
+js,13,13,24,文本框,anchor,wsp,12,span,rect,[],水平相对页边距左对齐，垂直相对段落0.3厘米,一行文字，行的起止位,排版引擎需要在图片周,
+js,14,14,26,文本框,anchor,wsp,13,span,rect,[],水平相对字符0，垂直相对行0,置锚定了一个文本框：,排版引擎需要在图片周,
+js,15,15,30,原图,inline,pic,14,img,,[],,与翻转与Word一致,原图裁剪：左10%、,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+js,16,16,32,裁剪,inline,pic,15,img,,[],,转与Word一致原图,裁剪：左10%、上1,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+js,17,17,34,旋转,inline,pic,16,img,,[],,%、右25%、下5%,顺时针旋转30°水平,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+js,18,18,36,水平翻转,inline,pic,17,img,,[],,5%顺时针旋转30°,水平翻转：红块在右上,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+js,19,19,38,垂直翻转,inline,pic,18,img,,[],,水平翻转：红块在右上,垂直翻转：红块在左下,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+js,20,20,40,旋转并翻转,inline,pic,19,img,,[],,垂直翻转：红块在左下,旋转90°并水平翻转,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+js,21,21,46,形状,inline,wsp,20,svg,rect,[],纯色填充,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+js,22,22,46,形状,inline,wsp,21,svg,roundRect,[],渐变填充,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+js,23,23,46,形状,inline,wsp,22,svg,ellipse,[],图案填充,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+js,24,24,46,形状,inline,wsp,23,svg,triangle,[],无填充,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+js,25,25,51,形状,inline,wsp,24,svg,star5,[],,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+js,26,26,51,形状,inline,wsp,25,svg,rightArrow,[],阴影,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+js,27,27,51,形状,inline,wsp,26,svg,heart,[],,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+js,28,28,51,形状,inline,wsp,27,svg,cloud,[],点线,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+js,29,29,58,形状,inline,wsp,28,svg,custom,[],,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+js,30,30,58,形状,inline,wsp,29,svg,custom,"[('tailEnd', 'triangle')]",,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+js,31,31,58,形状,inline,wsp,30,svg,straightConnector1,"[('headEnd', 'oval'), ('tailEnd', 'triangle')]",,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+js,32,32,59,形状,inline,wsp,31,svg,bentConnector3,"[('tailEnd', 'triangle')]",,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+js,33,33,59,形状,inline,wsp,32,svg,curvedConnector3,"[('headEnd', 'stealth'), ('tailEnd', 'stealth')]",,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+js,34,34,59,形状,inline,wsp,33,svg,leftRightArrow,[],,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+js,35,35,59,形状,inline,wsp,34,svg,curvedRightArrow,[],,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+js,36,41,64,组合,inline,wgp,35,svg,,[],组内矩形组内椭圆嵌套组合,角星）组成一个整体：,本段锚定同一组合的浮,
+js,37,47,68,浮动组合,anchor,wgp,37,svg,,[],组内矩形组内椭圆嵌套组合,角星）组成一个整体：,本段锚定同一组合的浮,
+js,38,48,75,文本框,anchor,wsp,39,span,rect,[],浮动文本框四周型环绕，水平相对栏右对齐。框内两段文字，第一段加粗。,文本框与Word一致,排版引擎需要在图片周,
+js,39,49,79,文本框 1,inline,wsp,40,span,rect,[],链接文本框的文字从这里开始。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置,框本身不含独立文字。,无边框无填充的文本框,
+js,40,50,79,文本框 2,inline,wsp,41,span,rect,[],取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与这里已经流到了第二个文本框。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文,框本身不含独立文字。,无边框无填充的文本框,
+js,41,51,81,文本框 3,inline,wsp,42,span,rect,[],没有边框也没有底色,边框无填充的文本框：,C08-09Smar,
+js,42,52,86,图示,inline,relIds,43,svg,,[],需求设计实现,等距，文字白色居中。,编辑要点：在Smar,
+js,43,53,91,艺术字,inline,wsp,44,svg,rect,[],渐变艺术字,起的文本效果写法）：,第一行为橙到红的纵向,
+js,44,54,93,艺术字,inline,wsp,45,svg,rect,[],拱形艺术字,起的文本效果写法）：,第一行为橙到红的纵向,
+js,45,55,95,艺术字,inline,wsp,46,svg,rect,[],波形艺术字,起的文本效果写法）：,第一行为橙到红的纵向,
+js,46,62,101,绘图画布,inline,wpc,47,svg,,"[('tailEnd', 'triangle'), ('tailEnd', 'triangle')]",开始处理结束,浅灰底色、灰色边框：,编辑要点：移动画布时,
+js,47,_x0000_s1030,109,rect,vml,vml,49,span,,[],VML矩形文本框,Word生成的文档：,矩形应为浅蓝填充深蓝,
+js,48,_x0000_s1029,109,oval,vml,vml,50,svg,,[],,Word生成的文档：,矩形应为浅蓝填充深蓝,
+js,49,_x0000_s1028,109,shape,vml,vml,51,svg,,[],,Word生成的文档：,矩形应为浅蓝填充深蓝,
+js,50,_x0000_s1027,112,roundrect,vml,vml,52,span,,[],浮动圆角矩形（四周型）,渐变；三角形为绿色。,右侧是一个浮动的圆角,
+js,51,_x0000_s1026,114,line,vml,vml,53,svg,,"[('tailEnd', 'triangle')]",,方式与对象的外框。这,本段起点处有一条紫色,
+go,1,1,3,行内小图,inline,pic,0,img,,[],,Word一致行内小图,与文字处在同一行，图,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+go,2,2,5,居中大图,inline,pic,1,img,,[],,蓝色块，中央数字1：,带1磅深灰边框的嵌入,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+go,3,3,6,带边框图片,inline,pic,2,img,,[],,深灰边框的嵌入图片：,C08-02环绕方式,6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb
+go,4,4,9,四周型,anchor,pic,3,img,,[],,字下方、浮于文字上方,【四周型】排版引擎需,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+go,5,5,10,紧密型,anchor,pic,4,img,,[],,图片之间的距离是否与,【紧密型】排版引擎需,8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb
+go,6,6,11,穿越型,anchor,pic,5,img,,[],,图片之间的距离是否与,【穿越型】排版引擎需,8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb
+go,7,7,12,上下型,anchor,pic,6,img,,[],,图片之间的距离是否与,【上下型】排版引擎需,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+go,8,8,13,衬于文字下方,anchor,pic,7,img,,[],,图片之间的距离是否与,【衬于文字下方】排版,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+go,9,9,14,浮于文字上方,anchor,pic,8,img,,[],,图片之间的距离是否与,【浮于文字上方】排版,f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b
+go,10,10,17,文本框,anchor,wsp,9,span,rect,[],水平相对页面1厘米，垂直相对页面24.5厘米,本段，位于页面底部。,排版引擎需要在图片周,
+go,11,11,17,文本框,anchor,wsp,10,span,rect,[],水平相对页边距右对齐，垂直相对页边距底对齐,本段，位于页面底部。,排版引擎需要在图片周,
+go,12,12,22,文本框,anchor,wsp,11,span,rect,[],水平相对栏居中，垂直相对段落0.2厘米,一行文字，行的起止位,排版引擎需要在图片周,
+go,13,13,24,文本框,anchor,wsp,12,span,rect,[],水平相对页边距左对齐，垂直相对段落0.3厘米,一行文字，行的起止位,排版引擎需要在图片周,
+go,14,14,26,文本框,anchor,wsp,13,span,rect,[],水平相对字符0，垂直相对行0,置锚定了一个文本框：,排版引擎需要在图片周,
+go,15,15,30,原图,inline,pic,14,img,,[],,与翻转与Word一致,原图裁剪：左10%、,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+go,16,16,32,裁剪,inline,pic,15,img,,[],,转与Word一致原图,裁剪：左10%、上1,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+go,17,17,34,旋转,inline,pic,16,img,,[],,%、右25%、下5%,顺时针旋转30°水平,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+go,18,18,36,水平翻转,inline,pic,17,img,,[],,5%顺时针旋转30°,水平翻转：红块在右上,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+go,19,19,38,垂直翻转,inline,pic,18,img,,[],,水平翻转：红块在右上,垂直翻转：红块在左下,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+go,20,20,40,旋转并翻转,inline,pic,19,img,,[],,垂直翻转：红块在左下,旋转90°并水平翻转,219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0
+go,21,21,46,形状,inline,wsp,20,svg,rect,[],纯色填充,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+go,22,22,46,形状,inline,wsp,21,svg,roundRect,[],渐变填充,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+go,23,23,46,形状,inline,wsp,22,svg,ellipse,[],图案填充,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+go,24,24,46,形状,inline,wsp,23,svg,triangle,[],无填充,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+go,25,25,51,形状,inline,wsp,24,svg,star5,[],,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+go,26,26,51,形状,inline,wsp,25,svg,rightArrow,[],阴影,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+go,27,27,51,形状,inline,wsp,26,svg,heart,[],,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+go,28,28,51,形状,inline,wsp,27,svg,cloud,[],点线,（形状均为嵌入型）：,第一行：矩形纯色、圆,
+go,29,29,58,形状,inline,wsp,28,svg,custom,[],,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+go,30,30,58,形状,inline,wsp,29,svg,custom,"[('tailEnd', 'triangle')]",,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+go,31,31,58,形状,inline,wsp,30,svg,straightConnector1,"[('headEnd', 'oval'), ('tailEnd', 'triangle')]",,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+go,32,32,59,形状,inline,wsp,31,svg,bentConnector3,"[('tailEnd', 'triangle')]",,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+go,33,33,59,形状,inline,wsp,32,svg,curvedConnector3,"[('headEnd', 'stealth'), ('tailEnd', 'stealth')]",,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+go,34,34,59,形状,inline,wsp,33,svg,leftRightArrow,[],,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+go,35,35,59,形状,inline,wsp,34,svg,curvedRightArrow,[],,线与箭头（嵌入型）：,第一行：蓝色闭合折线,
+go,36,41,64,组合,inline,wgp,35,svg,,[],组内矩形组内椭圆嵌套组合,角星）组成一个整体：,本段锚定同一组合的浮,
+go,37,47,68,浮动组合,anchor,wgp,37,svg,,[],组内矩形组内椭圆嵌套组合,角星）组成一个整体：,本段锚定同一组合的浮,
+go,38,48,75,文本框,anchor,wsp,39,span,rect,[],浮动文本框四周型环绕，水平相对栏右对齐。框内两段文字，第一段加粗。,文本框与Word一致,排版引擎需要在图片周,
+go,39,49,79,文本框 1,inline,wsp,40,span,rect,[],链接文本框的文字从这里开始。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置,框本身不含独立文字。,无边框无填充的文本框,
+go,40,50,79,文本框 2,inline,wsp,41,span,rect,[],取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与这里已经流到了第二个文本框。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文,框本身不含独立文字。,无边框无填充的文本框,
+go,41,51,81,文本框 3,inline,wsp,42,span,rect,[],没有边框也没有底色,边框无填充的文本框：,C08-09Smar,
+go,42,52,86,图示,inline,relIds,43,svg,,[],需求设计实现,等距，文字白色居中。,编辑要点：在Smar,
+go,43,53,91,艺术字,inline,wsp,44,svg,rect,[],渐变艺术字,起的文本效果写法）：,第一行为橙到红的纵向,
+go,44,54,93,艺术字,inline,wsp,45,svg,rect,[],拱形艺术字,起的文本效果写法）：,第一行为橙到红的纵向,
+go,45,55,95,艺术字,inline,wsp,46,svg,rect,[],波形艺术字,起的文本效果写法）：,第一行为橙到红的纵向,
+go,46,62,101,绘图画布,inline,wpc,47,svg,,"[('tailEnd', 'triangle'), ('tailEnd', 'triangle')]",开始处理结束,浅灰底色、灰色边框：,编辑要点：移动画布时,
+go,47,_x0000_s1030,109,rect,vml,vml,49,span,,[],VML矩形文本框,Word生成的文档：,矩形应为浅蓝填充深蓝,
+go,48,_x0000_s1029,109,oval,vml,vml,50,svg,,[],,Word生成的文档：,矩形应为浅蓝填充深蓝,
+go,49,_x0000_s1028,109,shape,vml,vml,51,svg,,[],,Word生成的文档：,矩形应为浅蓝填充深蓝,
+go,50,_x0000_s1027,112,roundrect,vml,vml,52,span,,[],浮动圆角矩形（四周型）,渐变；三角形为绿色。,右侧是一个浮动的圆角,
+go,51,_x0000_s1026,114,line,vml,vml,53,svg,,"[('tailEnd', 'triangle')]",,方式与对象的外框。这,本段起点处有一条紫色,

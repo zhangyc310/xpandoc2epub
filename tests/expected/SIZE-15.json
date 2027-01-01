@@ -1,0 +1,37 @@
+{
+  "id": "SIZE-15",
+  "input": "tests/fixtures/SIZE-15/size-modes-relative-absolute-off.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "same 18pt heading / 12pt body run under relative, absolute, off",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "title-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "sourceSizeHalfPoints": "36",
+    "effectiveSizePt": 18,
+    "modes": {
+      "relative": {
+        "cssFontSize": "1.5rem",
+        "forbiddenPatterns": [
+          "font-size:\\s*\\d+(\\.\\d+)?pt",
+          "font-size:\\s*\\d+(\\.\\d+)?px"
+        ]
+      },
+      "absolute": {
+        "cssFontSize": "18pt",
+        "identifiedAs": "absolute"
+      },
+      "off": {
+        "cssFontSize": null,
+        "noSizeOverride": true
+      }
+    }
+  }
+}

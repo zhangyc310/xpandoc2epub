@@ -1,0 +1,35 @@
+{
+  "id": "REG-11",
+  "file": "hyperlinks-and-bookmarks.docx",
+  "variable": "internal and external links, bookmark across a run, same text different targets",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "bm": {
+      "sourceObjectId": "bm",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "BookmarkHere",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "ext-a": {
+      "sourceObjectId": "ext-a",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "SameText",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    }
+  }
+}

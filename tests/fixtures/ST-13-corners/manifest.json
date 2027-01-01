@@ -1,0 +1,49 @@
+{
+  "id": "ST-13-corners",
+  "file": "table-corners-nw.docx",
+  "variable": "nwCell vs firstRow/firstCol; ISO corners override first/last row/col",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "nw": {
+      "sourceObjectId": "nw",
+      "part": "word/document.xml",
+      "text": "R1C1",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "first-row-mid": {
+      "sourceObjectId": "first-row-mid",
+      "part": "word/document.xml",
+      "text": "R1C2",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 1
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "first-col-mid": {
+      "sourceObjectId": "first-col-mid",
+      "part": "word/document.xml",
+      "text": "R2C1",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

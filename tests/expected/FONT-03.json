@@ -1,0 +1,26 @@
+{
+  "id": "FONT-03",
+  "input": "tests/fixtures/FONT-03/cs-hint-arabic.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "Arabic + Latin with cs flag, hint=cs, lang bidi, szCs",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "cs-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "مرحبا Hello",
+    "sourceFontCs": "Traditional Arabic",
+    "sourceHint": "cs",
+    "sourceLangBidi": "ar-SA",
+    "sourceCsFlag": true,
+    "sourceSizeHalfPoints": "24",
+    "sourceSizeCsHalfPoints": "28",
+    "mustNotBreakArabicShapingByPerGlyphSpansUnlessRequired": true
+  }
+}

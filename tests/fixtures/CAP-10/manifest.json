@@ -1,0 +1,38 @@
+{
+  "id": "CAP-10",
+  "file": "split-runs-same-rpr.docx",
+  "variable": "HelloWorld split into two runs with identical rPr",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "split-a": {
+      "sourceObjectId": "split-a",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "Hello",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    },
+    "split-b": {
+      "sourceObjectId": "split-b",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 1,
+      "text": "World",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    }
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "id": "ST-12-direct-override",
+  "file": "table-first-row-direct-override.docx",
+  "variable": "firstRow on; R1C2 has direct 10pt orange which wins over table firstRow",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "r1c1": {
+      "sourceObjectId": "r1c1",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "R1C1",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "r1c2-direct": {
+      "sourceObjectId": "r1c2-direct",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "R1C2",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 1
+      },
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "20",
+        "color.val": "FF9900"
+      }
+    },
+    "r2c2": {
+      "sourceObjectId": "r2c2",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "R2C2",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 1
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

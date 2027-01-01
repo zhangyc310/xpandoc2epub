@@ -1,0 +1,43 @@
+{
+  "id": "SIZE-04",
+  "file": "nested-same-size-heading.docx",
+  "variable": "body 12pt, heading 18pt, inner heading run still 18pt; container-em",
+  "layer": "L3",
+  "profile": "container-em",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "body-run": {
+      "sourceObjectId": "body-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "Body twelve.",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "heading-run": {
+      "sourceObjectId": "heading-run",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "Heading eighteen ",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    },
+    "inner-same": {
+      "sourceObjectId": "inner-same",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 1,
+      "text": "inner-still-eighteen",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    }
+  }
+}

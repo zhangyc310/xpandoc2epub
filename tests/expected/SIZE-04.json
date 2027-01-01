@@ -1,0 +1,43 @@
+{
+  "id": "SIZE-04",
+  "input": "tests/fixtures/SIZE-04/nested-same-size-heading.docx",
+  "profile": "container-em",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "body 12pt, heading 18pt, inner heading run still 18pt; container-em",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "body-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "profile": "container-em",
+    "finalMustNotBe2_25": true
+  },
+  "expectByObjectId": {
+    "body-run": {
+      "effectiveSizePt": 12,
+      "relativeRatio": 1,
+      "cssFontSize": "1em"
+    },
+    "heading-run": {
+      "effectiveSizePt": 18,
+      "relativeRatioToBody": 1.5,
+      "cssFontSize": "1.5em",
+      "semanticType": "Header"
+    },
+    "inner-same": {
+      "effectiveSizePt": 18,
+      "relativeRatioToParentHeading": 1,
+      "cssFontSize": "1em",
+      "relativeRatioToBody": 1.5,
+      "mustNotBe": 2.25
+    }
+  },
+  "tolerance": {
+    "ratio": 0.0001
+  }
+}

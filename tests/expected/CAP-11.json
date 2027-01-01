@@ -1,0 +1,24 @@
+{
+  "id": "CAP-11",
+  "input": "tests/fixtures/CAP-11/custom-style-bookmark.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "custom paragraph style + bookmark; +styles must keep custom-style/id",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "custom-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "CustomKept",
+    "customStyleName": "My Custom Style",
+    "customStyleId": "MyCustom",
+    "bookmarkName": "existingBookmark",
+    "mustNotOverwriteCustomStyleOrId": true,
+    "projectUsesIndependentNamespace": true
+  }
+}

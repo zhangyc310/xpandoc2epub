@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:sz w:val="0"/></w:rPr><w:t>SizeZero</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="-4"/></w:rPr><w:t>SizeNegative</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="not-a-number"/></w:rPr><w:t>SizeNonNumeric</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="999999"/></w:rPr><w:t>SizeOverBudget</w:t></w:r></w:p>
+<w:p><w:r><w:t>SizeMissing</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

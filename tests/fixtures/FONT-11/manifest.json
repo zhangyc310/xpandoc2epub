@@ -1,0 +1,21 @@
+{
+  "id": "FONT-11",
+  "file": "embedded-font-not-distributed.docx",
+  "variable": "DOCX contains an embedded font part; default policy does not copy it",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "embed-run": {
+      "sourceObjectId": "embed-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "EmbeddedFaceBody",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "EmbeddedDemo",
+        "sz.val": "24"
+      }
+    }
+  }
+}

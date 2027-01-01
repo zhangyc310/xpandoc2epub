@@ -1,0 +1,57 @@
+{
+  "pandoc-api-version": [
+    1,
+    23,
+    1,
+    2
+  ],
+  "meta": {
+    "docx-style-source": {
+      "t": "MetaMap",
+      "c": {
+        "protocol": {
+          "t": "MetaString",
+          "c": "docx-style-source"
+        },
+        "version": {
+          "t": "MetaString",
+          "c": "1.0"
+        }
+      }
+    }
+  },
+  "blocks": [
+    {
+      "t": "Para",
+      "c": [
+        {
+          "t": "Span",
+          "c": [
+            [
+              "",
+              [
+                "docx-source-run"
+              ],
+              [
+                [
+                  "data-docx-rid",
+                  "r-font"
+                ],
+                [
+                  "data-docx-font-ascii",
+                  "Foo\";} body{background:url(x);font-family:\"Bar"
+                ]
+              ]
+            ],
+            [
+              {
+                "t": "Str",
+                "c": "X"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

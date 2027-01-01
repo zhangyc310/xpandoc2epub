@@ -1,0 +1,2426 @@
+{
+  "before-Numbers-js": {
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">1.</span> <span class=\"docx-fmt-bf33e18a\">Alpha</span></p><ol class=\"docx-list\" start=\"5\"><li><p><span class=\"docx-list-marker\">1.5.</span> <span class=\"docx-fmt-bf33e18a\">Beta</span></p><ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">a)</span> <span class=\"docx-fmt-bf33e18a\">Gamma</span></p></li></ol></li><li><p><span class=\"docx-list-marker\">1.6.</span> <span class=\"docx-fmt-bf33e18a\">Delta</span></p><ol class=\"docx-list\" start=\"2\"><li><p><span class=\"docx-list-marker\">b)</span> <span class=\"docx-fmt-bf33e18a\">Echo</span></p></li></ol></li></ol></li><li><p><span class=\"docx-list-marker\">2.</span> <span class=\"docx-fmt-bf33e18a\">Foxtrot</span></p><ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">2.1.</span> <span class=\"docx-fmt-bf33e18a\">Golf</span></p></li></ol></li></ol>\n<ol class=\"docx-list\" start=\"3\"><li><p><span class=\"docx-list-marker\">3.</span> <span class=\"docx-fmt-bf33e18a\">Hotel</span></p></li></ol>\n<ol class=\"docx-list\" start=\"4\"><li><p><span class=\"docx-list-marker\">4.</span> <span class=\"docx-fmt-bf33e18a\">India</span></p></li></ol>\n<ol class=\"docx-list\" start=\"5\"><li><p><span class=\"docx-list-marker\">5)</span> <span class=\"docx-fmt-bf33e18a\">Juliet</span></p><ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">5.1.</span> <span class=\"docx-fmt-bf33e18a\">Kilo</span></p></li></ol></li></ol>\n<ol class=\"docx-list\" start=\"6\"><li><p><span class=\"docx-list-marker\">6.</span> <span class=\"docx-fmt-c9cfac5a\">Lima</span></p></li></ol>\n<p><span class=\"docx-fmt-c9cfac5a\">Mike</span></p>\n</section>\n</body>",
+    "rows": [
+      {
+        "text": "1. Alpha",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            19.1875,
+            12.796875,
+            35.1875
+          ],
+          [
+            8,
+            19.1875,
+            13.796875,
+            32.796875
+          ],
+          [
+            25.578125,
+            29.4375,
+            13.796875,
+            32.796875
+          ],
+          [
+            29.4375,
+            70.359375,
+            14.796875,
+            31.796875
+          ],
+          [
+            29.4375,
+            70.359375,
+            14.796875,
+            31.796875
+          ]
+        ]
+      },
+      {
+        "text": "1.5. Beta",
+        "marker": "1.5.",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            31.953125,
+            47.984375,
+            70.375
+          ],
+          [
+            8,
+            31.953125,
+            48.984375,
+            67.984375
+          ],
+          [
+            38.34375,
+            42.203125,
+            48.984375,
+            67.984375
+          ],
+          [
+            42.203125,
+            75.125,
+            49.984375,
+            66.984375
+          ],
+          [
+            42.203125,
+            75.125,
+            49.984375,
+            66.984375
+          ]
+        ]
+      },
+      {
+        "text": "a) Gamma",
+        "marker": "a)",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            22.0625,
+            83.171875,
+            105.5625
+          ],
+          [
+            8,
+            22.0625,
+            84.171875,
+            103.171875
+          ],
+          [
+            28.453125,
+            32.3125,
+            84.171875,
+            103.171875
+          ],
+          [
+            32.3125,
+            89.21875,
+            85.171875,
+            102.171875
+          ],
+          [
+            32.3125,
+            89.21875,
+            85.171875,
+            102.171875
+          ]
+        ]
+      },
+      {
+        "text": "1.6. Delta",
+        "marker": "1.6.",
+        "ordinal": 6,
+        "boxes": [
+          [
+            8,
+            32.5625,
+            118.359375,
+            140.75
+          ],
+          [
+            8,
+            32.5625,
+            119.359375,
+            138.359375
+          ],
+          [
+            38.953125,
+            42.8125,
+            119.359375,
+            138.359375
+          ],
+          [
+            42.8125,
+            80.171875,
+            120.359375,
+            137.359375
+          ],
+          [
+            42.8125,
+            80.171875,
+            120.359375,
+            137.359375
+          ]
+        ]
+      },
+      {
+        "text": "b) Echo",
+        "marker": "b)",
+        "ordinal": 2,
+        "boxes": [
+          [
+            8,
+            22.96875,
+            153.546875,
+            175.9375
+          ],
+          [
+            8,
+            22.96875,
+            154.546875,
+            173.546875
+          ],
+          [
+            29.359375,
+            33.21875,
+            154.546875,
+            173.546875
+          ],
+          [
+            33.21875,
+            69.6875,
+            155.546875,
+            172.546875
+          ],
+          [
+            33.21875,
+            69.6875,
+            155.546875,
+            172.546875
+          ]
+        ]
+      },
+      {
+        "text": "2. Foxtrot",
+        "marker": "2.",
+        "ordinal": 2,
+        "boxes": [
+          [
+            8,
+            21.25,
+            188.734375,
+            211.125
+          ],
+          [
+            8,
+            21.25,
+            189.734375,
+            208.734375
+          ],
+          [
+            27.640625,
+            31.5,
+            189.734375,
+            208.734375
+          ],
+          [
+            31.5,
+            81.296875,
+            190.734375,
+            207.734375
+          ],
+          [
+            31.5,
+            81.296875,
+            190.734375,
+            207.734375
+          ]
+        ]
+      },
+      {
+        "text": "2.1. Golf",
+        "marker": "2.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            32.4375,
+            223.921875,
+            246.3125
+          ],
+          [
+            8,
+            32.4375,
+            224.921875,
+            243.921875
+          ],
+          [
+            38.828125,
+            42.6875,
+            224.921875,
+            243.921875
+          ],
+          [
+            42.6875,
+            72.03125,
+            225.921875,
+            242.921875
+          ],
+          [
+            42.6875,
+            72.03125,
+            225.921875,
+            242.921875
+          ]
+        ]
+      },
+      {
+        "text": "3. Hotel",
+        "marker": "3.",
+        "ordinal": 3,
+        "boxes": [
+          [
+            8,
+            21.140625,
+            259.109375,
+            281.5
+          ],
+          [
+            8,
+            21.140625,
+            260.109375,
+            279.109375
+          ],
+          [
+            27.53125,
+            31.390625,
+            260.109375,
+            279.109375
+          ],
+          [
+            31.390625,
+            68.75,
+            261.109375,
+            278.109375
+          ],
+          [
+            31.390625,
+            68.75,
+            261.109375,
+            278.109375
+          ]
+        ]
+      },
+      {
+        "text": "4. India",
+        "marker": "4.",
+        "ordinal": 4,
+        "boxes": [
+          [
+            8,
+            21.359375,
+            294.296875,
+            316.6875
+          ],
+          [
+            8,
+            21.359375,
+            295.296875,
+            314.296875
+          ],
+          [
+            27.75,
+            31.609375,
+            295.296875,
+            314.296875
+          ],
+          [
+            31.609375,
+            66.3125,
+            296.296875,
+            313.296875
+          ],
+          [
+            31.609375,
+            66.3125,
+            296.296875,
+            313.296875
+          ]
+        ]
+      },
+      {
+        "text": "5) Juliet",
+        "marker": "5)",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            22.453125,
+            329.484375,
+            351.875
+          ],
+          [
+            8,
+            22.453125,
+            330.484375,
+            349.484375
+          ],
+          [
+            28.84375,
+            32.703125,
+            330.484375,
+            349.484375
+          ],
+          [
+            32.703125,
+            70.0625,
+            331.484375,
+            348.484375
+          ],
+          [
+            32.703125,
+            70.0625,
+            331.484375,
+            348.484375
+          ]
+        ]
+      },
+      {
+        "text": "5.1. Kilo",
+        "marker": "5.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            31.953125,
+            364.671875,
+            387.0625
+          ],
+          [
+            8,
+            31.953125,
+            365.671875,
+            384.671875
+          ],
+          [
+            38.34375,
+            42.203125,
+            365.671875,
+            384.671875
+          ],
+          [
+            42.203125,
+            68.890625,
+            366.671875,
+            383.671875
+          ],
+          [
+            42.203125,
+            68.890625,
+            366.671875,
+            383.671875
+          ]
+        ]
+      },
+      {
+        "text": "6. Lima",
+        "marker": "6.",
+        "ordinal": 6,
+        "boxes": [
+          [
+            8,
+            21.375,
+            399.859375,
+            422.25
+          ],
+          [
+            8,
+            21.375,
+            400.859375,
+            419.859375
+          ],
+          [
+            27.765625,
+            31.625,
+            400.859375,
+            419.859375
+          ],
+          [
+            31.625,
+            66.3125,
+            401.859375,
+            418.859375
+          ],
+          [
+            31.625,
+            66.3125,
+            401.859375,
+            418.859375
+          ]
+        ]
+      },
+      {
+        "text": "Mike",
+        "ordinal": null,
+        "boxes": [
+          [
+            8,
+            41.78125,
+            437.046875,
+            454.046875
+          ],
+          [
+            8,
+            41.78125,
+            437.046875,
+            454.046875
+          ]
+        ]
+      }
+    ]
+  },
+  "before-Numbers-go": {
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"numbers\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">Numbers</h1>\n<div class=\"docx-list\">\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Alpha</span></p>\n</div>\n<ol start=\"5\" type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.5.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Beta</span></p>\n</div>\n<ol type=\"a\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">a)</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Gamma</span></p>\n</div></li>\n</ol></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.6.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Delta</span></p>\n</div>\n<ol type=\"a\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">a)</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Echo</span></p>\n</div></li>\n</ol></li>\n</ol></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">2.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Foxtrot</span></p>\n</div>\n<ol start=\"5\" type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">2.1.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Golf</span></p>\n</div></li>\n</ol></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">3.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Hotel</span></p>\n</div></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">4.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">India</span></p>\n</div></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">5)</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Juliet</span></p>\n</div>\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">5.1.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Kilo</span></p>\n</div></li>\n</ol></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">6.</span><span class=\"docx-normalized-run docx-s-b57d64f5\">Lima</span></p>\n</div>\n<p><span class=\"docx-normalized-run docx-s-b57d64f5\">Mike</span></p></li>\n</ol>\n</div>\n</section>\n</body>",
+    "rows": [
+      {
+        "text": "1.Alpha",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            20,
+            87.671875,
+            110.0625
+          ],
+          [
+            8,
+            20,
+            89.671875,
+            107.671875
+          ],
+          [
+            28,
+            68.921875,
+            89.671875,
+            106.671875
+          ],
+          [
+            28,
+            68.921875,
+            89.671875,
+            106.671875
+          ]
+        ]
+      },
+      {
+        "text": "1.5.Beta",
+        "marker": "1.5.",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            32,
+            110.0625,
+            132.453125
+          ],
+          [
+            8,
+            32,
+            112.0625,
+            130.0625
+          ],
+          [
+            40,
+            72.921875,
+            112.0625,
+            129.0625
+          ],
+          [
+            40,
+            72.921875,
+            112.0625,
+            129.0625
+          ]
+        ]
+      },
+      {
+        "text": "a)Gamma",
+        "marker": "a)",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            20.4375,
+            132.453125,
+            154.84375
+          ],
+          [
+            8,
+            20.4375,
+            134.453125,
+            152.453125
+          ],
+          [
+            28.4375,
+            85.34375,
+            134.453125,
+            151.453125
+          ],
+          [
+            28.4375,
+            85.34375,
+            134.453125,
+            151.453125
+          ]
+        ]
+      },
+      {
+        "text": "1.6.Delta",
+        "marker": "1.6.",
+        "ordinal": 6,
+        "boxes": [
+          [
+            8,
+            32,
+            154.84375,
+            177.234375
+          ],
+          [
+            8,
+            32,
+            156.84375,
+            174.84375
+          ],
+          [
+            40,
+            77.359375,
+            156.84375,
+            173.84375
+          ],
+          [
+            40,
+            77.359375,
+            156.84375,
+            173.84375
+          ]
+        ]
+      },
+      {
+        "text": "a)Echo",
+        "marker": "a)",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            20.4375,
+            177.234375,
+            199.625
+          ],
+          [
+            8,
+            20.4375,
+            179.234375,
+            197.234375
+          ],
+          [
+            28.4375,
+            64.90625,
+            179.234375,
+            196.234375
+          ],
+          [
+            28.4375,
+            64.90625,
+            179.234375,
+            196.234375
+          ]
+        ]
+      },
+      {
+        "text": "2.Foxtrot",
+        "marker": "2.",
+        "ordinal": 2,
+        "boxes": [
+          [
+            8,
+            20,
+            199.625,
+            222.015625
+          ],
+          [
+            8,
+            20,
+            201.625,
+            219.625
+          ],
+          [
+            28,
+            77.796875,
+            201.625,
+            218.625
+          ],
+          [
+            28,
+            77.796875,
+            201.625,
+            218.625
+          ]
+        ]
+      },
+      {
+        "text": "2.1.Golf",
+        "marker": "2.1.",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            32,
+            222.015625,
+            244.40625
+          ],
+          [
+            8,
+            32,
+            224.015625,
+            242.015625
+          ],
+          [
+            40,
+            69.34375,
+            224.015625,
+            241.015625
+          ],
+          [
+            40,
+            69.34375,
+            224.015625,
+            241.015625
+          ]
+        ]
+      },
+      {
+        "text": "3.Hotel",
+        "marker": "3.",
+        "ordinal": 3,
+        "boxes": [
+          [
+            8,
+            20,
+            244.40625,
+            266.796875
+          ],
+          [
+            8,
+            20,
+            246.40625,
+            264.40625
+          ],
+          [
+            28,
+            65.359375,
+            246.40625,
+            263.40625
+          ],
+          [
+            28,
+            65.359375,
+            246.40625,
+            263.40625
+          ]
+        ]
+      },
+      {
+        "text": "4.India",
+        "marker": "4.",
+        "ordinal": 4,
+        "boxes": [
+          [
+            8,
+            20,
+            266.796875,
+            289.1875
+          ],
+          [
+            8,
+            20,
+            268.796875,
+            286.796875
+          ],
+          [
+            28,
+            62.703125,
+            268.796875,
+            285.796875
+          ],
+          [
+            28,
+            62.703125,
+            268.796875,
+            285.796875
+          ]
+        ]
+      },
+      {
+        "text": "5)Juliet",
+        "marker": "5)",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            21.328125,
+            289.1875,
+            311.578125
+          ],
+          [
+            8,
+            21.328125,
+            291.1875,
+            309.1875
+          ],
+          [
+            29.328125,
+            66.6875,
+            291.1875,
+            308.1875
+          ],
+          [
+            29.328125,
+            66.6875,
+            291.1875,
+            308.1875
+          ]
+        ]
+      },
+      {
+        "text": "5.1.Kilo",
+        "marker": "5.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            32,
+            311.578125,
+            333.96875
+          ],
+          [
+            8,
+            32,
+            313.578125,
+            331.578125
+          ],
+          [
+            40,
+            66.6875,
+            313.578125,
+            330.578125
+          ],
+          [
+            40,
+            66.6875,
+            313.578125,
+            330.578125
+          ]
+        ]
+      },
+      {
+        "text": "6.Lima",
+        "marker": "6.",
+        "ordinal": 6,
+        "boxes": [
+          [
+            8,
+            20,
+            333.96875,
+            356.359375
+          ],
+          [
+            8,
+            20,
+            335.96875,
+            353.96875
+          ],
+          [
+            28,
+            62.6875,
+            335.96875,
+            352.96875
+          ],
+          [
+            28,
+            62.6875,
+            335.96875,
+            352.96875
+          ]
+        ]
+      },
+      {
+        "text": "Mike",
+        "ordinal": 6,
+        "boxes": [
+          [
+            8,
+            41.78125,
+            371.15625,
+            388.15625
+          ],
+          [
+            8,
+            41.78125,
+            371.15625,
+            388.15625
+          ]
+        ]
+      }
+    ]
+  },
+  "before-REG-02-js": {
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<ol class=\"docx-list\" start=\"3\"><li><p><span class=\"docx-list-marker\">3.</span> <span class=\"docx-fmt-2865c26c\">StartThree-A</span></p></li><li><p><span class=\"docx-list-marker\">4.</span> <span class=\"docx-fmt-2865c26c\">StartThree-B</span></p><ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">4.1.</span> <span class=\"docx-fmt-2865c26c\">NestedChild</span></p></li></ol></li></ol>\n<ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">1.</span> <span class=\"docx-fmt-2865c26c\">RestartOne</span></p></li></ol>\n<ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">i.</span> <span class=\"docx-fmt-2865c26c\">RomanItem</span></p></li></ol>\n</section>\n</body>",
+    "rows": [
+      {
+        "text": "3. StartThree-A",
+        "marker": "3.",
+        "ordinal": 3,
+        "boxes": [
+          [
+            8,
+            21.140625,
+            12.796875,
+            35.1875
+          ],
+          [
+            8,
+            21.140625,
+            13.796875,
+            32.796875
+          ],
+          [
+            27.53125,
+            31.390625,
+            13.796875,
+            32.796875
+          ],
+          [
+            31.390625,
+            115.796875,
+            14.796875,
+            31.796875
+          ],
+          [
+            31.390625,
+            115.796875,
+            14.796875,
+            31.796875
+          ]
+        ]
+      },
+      {
+        "text": "4. StartThree-B",
+        "marker": "4.",
+        "ordinal": 4,
+        "boxes": [
+          [
+            8,
+            21.359375,
+            47.984375,
+            70.375
+          ],
+          [
+            8,
+            21.359375,
+            48.984375,
+            67.984375
+          ],
+          [
+            27.75,
+            31.609375,
+            48.984375,
+            67.984375
+          ],
+          [
+            31.609375,
+            115.140625,
+            49.984375,
+            66.984375
+          ],
+          [
+            31.609375,
+            115.140625,
+            49.984375,
+            66.984375
+          ]
+        ]
+      },
+      {
+        "text": "4.1. NestedChild",
+        "marker": "4.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            32.546875,
+            83.171875,
+            105.5625
+          ],
+          [
+            8,
+            32.546875,
+            84.171875,
+            103.171875
+          ],
+          [
+            38.9375,
+            42.796875,
+            84.171875,
+            103.171875
+          ],
+          [
+            42.796875,
+            122.796875,
+            85.171875,
+            102.171875
+          ],
+          [
+            42.796875,
+            122.796875,
+            85.171875,
+            102.171875
+          ]
+        ]
+      },
+      {
+        "text": "1. RestartOne",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            19.1875,
+            118.359375,
+            140.75
+          ],
+          [
+            8,
+            19.1875,
+            119.359375,
+            138.359375
+          ],
+          [
+            25.578125,
+            29.4375,
+            119.359375,
+            138.359375
+          ],
+          [
+            29.4375,
+            101.421875,
+            120.359375,
+            137.359375
+          ],
+          [
+            29.4375,
+            101.421875,
+            120.359375,
+            137.359375
+          ]
+        ]
+      },
+      {
+        "text": "i. RomanItem",
+        "marker": "i.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            17,
+            153.546875,
+            175.9375
+          ],
+          [
+            8,
+            17,
+            154.546875,
+            173.546875
+          ],
+          [
+            23.390625,
+            27.25,
+            154.546875,
+            173.546875
+          ],
+          [
+            27.25,
+            102.796875,
+            155.546875,
+            172.546875
+          ],
+          [
+            27.25,
+            102.796875,
+            155.546875,
+            172.546875
+          ]
+        ]
+      }
+    ]
+  },
+  "before-REG-02-go": {
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"complex-numbering\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">complex-numbering</h1>\n<div class=\"docx-list\">\n<ol start=\"3\" type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">3.</span><span class=\"docx-normalized-run docx-s-505d1db4\">StartThree-A</span></p>\n</div></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">4.</span><span class=\"docx-normalized-run docx-s-505d1db4\">StartThree-B</span></p>\n</div>\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">4.1.</span><span class=\"docx-normalized-run docx-s-505d1db4\">NestedChild</span></p>\n</div></li>\n</ol></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.</span><span class=\"docx-normalized-run docx-s-505d1db4\">RestartOne</span></p>\n</div></li>\n</ol>\n</div>\n<div class=\"docx-list\">\n<ol type=\"i\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">i.</span><span class=\"docx-normalized-run docx-s-505d1db4\">RomanItem</span></p>\n</div></li>\n</ol>\n</div>\n</section>\n</body>",
+    "rows": [
+      {
+        "text": "3.StartThree-A",
+        "marker": "3.",
+        "ordinal": 3,
+        "boxes": [
+          [
+            8,
+            20,
+            87.671875,
+            110.0625
+          ],
+          [
+            8,
+            20,
+            89.671875,
+            107.671875
+          ],
+          [
+            28,
+            112.40625,
+            89.671875,
+            106.671875
+          ],
+          [
+            28,
+            112.40625,
+            89.671875,
+            106.671875
+          ]
+        ]
+      },
+      {
+        "text": "4.StartThree-B",
+        "marker": "4.",
+        "ordinal": 4,
+        "boxes": [
+          [
+            8,
+            20,
+            110.0625,
+            132.453125
+          ],
+          [
+            8,
+            20,
+            112.0625,
+            130.0625
+          ],
+          [
+            28,
+            111.53125,
+            112.0625,
+            129.0625
+          ],
+          [
+            28,
+            111.53125,
+            112.0625,
+            129.0625
+          ]
+        ]
+      },
+      {
+        "text": "4.1.NestedChild",
+        "marker": "4.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            32,
+            132.453125,
+            154.84375
+          ],
+          [
+            8,
+            32,
+            134.453125,
+            152.453125
+          ],
+          [
+            40,
+            120,
+            134.453125,
+            151.453125
+          ],
+          [
+            40,
+            120,
+            134.453125,
+            151.453125
+          ]
+        ]
+      },
+      {
+        "text": "1.RestartOne",
+        "marker": "1.",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            20,
+            154.84375,
+            177.234375
+          ],
+          [
+            8,
+            20,
+            156.84375,
+            174.84375
+          ],
+          [
+            28,
+            99.984375,
+            156.84375,
+            173.84375
+          ],
+          [
+            28,
+            99.984375,
+            156.84375,
+            173.84375
+          ]
+        ]
+      },
+      {
+        "text": "i.RomanItem",
+        "marker": "i.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            16.453125,
+            177.234375,
+            199.625
+          ],
+          [
+            8,
+            16.453125,
+            179.234375,
+            197.234375
+          ],
+          [
+            24.453125,
+            100,
+            179.234375,
+            196.234375
+          ],
+          [
+            24.453125,
+            100,
+            179.234375,
+            196.234375
+          ]
+        ]
+      }
+    ]
+  },
+  "after-Numbers-js": {
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">1.</span> <span class=\"docx-fmt-bf33e18a\">Alpha</span></p><ol class=\"docx-list\" start=\"5\"><li><p><span class=\"docx-list-marker\">1.5.</span> <span class=\"docx-fmt-bf33e18a\">Beta</span></p><ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">a)</span> <span class=\"docx-fmt-bf33e18a\">Gamma</span></p></li></ol></li><li><p><span class=\"docx-list-marker\">1.6.</span> <span class=\"docx-fmt-bf33e18a\">Delta</span></p><ol class=\"docx-list\" start=\"2\"><li><p><span class=\"docx-list-marker\">b)</span> <span class=\"docx-fmt-bf33e18a\">Echo</span></p></li></ol></li></ol></li><li><p><span class=\"docx-list-marker\">2.</span> <span class=\"docx-fmt-bf33e18a\">Foxtrot</span></p><ol class=\"docx-list\" start=\"5\"><li><p><span class=\"docx-list-marker\">2.5.</span> <span class=\"docx-fmt-bf33e18a\">Golf</span></p></li></ol></li></ol>\n<ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">1.</span> <span class=\"docx-fmt-bf33e18a\">Hotel</span></p></li></ol>\n<ol class=\"docx-list\" start=\"3\"><li><p><span class=\"docx-list-marker\">3.</span> <span class=\"docx-fmt-bf33e18a\">India</span></p></li></ol>\n<ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">I)</span> <span class=\"docx-fmt-bf33e18a\">Juliet</span></p><ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">I.1.</span> <span class=\"docx-fmt-bf33e18a\">Kilo</span></p></li></ol></li></ol>\n<ol class=\"docx-list\" start=\"4\"><li><p><span class=\"docx-list-marker\">4.</span> <span class=\"docx-fmt-c9cfac5a\">Lima</span></p></li></ol>\n<p><span class=\"docx-fmt-c9cfac5a\">Mike</span></p>\n</section>\n</body>",
+    "rows": [
+      {
+        "text": "1. Alpha",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            19.1875,
+            12.796875,
+            35.1875
+          ],
+          [
+            8,
+            19.1875,
+            13.796875,
+            32.796875
+          ],
+          [
+            25.578125,
+            29.4375,
+            13.796875,
+            32.796875
+          ],
+          [
+            29.4375,
+            70.359375,
+            14.796875,
+            31.796875
+          ],
+          [
+            29.4375,
+            70.359375,
+            14.796875,
+            31.796875
+          ]
+        ]
+      },
+      {
+        "text": "1.5. Beta",
+        "marker": "1.5.",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            31.953125,
+            47.984375,
+            70.375
+          ],
+          [
+            8,
+            31.953125,
+            48.984375,
+            67.984375
+          ],
+          [
+            38.34375,
+            42.203125,
+            48.984375,
+            67.984375
+          ],
+          [
+            42.203125,
+            75.125,
+            49.984375,
+            66.984375
+          ],
+          [
+            42.203125,
+            75.125,
+            49.984375,
+            66.984375
+          ]
+        ]
+      },
+      {
+        "text": "a) Gamma",
+        "marker": "a)",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            22.0625,
+            83.171875,
+            105.5625
+          ],
+          [
+            8,
+            22.0625,
+            84.171875,
+            103.171875
+          ],
+          [
+            28.453125,
+            32.3125,
+            84.171875,
+            103.171875
+          ],
+          [
+            32.3125,
+            89.21875,
+            85.171875,
+            102.171875
+          ],
+          [
+            32.3125,
+            89.21875,
+            85.171875,
+            102.171875
+          ]
+        ]
+      },
+      {
+        "text": "1.6. Delta",
+        "marker": "1.6.",
+        "ordinal": 6,
+        "boxes": [
+          [
+            8,
+            32.5625,
+            118.359375,
+            140.75
+          ],
+          [
+            8,
+            32.5625,
+            119.359375,
+            138.359375
+          ],
+          [
+            38.953125,
+            42.8125,
+            119.359375,
+            138.359375
+          ],
+          [
+            42.8125,
+            80.171875,
+            120.359375,
+            137.359375
+          ],
+          [
+            42.8125,
+            80.171875,
+            120.359375,
+            137.359375
+          ]
+        ]
+      },
+      {
+        "text": "b) Echo",
+        "marker": "b)",
+        "ordinal": 2,
+        "boxes": [
+          [
+            8,
+            22.96875,
+            153.546875,
+            175.9375
+          ],
+          [
+            8,
+            22.96875,
+            154.546875,
+            173.546875
+          ],
+          [
+            29.359375,
+            33.21875,
+            154.546875,
+            173.546875
+          ],
+          [
+            33.21875,
+            69.6875,
+            155.546875,
+            172.546875
+          ],
+          [
+            33.21875,
+            69.6875,
+            155.546875,
+            172.546875
+          ]
+        ]
+      },
+      {
+        "text": "2. Foxtrot",
+        "marker": "2.",
+        "ordinal": 2,
+        "boxes": [
+          [
+            8,
+            21.25,
+            188.734375,
+            211.125
+          ],
+          [
+            8,
+            21.25,
+            189.734375,
+            208.734375
+          ],
+          [
+            27.640625,
+            31.5,
+            189.734375,
+            208.734375
+          ],
+          [
+            31.5,
+            81.296875,
+            190.734375,
+            207.734375
+          ],
+          [
+            31.5,
+            81.296875,
+            190.734375,
+            207.734375
+          ]
+        ]
+      },
+      {
+        "text": "2.5. Golf",
+        "marker": "2.5.",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            34.015625,
+            223.921875,
+            246.3125
+          ],
+          [
+            8,
+            34.015625,
+            224.921875,
+            243.921875
+          ],
+          [
+            40.40625,
+            44.265625,
+            224.921875,
+            243.921875
+          ],
+          [
+            44.265625,
+            73.609375,
+            225.921875,
+            242.921875
+          ],
+          [
+            44.265625,
+            73.609375,
+            225.921875,
+            242.921875
+          ]
+        ]
+      },
+      {
+        "text": "1. Hotel",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            19.1875,
+            259.109375,
+            281.5
+          ],
+          [
+            8,
+            19.1875,
+            260.109375,
+            279.109375
+          ],
+          [
+            25.578125,
+            29.4375,
+            260.109375,
+            279.109375
+          ],
+          [
+            29.4375,
+            66.796875,
+            261.109375,
+            278.109375
+          ],
+          [
+            29.4375,
+            66.796875,
+            261.109375,
+            278.109375
+          ]
+        ]
+      },
+      {
+        "text": "3. India",
+        "marker": "3.",
+        "ordinal": 3,
+        "boxes": [
+          [
+            8,
+            21.140625,
+            294.296875,
+            316.6875
+          ],
+          [
+            8,
+            21.140625,
+            295.296875,
+            314.296875
+          ],
+          [
+            27.53125,
+            31.390625,
+            295.296875,
+            314.296875
+          ],
+          [
+            31.390625,
+            66.09375,
+            296.296875,
+            313.296875
+          ],
+          [
+            31.390625,
+            66.09375,
+            296.296875,
+            313.296875
+          ]
+        ]
+      },
+      {
+        "text": "I) Juliet",
+        "marker": "I)",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            20.234375,
+            329.484375,
+            351.875
+          ],
+          [
+            8,
+            20.234375,
+            330.484375,
+            349.484375
+          ],
+          [
+            26.625,
+            30.484375,
+            330.484375,
+            349.484375
+          ],
+          [
+            30.484375,
+            67.84375,
+            331.484375,
+            348.484375
+          ],
+          [
+            30.484375,
+            67.84375,
+            331.484375,
+            348.484375
+          ]
+        ]
+      },
+      {
+        "text": "I.1. Kilo",
+        "marker": "I.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            29.734375,
+            364.671875,
+            387.0625
+          ],
+          [
+            8,
+            29.734375,
+            365.671875,
+            384.671875
+          ],
+          [
+            36.125,
+            39.984375,
+            365.671875,
+            384.671875
+          ],
+          [
+            39.984375,
+            66.671875,
+            366.671875,
+            383.671875
+          ],
+          [
+            39.984375,
+            66.671875,
+            366.671875,
+            383.671875
+          ]
+        ]
+      },
+      {
+        "text": "4. Lima",
+        "marker": "4.",
+        "ordinal": 4,
+        "boxes": [
+          [
+            8,
+            21.359375,
+            399.859375,
+            422.25
+          ],
+          [
+            8,
+            21.359375,
+            400.859375,
+            419.859375
+          ],
+          [
+            27.75,
+            31.609375,
+            400.859375,
+            419.859375
+          ],
+          [
+            31.609375,
+            66.296875,
+            401.859375,
+            418.859375
+          ],
+          [
+            31.609375,
+            66.296875,
+            401.859375,
+            418.859375
+          ]
+        ]
+      },
+      {
+        "text": "Mike",
+        "ordinal": null,
+        "boxes": [
+          [
+            8,
+            41.78125,
+            437.046875,
+            454.046875
+          ],
+          [
+            8,
+            41.78125,
+            437.046875,
+            454.046875
+          ]
+        ]
+      }
+    ]
+  },
+  "after-Numbers-go": {
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"numbers\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">Numbers</h1>\n<div class=\"docx-list\">\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Alpha</span></p>\n</div>\n<ol start=\"5\" type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.5.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Beta</span></p>\n</div>\n<ol type=\"a\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">a)</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Gamma</span></p>\n</div></li>\n</ol></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.6.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Delta</span></p>\n</div>\n<ol start=\"2\" type=\"a\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">b)</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Echo</span></p>\n</div></li>\n</ol></li>\n</ol></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">2.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Foxtrot</span></p>\n</div>\n<ol start=\"5\" type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">2.5.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Golf</span></p>\n</div></li>\n</ol></li>\n</ol>\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Hotel</span></p>\n</div></li>\n</ol>\n<ol start=\"3\" type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">3.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">India</span></p>\n</div></li>\n</ol>\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">I)</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Juliet</span></p>\n</div>\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">I.1.</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Kilo</span></p>\n</div></li>\n</ol></li>\n</ol>\n<ol start=\"4\" type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">4.</span><span class=\"docx-normalized-run docx-s-b57d64f5\">Lima</span></p>\n</div></li>\n</ol>\n<p><span class=\"docx-normalized-run docx-s-b57d64f5\">Mike</span></p>\n</div>\n</section>\n</body>",
+    "rows": [
+      {
+        "text": "1.Alpha",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            20,
+            87.671875,
+            110.0625
+          ],
+          [
+            8,
+            20,
+            89.671875,
+            107.671875
+          ],
+          [
+            28,
+            68.921875,
+            89.671875,
+            106.671875
+          ],
+          [
+            28,
+            68.921875,
+            89.671875,
+            106.671875
+          ]
+        ]
+      },
+      {
+        "text": "1.5.Beta",
+        "marker": "1.5.",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            32,
+            110.0625,
+            132.453125
+          ],
+          [
+            8,
+            32,
+            112.0625,
+            130.0625
+          ],
+          [
+            40,
+            72.921875,
+            112.0625,
+            129.0625
+          ],
+          [
+            40,
+            72.921875,
+            112.0625,
+            129.0625
+          ]
+        ]
+      },
+      {
+        "text": "a)Gamma",
+        "marker": "a)",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            20.4375,
+            132.453125,
+            154.84375
+          ],
+          [
+            8,
+            20.4375,
+            134.453125,
+            152.453125
+          ],
+          [
+            28.4375,
+            85.34375,
+            134.453125,
+            151.453125
+          ],
+          [
+            28.4375,
+            85.34375,
+            134.453125,
+            151.453125
+          ]
+        ]
+      },
+      {
+        "text": "1.6.Delta",
+        "marker": "1.6.",
+        "ordinal": 6,
+        "boxes": [
+          [
+            8,
+            32,
+            154.84375,
+            177.234375
+          ],
+          [
+            8,
+            32,
+            156.84375,
+            174.84375
+          ],
+          [
+            40,
+            77.359375,
+            156.84375,
+            173.84375
+          ],
+          [
+            40,
+            77.359375,
+            156.84375,
+            173.84375
+          ]
+        ]
+      },
+      {
+        "text": "b)Echo",
+        "marker": "b)",
+        "ordinal": 2,
+        "boxes": [
+          [
+            8,
+            21.328125,
+            177.234375,
+            199.625
+          ],
+          [
+            8,
+            21.328125,
+            179.234375,
+            197.234375
+          ],
+          [
+            29.328125,
+            65.796875,
+            179.234375,
+            196.234375
+          ],
+          [
+            29.328125,
+            65.796875,
+            179.234375,
+            196.234375
+          ]
+        ]
+      },
+      {
+        "text": "2.Foxtrot",
+        "marker": "2.",
+        "ordinal": 2,
+        "boxes": [
+          [
+            8,
+            20,
+            199.625,
+            222.015625
+          ],
+          [
+            8,
+            20,
+            201.625,
+            219.625
+          ],
+          [
+            28,
+            77.796875,
+            201.625,
+            218.625
+          ],
+          [
+            28,
+            77.796875,
+            201.625,
+            218.625
+          ]
+        ]
+      },
+      {
+        "text": "2.5.Golf",
+        "marker": "2.5.",
+        "ordinal": 5,
+        "boxes": [
+          [
+            8,
+            32,
+            222.015625,
+            244.40625
+          ],
+          [
+            8,
+            32,
+            224.015625,
+            242.015625
+          ],
+          [
+            40,
+            69.34375,
+            224.015625,
+            241.015625
+          ],
+          [
+            40,
+            69.34375,
+            224.015625,
+            241.015625
+          ]
+        ]
+      },
+      {
+        "text": "1.Hotel",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            20,
+            244.40625,
+            266.796875
+          ],
+          [
+            8,
+            20,
+            246.40625,
+            264.40625
+          ],
+          [
+            28,
+            65.359375,
+            246.40625,
+            263.40625
+          ],
+          [
+            28,
+            65.359375,
+            246.40625,
+            263.40625
+          ]
+        ]
+      },
+      {
+        "text": "3.India",
+        "marker": "3.",
+        "ordinal": 3,
+        "boxes": [
+          [
+            8,
+            20,
+            266.796875,
+            289.1875
+          ],
+          [
+            8,
+            20,
+            268.796875,
+            286.796875
+          ],
+          [
+            28,
+            62.703125,
+            268.796875,
+            285.796875
+          ],
+          [
+            28,
+            62.703125,
+            268.796875,
+            285.796875
+          ]
+        ]
+      },
+      {
+        "text": "I)Juliet",
+        "marker": "I)",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            18.65625,
+            289.1875,
+            311.578125
+          ],
+          [
+            8,
+            18.65625,
+            291.1875,
+            309.1875
+          ],
+          [
+            26.65625,
+            64.015625,
+            291.1875,
+            308.1875
+          ],
+          [
+            26.65625,
+            64.015625,
+            291.1875,
+            308.1875
+          ]
+        ]
+      },
+      {
+        "text": "I.1.Kilo",
+        "marker": "I.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            29.328125,
+            311.578125,
+            333.96875
+          ],
+          [
+            8,
+            29.328125,
+            313.578125,
+            331.578125
+          ],
+          [
+            37.328125,
+            64.015625,
+            313.578125,
+            330.578125
+          ],
+          [
+            37.328125,
+            64.015625,
+            313.578125,
+            330.578125
+          ]
+        ]
+      },
+      {
+        "text": "4.Lima",
+        "marker": "4.",
+        "ordinal": 4,
+        "boxes": [
+          [
+            8,
+            20,
+            333.96875,
+            356.359375
+          ],
+          [
+            8,
+            20,
+            335.96875,
+            353.96875
+          ],
+          [
+            28,
+            62.6875,
+            335.96875,
+            352.96875
+          ],
+          [
+            28,
+            62.6875,
+            335.96875,
+            352.96875
+          ]
+        ]
+      },
+      {
+        "text": "Mike",
+        "ordinal": null,
+        "boxes": [
+          [
+            8,
+            41.78125,
+            371.15625,
+            388.15625
+          ],
+          [
+            8,
+            41.78125,
+            371.15625,
+            388.15625
+          ]
+        ]
+      }
+    ]
+  },
+  "after-REG-02-js": {
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<ol class=\"docx-list\" start=\"3\"><li><p><span class=\"docx-list-marker\">3.</span> <span class=\"docx-fmt-2865c26c\">StartThree-A</span></p></li><li><p><span class=\"docx-list-marker\">4.</span> <span class=\"docx-fmt-2865c26c\">StartThree-B</span></p><ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">4.1.</span> <span class=\"docx-fmt-2865c26c\">NestedChild</span></p></li></ol></li></ol>\n<ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">1.</span> <span class=\"docx-fmt-2865c26c\">RestartOne</span></p></li></ol>\n<ol class=\"docx-list\"><li><p><span class=\"docx-list-marker\">i.</span> <span class=\"docx-fmt-2865c26c\">RomanItem</span></p></li></ol>\n</section>\n</body>",
+    "rows": [
+      {
+        "text": "3. StartThree-A",
+        "marker": "3.",
+        "ordinal": 3,
+        "boxes": [
+          [
+            8,
+            21.140625,
+            12.796875,
+            35.1875
+          ],
+          [
+            8,
+            21.140625,
+            13.796875,
+            32.796875
+          ],
+          [
+            27.53125,
+            31.390625,
+            13.796875,
+            32.796875
+          ],
+          [
+            31.390625,
+            115.796875,
+            14.796875,
+            31.796875
+          ],
+          [
+            31.390625,
+            115.796875,
+            14.796875,
+            31.796875
+          ]
+        ]
+      },
+      {
+        "text": "4. StartThree-B",
+        "marker": "4.",
+        "ordinal": 4,
+        "boxes": [
+          [
+            8,
+            21.359375,
+            47.984375,
+            70.375
+          ],
+          [
+            8,
+            21.359375,
+            48.984375,
+            67.984375
+          ],
+          [
+            27.75,
+            31.609375,
+            48.984375,
+            67.984375
+          ],
+          [
+            31.609375,
+            115.140625,
+            49.984375,
+            66.984375
+          ],
+          [
+            31.609375,
+            115.140625,
+            49.984375,
+            66.984375
+          ]
+        ]
+      },
+      {
+        "text": "4.1. NestedChild",
+        "marker": "4.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            32.546875,
+            83.171875,
+            105.5625
+          ],
+          [
+            8,
+            32.546875,
+            84.171875,
+            103.171875
+          ],
+          [
+            38.9375,
+            42.796875,
+            84.171875,
+            103.171875
+          ],
+          [
+            42.796875,
+            122.796875,
+            85.171875,
+            102.171875
+          ],
+          [
+            42.796875,
+            122.796875,
+            85.171875,
+            102.171875
+          ]
+        ]
+      },
+      {
+        "text": "1. RestartOne",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            19.1875,
+            118.359375,
+            140.75
+          ],
+          [
+            8,
+            19.1875,
+            119.359375,
+            138.359375
+          ],
+          [
+            25.578125,
+            29.4375,
+            119.359375,
+            138.359375
+          ],
+          [
+            29.4375,
+            101.421875,
+            120.359375,
+            137.359375
+          ],
+          [
+            29.4375,
+            101.421875,
+            120.359375,
+            137.359375
+          ]
+        ]
+      },
+      {
+        "text": "i. RomanItem",
+        "marker": "i.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            17,
+            153.546875,
+            175.9375
+          ],
+          [
+            8,
+            17,
+            154.546875,
+            173.546875
+          ],
+          [
+            23.390625,
+            27.25,
+            154.546875,
+            173.546875
+          ],
+          [
+            27.25,
+            102.796875,
+            155.546875,
+            172.546875
+          ],
+          [
+            27.25,
+            102.796875,
+            155.546875,
+            172.546875
+          ]
+        ]
+      }
+    ]
+  },
+  "after-REG-02-go": {
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"complex-numbering\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">complex-numbering</h1>\n<div class=\"docx-list\">\n<ol start=\"3\" type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">3.</span><span class=\"docx-normalized-run docx-s-505d1db4\">StartThree-A</span></p>\n</div></li>\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">4.</span><span class=\"docx-normalized-run docx-s-505d1db4\">StartThree-B</span></p>\n</div>\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">4.1.</span><span class=\"docx-normalized-run docx-s-505d1db4\">NestedChild</span></p>\n</div></li>\n</ol></li>\n</ol>\n<ol type=\"1\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">1.</span><span class=\"docx-normalized-run docx-s-505d1db4\">RestartOne</span></p>\n</div></li>\n</ol>\n</div>\n<div class=\"docx-list\">\n<ol type=\"i\">\n<li><div class=\"docx-list-item docx-s-f57e7338\">\n<p><span class=\"docx-list-marker docx-s-de44a8dd\">i.</span><span class=\"docx-normalized-run docx-s-505d1db4\">RomanItem</span></p>\n</div></li>\n</ol>\n</div>\n</section>\n</body>",
+    "rows": [
+      {
+        "text": "3.StartThree-A",
+        "marker": "3.",
+        "ordinal": 3,
+        "boxes": [
+          [
+            8,
+            20,
+            87.671875,
+            110.0625
+          ],
+          [
+            8,
+            20,
+            89.671875,
+            107.671875
+          ],
+          [
+            28,
+            112.40625,
+            89.671875,
+            106.671875
+          ],
+          [
+            28,
+            112.40625,
+            89.671875,
+            106.671875
+          ]
+        ]
+      },
+      {
+        "text": "4.StartThree-B",
+        "marker": "4.",
+        "ordinal": 4,
+        "boxes": [
+          [
+            8,
+            20,
+            110.0625,
+            132.453125
+          ],
+          [
+            8,
+            20,
+            112.0625,
+            130.0625
+          ],
+          [
+            28,
+            111.53125,
+            112.0625,
+            129.0625
+          ],
+          [
+            28,
+            111.53125,
+            112.0625,
+            129.0625
+          ]
+        ]
+      },
+      {
+        "text": "4.1.NestedChild",
+        "marker": "4.1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            32,
+            132.453125,
+            154.84375
+          ],
+          [
+            8,
+            32,
+            134.453125,
+            152.453125
+          ],
+          [
+            40,
+            120,
+            134.453125,
+            151.453125
+          ],
+          [
+            40,
+            120,
+            134.453125,
+            151.453125
+          ]
+        ]
+      },
+      {
+        "text": "1.RestartOne",
+        "marker": "1.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            20,
+            154.84375,
+            177.234375
+          ],
+          [
+            8,
+            20,
+            156.84375,
+            174.84375
+          ],
+          [
+            28,
+            99.984375,
+            156.84375,
+            173.84375
+          ],
+          [
+            28,
+            99.984375,
+            156.84375,
+            173.84375
+          ]
+        ]
+      },
+      {
+        "text": "i.RomanItem",
+        "marker": "i.",
+        "ordinal": 1,
+        "boxes": [
+          [
+            8,
+            16.453125,
+            177.234375,
+            199.625
+          ],
+          [
+            8,
+            16.453125,
+            179.234375,
+            197.234375
+          ],
+          [
+            24.453125,
+            100,
+            179.234375,
+            196.234375
+          ],
+          [
+            24.453125,
+            100,
+            179.234375,
+            196.234375
+          ]
+        ]
+      }
+    ]
+  }
+}

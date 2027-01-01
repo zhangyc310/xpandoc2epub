@@ -1,0 +1,24 @@
+{
+  "id": "SIZE-10",
+  "input": "tests/fixtures/SIZE-10/math-only-no-body-size.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "document is an oMath fraction with no body sz; auto base must fall back",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "math-num"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "noDeterminableBodySize": true,
+    "autoFallbackPt": 12,
+    "fallbackFromProfile": true,
+    "warningRequired": true,
+    "diagnosticCode": "DOCX_SIZE_BASE_FALLBACK",
+    "mustNotWriteFallbackIntoSourceAttributes": true
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "SIZE-12",
+  "file": "sz-24-szcs-28-mixed.docx",
+  "variable": "mixed script run sz=24 (12pt) and szCs=28 (14pt)",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "mixed-size-run": {
+      "sourceObjectId": "mixed-size-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "Hello مرحبا",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.cs": "Traditional Arabic",
+        "sz.val": "24",
+        "szCs.val": "28",
+        "lang.bidi": "ar-SA"
+      }
+    }
+  }
+}

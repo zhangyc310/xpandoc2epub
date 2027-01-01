@@ -1,0 +1,554 @@
+{
+ "runs": [
+  {
+   "id": "p1/r1",
+   "text": "ImplicitNormal",
+   "implicit": true,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 12.0,
+    "color": "125634"
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p2/r1",
+   "text": "ExplicitNormal",
+   "implicit": false,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 12.0,
+    "color": "125634"
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p3/r1",
+   "text": "ParentLevel",
+   "implicit": false,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 18.0,
+    "color": "125634",
+    "b": true,
+    "jc": "center"
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ],
+     [
+      "paragraph:Base",
+      18.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ]
+    ],
+    "b": [
+     [
+      "paragraph:Base",
+      true
+     ]
+    ],
+    "jc": [
+     [
+      "paragraph:Base",
+      "center"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p4/r1",
+   "text": "ChildLevel",
+   "implicit": false,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 18.0,
+    "color": "2244AA",
+    "b": true,
+    "jc": "center",
+    "i": true
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ],
+     [
+      "paragraph:Base",
+      18.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ],
+     [
+      "paragraph:Derived",
+      "2244AA"
+     ]
+    ],
+    "b": [
+     [
+      "paragraph:Base",
+      true
+     ]
+    ],
+    "jc": [
+     [
+      "paragraph:Base",
+      "center"
+     ]
+    ],
+    "i": [
+     [
+      "paragraph:Derived",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p5/r1",
+   "text": "CharacterLayer",
+   "implicit": false,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 15.0,
+    "color": "A12832",
+    "b": true,
+    "jc": "center",
+    "i": true
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ],
+     [
+      "paragraph:Base",
+      18.0
+     ],
+     [
+      "character:Mark",
+      15.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ],
+     [
+      "paragraph:Derived",
+      "2244AA"
+     ],
+     [
+      "character:Mark",
+      "A12832"
+     ]
+    ],
+    "b": [
+     [
+      "paragraph:Base",
+      true
+     ]
+    ],
+    "jc": [
+     [
+      "paragraph:Base",
+      "center"
+     ]
+    ],
+    "i": [
+     [
+      "paragraph:Derived",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p6/r1",
+   "text": "DirectLayer",
+   "implicit": false,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 12.0,
+    "color": "731284",
+    "b": false,
+    "jc": "right",
+    "i": false
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ],
+     [
+      "paragraph:Base",
+      18.0
+     ],
+     [
+      "character:Mark",
+      15.0
+     ],
+     [
+      "direct:r",
+      12.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ],
+     [
+      "paragraph:Derived",
+      "2244AA"
+     ],
+     [
+      "character:Mark",
+      "A12832"
+     ],
+     [
+      "direct:r",
+      "731284"
+     ]
+    ],
+    "b": [
+     [
+      "paragraph:Base",
+      true
+     ],
+     [
+      "direct:r",
+      false
+     ]
+    ],
+    "jc": [
+     [
+      "paragraph:Base",
+      "center"
+     ],
+     [
+      "direct:p",
+      "right"
+     ]
+    ],
+    "i": [
+     [
+      "paragraph:Derived",
+      true
+     ],
+     [
+      "direct:r",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p7/r1",
+   "text": "PrivateValue",
+   "implicit": true,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 12.0,
+    "color": "125634",
+    "vanish": true
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ]
+    ],
+    "vanish": [
+     [
+      "character:Secret",
+      true
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p8/r1",
+   "text": "VisibleOverride",
+   "implicit": true,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 12.0,
+    "color": "125634",
+    "vanish": false
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ]
+    ],
+    "vanish": [
+     [
+      "character:Secret",
+      true
+     ],
+     [
+      "direct:r",
+      false
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p9/r1",
+   "text": "ParagraphMarkOnly",
+   "implicit": false,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 12.0,
+    "color": "125634"
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ]
+    ]
+   }
+  },
+  {
+   "id": "p10/r1",
+   "text": "DefaultFontSize",
+   "implicit": false,
+   "table": false,
+   "effective": {
+    "ascii": "Arial",
+    "eastAsia": "宋体",
+    "sz": 12.0,
+    "color": "125634"
+   },
+   "trace": {
+    "ascii": [
+     [
+      "docDefaults",
+      "Arial"
+     ]
+    ],
+    "eastAsia": [
+     [
+      "docDefaults",
+      "宋体"
+     ]
+    ],
+    "sz": [
+     [
+      "docDefaults",
+      12.0
+     ]
+    ],
+    "color": [
+     [
+      "paragraph:Normal",
+      "125634"
+     ]
+    ]
+   }
+  }
+ ],
+ "tables": [],
+ "drawings": [],
+ "warnings": [],
+ "basePt": 12.0,
+ "weights": {
+  "12.0": 86,
+  "18.0": 21,
+  "15.0": 14
+ },
+ "notes": [],
+ "formStates": []
+}

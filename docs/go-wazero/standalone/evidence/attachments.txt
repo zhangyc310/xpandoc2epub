@@ -1,0 +1,2 @@
+ordered Lua and failure isolation OK
+cover packaging and invalid input OK

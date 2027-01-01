@@ -1,0 +1,49 @@
+{
+  "id": "FONT-12",
+  "file": "adjacent-same-font-different-links.docx",
+  "variable": "adjacent same-font runs with different hyperlink/bookmark ranges must not merge",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "link-one": {
+      "sourceObjectId": "link-one",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "AlphaLink",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "link-two": {
+      "sourceObjectId": "link-two",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 1,
+      "text": "AlphaLink",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "link-internal": {
+      "sourceObjectId": "link-internal",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 2,
+      "text": "AlphaLink",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    }
+  }
+}

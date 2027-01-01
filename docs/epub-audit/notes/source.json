@@ -1,0 +1,301 @@
+{
+ "Notes": {
+  "sha256": "aa2715afbef28f5d87d268a3d932776e6dc2578761aba9ef0b9a84a9c6477810",
+  "excluded": [
+   [
+    "footnote:-1",
+    "separator"
+   ],
+   [
+    "endnote:-1",
+    "separator"
+   ]
+  ],
+  "refs": [
+   {
+    "key": "footnote:7",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[2]/w:r[2]/w:footnoteReference",
+    "section": 1,
+    "fmt": "chineseCounting",
+    "restart": "eachSect",
+    "context": "初引",
+    "label": "一",
+    "body": "footnote7注体",
+    "rich": {}
+   },
+   {
+    "key": "footnote:8",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[3]/w:r[2]/w:footnoteReference",
+    "section": 1,
+    "fmt": "chineseCounting",
+    "restart": "eachSect",
+    "context": "符号",
+    "label": "※",
+    "body": "footnote8注体",
+    "rich": {}
+   },
+   {
+    "key": "footnote:7",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[4]/w:r[2]/w:footnoteReference",
+    "section": 1,
+    "fmt": "chineseCounting",
+    "restart": "eachSect",
+    "context": "再引",
+    "label": "二",
+    "body": "footnote7注体",
+    "rich": {}
+   },
+   {
+    "key": "endnote:7",
+    "part": "word/endnotes.xml",
+    "location": "/w:document/w:body/w:p[5]/w:r[2]/w:endnoteReference",
+    "section": 1,
+    "fmt": "upperRoman",
+    "restart": "continuous",
+    "context": "尾甲",
+    "label": "I",
+    "body": "endnote7注体",
+    "rich": {}
+   },
+   {
+    "key": "footnote:9",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:tbl/w:tr/w:tc/w:p/w:r[2]/w:footnoteReference",
+    "section": 2,
+    "fmt": "upperLetter",
+    "restart": "eachSect",
+    "context": "表内",
+    "label": "A",
+    "body": "footnote9注体链接列表项",
+    "rich": {
+     "href": "https://example.org/",
+     "math": "x",
+     "image": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+     "list": "1"
+    }
+   },
+   {
+    "key": "footnote:10",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[8]/w:r/w:pict/v:shape/v:textbox/w:txbxContent/w:p/w:r[2]/w:footnoteReference",
+    "section": 2,
+    "fmt": "upperLetter",
+    "restart": "eachSect",
+    "context": "框内",
+    "label": "B",
+    "body": "footnote10注体",
+    "rich": {}
+   },
+   {
+    "key": "endnote:8",
+    "part": "word/endnotes.xml",
+    "location": "/w:document/w:body/w:p[9]/w:r[2]/w:endnoteReference",
+    "section": 2,
+    "fmt": "upperRoman",
+    "restart": "continuous",
+    "context": "尾乙",
+    "label": "II",
+    "body": "endnote8注体",
+    "rich": {}
+   }
+  ]
+ },
+ "C11": {
+  "sha256": "461e66af4882e942446d8cad2ad73bd0252d10c6ae9d470f6041ea5b95270c1b",
+  "excluded": [
+   [
+    "footnote:-1",
+    "separator"
+   ],
+   [
+    "footnote:0",
+    "continuationSeparator"
+   ],
+   [
+    "footnote:1",
+    "continuationNotice"
+   ],
+   [
+    "endnote:-1",
+    "separator"
+   ],
+   [
+    "endnote:0",
+    "continuationSeparator"
+   ]
+  ],
+  "refs": [
+   {
+    "key": "footnote:2",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[4]/w:r[2]/w:footnoteReference",
+    "section": 1,
+    "fmt": "decimalEnclosedCircleChinese",
+    "restart": "eachPage",
+    "context": "第一页的第一处引用",
+    "label": "①",
+    "body": "第一页脚注一，编号应为①。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:3",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[4]/w:r[4]/w:footnoteReference",
+    "section": 1,
+    "fmt": "decimalEnclosedCircleChinese",
+    "restart": "eachPage",
+    "context": "，第二处引用",
+    "label": "②",
+    "body": "第一页脚注二，编号应为②。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:4",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[4]/w:r[6]/w:footnoteReference",
+    "section": 1,
+    "fmt": "decimalEnclosedCircleChinese",
+    "restart": "eachPage",
+    "context": "，第三处引用",
+    "label": "③",
+    "body": "第一页脚注三，编号应为③。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:5",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[7]/w:r[2]/w:footnoteReference",
+    "section": 1,
+    "fmt": "decimalEnclosedCircleChinese",
+    "restart": "eachPage",
+    "context": "第二页的引用",
+    "label": "④",
+    "body": "第二页脚注一，编号应重新从①开始。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:6",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[7]/w:r[4]/w:footnoteReference",
+    "section": 1,
+    "fmt": "decimalEnclosedCircleChinese",
+    "restart": "eachPage",
+    "context": "与另一处引用",
+    "label": "⑤",
+    "body": "第二页脚注二，编号应为②。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:7",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[12]/w:r[2]/w:footnoteReference",
+    "section": 2,
+    "fmt": "decimal",
+    "restart": "eachSect",
+    "context": "长脚注的引用位于本段",
+    "label": "1",
+    "body": "这是一条很长的脚注，用来验证脚注在本页放不下时会续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；续排部分的第二段：下一页顶部的脚注区应以贯穿版心的续接分隔线开始，而不是普通的短分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文长脚注到此结束。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:8",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[14]/w:r[2]/w:footnoteReference",
+    "section": 2,
+    "fmt": "decimal",
+    "restart": "eachSect",
+    "context": "最后是本页自己的脚注",
+    "label": "2",
+    "body": "第二页自己的脚注，编号为2，排在续排内容之后。",
+    "rich": {}
+   },
+   {
+    "key": "endnote:1",
+    "part": "word/endnotes.xml",
+    "location": "/w:document/w:body/w:p[18]/w:r[2]/w:endnoteReference",
+    "section": 3,
+    "fmt": "lowerRoman",
+    "restart": "continuous",
+    "context": "第一处尾注引用",
+    "label": "i",
+    "body": "本节尾注一，编号为小写罗马数字i。",
+    "rich": {}
+   },
+   {
+    "key": "endnote:2",
+    "part": "word/endnotes.xml",
+    "location": "/w:document/w:body/w:p[18]/w:r[4]/w:endnoteReference",
+    "section": 3,
+    "fmt": "lowerRoman",
+    "restart": "continuous",
+    "context": "，第二处尾注引用",
+    "label": "ii",
+    "body": "本节尾注二，编号为ii。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:9",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[23]/w:r[2]/w:footnoteReference",
+    "section": 4,
+    "fmt": "decimal",
+    "restart": "eachSect",
+    "context": "短脚注一",
+    "label": "1",
+    "body": "分隔线以上为正文，以下为脚注。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:10",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[23]/w:r[4]/w:footnoteReference",
+    "section": 4,
+    "fmt": "decimal",
+    "restart": "eachSect",
+    "context": "，短脚注二",
+    "label": "2",
+    "body": "分隔线长度约为版心宽度的三分之一。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:11",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[23]/w:r[6]/w:footnoteReference",
+    "section": 4,
+    "fmt": "decimal",
+    "restart": "eachSect",
+    "context": "，短脚注三",
+    "label": "3",
+    "body": "续接分隔线与版心同宽。",
+    "rich": {}
+   },
+   {
+    "key": "footnote:12",
+    "part": "word/footnotes.xml",
+    "location": "/w:document/w:body/w:p[24]/w:r[2]/w:footnoteReference",
+    "section": 4,
+    "fmt": "decimal",
+    "restart": "eachSect",
+    "context": "较长脚注的引用",
+    "label": "4",
+    "body": "这条脚注较长，在本页放不下时续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注续排段落：位于下一页脚注区，上方是续接分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用",
+    "rich": {}
+   },
+   {
+    "key": "endnote:3",
+    "part": "word/endnotes.xml",
+    "location": "/w:document/w:body/w:p[26]/w:r[2]/w:endnoteReference",
+    "section": 4,
+    "fmt": "lowerRoman",
+    "restart": "continuous",
+    "context": "文。本节还有一条尾注",
+    "label": "iii",
+    "body": "全文最后一节的尾注，位于文档末尾，编号为iii。",
+    "rich": {}
+   }
+  ]
+ }
+}

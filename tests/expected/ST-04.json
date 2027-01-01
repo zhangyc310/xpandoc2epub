@@ -1,0 +1,33 @@
+{
+  "id": "ST-04",
+  "input": "tests/fixtures/ST-04/character-style-overrides-color.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "paragraph red 12pt; character style blue with no size",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "char-blue-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "CharBlueKeepSize",
+    "effectiveColorRgb": "0000FF",
+    "effectiveSizePt": 12,
+    "provenance": {
+      "color": {
+        "layer": "character-style",
+        "styleId": "CharBlue"
+      },
+      "size": {
+        "layer": "paragraph-style",
+        "styleId": "ParaRed12",
+        "sourceValue": "24"
+      }
+    },
+    "mustNotReplaceWholeStyleObject": true
+  }
+}

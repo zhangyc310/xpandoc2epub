@@ -1,0 +1,47 @@
+{
+  "id": "COLOR-11",
+  "file": "run-shading-fill-theme-clear.docx",
+  "variable": "solid fill, themeFill, and explicit nil/auto clear",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "solid-fill": {
+      "sourceObjectId": "solid-fill",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "SolidFill",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "shd.val": "clear",
+        "shd.fill": "FFFF99"
+      }
+    },
+    "theme-fill": {
+      "sourceObjectId": "theme-fill",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "ThemeFill",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "shd.val": "clear",
+        "shd.fill": "FFFFFF",
+        "shd.themeFill": "accent2"
+      }
+    },
+    "explicit-clear": {
+      "sourceObjectId": "explicit-clear",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "text": "ExplicitClear",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "shd.val": "nil",
+        "shd.fill": "auto"
+      }
+    }
+  }
+}

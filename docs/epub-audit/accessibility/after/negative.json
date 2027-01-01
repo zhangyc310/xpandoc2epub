@@ -1,0 +1,672 @@
+[
+ {
+  "engine": "js",
+  "case": "delete-alt",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "alt-absent",
+   "lost-alt"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "wrong-alt",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "wrong-alt"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "swap",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "wrong-alt",
+   "wrong-alt"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "decorative",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "meaningful-hidden"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "expose",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "decorative-exposed"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "filename",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "wrong-alt",
+   "internal-name"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "echo",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "duplicate-label"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "aria-hidden",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "meaningful-hidden"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "svg-title",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "svg-title"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "svg-desc",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "svg-desc",
+   "edge",
+   "connection-order"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "node",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "node"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "parent",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "edge",
+   "connection-order"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "reverse",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "edge",
+   "connection-order"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "aria-labelledby",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "aria-labelledby:unresolved"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "aria-describedby",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "aria-describedby:unresolved"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "duplicate-id",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "duplicate-id:title",
+   "aria-labelledby:title",
+   "aria-describedby:desc"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "series",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "series-count",
+   [
+    [
+     "barChart",
+     "b",
+     "l",
+     "华东",
+     "第一季度 = 120",
+     "第二季度 = 135",
+     "第三季度 = 150",
+     "第四季度 = 170"
+    ],
+    "barChart, b, l, 华南, 第一季度 = 95, 第二季度 = 110, 第三季度 = 102, 第四季度 = 128"
+   ],
+   [
+    [
+     "barChart",
+     "b",
+     "l",
+     "华南",
+     "第一季度 = 95",
+     "第二季度 = 110",
+     "第三季度 = 102",
+     "第四季度 = 128"
+    ],
+    "barChart, b, l, 华北, 第一季度 = 80, 第二季度 = 92, 第三季度 = 105, 第四季度 = 99"
+   ]
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "value",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   [
+    [
+     "barChart",
+     "b",
+     "l",
+     "华东",
+     "第一季度 = 120",
+     "第二季度 = 135",
+     "第三季度 = 150",
+     "第四季度 = 170"
+    ],
+    "barChart, b, l, 华东, 第一季度 = 121, 第二季度 = 135, 第三季度 = 150, 第四季度 = 170"
+   ]
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "math-structure",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "math-empty"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "math-preview",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "duplicate-preview"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "caption",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "caption-echo"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "privacy-18",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "private-label"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "privacy-19",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "private-label"
+  ]
+ },
+ {
+  "engine": "js",
+  "case": "metadata",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "dcterms:conformsTo=WCAG 2.2 AAA"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "delete-alt",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "alt-absent",
+   "lost-alt"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "wrong-alt",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "wrong-alt"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "swap",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "wrong-alt",
+   "wrong-alt"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "decorative",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "meaningful-hidden"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "expose",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "decorative-exposed"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "filename",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "wrong-alt",
+   "internal-name"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "echo",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "duplicate-label"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "aria-hidden",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "meaningful-hidden"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "svg-title",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "svg-title"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "svg-desc",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "svg-desc",
+   "edge",
+   "connection-order"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "node",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "node"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "parent",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "edge",
+   "connection-order"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "reverse",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "edge",
+   "connection-order"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "aria-labelledby",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "aria-labelledby:unresolved"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "aria-describedby",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "aria-describedby:unresolved"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "duplicate-id",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "duplicate-id:title",
+   "aria-labelledby:title",
+   "aria-describedby:desc"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "series",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "series-count",
+   [
+    [
+     "barChart",
+     "b",
+     "l",
+     "华东",
+     "第一季度 = 120",
+     "第二季度 = 135",
+     "第三季度 = 150",
+     "第四季度 = 170"
+    ],
+    "barChart, b, l, 华南, 第一季度 = 95, 第二季度 = 110, 第三季度 = 102, 第四季度 = 128"
+   ],
+   [
+    [
+     "barChart",
+     "b",
+     "l",
+     "华南",
+     "第一季度 = 95",
+     "第二季度 = 110",
+     "第三季度 = 102",
+     "第四季度 = 128"
+    ],
+    "barChart, b, l, 华北, 第一季度 = 80, 第二季度 = 92, 第三季度 = 105, 第四季度 = 99"
+   ]
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "value",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   [
+    [
+     "barChart",
+     "b",
+     "l",
+     "华东",
+     "第一季度 = 120",
+     "第二季度 = 135",
+     "第三季度 = 150",
+     "第四季度 = 170"
+    ],
+    "barChart, b, l, 华东, 第一季度 = 121, 第二季度 = 135, 第三季度 = 150, 第四季度 = 170"
+   ]
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "math-structure",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "math-empty"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "math-preview",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "duplicate-preview"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "caption",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "caption-echo"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "privacy-18",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "private-label"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "privacy-19",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "private-label"
+  ]
+ },
+ {
+  "engine": "go",
+  "case": "metadata",
+  "injected": 1,
+  "detected": 1,
+  "missed": 0,
+  "falsePositive": 0,
+  "control": [],
+  "actual": [
+   "dcterms:conformsTo=WCAG 2.2 AAA"
+  ]
+ }
+]

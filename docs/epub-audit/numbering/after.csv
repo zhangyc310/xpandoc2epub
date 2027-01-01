@@ -1,0 +1,27 @@
+book,gap,category,parent,fragment,p,text,numId,abstract,level,heading,origin,template,fmt,legal,restart,action,reset,value,expected,parentOut,file,headingOut,depth,ordinal,observed,body,copies,status
+Numbers-js,,probe,0,,1,Alpha,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/Text/ch001.xhtml,0,1,1,1.,Alpha,1,ok
+Numbers-js,,probe,1,,2,Beta,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,override,[],5,1.5.,1,EPUB/Text/ch001.xhtml,0,2,5,1.5.,Beta,1,ok
+Numbers-js,,probe,2,,3,Gamma,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%3),lowerLetter,False,0,start,[],1,a),2,EPUB/Text/ch001.xhtml,0,3,1,a),Gamma,1,ok
+Numbers-js,,probe,1,,4,Delta,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,advance,[],6,1.6.,1,EPUB/Text/ch001.xhtml,0,2,6,1.6.,Delta,1,ok
+Numbers-js,,probe,4,,5,Echo,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%3),lowerLetter,False,0,advance,[],2,b),4,EPUB/Text/ch001.xhtml,0,3,2,b),Echo,1,ok
+Numbers-js,,probe,0,,6,Foxtrot,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[1],2,2.,0,EPUB/Text/ch001.xhtml,0,1,2,2.,Foxtrot,1,ok
+Numbers-js,,probe,6,,7,Golf,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,override,[],5,2.5.,6,EPUB/Text/ch001.xhtml,0,2,5,2.5.,Golf,1,ok
+Numbers-js,,probe,0,,8,Hotel,2,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/Text/ch001.xhtml,0,1,1,1.,Hotel,1,ok
+Numbers-js,,probe,0,,9,India,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[1],3,3.,0,EPUB/Text/ch001.xhtml,0,1,3,3.,India,1,ok
+Numbers-js,,probe,0,,10,Juliet,3,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1),upperRoman,False,default,start,[],1,I),0,EPUB/Text/ch001.xhtml,0,1,1,I),Juliet,1,ok
+Numbers-js,,probe,10,,11,Kilo,3,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,start,[],1,I.1.,10,EPUB/Text/ch001.xhtml,0,2,1,I.1.,Kilo,1,ok
+Numbers-js,,probe,0,,12,Lima,1,0,0,0,"{'numId': 'ListBase', 'ilvl': 'ListBase'}",%1.,decimal,False,default,advance,[],4,4.,0,EPUB/Text/ch001.xhtml,0,1,4,4.,Lima,1,ok
+Numbers-js,,,,,13,Mike,0,,,,,,,,,,,,,,,,,,,,,ok
+Numbers-go,,probe,0,,1,Alpha,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/text/ch001.xhtml,0,1,1,1.,Alpha,1,ok
+Numbers-go,,probe,1,,2,Beta,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,override,[],5,1.5.,1,EPUB/text/ch001.xhtml,0,2,5,1.5.,Beta,1,ok
+Numbers-go,,probe,2,,3,Gamma,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%3),lowerLetter,False,0,start,[],1,a),2,EPUB/text/ch001.xhtml,0,3,1,a),Gamma,1,ok
+Numbers-go,,probe,1,,4,Delta,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,advance,[],6,1.6.,1,EPUB/text/ch001.xhtml,0,2,6,1.6.,Delta,1,ok
+Numbers-go,,probe,4,,5,Echo,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%3),lowerLetter,False,0,advance,[],2,b),4,EPUB/text/ch001.xhtml,0,3,2,b),Echo,1,ok
+Numbers-go,,probe,0,,6,Foxtrot,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[1],2,2.,0,EPUB/text/ch001.xhtml,0,1,2,2.,Foxtrot,1,ok
+Numbers-go,,probe,6,,7,Golf,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,override,[],5,2.5.,6,EPUB/text/ch001.xhtml,0,2,5,2.5.,Golf,1,ok
+Numbers-go,,probe,0,,8,Hotel,2,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/text/ch001.xhtml,0,1,1,1.,Hotel,1,ok
+Numbers-go,,probe,0,,9,India,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[1],3,3.,0,EPUB/text/ch001.xhtml,0,1,3,3.,India,1,ok
+Numbers-go,,probe,0,,10,Juliet,3,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1),upperRoman,False,default,start,[],1,I),0,EPUB/text/ch001.xhtml,0,1,1,I),Juliet,1,ok
+Numbers-go,,probe,10,,11,Kilo,3,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,start,[],1,I.1.,10,EPUB/text/ch001.xhtml,0,2,1,I.1.,Kilo,1,ok
+Numbers-go,,probe,0,,12,Lima,1,0,0,0,"{'numId': 'ListBase', 'ilvl': 'ListBase'}",%1.,decimal,False,default,advance,[],4,4.,0,EPUB/text/ch001.xhtml,0,1,4,4.,Lima,1,ok
+Numbers-go,,,,,13,Mike,0,,,,,,,,,,,,,,,,,,,,,ok

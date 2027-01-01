@@ -1,0 +1,24 @@
+{
+  "id": "COLOR-12",
+  "file": "highlight-and-shading.docx",
+  "variable": "same run has highlight yellow and shd fill 00FFFF; highlight wins display",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "both-bg": {
+      "sourceObjectId": "both-bg",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "BothBackgrounds",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "highlight.val": "yellow",
+        "shd.val": "clear",
+        "shd.fill": "00FFFF"
+      }
+    }
+  }
+}

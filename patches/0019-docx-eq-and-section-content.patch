@@ -1,0 +1,285 @@
+From 8d5edf5ad2ab6486148df874c269286f88cd4ecc Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Sat, 12 Dec 2026 20:12:12 +0800
+Subject: [PATCH] feat(docx): preserve character EQ operands and identify
+ nonempty sections
+
+---
+ src/Text/Pandoc/Readers/Docx.hs           | 13 ++++
+ src/Text/Pandoc/Readers/Docx/Fields.hs    | 87 ++++++++++++++++++++++-
+ src/Text/Pandoc/Readers/Docx/Parse.hs     | 26 ++++---
+ src/Text/Pandoc/Readers/Docx/StyleData.hs | 24 ++++++-
+ 4 files changed, 140 insertions(+), 10 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index 546e89c3a1b336cf38181355e58f54806166b5ef..d4761f95d2fc3b0dfc762fa0e03c259094c5bed9 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -671,6 +671,19 @@ parPartToInlines' (Field info children) = do
+       ils <- smushInlines <$> mapM parPartToInlines' children
+       return $ spanWith ("", ["docx-field-index"],
+         [("data-docx-field", "INDEX"), ("data-docx-field-instr", instr)]) ils
++    EqField instr layout visible -> do
++      cached <- smushInlines <$> mapM parPartToInlines' children
++      let hasCache = not (null (toList cached))
++          recognized = lookup "data-docx-eq-kind" layout `elem` [Just "enclosure",Just "stack"]
++          result = if hasCache then cached else text visible
++      if extStyle
++        then return $ spanWith ("", ["docx-field"],
++            [("data-docx-field", "EQ"), ("data-docx-field-instr", instr),
++             ("data-docx-eq-source", if hasCache then "cache" else "instruction")] ++ layout) result
++        else do
++          unless (recognized || hasCache) $
++            (lift . lift) $ P.report $ DocxParserWarning "Unsupported EQ field without a cached result"
++          return result
+     GenericField kind instr | extStyle -> do
+       ils <- smushInlines <$> mapM parPartToInlines' children
+       return $ spanWith ("", ["docx-field"],
+diff --git a/src/Text/Pandoc/Readers/Docx/Fields.hs b/src/Text/Pandoc/Readers/Docx/Fields.hs
+index 6c589e5ddeabd1aa6a61410eadc42106bfd7d0bf..026d5ff879569775c854e7ab590df8178a4bd55f 100644
+--- a/src/Text/Pandoc/Readers/Docx/Fields.hs
++++ b/src/Text/Pandoc/Readers/Docx/Fields.hs
+@@ -14,12 +14,18 @@ ECMA-376-1:2016, §17.16.5 -}
+ module Text.Pandoc.Readers.Docx.Fields ( FieldInfo(..)
+                                        , IndexEntry(..)
+                                        , parseFieldInfo
++                                       , parseFieldRuns
+                                        ) where
+
++import qualified Data.Aeson as A
++import qualified Data.ByteString.Lazy as BL
++import Data.Char (isAlphaNum, isSpace)
++import Data.Maybe (catMaybes, isJust, isNothing)
++import qualified Data.Text.Encoding as TE
+ import Data.Functor (($>), void)
+ import qualified Data.Text as T
+ import Text.Pandoc.Parsing
+-import Data.Maybe (isJust)
++
+
+ type URL = T.Text
+ type Anchor = T.Text
+@@ -40,6 +46,7 @@ data FieldInfo = HyperlinkField URL
+                | TocField T.Text
+                | IndexField T.Text
+                | GenericField T.Text T.Text
++               | EqField T.Text [(T.Text, T.Text)] T.Text -- instruction, layout, plain text
+                | CslCitation T.Text
+                | CslBibliography
+                | EndNoteCite T.Text
+@@ -52,6 +59,84 @@ type Parser = Parsec T.Text ()
+ parseFieldInfo :: T.Text -> Either ParseError FieldInfo
+ parseFieldInfo = parse fieldInfo ""
+
++-- Runs are accumulated backwards. Nothing marks a nested instruction, whose
++-- result must never make a partial outer instruction look like a simple EQ.
++type FieldRun = (T.Text, [(T.Text, T.Text)])
++
++parseFieldRuns :: [Maybe FieldRun] -> Either ParseError FieldInfo
++parseFieldRuns chunks
++  | T.toUpper key == "EQ" && (T.null suffix || T.any isSpace (T.take 1 suffix)
++                              || "\\" `T.isPrefixOf` suffix) =
++    let unsupported reason = EqField instr [("data-docx-eq-kind", reason)] "[EQ]"
++    in Right $
++       if any isNothing chunks then unsupported "nested"
++       else if T.length raw > 4096 || length runs > 128 then unsupported "limit"
++       else case parse (layoutEQ runs <* eof) "" raw of
++           Left _ -> unsupported "unsupported"
++           Right (attrs, visible) ->
++             EqField instr (("data-docx-eq-runs", TE.decodeUtf8 (BL.toStrict (A.encode runs))) : attrs) visible
++  | otherwise = parseFieldInfo raw
++  where
++    runs = reverse (catMaybes chunks)
++    raw = T.concat (map fst runs)
++    instr = T.strip raw
++    (key, suffix) = T.splitAt 2 instr
++
++-- Accept two character-layout idioms only. No expression evaluation or
++-- recursive EQ grammar. Associate each operand with the run where it starts.
++layoutEQ :: [FieldRun] -> Parser ([(T.Text, T.Text)], T.Text)
++layoutEQ runs = do
++  spaces
++  _ <- oneOf "Ee" >> oneOf "Qq" >> spaces
++  switch ["oO"]
++  let prop name v = ("data-docx-eq-" <> name, v)
++      operand key = do
++        spaces
++        rest <- getInput
++        let offset = total - T.length rest
++            props = concat [kv | (start,(part,kv)) <- indexed,
++                                 start <= offset, offset < start + T.length part]
++        value <- T.stripEnd . T.pack <$> many1 (noneOf "(),;\\\r\n")
++        if T.null value || T.length value > 32 then fail "invalid EQ operand"
++        else return (value, prop key value : [prop (key <> "-" <> k) v | (k,v) <- props])
++      sep = spaces >> oneOf ",;" >> spaces
++      close = spaces >> char ')' >> spaces
++      shifted which cmd = do
++        switch ["sS"]
++        switch cmd
++        _ <- optional (char '+')
++        dist <- many1 (oneOf "0123456789")
++        if length dist > 3 then fail "EQ offset out of range" else spaces
++        _ <- char '('
++        (v, attrs) <- operand which
++        close
++        return (v,prop (which <> "-offset") (T.pack dist) : attrs)
++  _ <- char '\\' >> spaces >> oneOf "aA"
++  mode <- oneOf "cCdD"
++  _ <- spaces >> char '('
++  if mode `elem` ("cC" :: String) then do
++    (outline, a) <- operand "frame"
++    sep
++    (inner, b) <- operand "inner"
++    close
++    if outline `elem` ["○","□","△","◇"] && T.length inner == 1 && T.all isAlphaNum inner
++       then return (prop "kind" "enclosure" : a ++ b, inner)
++       else fail "unsupported enclosure"
++  else do
++    (top, a) <- shifted "top" ["uU","pP"]
++    sep
++    (bottom, b) <- shifted "bottom" ["dD","oO"]
++    close
++    let simple v = T.all (\c -> isAlphaNum c || c == ' ') v && T.any isAlphaNum v
++    if simple top && simple bottom
++       then return (prop "kind" "stack" : a ++ b, top <> bottom)
++       else fail "unsupported stacked text"
++ where
++  total = sum (map (T.length . fst) runs)
++  indexed = zip (scanl (+) 0 (map (T.length . fst) runs)) runs
++  switch :: [String] -> Parser ()
++  switch cmd = spaces >> char '\\' >> spaces >> mapM_ oneOf cmd >> spaces
++
+ fieldInfo :: Parser FieldInfo
+ fieldInfo = do
+   spaces
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 9020e5e49e971e22358865339165cf0a122f8fcc..5f626e8c1c92ec9f6a4e05327471894a8fb39f3b 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -193,7 +193,7 @@ data TableParse = TableParse
+   } deriving Show
+
+ data FldCharState = FldCharOpen
+-                  | FldCharFieldInfo T.Text
++                  | FldCharFieldInfo [Maybe (T.Text, [(T.Text, T.Text)])]
+                   | FldCharContent FieldInfo [ParPart]
+                   deriving (Show)
+
+@@ -1431,10 +1431,14 @@ elemToParPart ns element
+       fldCharState <- gets stateFldCharState
+       case fldCharState of
+         _ | fldCharType == "begin" -> do
+-          modify $ \st -> st {stateFldCharState = FldCharOpen : fldCharState}
++          let stack = case fldCharState of
++                FldCharFieldInfo rs : rest -> FldCharFieldInfo (Nothing : rs) : rest
++                FldCharOpen : rest -> FldCharFieldInfo [Nothing] : rest
++                _ -> fldCharState
++          modify $ \st -> st {stateFldCharState = FldCharOpen : stack}
+           return []
+         FldCharFieldInfo t : ancestors | fldCharType == "separate" -> do
+-          info <- eitherToD $ parseFieldInfo t
++          info <- eitherToD $ parseFieldRuns t
+           modify $ \st -> st {stateFldCharState = FldCharContent info [] : ancestors}
+           return []
+         -- A field with no instruction (e.g. a dead cross-reference, or
+@@ -1465,7 +1469,7 @@ elemToParPart ns element
+         -- Some fields have no content, e.g. index XE:
+         FldCharFieldInfo t : ancestors | fldCharType == "end" -> do
+           modify $ \st -> st {stateFldCharState = ancestors}
+-          info <- eitherToD $ parseFieldInfo t
++          info <- eitherToD $ parseFieldRuns t
+           return [Field info []]
+         FldCharOpen : ancestors | fldCharType == "end" -> do
+           modify $ \st -> st {stateFldCharState = ancestors}
+@@ -1482,16 +1486,22 @@ elemToParPart ns element
+         _ -> throwError WrongElem
+ elemToParPart ns element
+   | isElem ns "w" "r" element
+-  , Just instrText <- findChildByName ns "w" "instrText" element = do
++  , instrTexts@(_:_) <- findChildrenByName ns "w" "instrText" element = do
++      let pr = wmlChild ns "rPr" element
++          attrs = [ (key, value) | key <- ["sz","position"]
++                  , Just value <- [pr >>= wmlChild ns key >>= wmlAttr ns "val"] ] ++
++                  [ ("font-" <> key, value) | key <- ["ascii","hAnsi","eastAsia","cs","hint"]
++                  , Just value <- [pr >>= wmlChild ns "rFonts" >>= wmlAttr ns key] ]
++          chunk = Just (T.concat (map strContent instrTexts), attrs)
+       fldCharState <- gets stateFldCharState
+       case fldCharState of
+         FldCharOpen : ancestors -> do
+           modify $ \st -> st {stateFldCharState =
+-                               FldCharFieldInfo (strContent instrText) : ancestors}
++                               FldCharFieldInfo [chunk] : ancestors}
+           return []
+         FldCharFieldInfo t : ancestors -> do
+           modify $ \st -> st {stateFldCharState =
+-                               FldCharFieldInfo (t <> strContent instrText) :
++                               FldCharFieldInfo (chunk : t) :
+                                 ancestors}
+           return []
+         _ -> return []
+@@ -1680,7 +1690,7 @@ elemToParPart' ns element
+ elemToParPart' ns element
+   | isElem ns "w" "fldSimple" element
+   , Just instr <- findAttrByName ns "w" "instr" element = do
+-    info <- eitherToD $ parseFieldInfo instr
++    info <- eitherToD $ parseFieldRuns [Just (instr, [])]
+     children <- mconcat <$> mapD (elemToParPart ns) (elChildren element)
+     return [Field info children]
+ elemToParPart' ns element
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index 0f1faa9470eef2b590083cbde534ebc9ae2cf5b0..0b5f10c7d7ec4526797ef6422a0d745e4070aa64 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -443,6 +443,7 @@ data SectionSource = SectionSource
+   { ssId        :: Text
+   , ssType      :: Maybe Text
+   , ssTextDirection :: Maybe Text
++  , ssHasBody :: Maybe Bool
+   , ssCols      :: Maybe SectionColsSource
+   , ssPgBorders :: Maybe SectionBordersSource
+   , ssNoteOverrides :: [(Text, MetaValue)]
+@@ -808,6 +809,7 @@ sectionToMeta s =
+     ssNoteOverrides s ++
+     optM "type" (ssType s) ++
+     optM "textDirection" (ssTextDirection s) ++
++    maybe [] (\b -> [("hasBody", MetaBool b)]) (ssHasBody s) ++
+     maybeToList (fmap (\c -> ("cols", sectionColsToMeta c)) (ssCols s)) ++
+     maybeToList (fmap (\b -> ("pgBorders", sectionBordersToMeta b)) (ssPgBorders s)) ++
+     maybeToList (fmap (\w -> ("watermark", watermarkToMeta w)) (ssWatermark s))
+@@ -1969,8 +1971,27 @@ parseSections archive docXmlPath =
+                  finalSect = maybeToList (wmlChild ns "sectPr" body)
+                  allSects = pSects ++ finalSect
+                  docRels = parsePartRels archive docXmlPath
+-             in go docRels ns 0 Nothing allSects
++                 sections = go docRels ns 0 Nothing allSects
++                 flags = bodyFlags ns False bodyKids
++             in if length flags == length sections &&
++                   any ((== Just "tbRl") . ssTextDirection) sections
++                   then zipWith (\sec used -> sec{ssHasBody = Just used}) sections flags
++                   else sections
+   where
++    -- Use direct section boundaries only. An unterminated non-empty tail
++    -- makes the mapping ambiguous: omit the flags and disable auto RTL.
++    bodyFlags _ used [] = [True | used]
++    bodyFlags ns used (x:xs)
++      | isWmlElem "sectPr" x = used : bodyFlags ns False xs
++      | isWmlElem "p" x
++      , isJust (wmlChild ns "pPr" x >>= wmlChild ns "sectPr") =
++          (used || hasContent x) : bodyFlags ns False xs
++      | otherwise = bodyFlags ns (used || hasContent x) xs
++    hasContent x
++      | qName (elName x) == "t" = not (T.null (T.strip (strContent x)))
++      | qName (elName x) `elem` ["tbl","drawing","pict","object","oMath","sym",
++                                "fldSimple","instrText","altChunk","footnoteReference","endnoteReference"] = True
++      | otherwise = any hasContent (elChildren x)
+     unwrapSectionContainers ns el
+       | isWmlElem "sdt" el || isElem ns "w" "sdt" el =
+           case wmlChild ns "sdtContent" el of
+@@ -1996,6 +2017,7 @@ parseSections archive docXmlPath =
+             { ssId = formatSecId idx
+             , ssType = ty
+             , ssTextDirection = wmlChild ns "textDirection" s >>= wmlAttr ns "val"
++            , ssHasBody = Nothing
+             , ssCols = cols
+             , ssPgBorders = bdrs
+             , ssNoteOverrides = noteProperties ns s

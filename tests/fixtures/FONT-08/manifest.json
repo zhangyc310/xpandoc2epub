@@ -1,0 +1,23 @@
+{
+  "id": "FONT-08",
+  "file": "script-switching.docx",
+  "variable": "CJK/Latin/Arabic in one run; avoid per-character spans that break shaping",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "script-run": {
+      "sourceObjectId": "script-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "中文English中文العربية",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.eastAsia": "楷体",
+        "sz.val": "24"
+      }
+    }
+  }
+}

@@ -1,0 +1,21 @@
+{
+  "id": "REG-07",
+  "file": "math-surrounded-by-run-style.docx",
+  "variable": "inline math with surrounding body font/color/size; do not force CSS onto MathML descendants",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "wrap": {
+      "sourceObjectId": "wrap",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "Wrap ",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "28",
+        "color.val": "FF0000"
+      }
+    }
+  }
+}

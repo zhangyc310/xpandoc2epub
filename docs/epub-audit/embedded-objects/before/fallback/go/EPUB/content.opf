@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package version="3.0" xmlns="http://www.idpf.org/2007/opf" xml:lang="en-US" unique-identifier="epub-id-1" prefix="ibooks: http://vocabulary.itunes.apple.com/rdf/ibooks/vocabulary-extensions-1.0/">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/" xmlns:opf="http://www.idpf.org/2007/opf">
+    <dc:identifier id="epub-id-1">urn:uuid:a7cc4497-0f34-4db0-bdd2-f2a95c15360a</dc:identifier>
+    <dc:title id="epub-title-1">fallbacks</dc:title>
+    <dc:date id="epub-date">2026-12-29T06:46:48Z</dc:date>
+    <dc:language>en-US</dc:language>
+    <meta property="dcterms:modified">2026-12-29T06:46:48Z</meta>
+    <meta property="schema:accessMode">textual</meta>
+    
+    
+    
+    
+    <meta property="schema:accessibilityFeature">tableOfContents</meta>
+    
+  <meta property="schema:accessMode">visual</meta><meta property="schema:accessibilityHazard">unknown</meta></metadata>
+  <manifest>
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml"/>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav"/>
+    <item id="stylesheet1" href="styles/stylesheet1.css" media-type="text/css"/>
+    <item id="stylesheet2" href="styles/stylesheet2.css" media-type="text/css"/>
+    <item id="title_page_xhtml" href="text/title_page.xhtml" media-type="application/xhtml+xml"/>
+    <item id="ch001_xhtml" href="text/ch001.xhtml" media-type="application/xhtml+xml"/>
+    <item id="file1_svg" href="media/file1.svg" media-type="image/svg+xml"/>
+    <item id="file0_svg" href="media/file0.svg" media-type="image/svg+xml"/>
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="title_page_xhtml" linear="yes"/>
+    <itemref idref="ch001_xhtml"/>
+  </spine>
+  <guide>
+    <reference type="toc" title="fallbacks" href="nav.xhtml"/>
+  </guide>
+</package>

@@ -1,0 +1,1312 @@
+{
+  "@type": "earl:report",
+  "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+  "dct:title": "Ace Report",
+  "dct:description": "Report on automated accessibility checks for EPUB",
+  "dct:date": "12/28/2026, 2:22:50 PM",
+  "earl:assertedBy": {
+    "@type": "earl:software",
+    "doap:name": "DAISY Ace",
+    "doap:description": "DAISY Accessibility Checker for EPUB",
+    "doap:homepage": "http://daisy.github.io/ace",
+    "doap:created": "2017-07-01",
+    "doap:release": {
+      "doap:revision": "1.4.6"
+    }
+  },
+  "outlines": {
+    "toc": "<ol xmlns=\"http://www.w3.org/1999/xhtml\">\n<li>C13-公式</li>\n</ol>",
+    "headings": "<ul><li><span class=\"toc-h1\">C13-公式</span><li><span class=\"toc-h1\">C13-公式</span><ul><li><span class=\"toc-h2\">Landmarks</span></li></ul></li></ul>",
+    "html": "<ol><li></li></ol>"
+  },
+  "data": {
+    "images": [
+      {
+        "src": "EPUB/Media/media_1.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" alt=\"\" class=\"docx-drw-s-bac7c61f\" height=\"43\" src=\"../Media/media_1.png\" width=\"160\" />",
+        "location": "Text/ch001.xhtml#epubcfi(/4/2/66/4)"
+      }
+    ]
+  },
+  "properties": {
+    "hasManifestFallbacks": false,
+    "hasBindings": false,
+    "hasSVGContentDocuments": false,
+    "hasFormElements": false,
+    "hasMathML": true,
+    "hasPageBreaks": false
+  },
+  "earl:testSubject": {
+    "url": "../C13-公式-js.epub",
+    "metadata": {
+      "dc:identifier": "urn:uuid:ceff6381-bbca-5a22-8db4-a8486079b942",
+      "dc:title": "C13-公式",
+      "dc:language": "zh-CN",
+      "schema:accessMode": [
+        "textual",
+        "visual"
+      ],
+      "schema:accessibilityFeature": [
+        "MathML",
+        "tableOfContents"
+      ],
+      "schema:accessibilityHazard": "unknown",
+      "dcterms:modified": "2026-12-05T13:37:00Z"
+    },
+    "links": {},
+    "epubVersion": "3.0"
+  },
+  "a11y-metadata": {
+    "missing": [
+      "schema:accessibilitySummary",
+      "schema:accessModeSufficient",
+      "a11y:certifiedBy",
+      "a11y:certifierCredential",
+      "a11y:certifierReport",
+      "dcterms:conformsTo"
+    ],
+    "empty": [],
+    "present": [
+      "schema:accessMode",
+      "schema:accessibilityFeature",
+      "schema:accessibilityHazard"
+    ]
+  },
+  "assertions": [
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "/EPUB/nav.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessibilitySummary' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessibilitysummary",
+            "dct:description": "Ensures a 'schema:accessibilitySummary' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilitySummary' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessModeSufficient' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessmodesufficient",
+            "dct:description": "Ensures a 'schema:accessModeSufficient' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessModeSufficient' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "EPUB/content.opf",
+        "dct:title": "C13-公式"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "Text/title_page.xhtml",
+        "dct:title": "C13-公式"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/4/2"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-ac57099e:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：行内公式与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/4/4"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/4/6"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-ac57099e:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/14/2"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(7) > .docx-fmt-ac57099e:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：显示公式与公式编号与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/14/4"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(7) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/14/6"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(7) > .docx-fmt-ac57099e:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/28/2"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-ac57099e:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：分式、根式、上下标与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/28/4"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/28/6"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-ac57099e:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/38/2"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(19) > .docx-fmt-ac57099e:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：矩阵与分段函数与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/38/4"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(19) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/38/6"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(19) > .docx-fmt-ac57099e:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/50/2"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(25) > .docx-fmt-ac57099e:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：积分、求和与极限与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/50/4"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(25) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/50/6"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(25) > .docx-fmt-ac57099e:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/62/2"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(31) > .docx-fmt-ac57099e:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/62/4"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(31) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\">Equation 3.0 / MathType OLE </span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/62/6"
+              ],
+              "css": [
+                ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(31) > .docx-fmt-ac57099e:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">显示预览图</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/10/14/2"
+              ],
+              "css": [
+                ".docx-fmt-7fd63f10:nth-child(5) > .docx-math-inline:nth-child(7) > math[display=\"inline\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/18/2"
+              ],
+              "css": [
+                "div:nth-child(9) > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">a^{2}+b^{2}=c^{2}</annotation></semantics></math>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/24/2"
+              ],
+              "css": [
+                ".docx-tab-row.docx-tab-eq-row.docx-fmt-7fd63f10:nth-child(12) > .docx-tab-center"
+              ]
+            },
+            "html": "<span class=\"docx-tab-center\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/24/2/2/2"
+              ],
+              "css": [
+                ".docx-tab-row.docx-tab-eq-row.docx-fmt-7fd63f10:nth-child(12) > .docx-tab-center > .docx-math-inline > math[display=\"inline\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/30/2"
+              ],
+              "css": [
+                "div:nth-child(15) > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/34/2"
+              ],
+              "css": [
+                "div:nth-child(17) > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/52/2"
+              ],
+              "css": [
+                "div:nth-child(26) > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/54/2"
+              ],
+              "css": [
+                "div:nth-child(27) > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/56/2"
+              ],
+              "css": [
+                "div:nth-child(28) > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/58/2"
+              ],
+              "css": [
+                "div:nth-child(29) > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "Text/ch001.xhtml",
+        "dct:title": "C13-公式"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "nav.xhtml",
+        "dct:title": "C13-公式"
+      }
+    }
+  ],
+  "earl:result": {
+    "earl:outcome": "fail"
+  }
+}

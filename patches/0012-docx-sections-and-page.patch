@@ -1,0 +1,564 @@
+From 3f9a3f4b3fc93156f105dbc7df571ca95ed66d4c Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Thu, 10 Dec 2026 06:00:38 +0800
+Subject: [PATCH] Capture DOCX document background, sections, columns, page
+ borders, watermarks, and column breaks
+
+---
+ src/Text/Pandoc/Readers/Docx.hs           |  20 +-
+ src/Text/Pandoc/Readers/Docx/Parse.hs     |  35 ++-
+ src/Text/Pandoc/Readers/Docx/StyleData.hs | 300 +++++++++++++++++++++-
+ 3 files changed, 344 insertions(+), 11 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index c8a475325..817144b91 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -97,7 +97,9 @@ import Text.Pandoc.Readers.Docx.StyleData
+     , NumberingPicBulletDef(..)
+     , NumberingSource(..)
+     , runStyleToSourceAttr
++    , SectionSource(..)
+     , StyleSourceDoc(..)
++    , WatermarkSource(..)
+     )
+ import Text.Pandoc.Shared
+ import Text.Pandoc.Walk
+@@ -271,13 +273,16 @@ isBlockQuote =
+     ]
+ 
+ runElemToInlines' :: Bool -> RunElem -> Inlines
+-runElemToInlines' preserveTab Tab
+-  | preserveTab = spanWith ("", ["docx-tab"], []) (text "\t")
+-runElemToInlines' _ re = runElemToInlines re
++runElemToInlines' True Tab     = spanWith ("", ["docx-tab"], []) (text "\t")
++runElemToInlines' True ColBrk  = spanWith ("", ["docx-col-break"], []) mempty
++runElemToInlines' True PageBrk = spanWith ("", ["docx-page-break"], []) mempty
++runElemToInlines' _    re      = runElemToInlines re
+ 
+ runElemToInlines :: RunElem -> Inlines
+ runElemToInlines (TextRun s)   = text s
+ runElemToInlines LnBrk         = linebreak
++runElemToInlines ColBrk        = linebreak
++runElemToInlines PageBrk       = linebreak
+ runElemToInlines Tab           = space
+ runElemToInlines SoftHyphen    = text "\xad"
+ runElemToInlines NoBreakHyphen = text "\x2011"
+@@ -285,6 +290,8 @@ runElemToInlines NoBreakHyphen = text "\x2011"
+ runElemToText :: RunElem -> T.Text
+ runElemToText (TextRun s)   = s
+ runElemToText LnBrk         = T.singleton '\n'
++runElemToText ColBrk        = T.singleton '\n'
++runElemToText PageBrk       = T.singleton '\n'
+ runElemToText Tab           = T.singleton '\t'
+ runElemToText SoftHyphen    = T.singleton '\xad'
+ runElemToText NoBreakHyphen = T.singleton '\x2011'
+@@ -1063,9 +1070,14 @@ bodyToOutput (Body bps) = do
+   -- Capture Meta is written last so user metadata cannot overwrite it.
+   opts <- asks docxOptions
+   src <- asks docxStyleSource
+-  when (isEnabled Ext_docx_style_data opts) $
++  when (isEnabled Ext_docx_style_data opts) $ do
+     forM_ (maybe [] nsPicBullets (ssdNumberingSrc src)) $ \pb ->
+       (lift . lift) $ P.insertMedia (npbMediaPath pb) Nothing (npbBytes pb)
++    forM_ (ssdSections src) $ \sec ->
++      case ssWatermark sec of
++        Just wm | Just mp <- wmMediaPath wm, Just bs <- wmBytes wm ->
++          (lift . lift) $ P.insertMedia mp Nothing bs
++        _ -> return ()
+   let meta' = if isEnabled Ext_docx_style_data opts
+                  then installStyleSourceMeta metaRefs src
+                  else metaRefs
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 4e7758080..41cee8bb9 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -69,6 +69,7 @@ import Text.Pandoc.Readers.Docx.StyleData
+     , extractBaseStyleSource
+     , formatCtxId
+     , formatRid
++    , formatSecId
+     , mergeContexts
+     , parseParaProps
+     , parseTblBorders
+@@ -141,6 +142,7 @@ data ReaderState = ReaderState { stateWarnings :: [T.Text]
+                                , stateCurrentCtx :: Maybe SourceContext
+                                , stateContexts :: [SourceContext]
+                                , stateTable :: Maybe TableParse
++                               , stateSectionIdx :: Int
+                                }
+                  deriving Show
+ 
+@@ -502,7 +504,7 @@ data Run = Run RunStyle [RunElem]
+          | InlineDiagram        -- placeholder
+            deriving Show
+ 
+-data RunElem = TextRun T.Text | LnBrk | Tab | SoftHyphen | NoBreakHyphen
++data RunElem = TextRun T.Text | LnBrk | ColBrk | PageBrk | Tab | SoftHyphen | NoBreakHyphen
+              deriving Show
+ 
+ type Target = T.Text
+@@ -554,6 +556,7 @@ archiveToDocxWithWarnings archive = do
+                            , stateCurrentCtx = Nothing
+                            , stateContexts = []
+                            , stateTable = Nothing
++                           , stateSectionIdx = 0
+                            }
+       (eitherDoc, st) = runD (archiveToDocument archive) rEnv rState
+   case eitherDoc of
+@@ -615,12 +618,25 @@ elemToBody ns element
+       Body . addCaptioned <$> concatMapM (elemToBodyParts ns) (elChildren element)
+   | otherwise = throwError WrongElem
+   where
++    hasParaSectPr ns' el =
++      (isElem ns' "w" "p" el || qName (elName el) == "p") &&
++      case findChildByName ns' "w" "pPr" el <|> findWmlChild "pPr" el of
++        Just pPr -> isJust (findChildByName ns' "w" "sectPr" pPr <|> findWmlChild "sectPr" pPr)
++        Nothing  -> False
+     elemToBodyParts ns' el
+       | qName (elName el) == "textbox-image"
+-      = addSplitGroupCaptioned . splitMixedParagraphs
+-          <$> mapD (elemToBodyPart ns') (elChildren el)
++      = do
++          res <- addSplitGroupCaptioned . splitMixedParagraphs
++                   <$> mapD (elemToBodyPart ns') (elChildren el)
++          when (any (hasParaSectPr ns') (elChildren el)) $
++            modify $ \s -> s { stateSectionIdx = stateSectionIdx s + 1 }
++          return res
+       | otherwise
+-      = ((:[]) <$> elemToBodyPart ns' el) `catchError` (\_ -> return [])
++      = do
++          res <- ((:[]) <$> elemToBodyPart ns' el) `catchError` (\_ -> return [])
++          when (hasParaSectPr ns' el) $
++            modify $ \s -> s { stateSectionIdx = stateSectionIdx s + 1 }
++          return res
+ 
+ archiveToStyles :: Archive -> (CharStyleMap, ParStyleMap, TableStyleMap)
+ archiveToStyles = archiveToStyles' getStyleId getStyleId getStyleId
+@@ -1708,7 +1724,7 @@ stampRunInstance ns element rs = do
+       k <- gets stateNextCtx
+       modify $ \s -> s { stateNextCtx = k + 1 }
+       let cid = formatCtxId k
+-          ctx = SourceContext cid part Nothing Nothing Nothing Nothing Nothing Nothing
++          ctx = SourceContext cid part Nothing Nothing Nothing Nothing Nothing Nothing Nothing
+       modify $ \s -> s { stateContexts = ctx : stateContexts s }
+       return cid
+   let hasRPr = isJust (findChildByName ns "w" "rPr" element
+@@ -1748,6 +1764,8 @@ inParaContext ns element parstyle act = do
+       pPrEl = findChildByName ns "w" "pPr" element <|> findWmlChild "pPr" element
+       pPrSource = pPrEl >>= parseParaProps ns
+       (pCnfVal, pCnfAttrs) = parseCnfStyle ns (pPrEl >>= findChildByName ns "w" "cnfStyle")
++  secIdx <- gets stateSectionIdx
++  let secId = if part == "document" then Just (formatSecId secIdx) else Nothing
+       ctx = SourceContext
+         { scId = formatCtxId n
+         , scPart = part
+@@ -1757,6 +1775,7 @@ inParaContext ns element parstyle act = do
+         , scAbsNumId = absNum
+         , scTable = fmap (\tp -> tableParseToContext tp pCnfVal pCnfAttrs) tbl
+         , scPPr = pPrSource
++        , scSectionId = secId
+         }
+   old <- gets stateCurrentCtx
+   modify $ \s -> s { stateCurrentCtx = Just ctx
+@@ -1849,7 +1868,11 @@ elemToRunElem ns element
+       Nothing -> return $ TextRun str
+       Just f  -> return . TextRun $
+                    T.map (\c -> fromMaybe c (getFontChar f c)) str
+-  | isElem ns "w" "br" element = return LnBrk
++  | isElem ns "w" "br" element = return $
++      case findAttrByName ns "w" "type" element <|> findWmlAttr "type" element of
++        Just "column" -> ColBrk
++        Just "page"   -> PageBrk
++        _             -> LnBrk
+   | isElem ns "w" "tab" element = return Tab
+   | isElem ns "w" "softHyphen" element = return SoftHyphen
+   | isElem ns "w" "noBreakHyphen" element = return NoBreakHyphen
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index 58adffd68..d76f0ceae 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -43,12 +43,19 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , TblBordersSource(..)
+   , TblPropsSource(..)
+   , PageLayoutSource(..)
++  , DocBackgroundSource(..)
++  , SectionColDef(..)
++  , SectionColsSource(..)
++  , SectionBordersSource(..)
++  , WatermarkSource(..)
++  , SectionSource(..)
+   , parseParaProps
+   , parseTblProps
+   , parseTblBorders
+   , emptyStyleSourceDoc
+   , formatRid
+   , formatCtxId
++  , formatSecId
+   , runStyleToSourceAttr
+   , applySourceWrap
+   , installStyleSourceMeta
+@@ -352,6 +359,58 @@ data SourceContext = SourceContext
+   , scAbsNumId    :: Maybe Text
+   , scTable       :: Maybe TableContext
+   , scPPr         :: Maybe ParaPropsSource
++  , scSectionId   :: Maybe Text
++  } deriving (Show)
++
++data DocBackgroundSource = DocBackgroundSource
++  { dbgColor      :: Maybe Text
++  , dbgThemeColor :: Maybe Text
++  , dbgThemeTint  :: Maybe Text
++  , dbgThemeShade :: Maybe Text
++  } deriving (Show, Eq)
++
++data SectionColDef = SectionColDef
++  { scdW     :: Maybe Text
++  , scdSpace :: Maybe Text
++  } deriving (Show, Eq)
++
++data SectionColsSource = SectionColsSource
++  { scNum        :: Maybe Text
++  , scSpace      :: Maybe Text
++  , scSep        :: Maybe Bool
++  , scEqualWidth :: Maybe Bool
++  , scColDefs    :: [SectionColDef]
++  } deriving (Show, Eq)
++
++data SectionBordersSource = SectionBordersSource
++  { sbOffsetFrom :: Maybe Text
++  , sbTop        :: Maybe RunBorder
++  , sbLeft       :: Maybe RunBorder
++  , sbBottom     :: Maybe RunBorder
++  , sbRight      :: Maybe RunBorder
++  } deriving (Show, Eq)
++
++data WatermarkSource = WatermarkSource
++  { wmKind       :: Text
++  , wmText       :: Maybe Text
++  , wmFont       :: Maybe Text
++  , wmColor      :: Maybe Text
++  , wmOpacity    :: Maybe Text
++  , wmRotation   :: Maybe Text
++  , wmStyle      :: Maybe Text
++  , wmTarget     :: Maybe Text
++  , wmMediaPath  :: Maybe FilePath
++  , wmBytes      :: Maybe BL.ByteString
++  , wmGain       :: Maybe Text
++  , wmBlacklevel :: Maybe Text
++  } deriving (Show)
++
++data SectionSource = SectionSource
++  { ssId        :: Text
++  , ssType      :: Maybe Text
++  , ssCols      :: Maybe SectionColsSource
++  , ssPgBorders :: Maybe SectionBordersSource
++  , ssWatermark :: Maybe WatermarkSource
+   } deriving (Show)
+ 
+ data StyleSourceDoc = StyleSourceDoc
+@@ -361,6 +420,8 @@ data StyleSourceDoc = StyleSourceDoc
+   , ssdTheme          :: Maybe ThemeSource
+   , ssdSettings       :: Maybe SettingsSource
+   , ssdPageLayout     :: Maybe PageLayoutSource
++  , ssdBackground     :: Maybe DocBackgroundSource
++  , ssdSections       :: [SectionSource]
+   , ssdNumberingRPr   :: [NumberingLevelRPr]
+   , ssdNumberingSrc   :: Maybe NumberingSource
+   , ssdContexts       :: [SourceContext]
+@@ -375,6 +436,8 @@ emptyStyleSourceDoc = StyleSourceDoc
+   , ssdTheme          = Nothing
+   , ssdSettings       = Nothing
+   , ssdPageLayout     = Nothing
++  , ssdBackground     = Nothing
++  , ssdSections       = []
+   , ssdNumberingRPr   = []
+   , ssdNumberingSrc   = Nothing
+   , ssdContexts       = []
+@@ -387,6 +450,9 @@ formatRid n = "r" <> T.justifyRight 6 '0' (T.pack (show n))
+ formatCtxId :: Int -> Text
+ formatCtxId n = "ctx" <> T.justifyRight 6 '0' (T.pack (show n))
+ 
++formatSecId :: Int -> Text
++formatSecId n = "sec" <> T.justifyRight 3 '0' (T.pack (show n))
++
+ mergeContexts :: StyleSourceDoc -> [SourceContext] -> StyleSourceDoc
+ mergeContexts doc ctxs = doc { ssdContexts = reverse ctxs }
+ 
+@@ -536,6 +602,9 @@ styleSourceToMetaValue doc conflict =
+     maybeToList (fmap (\t -> ("theme", themeToMeta t)) (ssdTheme doc)) ++
+     maybeToList (fmap (\s -> ("settings", settingsToMeta s)) (ssdSettings doc)) ++
+     maybeToList (fmap (\pl -> ("page-layout", pageLayoutToMeta pl)) (ssdPageLayout doc)) ++
++    maybeToList (fmap (\bg -> ("background", docBackgroundToMeta bg)) (ssdBackground doc)) ++
++    [ ("sections", MetaList $ map sectionToMeta (ssdSections doc))
++    | not (null (ssdSections doc)) ] ++
+     [ ("numbering", numberingAllToMeta (ssdNumberingRPr doc) (ssdNumberingSrc doc)) ] ++
+     [ ("contexts", MetaMap $ M.fromList
+         [ (scId c, contextToMeta c) | c <- ssdContexts doc ]) ] ++
+@@ -560,6 +629,60 @@ pageLayoutToMeta pl =
+     optM "marLeft" (plMarLeft pl) ++
+     optM "linePitch" (plLinePitch pl)
+ 
++docBackgroundToMeta :: DocBackgroundSource -> MetaValue
++docBackgroundToMeta bg =
++  MetaMap $ M.fromList $
++    optM "color" (dbgColor bg) ++
++    optM "themeColor" (dbgThemeColor bg) ++
++    optM "themeTint" (dbgThemeTint bg) ++
++    optM "themeShade" (dbgThemeShade bg)
++
++sectionColsToMeta :: SectionColsSource -> MetaValue
++sectionColsToMeta cols =
++  MetaMap $ M.fromList $
++    optM "num" (scNum cols) ++
++    optM "space" (scSpace cols) ++
++    optBM "sep" (scSep cols) ++
++    optBM "equalWidth" (scEqualWidth cols) ++
++    [ ("colDefs", MetaList $ map colDefToMeta (scColDefs cols))
++    | not (null (scColDefs cols)) ]
++  where
++    colDefToMeta c = MetaMap $ M.fromList $
++      optM "w" (scdW c) ++ optM "space" (scdSpace c)
++
++sectionBordersToMeta :: SectionBordersSource -> MetaValue
++sectionBordersToMeta b =
++  MetaMap $ M.fromList $
++    optM "offsetFrom" (sbOffsetFrom b) ++
++    maybeToList (fmap (\x -> ("top", borderMetaMap x)) (sbTop b)) ++
++    maybeToList (fmap (\x -> ("left", borderMetaMap x)) (sbLeft b)) ++
++    maybeToList (fmap (\x -> ("bottom", borderMetaMap x)) (sbBottom b)) ++
++    maybeToList (fmap (\x -> ("right", borderMetaMap x)) (sbRight b))
++
++watermarkToMeta :: WatermarkSource -> MetaValue
++watermarkToMeta w =
++  MetaMap $ M.fromList $
++    [ ("kind", MetaString (wmKind w)) ] ++
++    optM "text" (wmText w) ++
++    optM "font" (wmFont w) ++
++    optM "color" (wmColor w) ++
++    optM "opacity" (wmOpacity w) ++
++    optM "rotation" (wmRotation w) ++
++    optM "style" (wmStyle w) ++
++    optM "target" (wmTarget w) ++
++    optM "mediaPath" (fmap T.pack (wmMediaPath w)) ++
++    optM "gain" (wmGain w) ++
++    optM "blacklevel" (wmBlacklevel w)
++
++sectionToMeta :: SectionSource -> MetaValue
++sectionToMeta s =
++  MetaMap $ M.fromList $
++    [ ("id", MetaString (ssId s)) ] ++
++    optM "type" (ssType s) ++
++    maybeToList (fmap (\c -> ("cols", sectionColsToMeta c)) (ssCols s)) ++
++    maybeToList (fmap (\b -> ("pgBorders", sectionBordersToMeta b)) (ssPgBorders s)) ++
++    maybeToList (fmap (\w -> ("watermark", watermarkToMeta w)) (ssWatermark s))
++
+ borderMetaMap :: RunBorder -> MetaValue
+ borderMetaMap b =
+   MetaMap $ M.fromList $
+@@ -917,7 +1040,8 @@ contextToMeta c =
+     optM "ilvl" (scIlvl c) ++
+     optM "abstractNumId" (scAbsNumId c) ++
+     maybeToList (fmap (\t -> ("table", tableCtxToMeta t)) (scTable c)) ++
+-    maybeToList (fmap (\pp -> ("pPr", pPrToMeta pp)) (scPPr c))
++    maybeToList (fmap (\pp -> ("pPr", pPrToMeta pp)) (scPPr c)) ++
++    optM "sectionId" (scSectionId c)
+ 
+ tableCtxToMeta :: TableContext -> MetaValue
+ tableCtxToMeta t =
+@@ -969,6 +1093,8 @@ extractBaseStyleSource archive docXmlPath =
+       theme = themePath >>= parseThemePart archive
+       settings = parseSettingsPart archive settingsPath
+       pageLayout = parsePageLayout archive docXmlPath
++      docBg = parseDocBackground archive docXmlPath
++      sections = parseSections archive docXmlPath
+       numbering = parseNumberingRPr archive numberingPath
+       numberingSrc = parseNumberingSource archive numberingPath
+       missingTheme =
+@@ -981,6 +1107,8 @@ extractBaseStyleSource archive docXmlPath =
+        , ssdTheme          = theme
+        , ssdSettings       = settings
+        , ssdPageLayout     = pageLayout
++       , ssdBackground     = docBg
++       , ssdSections       = sections
+        , ssdNumberingRPr   = numbering
+        , ssdNumberingSrc   = numberingSrc
+        , ssdContexts       = []
+@@ -1518,4 +1646,174 @@ findElementsByQName :: Text -> Element -> [Element]
+ findElementsByQName name el =
+   [el | qName (elName el) == name] ++ concatMap (findElementsByQName name) (elChildren el)
+ 
++parseDocBackground :: Archive -> FilePath -> Maybe DocBackgroundSource
++parseDocBackground archive docXmlPath = do
++  root <- archiveElement archive docXmlPath
++  let ns = elemToNameSpaces root
++  bg <- wmlChild ns "background" root
++  let clr = wmlAttr ns "color" bg <|> findAttrLocal "color" bg
++      tc  = wmlAttr ns "themeColor" bg <|> findAttrLocal "themeColor" bg
++      tt  = wmlAttr ns "themeTint" bg <|> findAttrLocal "themeTint" bg
++      ts  = wmlAttr ns "themeShade" bg <|> findAttrLocal "themeShade" bg
++  if any isJust [clr, tc, tt, ts]
++     then Just $ DocBackgroundSource clr tc tt ts
++     else Nothing
++
++parseSections :: Archive -> FilePath -> [SectionSource]
++parseSections archive docXmlPath =
++  case archiveElement archive docXmlPath of
++    Nothing -> []
++    Just root ->
++      let ns = elemToNameSpaces root
++      in case wmlChild ns "body" root of
++           Nothing -> []
++           Just body ->
++             let bodyKids = concatMap (unwrapSectionContainers ns) (elChildren body)
++                 pSects = mapMaybe (\el ->
++                   if isWmlElem "p" el || isElem ns "w" "p" el
++                      then wmlChild ns "pPr" el >>= wmlChild ns "sectPr"
++                      else Nothing) bodyKids
++                 finalSect = maybeToList (wmlChild ns "sectPr" body)
++                 allSects = pSects ++ finalSect
++                 docRels = parsePartRels archive docXmlPath
++             in go docRels ns 0 Nothing allSects
++  where
++    unwrapSectionContainers ns el
++      | isWmlElem "sdt" el || isElem ns "w" "sdt" el =
++          case wmlChild ns "sdtContent" el of
++            Just sc -> concatMap (unwrapSectionContainers ns) (elChildren sc)
++            Nothing -> [el]
++      | isWmlElem "smartTag" el || isElem ns "w" "smartTag" el =
++          concatMap (unwrapSectionContainers ns) (elChildren el)
++      | otherwise = [el]
++    go _ _ _ _ [] = []
++    go docRels ns idx curWm (s:rest) =
++      let ty = wmlChild ns "type" s >>= wmlAttr ns "val"
++          cols = wmlChild ns "cols" s >>= parseSectionCols ns
++          bdrs = wmlChild ns "pgBorders" s >>= parseSectionBorders ns
++          hdrRefs = filter (\hr -> (wmlAttr ns "type" hr <|> findAttrLocal "type" hr) == Just "default")
++                           (findWmlChildren "headerReference" s ++ filter (not . isWmlElem "headerReference") (findChildrenByName ns "w" "headerReference" s))
++          nextWm = case hdrRefs of
++            (hr:_) ->
++              case (wmlAttr ns "id" hr <|> findAttrLocal "id" hr) >>= (`lookup` docRels) of
++                Just hp -> parseHeaderWatermark archive hp
++                Nothing -> Nothing
++            [] -> curWm
++          sec = SectionSource
++            { ssId = formatSecId idx
++            , ssType = ty
++            , ssCols = cols
++            , ssPgBorders = bdrs
++            , ssWatermark = nextWm
++            }
++      in sec : go docRels ns (idx + 1) nextWm rest
++
++parseBoolStr :: Maybe Text -> Maybe Bool
++parseBoolStr Nothing = Nothing
++parseBoolStr (Just v)
++  | T.toLower v `elem` ["1", "true", "on", "yes"] = Just True
++  | T.toLower v `elem` ["0", "false", "off", "no"] = Just False
++  | otherwise = Nothing
++
++parseSectionCols :: NameSpaces -> Element -> Maybe SectionColsSource
++parseSectionCols ns el =
++  let num = wmlAttr ns "num" el <|> findAttrLocal "num" el
++      sp  = wmlAttr ns "space" el <|> findAttrLocal "space" el
++      sep = parseBoolStr (wmlAttr ns "sep" el <|> findAttrLocal "sep" el)
++      eqW = parseBoolStr (wmlAttr ns "equalWidth" el <|> findAttrLocal "equalWidth" el)
++      colEls = findWmlChildren "col" el ++ filter (not . isWmlElem "col") (findChildrenByName ns "w" "col" el)
++      cdefs = map (\c -> SectionColDef
++                (wmlAttr ns "w" c <|> findAttrLocal "w" c)
++                (wmlAttr ns "space" c <|> findAttrLocal "space" c)) colEls
++  in if any isJust [num, sp] || isJust sep || isJust eqW || not (null cdefs)
++        then Just $ SectionColsSource num sp sep eqW cdefs
++        else Nothing
++
++parseSectionBorders :: NameSpaces -> Element -> Maybe SectionBordersSource
++parseSectionBorders ns bdrEl =
++  let off = wmlAttr ns "offsetFrom" bdrEl <|> findAttrLocal "offsetFrom" bdrEl
++      parseSide sideName =
++        wmlChild ns sideName bdrEl >>= \el -> Just $ RunBorder
++          { rbVal   = wmlAttr ns "val" el
++          , rbSz    = wmlAttr ns "sz" el
++          , rbColor = wmlAttr ns "color" el
++          , rbSpace = wmlAttr ns "space" el
++          }
++      sb = SectionBordersSource
++        { sbOffsetFrom = off
++        , sbTop    = parseSide "top"
++        , sbLeft   = parseSide "left"
++        , sbBottom = parseSide "bottom"
++        , sbRight  = parseSide "right"
++        }
++  in if any isJust [sbTop sb, sbLeft sb, sbBottom sb, sbRight sb]
++        then Just sb else Nothing
++
++parseStyleCssProp :: Text -> Text -> Maybe Text
++parseStyleCssProp prop cssStr =
++  let items = map T.strip (T.splitOn ";" cssStr)
++      matchProp item = case T.breakOn ":" item of
++        (k, rest) | not (T.null rest) && T.toLower (T.strip k) == T.toLower prop ->
++          Just $ T.dropAround (\c -> c == '"' || c == '\'' || c == ' ') (T.drop 1 rest)
++        _ -> Nothing
++  in foldr (<|>) Nothing (map matchProp items)
++
++parseHeaderWatermark :: Archive -> FilePath -> Maybe WatermarkSource
++parseHeaderWatermark archive headerPath = do
++  root <- archiveElement archive headerPath
++  let shapes = findElementsByQName "shape" root
++      isWmShape s =
++        let sid = fromMaybe "" (findAttrLocal "id" s)
++        in "watermark" `T.isInfixOf` T.toLower sid
++           || not (null (findElementsByQName "textpath" s))
++      wmShape = find isWmShape shapes
++  shape <- wmShape
++  let shapeStyle = findAttrLocal "style" shape
++      rotation = shapeStyle >>= parseStyleCssProp "rotation"
++      fillClr = findAttrLocal "fillcolor" shape
++      fills = findElementsByQName "fill" shape
++      opacity = foldr (<|>) Nothing (map (findAttrLocal "opacity") fills)
++      textPaths = findElementsByQName "textpath" shape
++      imgDatas = findElementsByQName "imagedata" shape
++  case textPaths of
++    (tp:_) -> do
++      txt <- findAttrLocal "string" tp
++      let font = findAttrLocal "style" tp >>= parseStyleCssProp "font-family"
++      return $ WatermarkSource
++        { wmKind = "text"
++        , wmText = Just txt
++        , wmFont = font
++        , wmColor = fillClr
++        , wmOpacity = opacity
++        , wmRotation = rotation
++        , wmStyle = shapeStyle
++        , wmTarget = Nothing
++        , wmMediaPath = Nothing
++        , wmBytes = Nothing
++        , wmGain = Nothing
++        , wmBlacklevel = Nothing
++        }
++    [] -> case imgDatas of
++      (im:_) -> do
++        let rels = parsePartRels archive headerPath
++        rid <- findAttrLocal "id" im <|> findAttrLocal "embed" im
++        archPath <- lookup rid rels
++        entry <- findEntryByPath archPath archive
++        let mediaName = fromMaybe archPath (stripPrefix "word/" archPath)
++        return $ WatermarkSource
++          { wmKind = "picture"
++          , wmText = Nothing
++          , wmFont = Nothing
++          , wmColor = Nothing
++          , wmOpacity = opacity
++          , wmRotation = rotation
++          , wmStyle = shapeStyle
++          , wmTarget = Just (T.pack mediaName)
++          , wmMediaPath = Just mediaName
++          , wmBytes = Just (fromEntry entry)
++          , wmGain = findAttrLocal "gain" im
++          , wmBlacklevel = findAttrLocal "blacklevel" im
++          }
++      [] -> Nothing
++
+ 
+-- 
+2.39.5 (Apple Git-154)
+

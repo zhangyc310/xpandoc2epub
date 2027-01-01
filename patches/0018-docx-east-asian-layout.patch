@@ -1,0 +1,226 @@
+From 1570d75083c9ac7e6f2af916c2ea4b18729dd95e Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Sat, 12 Dec 2026 19:35:43 +0800
+Subject: [PATCH] feat(docx): preserve ruby and East Asian run, textbox and
+ section direction
+
+---
+ src/Text/Pandoc/Readers/Docx.hs              |  8 ++++
+ src/Text/Pandoc/Readers/Docx/Combine.hs      |  3 +-
+ src/Text/Pandoc/Readers/Docx/Parse.hs        | 42 ++++++++++++++++++--
+ src/Text/Pandoc/Readers/Docx/Parse/Styles.hs |  1 +
+ src/Text/Pandoc/Readers/Docx/StyleData.hs    |  8 +++-
+ src/Text/Pandoc/Writers/HTML.hs              | 10 +++++
+ 6 files changed, 66 insertions(+), 6 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index 83dd8ab1c560d0e426b6ec0c0e67e117a6890cf1..546e89c3a1b336cf38181355e58f54806166b5ef 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -214,6 +214,7 @@ isEmptyPar (Paragraph _ parParts) =
+     isEmptyParPart (PlainRun (Run _ runElems)) = all isEmptyElem runElems
+     isEmptyParPart _                           = False
+     isEmptyElem (TextRun s) = trim s == ""
++    isEmptyElem (RubyRun base rt _) = T.null base && T.null rt
+     isEmptyElem _           = True
+ isEmptyPar _ = False
+
+@@ -280,6 +281,12 @@ runElemToInlines' _    re      = runElemToInlines re
+
+ runElemToInlines :: RunElem -> Inlines
+ runElemToInlines (TextRun s)   = text s
++runElemToInlines (RubyRun base rt props)
++  | T.null rt = text base
++  | T.null base = text rt
++  | otherwise =
++    spanWith ("", ["docx-ruby"], props) $
++    text base <> spanWith ("", ["docx-rt"], []) (text rt)
+ runElemToInlines LnBrk         = linebreak
+ runElemToInlines ColBrk        = linebreak
+ runElemToInlines PageBrk       = linebreak
+@@ -289,6 +296,7 @@ runElemToInlines NoBreakHyphen = text "\x2011"
+
+ runElemToText :: RunElem -> T.Text
+ runElemToText (TextRun s)   = s
++runElemToText (RubyRun base _ _) = base
+ runElemToText LnBrk         = T.singleton '\n'
+ runElemToText ColBrk        = T.singleton '\n'
+ runElemToText PageBrk       = T.singleton '\n'
+diff --git a/src/Text/Pandoc/Readers/Docx/Combine.hs b/src/Text/Pandoc/Readers/Docx/Combine.hs
+index 2501bcf480c5c56f399a25445ba01dafe4571b27..4b766803052bf7f63b5954b31ab36e767776c0d9 100644
+--- a/src/Text/Pandoc/Readers/Docx/Combine.hs
++++ b/src/Text/Pandoc/Readers/Docx/Combine.hs
+@@ -134,7 +134,8 @@ ilModifierAndInnards ils = case viewl $ unMany ils of
+     Link attr lst tgt -> Just (Modifier $ uncurry (linkWith attr) tgt, lst)
+     Span attr@(_, classes, _) lst
+       | not (any (`elem` classes)
+-              [ "docx-drawing-obj"
++              [ "docx-ruby"
++              , "docx-drawing-obj"
+               , "docx-txbx-p"
+               , "docx-field"
+               , "docx-field-toc"
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 45f8489afe448cdad35e64222295495c0513e5c9..9020e5e49e971e22358865339165cf0a122f8fcc 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -237,6 +237,19 @@ unwrapElement cap ns element
+   = let result = splitP (elContent element) [] -- handle #9214, #11053
+     in [element{ elName = QName "textbox-image" Nothing Nothing
+               , elContent = map Elem result }]
++  -- Prefer a vertical WordprocessingShape textbox in capture mode.
++  -- Unwrap just one branch. Other drawings retain the existing fallback.
++  | cap, isElem ns "w" "r" element
++  , Just ac <- findChildByName ns "mc" "AlternateContent" element
++  , choice:_ <- findChildrenByName ns "mc" "Choice" ac
++  , Just drawing <- wmlChild ns "drawing" choice
++  , Just wsp <- filterElementName (\n -> qName n == "wsp") drawing
++  , Just bodyPr <- filterChild (\e -> qName (elName e) == "bodyPr") wsp
++  , findAttr (QName "vert" Nothing Nothing) bodyPr == Just "eaVert"
++  , Just cnv <- filterChild (\e -> qName (elName e) == "cNvSpPr") wsp
++  , findAttr (QName "txBox" Nothing Nothing) cnv `elem` [Just "1", Just "true"]
++  , isJust (filterElementName (\n -> qName n == "txbxContent") wsp)
++  = [element{ elContent = concatMap (unwrapContent cap ns) (elContent choice) }]
+   | isElem ns "w" "r" element
+   , Just fallback <- findChildByName ns "mc" "AlternateContent" element >>=
+                      findChildByName ns "mc" "Fallback"
+@@ -537,7 +550,9 @@ data Run = Run RunStyle [RunElem]
+          | InlineDiagram        -- placeholder
+            deriving Show
+
+-data RunElem = TextRun T.Text | LnBrk | ColBrk | PageBrk | Tab | SoftHyphen | NoBreakHyphen
++data RunElem = TextRun T.Text
++             | RubyRun T.Text T.Text [(T.Text, T.Text)]
++             | LnBrk | ColBrk | PageBrk | Tab | SoftHyphen | NoBreakHyphen
+              deriving Show
+
+ type Target = T.Text
+@@ -1912,12 +1927,16 @@ stampRunInstance ns element rs = do
+           ctx = SourceContext cid part Nothing Nothing Nothing Nothing Nothing Nothing Nothing
+       modify $ \s -> s { stateContexts = ctx : stateContexts s }
+       return cid
+-  let hasRPr = isJust (findChildByName ns "w" "rPr" element
+-                       <|> findWmlChild "rPr" element)
++  let rPr = wmlChild ns "rPr" element
++      layout = [ ("data-docx-ea-" <> key, val)
++               | ea <- maybeToList (rPr >>= wmlChild ns "eastAsianLayout")
++               , key <- ["id", "vert", "vertCompress", "combine", "combineBrackets"]
++               , Just val <- [wmlAttr ns key ea] ]
+   return rs { rInstance = Just RunInstance
+       { riId = formatRid n
+       , riPart = part
+-      , riHasDirectRPr = hasRPr
++      , riHasDirectRPr = isJust rPr
++      , riEastAsianLayout = layout
+       , riContextId = ctxId
+       } }
+
+@@ -2151,6 +2170,21 @@ parseTableSource ns tid mbstyle tblPr gridLits
+
+ elemToRunElem :: NameSpaces -> Element -> D RunElem
+ elemToRunElem ns element
++  | isWmlElem "ruby" element = do
++    -- Only direct, visible text runs participate. Do not flatten instructions,
++    -- deleted text, or the two sides of a reading into one string.
++    let side name = T.concat
++          [ strContent t
++          | container <- findWmlChildren name element
++          , r <- findWmlChildren "r" container
++          , let style = elemToRunStyle ns r Nothing
++          , isVanish style /= Just True
++          , t <- findWmlChildren "t" r ]
++        props = [ ("data-docx-ruby-" <> key, val)
++                | pr <- findWmlChildren "rubyPr" element
++                , key <- ["rubyAlign", "hps", "hpsBaseText", "hpsRaise", "lid"]
++                , Just val <- [wmlChild ns key pr >>= wmlAttr ns "val"] ]
++    return $ RubyRun (side "rubyBase") (side "rt") props
+   | isElem ns "w" "t" element
+     || isElem ns "w" "delText" element
+     || isElem ns "m" "t" element = do
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+index 324201fe754375398f4f23b6f5d55eff3ddb28fd..a57047bc0bdea56f620175e7820d7de45eef6030 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+@@ -173,6 +173,7 @@ data RunBorder = RunBorder { rbVal   :: Maybe Text
+ data RunInstance = RunInstance { riId           :: Text
+                                , riPart         :: Text
+                                , riHasDirectRPr :: Bool
++                               , riEastAsianLayout :: [(Text, Text)]
+                                , riContextId    :: Text
+                                }
+                    deriving Show
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index 1effe0b61fe875fcadf6c6d76f07387eded4ee1f..0f1faa9470eef2b590083cbde534ebc9ae2cf5b0 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -442,6 +442,7 @@ data WatermarkSource = WatermarkSource
+ data SectionSource = SectionSource
+   { ssId        :: Text
+   , ssType      :: Maybe Text
++  , ssTextDirection :: Maybe Text
+   , ssCols      :: Maybe SectionColsSource
+   , ssPgBorders :: Maybe SectionBordersSource
+   , ssNoteOverrides :: [(Text, MetaValue)]
+@@ -586,7 +587,7 @@ runStyleToSourceAttr rs =
+             , ("data-docx-context", riContextId inst)
+             ]
+           kvs = if riHasDirectRPr inst
+-                   then kvs0 ++ directRPrKVs rs
++                   then kvs0 ++ directRPrKVs rs ++ riEastAsianLayout inst
+                    else kvs0
+       in ("", [styleSourceRunClass], kvs)
+
+@@ -806,6 +807,7 @@ sectionToMeta s =
+     [ ("id", MetaString (ssId s)) ] ++
+     ssNoteOverrides s ++
+     optM "type" (ssType s) ++
++    optM "textDirection" (ssTextDirection s) ++
+     maybeToList (fmap (\c -> ("cols", sectionColsToMeta c)) (ssCols s)) ++
+     maybeToList (fmap (\b -> ("pgBorders", sectionBordersToMeta b)) (ssPgBorders s)) ++
+     maybeToList (fmap (\w -> ("watermark", watermarkToMeta w)) (ssWatermark s))
+@@ -1993,6 +1995,7 @@ parseSections archive docXmlPath =
+           sec = SectionSource
+             { ssId = formatSecId idx
+             , ssType = ty
++            , ssTextDirection = wmlChild ns "textDirection" s >>= wmlAttr ns "val"
+             , ssCols = cols
+             , ssPgBorders = bdrs
+             , ssNoteOverrides = noteProperties ns s
+@@ -2402,6 +2405,7 @@ parseWspPayload wspEl =
+         Nothing -> []
+         Just bp ->
+           optM "anchor" (findAttrLocal "anchor" bp) ++
++          optM "vert" (findAttrLocal "vert" bp) ++
+           optM "lIns" (findAttrLocal "lIns" bp) ++
+           optM "tIns" (findAttrLocal "tIns" bp) ++
+           optM "rIns" (findAttrLocal "rIns" bp) ++
+@@ -2616,6 +2620,8 @@ parseVmlMeta vmlEl =
+        , ("vmlTag", MetaString tag)
+        ] ++
+        maybe [] (\s -> [("style", parseVmlCssMap s)]) styleStr ++
++       maybe [] (\v -> [("textboxStyle", parseVmlCssMap v)])
++         (findChildLocal "textbox" vmlEl >>= findAttrLocal "style") ++
+        optM "fillcolor" (findAttrLocal "fillcolor" vmlEl) ++
+        optM "strokecolor" (findAttrLocal "strokecolor" vmlEl) ++
+        optM "strokeweight" (findAttrLocal "strokeweight" vmlEl) ++
+diff --git a/src/Text/Pandoc/Writers/HTML.hs b/src/Text/Pandoc/Writers/HTML.hs
+index 75685e505b7a97e42370af6ce86e9564ea46bfae..e6dbff3049fc75b54fb8350c87d1176c26212998 100644
+--- a/src/Text/Pandoc/Writers/HTML.hs
++++ b/src/Text/Pandoc/Writers/HTML.hs
+@@ -1471,6 +1471,16 @@ inlineToHtml opts inline = do
+     LineBreak      -> return $ do
+                         if html5 then H5.br else H.br
+                         toHtml '\n'
++    -- The DOCX reader stores an atomic base followed by one reading.
++    -- Use the HTML builder for both sides so text always stays escaped.
++    Span (rubyId, ["docx-ruby"], rubyAttrs) ils
++      | html5, Span (_, ["docx-rt"], attrs) rt : revBase <- reverse ils -> do
++          base <- inlineListToHtml opts (reverse revBase)
++          reading <- inlineListToHtml opts rt
++          annotation <- addAttrs opts ("", [], attrs) (customParent "rt" reading)
++          -- Never copy source-only attributes to the published tag.
++          let rubyHtmlAttrs = filter ((`elem` ["style", "lang"]) . fst) rubyAttrs
++          addAttrs opts (rubyId, [], rubyHtmlAttrs) $ customParent "ruby" (base <> annotation)
+     (Span ("",[cls],[]) ils)
+         | cls == "csl-block" || cls == "csl-left-margin" ||
+           cls == "csl-right-inline" || cls == "csl-indent"

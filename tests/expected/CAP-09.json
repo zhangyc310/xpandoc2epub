@@ -1,0 +1,39 @@
+{
+  "id": "CAP-09",
+  "input": "tests/fixtures/CAP-09/same-text-three-positions.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "three paragraphs all text Hello, distinct font/color/size",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "hello-times-red"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "mustNotMatchByTextSearchAlone": true
+  },
+  "expectByObjectId": {
+    "hello-times-red": {
+      "sourceFontAscii": "Times New Roman",
+      "sourceColorVal": "FF0000",
+      "sourceSizeHalfPoints": "24",
+      "text": "Hello"
+    },
+    "hello-arial-green": {
+      "sourceFontAscii": "Arial",
+      "sourceColorVal": "00FF00",
+      "sourceSizeHalfPoints": "28",
+      "text": "Hello"
+    },
+    "hello-courier-blue": {
+      "sourceFontAscii": "Courier New",
+      "sourceColorVal": "0000FF",
+      "sourceSizeHalfPoints": "32",
+      "text": "Hello"
+    }
+  }
+}

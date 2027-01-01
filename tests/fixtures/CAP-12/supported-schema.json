@@ -1,0 +1,28 @@
+{
+  "pandoc-api-version": [
+    1,
+    23,
+    1
+  ],
+  "meta": {
+    "docx-style-source.protocol": {
+      "t": "MetaString",
+      "c": "docx-style-source"
+    },
+    "docx-style-source.version": {
+      "t": "MetaString",
+      "c": "1.0"
+    }
+  },
+  "blocks": [
+    {
+      "t": "Para",
+      "c": [
+        {
+          "t": "Str",
+          "c": "SupportedProtocol"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,21 @@
+{
+  "id": "SIZE-16",
+  "file": "plugin-idempotent.docx",
+  "variable": "18pt heading sample for a second plugin pass; no double multiply",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "title-run": {
+      "sourceObjectId": "title-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "IdempotentTitle",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    }
+  }
+}

@@ -1,0 +1,652 @@
+From 9a635537902fa471f2a47e0d4e49f26e4cdadd7b Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Wed, 9 Dec 2026 22:15:40 +0800
+Subject: [PATCH] Capture DOCX paragraph formatting, page layout, and tab
+ markers under docx_style_data
+
+---
+ src/Text/Pandoc/Readers/Docx.hs              |   9 +-
+ src/Text/Pandoc/Readers/Docx/Parse.hs        |   6 +-
+ src/Text/Pandoc/Readers/Docx/Parse/Styles.hs |   4 +
+ src/Text/Pandoc/Readers/Docx/StyleData.hs    | 386 +++++++++++++++++--
+ 4 files changed, 377 insertions(+), 28 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index d0e540b8e..6aa160a90 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -268,6 +268,11 @@ isBlockQuote =
+     "Quote", "Block Text", "Block Quote", "Block Quotation", "Intense Quote"
+     ]
+ 
++runElemToInlines' :: Bool -> RunElem -> Inlines
++runElemToInlines' preserveTab Tab
++  | preserveTab = spanWith ("", ["docx-tab"], []) (text "\t")
++runElemToInlines' _ re = runElemToInlines re
++
+ runElemToInlines :: RunElem -> Inlines
+ runElemToInlines (TextRun s)   = text s
+ runElemToInlines LnBrk         = linebreak
+@@ -374,7 +379,9 @@ runToInlines (Run rs runElems)
+       wrapSourceRun rs ils
+   | otherwise = do
+       rPr <- resolveDependentRunStyle rs
+-      let ils = smushInlines (map runElemToInlines runElems)
++      opts <- asks docxOptions
++      let preserveTab = isEnabled Ext_docx_style_data opts
++          ils = smushInlines (map (runElemToInlines' preserveTab) runElems)
+       transform <- runStyleToTransform rPr
+       wrapSourceRun rs (transform ils)
+ runToInlines (Footnote bps) = note <$> notePartsToBlocks bps
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 5cbe447de..5dd226a62 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -69,6 +69,7 @@ import Text.Pandoc.Readers.Docx.StyleData
+     , formatCtxId
+     , formatRid
+     , mergeContexts
++    , parseParaProps
+     )
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
+@@ -1678,7 +1679,7 @@ stampRunInstance ns element rs = do
+       k <- gets stateNextCtx
+       modify $ \s -> s { stateNextCtx = k + 1 }
+       let cid = formatCtxId k
+-          ctx = SourceContext cid part Nothing Nothing Nothing Nothing Nothing
++          ctx = SourceContext cid part Nothing Nothing Nothing Nothing Nothing Nothing
+       modify $ \s -> s { stateContexts = ctx : stateContexts s }
+       return cid
+   let hasRPr = isJust (findChildByName ns "w" "rPr" element
+@@ -1715,6 +1716,8 @@ inParaContext ns element parstyle act = do
+                  (Just nid, Just lv) ->
+                    Just (fst (lookupNumberingInfo nid lv numbering))
+                  _ -> Nothing
++      pPrSource = (findChildByName ns "w" "pPr" element <|> findWmlChild "pPr" element)
++                  >>= parseParaProps ns
+       ctx = SourceContext
+         { scId = formatCtxId n
+         , scPart = part
+@@ -1723,6 +1726,7 @@ inParaContext ns element parstyle act = do
+         , scIlvl = ilvl
+         , scAbsNumId = absNum
+         , scTable = fmap tableParseToContext tbl
++        , scPPr = pPrSource
+         }
+   old <- gets stateCurrentCtx
+   modify $ \s -> s { stateCurrentCtx = Just ctx
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+index ccd539253..9aba24c5e 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+@@ -44,8 +44,12 @@ module Text.Pandoc.Readers.Docx.Parse.Styles (
+   , getIndentation
+   , getNumInfo
+   , elemToRunStyle
++  , elemToRunShading
+   , defaultRunStyle
+   , checkOnOff
++  , checkOnOffWml
++  , wmlChild
++  , wmlAttr
+   , RunFonts(..)
+   , RunColor(..)
+   , RunShading(..)
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index 7c8838379..9dc6e3ac6 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -27,6 +27,14 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , NumberingLevelRPr(..)
+   , SourceContext(..)
+   , TableContext(..)
++  , ParaIndent(..)
++  , ParaSpacing(..)
++  , ParaTabStop(..)
++  , ParaBorders(..)
++  , ParaFramePr(..)
++  , ParaPropsSource(..)
++  , PageLayoutSource(..)
++  , parseParaProps
+   , emptyStyleSourceDoc
+   , formatRid
+   , formatCtxId
+@@ -42,7 +50,7 @@ import Control.Applicative ((<|>))
+ import Data.Foldable (toList)
+ import Data.List (find)
+ import qualified Data.Map as M
+-import Data.Maybe (fromMaybe, mapMaybe, maybeToList)
++import Data.Maybe (fromMaybe, isJust, mapMaybe, maybeToList)
+ import Data.Text (Text)
+ import qualified Data.Text as T
+ import System.FilePath (normalise, takeDirectory, takeFileName, (</>))
+@@ -57,7 +65,11 @@ import Text.Pandoc.Readers.Docx.Parse.Styles
+     , RunLang(..)
+     , RunShading(..)
+     , RunStyle(..)
++    , checkOnOffWml
++    , elemToRunShading
+     , elemToRunStyle
++    , wmlAttr
++    , wmlChild
+     )
+ import Text.Pandoc.Readers.Docx.Util
+ import qualified Text.Pandoc.UTF8 as UTF8
+@@ -111,9 +123,87 @@ data ThemeSource = ThemeSource
+   } deriving (Show, Eq)
+ 
+ data SettingsSource = SettingsSource
+-  { ssPart          :: Text
+-  , ssThemeFontLang :: Maybe RunLang
+-  , ssClrMap        :: [(Text, Text)]
++  { ssPart               :: Text
++  , ssThemeFontLang      :: Maybe RunLang
++  , ssClrMap             :: [(Text, Text)]
++  , ssDefaultTabStop     :: Maybe Text
++  , ssCharSpacingControl :: Maybe Text
++  } deriving (Show, Eq)
++
++data ParaIndent = ParaIndent
++  { piLeft           :: Maybe Text
++  , piLeftChars      :: Maybe Text
++  , piRight          :: Maybe Text
++  , piRightChars     :: Maybe Text
++  , piFirstLine      :: Maybe Text
++  , piFirstLineChars :: Maybe Text
++  , piHanging        :: Maybe Text
++  , piHangingChars   :: Maybe Text
++  , piStart          :: Maybe Text
++  , piEnd            :: Maybe Text
++  } deriving (Show, Eq)
++
++data ParaSpacing = ParaSpacing
++  { psBefore      :: Maybe Text
++  , psBeforeLines :: Maybe Text
++  , psAfter       :: Maybe Text
++  , psAfterLines  :: Maybe Text
++  , psLine        :: Maybe Text
++  , psLineRule    :: Maybe Text
++  } deriving (Show, Eq)
++
++data ParaTabStop = ParaTabStop
++  { ptsVal    :: Text
++  , ptsPos    :: Text
++  , ptsLeader :: Maybe Text
++  } deriving (Show, Eq)
++
++data ParaBorders = ParaBorders
++  { pbTop     :: Maybe RunBorder
++  , pbLeft    :: Maybe RunBorder
++  , pbBottom  :: Maybe RunBorder
++  , pbRight   :: Maybe RunBorder
++  , pbBetween :: Maybe RunBorder
++  } deriving (Show, Eq)
++
++data ParaFramePr = ParaFramePr
++  { pfDropCap :: Maybe Text
++  , pfLines   :: Maybe Text
++  , pfWrap    :: Maybe Text
++  , pfHAnchor :: Maybe Text
++  , pfVAnchor :: Maybe Text
++  , pfHSpace  :: Maybe Text
++  } deriving (Show, Eq)
++
++data ParaPropsSource = ParaPropsSource
++  { ppJc                :: Maybe Text
++  , ppInd               :: Maybe ParaIndent
++  , ppSpacing           :: Maybe ParaSpacing
++  , ppContextualSpacing :: Maybe Bool
++  , ppTabs              :: [ParaTabStop]
++  , ppPBdr              :: Maybe ParaBorders
++  , ppShd               :: Maybe RunShading
++  , ppPageBreakBefore   :: Maybe Bool
++  , ppKeepNext          :: Maybe Bool
++  , ppKeepLines         :: Maybe Bool
++  , ppWidowControl      :: Maybe Bool
++  , ppFramePr           :: Maybe ParaFramePr
++  , ppKinsoku           :: Maybe Bool
++  , ppOverflowPunct     :: Maybe Bool
++  , ppAutoSpaceDE       :: Maybe Bool
++  , ppAutoSpaceDN       :: Maybe Bool
++  , ppTextAlignment     :: Maybe Text
++  , ppOutlineLvl        :: Maybe Text
++  } deriving (Show)
++
++data PageLayoutSource = PageLayoutSource
++  { plPgW       :: Maybe Text
++  , plPgH       :: Maybe Text
++  , plMarTop    :: Maybe Text
++  , plMarRight  :: Maybe Text
++  , plMarBottom :: Maybe Text
++  , plMarLeft   :: Maybe Text
++  , plLinePitch :: Maybe Text
+   } deriving (Show, Eq)
+ 
+ data TblStylePrSource = TblStylePrSource
+@@ -130,6 +220,7 @@ data StyleGraphEntry = StyleGraphEntry
+   , sgeCustom     :: Maybe Text
+   , sgeDefault    :: Maybe Text
+   , sgeRPr        :: Maybe RunStyle
++  , sgePPr        :: Maybe ParaPropsSource
+   , sgePBdrBottom :: Maybe RunBorder
+   , sgeTblStylePr :: [TblStylePrSource]
+   } deriving (Show)
+@@ -165,13 +256,16 @@ data SourceContext = SourceContext
+   , scIlvl        :: Maybe Text
+   , scAbsNumId    :: Maybe Text
+   , scTable       :: Maybe TableContext
+-  } deriving (Show, Eq)
++  , scPPr         :: Maybe ParaPropsSource
++  } deriving (Show)
+ 
+ data StyleSourceDoc = StyleSourceDoc
+   { ssdDocDefaultsRPr :: Maybe RunStyle
++  , ssdDocDefaultsPPr :: Maybe ParaPropsSource
+   , ssdStyles         :: [StyleGraphEntry]
+   , ssdTheme          :: Maybe ThemeSource
+   , ssdSettings       :: Maybe SettingsSource
++  , ssdPageLayout     :: Maybe PageLayoutSource
+   , ssdNumberingRPr   :: [NumberingLevelRPr]
+   , ssdContexts       :: [SourceContext]
+   , ssdWarnings       :: [Text]
+@@ -180,9 +274,11 @@ data StyleSourceDoc = StyleSourceDoc
+ emptyStyleSourceDoc :: StyleSourceDoc
+ emptyStyleSourceDoc = StyleSourceDoc
+   { ssdDocDefaultsRPr = Nothing
++  , ssdDocDefaultsPPr = Nothing
+   , ssdStyles         = []
+   , ssdTheme          = Nothing
+   , ssdSettings       = Nothing
++  , ssdPageLayout     = Nothing
+   , ssdNumberingRPr   = []
+   , ssdContexts       = []
+   , ssdWarnings       = []
+@@ -338,12 +434,11 @@ styleSourceToMetaValue doc conflict =
+     [ ("conflict-note", MetaString
+         "user metadata attempted to set docx-style-source; capture replaced it")
+     | conflict ] ++
+-    maybeToList (fmap (\rs -> ("doc-defaults",
+-                               MetaMap $ M.singleton "rPr" (rPrToMeta rs)))
+-                      (ssdDocDefaultsRPr doc)) ++
++    maybe [] (\dd -> [("doc-defaults", dd)]) (docDefaultsToMeta doc) ++
+     [ ("styles", MetaList $ map styleEntryToMeta (ssdStyles doc)) ] ++
+     maybeToList (fmap (\t -> ("theme", themeToMeta t)) (ssdTheme doc)) ++
+     maybeToList (fmap (\s -> ("settings", settingsToMeta s)) (ssdSettings doc)) ++
++    maybeToList (fmap (\pl -> ("page-layout", pageLayoutToMeta pl)) (ssdPageLayout doc)) ++
+     [ ("numbering", MetaMap $ M.singleton "levels"
+         (MetaList $ map numberingToMeta (ssdNumberingRPr doc))) ] ++
+     [ ("contexts", MetaMap $ M.fromList
+@@ -351,6 +446,106 @@ styleSourceToMetaValue doc conflict =
+     [ ("warnings", MetaList $ map MetaString (ssdWarnings doc))
+     | not (null (ssdWarnings doc)) ]
+ 
++docDefaultsToMeta :: StyleSourceDoc -> Maybe MetaValue
++docDefaultsToMeta doc =
++  let pairs =
++        maybeToList (fmap (\rs -> ("rPr", rPrToMeta rs)) (ssdDocDefaultsRPr doc)) ++
++        maybeToList (fmap (\pp -> ("pPr", pPrToMeta pp)) (ssdDocDefaultsPPr doc))
++  in if null pairs then Nothing else Just (MetaMap (M.fromList pairs))
++
++pageLayoutToMeta :: PageLayoutSource -> MetaValue
++pageLayoutToMeta pl =
++  MetaMap $ M.fromList $
++    optM "pgW" (plPgW pl) ++
++    optM "pgH" (plPgH pl) ++
++    optM "marTop" (plMarTop pl) ++
++    optM "marRight" (plMarRight pl) ++
++    optM "marBottom" (plMarBottom pl) ++
++    optM "marLeft" (plMarLeft pl) ++
++    optM "linePitch" (plLinePitch pl)
++
++borderMetaMap :: RunBorder -> MetaValue
++borderMetaMap b =
++  MetaMap $ M.fromList $
++    optM "val" (rbVal b) ++
++    optM "sz" (rbSz b) ++
++    optM "color" (rbColor b) ++
++    optM "space" (rbSpace b)
++
++pPrToMeta :: ParaPropsSource -> MetaValue
++pPrToMeta pp =
++  MetaMap $ M.fromList $
++    optM "jc" (ppJc pp) ++
++    maybe [] indMeta (ppInd pp) ++
++    maybe [] spacingMeta (ppSpacing pp) ++
++    optBM "contextualSpacing" (ppContextualSpacing pp) ++
++    [ ("tabs", MetaList $ map tabStopToMeta (ppTabs pp))
++    | not (null (ppTabs pp)) ] ++
++    maybe [] pBdrMeta (ppPBdr pp) ++
++    maybe [] shdMeta (ppShd pp) ++
++    optBM "pageBreakBefore" (ppPageBreakBefore pp) ++
++    optBM "keepNext" (ppKeepNext pp) ++
++    optBM "keepLines" (ppKeepLines pp) ++
++    optBM "widowControl" (ppWidowControl pp) ++
++    maybe [] framePrMeta (ppFramePr pp) ++
++    optBM "kinsoku" (ppKinsoku pp) ++
++    optBM "overflowPunct" (ppOverflowPunct pp) ++
++    optBM "autoSpaceDE" (ppAutoSpaceDE pp) ++
++    optBM "autoSpaceDN" (ppAutoSpaceDN pp) ++
++    optM "textAlignment" (ppTextAlignment pp) ++
++    optM "outlineLvl" (ppOutlineLvl pp)
++
++indMeta :: ParaIndent -> [(Text, MetaValue)]
++indMeta i =
++  [ ("ind", MetaMap $ M.fromList $
++      optM "left" (piLeft i) ++
++      optM "leftChars" (piLeftChars i) ++
++      optM "right" (piRight i) ++
++      optM "rightChars" (piRightChars i) ++
++      optM "firstLine" (piFirstLine i) ++
++      optM "firstLineChars" (piFirstLineChars i) ++
++      optM "hanging" (piHanging i) ++
++      optM "hangingChars" (piHangingChars i) ++
++      optM "start" (piStart i) ++
++      optM "end" (piEnd i)) ]
++
++spacingMeta :: ParaSpacing -> [(Text, MetaValue)]
++spacingMeta s =
++  [ ("spacing", MetaMap $ M.fromList $
++      optM "before" (psBefore s) ++
++      optM "beforeLines" (psBeforeLines s) ++
++      optM "after" (psAfter s) ++
++      optM "afterLines" (psAfterLines s) ++
++      optM "line" (psLine s) ++
++      optM "lineRule" (psLineRule s)) ]
++
++tabStopToMeta :: ParaTabStop -> MetaValue
++tabStopToMeta t =
++  MetaMap $ M.fromList $
++    [ ("val", MetaString (ptsVal t))
++    , ("pos", MetaString (ptsPos t))
++    ] ++ optM "leader" (ptsLeader t)
++
++pBdrMeta :: ParaBorders -> [(Text, MetaValue)]
++pBdrMeta b =
++  let sides =
++        maybeToList (fmap (\x -> ("top", borderMetaMap x)) (pbTop b)) ++
++        maybeToList (fmap (\x -> ("left", borderMetaMap x)) (pbLeft b)) ++
++        maybeToList (fmap (\x -> ("bottom", borderMetaMap x)) (pbBottom b)) ++
++        maybeToList (fmap (\x -> ("right", borderMetaMap x)) (pbRight b)) ++
++        maybeToList (fmap (\x -> ("between", borderMetaMap x)) (pbBetween b))
++  in [("pBdr", MetaMap (M.fromList sides)) | not (null sides)]
++
++framePrMeta :: ParaFramePr -> [(Text, MetaValue)]
++framePrMeta f =
++  [ ("framePr", MetaMap $ M.fromList $
++      optM "dropCap" (pfDropCap f) ++
++      optM "lines" (pfLines f) ++
++      optM "wrap" (pfWrap f) ++
++      optM "hAnchor" (pfHAnchor f) ++
++      optM "vAnchor" (pfVAnchor f) ++
++      optM "hSpace" (pfHSpace f)) ]
++
+ rPrToMeta :: RunStyle -> MetaValue
+ rPrToMeta rs =
+   MetaMap $ M.fromList $
+@@ -451,6 +646,7 @@ styleEntryToMeta e =
+     optM "customStyle" (sgeCustom e) ++
+     optM "default" (sgeDefault e) ++
+     maybeToList (fmap (\rs -> ("rPr", rPrToMeta rs)) (sgeRPr e)) ++
++    maybeToList (fmap (\pp -> ("pPr", pPrToMeta pp)) (sgePPr e)) ++
+     maybe [] (\b -> [("pBdrBottom", MetaMap $ M.fromList $
+         optM "val" (rbVal b) ++
+         optM "sz" (rbSz b) ++
+@@ -515,7 +711,9 @@ settingsToMeta s =
+                       (ssThemeFontLang s)) ++
+     [ ("clrSchemeMapping", MetaMap $ M.fromList
+         [ (k, MetaString v) | (k, v) <- ssClrMap s ])
+-    | not (null (ssClrMap s)) ]
++    | not (null (ssClrMap s)) ] ++
++    optM "defaultTabStop" (ssDefaultTabStop s) ++
++    optM "characterSpacingControl" (ssCharSpacingControl s)
+ 
+ numberingToMeta :: NumberingLevelRPr -> MetaValue
+ numberingToMeta n =
+@@ -533,7 +731,8 @@ contextToMeta c =
+     optM "numId" (scNumId c) ++
+     optM "ilvl" (scIlvl c) ++
+     optM "abstractNumId" (scAbsNumId c) ++
+-    maybeToList (fmap (\t -> ("table", tableCtxToMeta t)) (scTable c))
++    maybeToList (fmap (\t -> ("table", tableCtxToMeta t)) (scTable c)) ++
++    maybeToList (fmap (\pp -> ("pPr", pPrToMeta pp)) (scPPr c))
+ 
+ tableCtxToMeta :: TableContext -> MetaValue
+ tableCtxToMeta t =
+@@ -575,18 +774,22 @@ extractBaseStyleSource archive docXmlPath =
+         resolveOfficePart archive docXmlPath "relationships/numbering"
+                           "word/numbering.xml"
+       warns = mapMaybe id [stylesWarn, themeWarn, settingsWarn, numberingWarn]
+-      (docDefaults, styles, styleWarns) = parseStylesPart archive stylesPath
++      (docDefaultsRPr, docDefaultsPPr, styles, styleWarns) =
++        parseStylesPart archive stylesPath
+       theme = themePath >>= parseThemePart archive
+       settings = parseSettingsPart archive settingsPath
++      pageLayout = parsePageLayout archive docXmlPath
+       numbering = parseNumberingRPr archive numberingPath
+       missingTheme =
+         [ "theme part not found via officeDocument relationships"
+         | maybe True null themePath ]
+   in StyleSourceDoc
+-       { ssdDocDefaultsRPr = docDefaults
++       { ssdDocDefaultsRPr = docDefaultsRPr
++       , ssdDocDefaultsPPr = docDefaultsPPr
+        , ssdStyles         = styles
+        , ssdTheme          = theme
+        , ssdSettings       = settings
++       , ssdPageLayout     = pageLayout
+        , ssdNumberingRPr   = numbering
+        , ssdContexts       = []
+        , ssdWarnings       = warns ++ styleWarns ++ missingTheme
+@@ -649,11 +852,11 @@ archiveElement archive fp = do
+   parseEntryXml entry
+ 
+ parseStylesPart :: Archive -> Maybe FilePath
+-                -> (Maybe RunStyle, [StyleGraphEntry], [Text])
+-parseStylesPart _ Nothing = (Nothing, [], ["styles part not found"])
++                -> (Maybe RunStyle, Maybe ParaPropsSource, [StyleGraphEntry], [Text])
++parseStylesPart _ Nothing = (Nothing, Nothing, [], ["styles part not found"])
+ parseStylesPart archive (Just fp) =
+   case archiveElement archive fp of
+-    Nothing -> (Nothing, [], ["could not parse " <> T.pack fp])
++    Nothing -> (Nothing, Nothing, [], ["could not parse " <> T.pack fp])
+     Just root ->
+       let ns = elemToNameSpaces root
+           stylesRoot = if isWmlElem "styles" root || isElem ns "w" "styles" root
+@@ -664,12 +867,17 @@ parseStylesPart archive (Just fp) =
+           rPrDefault = docDef >>=
+             \el -> findWmlChild "rPrDefault" el
+                <|> findChildByName ns "w" "rPrDefault" el
++          pPrDefault = docDef >>=
++            \el -> findWmlChild "pPrDefault" el
++               <|> findChildByName ns "w" "pPrDefault" el
+           docDefaultsRPr = fmap (\el -> elemToRunStyle ns el Nothing) rPrDefault
++          docDefaultsPPr = pPrDefault >>= \el ->
++            (wmlChild ns "pPr" el) >>= parseParaProps ns
+           styleEls = findWmlChildren "style" stylesRoot
+                      ++ filter (not . isWmlElem "style")
+                           (findChildrenByName ns "w" "style" stylesRoot)
+           entries = mapMaybe (elemToStyleGraphEntry ns) styleEls
+-      in (docDefaultsRPr, entries, [])
++      in (docDefaultsRPr, docDefaultsPPr, entries, [])
+ 
+ elemToStyleGraphEntry :: NameSpaces -> Element -> Maybe StyleGraphEntry
+ elemToStyleGraphEntry ns el = do
+@@ -687,16 +895,9 @@ elemToStyleGraphEntry ns el = do
+       hasRPr = maybe False (const True)
+                  (findWmlChild "rPr" el <|> findChildByName ns "w" "rPr" el)
+       rPr = if hasRPr then Just (elemToRunStyle ns el Nothing) else Nothing
+-      pBdrBottom =
+-        (findWmlChild "pPr" el <|> findChildByName ns "w" "pPr" el) >>=
+-        (\p -> findWmlChild "pBdr" p <|> findChildByName ns "w" "pBdr" p) >>=
+-        (\b -> findWmlChild "bottom" b <|> findChildByName ns "w" "bottom" b) >>=
+-        \bot -> Just $ RunBorder
+-          { rbVal   = findWmlAttr "val" bot <|> findAttrByName ns "w" "val" bot
+-          , rbSz    = findWmlAttr "sz" bot <|> findAttrByName ns "w" "sz" bot
+-          , rbColor = findWmlAttr "color" bot <|> findAttrByName ns "w" "color" bot
+-          , rbSpace = findWmlAttr "space" bot <|> findAttrByName ns "w" "space" bot
+-          }
++      pPrEl = findWmlChild "pPr" el <|> findChildByName ns "w" "pPr" el
++      pPr = pPrEl >>= parseParaProps ns
++      pBdrBottom = pPr >>= ppPBdr >>= pbBottom
+       tblPrs = mapMaybe (elemToTblStylePr ns)
+                  (findWmlChildren "tblStylePr" el
+                   ++ findChildrenByName ns "w" "tblStylePr" el)
+@@ -709,10 +910,139 @@ elemToStyleGraphEntry ns el = do
+     , sgeCustom = custom
+     , sgeDefault = deflt
+     , sgeRPr = rPr
++    , sgePPr = pPr
+     , sgePBdrBottom = pBdrBottom
+     , sgeTblStylePr = tblPrs
+     }
+ 
++parseParaProps :: NameSpaces -> Element -> Maybe ParaPropsSource
++parseParaProps ns pPr =
++  let jc = wmlChild ns "jc" pPr >>= wmlAttr ns "val"
++      ind = wmlChild ns "ind" pPr >>= \el ->
++        let pi' = ParaIndent
++              { piLeft           = wmlAttr ns "left" el
++              , piLeftChars      = wmlAttr ns "leftChars" el
++              , piRight          = wmlAttr ns "right" el
++              , piRightChars     = wmlAttr ns "rightChars" el
++              , piFirstLine      = wmlAttr ns "firstLine" el
++              , piFirstLineChars = wmlAttr ns "firstLineChars" el
++              , piHanging        = wmlAttr ns "hanging" el
++              , piHangingChars   = wmlAttr ns "hangingChars" el
++              , piStart          = wmlAttr ns "start" el
++              , piEnd            = wmlAttr ns "end" el
++              }
++        in if any isJust [piLeft pi', piLeftChars pi', piRight pi', piRightChars pi',
++                          piFirstLine pi', piFirstLineChars pi', piHanging pi',
++                          piHangingChars pi', piStart pi', piEnd pi']
++              then Just pi' else Nothing
++      spacing = wmlChild ns "spacing" pPr >>= \el ->
++        let sp = ParaSpacing
++              { psBefore      = wmlAttr ns "before" el
++              , psBeforeLines = wmlAttr ns "beforeLines" el
++              , psAfter       = wmlAttr ns "after" el
++              , psAfterLines  = wmlAttr ns "afterLines" el
++              , psLine        = wmlAttr ns "line" el
++              , psLineRule    = wmlAttr ns "lineRule" el
++              }
++        in if any isJust [psBefore sp, psBeforeLines sp, psAfter sp,
++                          psAfterLines sp, psLine sp, psLineRule sp]
++              then Just sp else Nothing
++      contextual = checkOnOffWml ns pPr "contextualSpacing"
++      tabs = case wmlChild ns "tabs" pPr of
++        Nothing -> []
++        Just ts ->
++          let tabEls = findWmlChildren "tab" ts ++
++                       filter (not . isWmlElem "tab") (findChildrenByName ns "w" "tab" ts)
++          in mapMaybe (\t -> do
++                v <- wmlAttr ns "val" t
++                p <- wmlAttr ns "pos" t
++                return $ ParaTabStop v p (wmlAttr ns "leader" t)) tabEls
++      parseBorderSide bdrEl sideName =
++        wmlChild ns sideName bdrEl >>= \el -> Just $ RunBorder
++          { rbVal   = wmlAttr ns "val" el
++          , rbSz    = wmlAttr ns "sz" el
++          , rbColor = wmlAttr ns "color" el
++          , rbSpace = wmlAttr ns "space" el
++          }
++      pBdr = wmlChild ns "pBdr" pPr >>= \el ->
++        let pb = ParaBorders
++              { pbTop     = parseBorderSide el "top"
++              , pbLeft    = parseBorderSide el "left"
++              , pbBottom  = parseBorderSide el "bottom"
++              , pbRight   = parseBorderSide el "right"
++              , pbBetween = parseBorderSide el "between"
++              }
++        in if any isJust [pbTop pb, pbLeft pb, pbBottom pb, pbRight pb, pbBetween pb]
++              then Just pb else Nothing
++      shd = elemToRunShading ns pPr
++      pbb = checkOnOffWml ns pPr "pageBreakBefore"
++      kn = checkOnOffWml ns pPr "keepNext"
++      kl = checkOnOffWml ns pPr "keepLines"
++      wc = checkOnOffWml ns pPr "widowControl"
++      framePr = wmlChild ns "framePr" pPr >>= \el ->
++        let fp = ParaFramePr
++              { pfDropCap = wmlAttr ns "dropCap" el
++              , pfLines   = wmlAttr ns "lines" el
++              , pfWrap    = wmlAttr ns "wrap" el
++              , pfHAnchor = wmlAttr ns "hAnchor" el
++              , pfVAnchor = wmlAttr ns "vAnchor" el
++              , pfHSpace  = wmlAttr ns "hSpace" el
++              }
++        in if any isJust [pfDropCap fp, pfLines fp, pfWrap fp, pfHAnchor fp, pfVAnchor fp, pfHSpace fp]
++              then Just fp else Nothing
++      kin = checkOnOffWml ns pPr "kinsoku"
++      ovp = checkOnOffWml ns pPr "overflowPunct"
++      asde = checkOnOffWml ns pPr "autoSpaceDE"
++      asdn = checkOnOffWml ns pPr "autoSpaceDN"
++      ta = wmlChild ns "textAlignment" pPr >>= wmlAttr ns "val"
++      ol = wmlChild ns "outlineLvl" pPr >>= wmlAttr ns "val"
++      hasAny = isJust jc || isJust ind || isJust spacing || isJust contextual
++               || not (null tabs) || isJust pBdr || isJust shd || isJust pbb
++               || isJust kn || isJust kl || isJust wc || isJust framePr
++               || isJust kin || isJust ovp || isJust asde || isJust asdn
++               || isJust ta || isJust ol
++  in if hasAny
++        then Just $ ParaPropsSource
++          { ppJc = jc
++          , ppInd = ind
++          , ppSpacing = spacing
++          , ppContextualSpacing = contextual
++          , ppTabs = tabs
++          , ppPBdr = pBdr
++          , ppShd = shd
++          , ppPageBreakBefore = pbb
++          , ppKeepNext = kn
++          , ppKeepLines = kl
++          , ppWidowControl = wc
++          , ppFramePr = framePr
++          , ppKinsoku = kin
++          , ppOverflowPunct = ovp
++          , ppAutoSpaceDE = asde
++          , ppAutoSpaceDN = asdn
++          , ppTextAlignment = ta
++          , ppOutlineLvl = ol
++          }
++        else Nothing
++
++parsePageLayout :: Archive -> FilePath -> Maybe PageLayoutSource
++parsePageLayout archive docXmlPath = do
++  root <- archiveElement archive docXmlPath
++  let ns = elemToNameSpaces root
++  body <- wmlChild ns "body" root
++  sectPr <- wmlChild ns "sectPr" body
++  let pgSz = wmlChild ns "pgSz" sectPr
++      pgMar = wmlChild ns "pgMar" sectPr
++      docGrid = wmlChild ns "docGrid" sectPr
++  return $ PageLayoutSource
++    { plPgW       = pgSz >>= wmlAttr ns "w"
++    , plPgH       = pgSz >>= wmlAttr ns "h"
++    , plMarTop    = pgMar >>= wmlAttr ns "top"
++    , plMarRight  = pgMar >>= wmlAttr ns "right"
++    , plMarBottom = pgMar >>= wmlAttr ns "bottom"
++    , plMarLeft   = pgMar >>= wmlAttr ns "left"
++    , plLinePitch = docGrid >>= wmlAttr ns "linePitch"
++    }
++
+ elemToTblStylePr :: NameSpaces -> Element -> Maybe TblStylePrSource
+ elemToTblStylePr ns el = do
+   ty <- findWmlAttr "type" el <|> findAttrByName ns "w" "type" el
+@@ -799,10 +1129,14 @@ parseSettingsPart archive (Just fp) = do
+       clrEl = findWmlChild "clrSchemeMapping" root
+               <|> findChildByName ns "w" "clrSchemeMapping" root
+       clrPairs = maybe [] (clrMapAttrs ns) clrEl
++      defTabStop = wmlChild ns "defaultTabStop" root >>= wmlAttr ns "val"
++      charSpCtrl = wmlChild ns "characterSpacingControl" root >>= wmlAttr ns "val"
+   return $ SettingsSource
+     { ssPart = T.pack fp
+     , ssThemeFontLang = lang
+     , ssClrMap = clrPairs
++    , ssDefaultTabStop = defTabStop
++    , ssCharSpacingControl = charSpCtrl
+     }
+ 
+ clrMapAttrs :: NameSpaces -> Element -> [(Text, Text)]
+-- 
+2.39.5 (Apple Git-154)
+

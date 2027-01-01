@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:sz w:val="24"/><w:color w:val="336699" w:themeColor="accent1"/></w:rPr><w:t>HasCachedVal</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="24"/><w:color w:themeColor="accent1"/></w:rPr><w:t>NoCachedVal</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

@@ -1,0 +1,358 @@
+From 9124c01afa12f9d5806bf2c421f304ea54b147a8 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Wed, 9 Dec 2026 23:02:31 +0800
+Subject: [PATCH] Capture DOCX numbering definitions and picture bullet media
+ under docx_style_data
+
+---
+ src/Text/Pandoc/Readers/Docx.hs           |   9 +-
+ src/Text/Pandoc/Readers/Docx/StyleData.hs | 224 +++++++++++++++++++++-
+ 2 files changed, 228 insertions(+), 5 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index 6aa160a90..c8a475325 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -60,7 +60,7 @@ module Text.Pandoc.Readers.Docx
+ 
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
+-import Control.Monad ( liftM, unless, forM_ )
++import Control.Monad ( liftM, unless, forM_, when )
+ import Control.Monad.Reader
+     ( asks,
+       MonadReader(local),
+@@ -94,8 +94,10 @@ import Text.Pandoc.Readers.Docx.StyleData
+     ( applySourceWrap
+     , emptyStyleSourceDoc
+     , installStyleSourceMeta
++    , NumberingPicBulletDef(..)
++    , NumberingSource(..)
+     , runStyleToSourceAttr
+-    , StyleSourceDoc
++    , StyleSourceDoc(..)
+     )
+ import Text.Pandoc.Shared
+ import Text.Pandoc.Walk
+@@ -1061,6 +1063,9 @@ bodyToOutput (Body bps) = do
+   -- Capture Meta is written last so user metadata cannot overwrite it.
+   opts <- asks docxOptions
+   src <- asks docxStyleSource
++  when (isEnabled Ext_docx_style_data opts) $
++    forM_ (maybe [] nsPicBullets (ssdNumberingSrc src)) $ \pb ->
++      (lift . lift) $ P.insertMedia (npbMediaPath pb) Nothing (npbBytes pb)
+   let meta' = if isEnabled Ext_docx_style_data opts
+                  then installStyleSourceMeta metaRefs src
+                  else metaRefs
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index 95e795ded..58adffd68 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -25,6 +25,12 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , ThemeFontScheme(..)
+   , SettingsSource(..)
+   , NumberingLevelRPr(..)
++  , NumberingLevelDef(..)
++  , NumberingAbstractDef(..)
++  , NumberingLvlOverrideDef(..)
++  , NumberingNumDef(..)
++  , NumberingPicBulletDef(..)
++  , NumberingSource(..)
+   , SourceContext(..)
+   , TableContext(..)
+   , ParaIndent(..)
+@@ -52,8 +58,9 @@ module Text.Pandoc.Readers.Docx.StyleData
+ 
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
++import qualified Data.ByteString.Lazy as BL
+ import Data.Foldable (toList)
+-import Data.List (find)
++import Data.List (find, stripPrefix)
+ import qualified Data.Map as M
+ import Data.Maybe (fromMaybe, isJust, mapMaybe, maybeToList)
+ import Data.Text (Text)
+@@ -81,11 +88,13 @@ import qualified Text.Pandoc.UTF8 as UTF8
+ import Text.Pandoc.XML.Light
+     ( Element(..)
+     , QName(..)
++    , elAttribs
+     , elChildren
+     , filterChildrenName
+     , findAttr
+     , parseXMLElement
+     )
++import qualified Text.Pandoc.XML.Light as XL
+ 
+ -- | Protocol name written to Meta. Independent of Pandoc AST version.
+ styleSourceProtocol :: Text
+@@ -265,6 +274,53 @@ data NumberingLevelRPr = NumberingLevelRPr
+   , nlrRPr      :: RunStyle
+   } deriving (Show)
+ 
++data NumberingLevelDef = NumberingLevelDef
++  { nldIlvl       :: Text
++  , nldStart      :: Maybe Text
++  , nldNumFmt     :: Maybe Text
++  , nldLvlText    :: Maybe Text
++  , nldLvlJc      :: Maybe Text
++  , nldSuff       :: Maybe Text
++  , nldPStyle     :: Maybe Text
++  , nldIsLgl      :: Bool
++  , nldLvlRestart :: Maybe Text
++  , nldPicBullet  :: Maybe Text
++  , nldPPr        :: Maybe ParaPropsSource
++  , nldRPr        :: Maybe RunStyle
++  } deriving (Show)
++
++data NumberingAbstractDef = NumberingAbstractDef
++  { nadId             :: Text
++  , nadMultiLevelType :: Maybe Text
++  , nadLevels         :: [NumberingLevelDef]
++  } deriving (Show)
++
++data NumberingLvlOverrideDef = NumberingLvlOverrideDef
++  { nloIlvl          :: Text
++  , nloStartOverride :: Maybe Text
++  , nloLvl           :: Maybe NumberingLevelDef
++  } deriving (Show)
++
++data NumberingNumDef = NumberingNumDef
++  { nndNumId     :: Text
++  , nndAbsNumId  :: Text
++  , nndOverrides :: [NumberingLvlOverrideDef]
++  } deriving (Show)
++
++data NumberingPicBulletDef = NumberingPicBulletDef
++  { npbId        :: Text
++  , npbTarget    :: Text
++  , npbMediaPath :: FilePath
++  , npbBytes     :: BL.ByteString
++  , npbStyle     :: Maybe Text
++  } deriving (Show)
++
++data NumberingSource = NumberingSource
++  { nsAbstractNums :: [NumberingAbstractDef]
++  , nsNums         :: [NumberingNumDef]
++  , nsPicBullets   :: [NumberingPicBulletDef]
++  } deriving (Show)
++
+ data TableContext = TableContext
+   { tcId          :: Int
+   , tcStyleId     :: Maybe Text
+@@ -306,6 +362,7 @@ data StyleSourceDoc = StyleSourceDoc
+   , ssdSettings       :: Maybe SettingsSource
+   , ssdPageLayout     :: Maybe PageLayoutSource
+   , ssdNumberingRPr   :: [NumberingLevelRPr]
++  , ssdNumberingSrc   :: Maybe NumberingSource
+   , ssdContexts       :: [SourceContext]
+   , ssdWarnings       :: [Text]
+   } deriving (Show)
+@@ -319,6 +376,7 @@ emptyStyleSourceDoc = StyleSourceDoc
+   , ssdSettings       = Nothing
+   , ssdPageLayout     = Nothing
+   , ssdNumberingRPr   = []
++  , ssdNumberingSrc   = Nothing
+   , ssdContexts       = []
+   , ssdWarnings       = []
+   }
+@@ -478,8 +536,7 @@ styleSourceToMetaValue doc conflict =
+     maybeToList (fmap (\t -> ("theme", themeToMeta t)) (ssdTheme doc)) ++
+     maybeToList (fmap (\s -> ("settings", settingsToMeta s)) (ssdSettings doc)) ++
+     maybeToList (fmap (\pl -> ("page-layout", pageLayoutToMeta pl)) (ssdPageLayout doc)) ++
+-    [ ("numbering", MetaMap $ M.singleton "levels"
+-        (MetaList $ map numberingToMeta (ssdNumberingRPr doc))) ] ++
++    [ ("numbering", numberingAllToMeta (ssdNumberingRPr doc) (ssdNumberingSrc doc)) ] ++
+     [ ("contexts", MetaMap $ M.fromList
+         [ (scId c, contextToMeta c) | c <- ssdContexts doc ]) ] ++
+     [ ("warnings", MetaList $ map MetaString (ssdWarnings doc))
+@@ -790,6 +847,67 @@ numberingToMeta n =
+     , ("rPr", rPrToMeta (nlrRPr n))
+     ]
+ 
++numberingAllToMeta :: [NumberingLevelRPr] -> Maybe NumberingSource -> MetaValue
++numberingAllToMeta lvls msrc =
++  let base = [ ("levels", MetaList $ map numberingToMeta lvls) ]
++      extra = case msrc of
++        Nothing -> []
++        Just s ->
++          [ ("abstractNums", MetaList $ map abstractDefToMeta (nsAbstractNums s))
++          | not (null (nsAbstractNums s)) ] ++
++          [ ("nums", MetaList $ map numDefToMeta (nsNums s))
++          | not (null (nsNums s)) ] ++
++          [ ("picBullets", MetaList $ map picBulletToMeta (nsPicBullets s))
++          | not (null (nsPicBullets s)) ]
++  in MetaMap $ M.fromList (base ++ extra)
++
++lvlDefToMeta :: NumberingLevelDef -> MetaValue
++lvlDefToMeta l =
++  MetaMap $ M.fromList $
++    [ ("ilvl", MetaString (nldIlvl l)) ] ++
++    optM "start" (nldStart l) ++
++    optM "numFmt" (nldNumFmt l) ++
++    optM "lvlText" (nldLvlText l) ++
++    optM "lvlJc" (nldLvlJc l) ++
++    optM "suff" (nldSuff l) ++
++    optM "pStyle" (nldPStyle l) ++
++    [ ("isLgl", MetaBool True) | nldIsLgl l ] ++
++    optM "lvlRestart" (nldLvlRestart l) ++
++    optM "lvlPicBulletId" (nldPicBullet l) ++
++    maybeToList (fmap (\pp -> ("pPr", pPrToMeta pp)) (nldPPr l)) ++
++    maybeToList (fmap (\rs -> ("rPr", rPrToMeta rs)) (nldRPr l))
++
++abstractDefToMeta :: NumberingAbstractDef -> MetaValue
++abstractDefToMeta a =
++  MetaMap $ M.fromList $
++    [ ("abstractNumId", MetaString (nadId a))
++    , ("levels", MetaList $ map lvlDefToMeta (nadLevels a))
++    ] ++ optM "multiLevelType" (nadMultiLevelType a)
++
++lvlOverrideToMeta :: NumberingLvlOverrideDef -> MetaValue
++lvlOverrideToMeta o =
++  MetaMap $ M.fromList $
++    [ ("ilvl", MetaString (nloIlvl o)) ] ++
++    optM "startOverride" (nloStartOverride o) ++
++    maybeToList (fmap (\l -> ("lvl", lvlDefToMeta l)) (nloLvl o))
++
++numDefToMeta :: NumberingNumDef -> MetaValue
++numDefToMeta n =
++  MetaMap $ M.fromList $
++    [ ("numId", MetaString (nndNumId n))
++    , ("abstractNumId", MetaString (nndAbsNumId n))
++    ] ++
++    [ ("lvlOverrides", MetaList $ map lvlOverrideToMeta (nndOverrides n))
++    | not (null (nndOverrides n)) ]
++
++picBulletToMeta :: NumberingPicBulletDef -> MetaValue
++picBulletToMeta p =
++  MetaMap $ M.fromList $
++    [ ("id", MetaString (npbId p))
++    , ("target", MetaString (npbTarget p))
++    , ("mediaPath", MetaString (T.pack (npbMediaPath p)))
++    ] ++ optM "style" (npbStyle p)
++
+ contextToMeta :: SourceContext -> MetaValue
+ contextToMeta c =
+   MetaMap $ M.fromList $
+@@ -852,6 +970,7 @@ extractBaseStyleSource archive docXmlPath =
+       settings = parseSettingsPart archive settingsPath
+       pageLayout = parsePageLayout archive docXmlPath
+       numbering = parseNumberingRPr archive numberingPath
++      numberingSrc = parseNumberingSource archive numberingPath
+       missingTheme =
+         [ "theme part not found via officeDocument relationships"
+         | maybe True null themePath ]
+@@ -863,6 +982,7 @@ extractBaseStyleSource archive docXmlPath =
+        , ssdSettings       = settings
+        , ssdPageLayout     = pageLayout
+        , ssdNumberingRPr   = numbering
++       , ssdNumberingSrc   = numberingSrc
+        , ssdContexts       = []
+        , ssdWarnings       = warns ++ styleWarns ++ missingTheme
+        }
+@@ -1300,4 +1420,102 @@ lvlToRPr ns absId el = do
+         , nlrRPr = elemToRunStyle ns el Nothing
+         }
+ 
++parseNumberingSource :: Archive -> Maybe FilePath -> Maybe NumberingSource
++parseNumberingSource _ Nothing = Nothing
++parseNumberingSource archive (Just fp) = do
++  root <- archiveElement archive fp
++  let ns = elemToNameSpaces root
++      absEls = findWmlChildren "abstractNum" root
++               ++ filter (not . isWmlElem "abstractNum") (findChildrenByName ns "w" "abstractNum" root)
++      numEls = findWmlChildren "num" root
++               ++ filter (not . isWmlElem "num") (findChildrenByName ns "w" "num" root)
++      picEls = findWmlChildren "numPicBullet" root
++               ++ filter (not . isWmlElem "numPicBullet") (findChildrenByName ns "w" "numPicBullet" root)
++      rels = parsePartRels archive fp
++      absNums = mapMaybe (parseAbstractNumDef ns) absEls
++      nums = mapMaybe (parseNumDef ns) numEls
++      pics = mapMaybe (parsePicBulletDef archive fp rels ns) picEls
++  return $ NumberingSource absNums nums pics
++
++parsePartRels :: Archive -> FilePath -> [(Text, FilePath)]
++parsePartRels archive partPath =
++  let dir = takeDirectory partPath
++      relsPath = dir </> "_rels" </> takeFileName partPath ++ ".rels"
++  in case (findEntryByPath (normalise relsPath) archive <|> findEntryByPath relsPath archive) >>= parseEntryXml of
++       Nothing -> []
++       Just relsEl ->
++         let rels = filterChildrenName (\n -> qName n == "Relationship") relsEl
++         in mapMaybe (\r -> do
++              rid <- findAttr (QName "Id" Nothing Nothing) r
++              tgt <- findAttr (QName "Target" Nothing Nothing) r
++              let mode = findAttr (QName "TargetMode" Nothing Nothing) r
++              if mode == Just "External"
++                 then Nothing
++                 else Just (rid, resolveRelTarget partPath (T.unpack tgt))) rels
++
++parseLevelDef :: NameSpaces -> Element -> Maybe NumberingLevelDef
++parseLevelDef ns el = do
++  ilvl <- findWmlAttr "ilvl" el <|> findAttrByName ns "w" "ilvl" el
++  let start = wmlChild ns "start" el >>= wmlAttr ns "val"
++      numFmt = wmlChild ns "numFmt" el >>= wmlAttr ns "val"
++      lvlText = wmlChild ns "lvlText" el >>= wmlAttr ns "val"
++      lvlJc = wmlChild ns "lvlJc" el >>= wmlAttr ns "val"
++      suff = wmlChild ns "suff" el >>= wmlAttr ns "val"
++      pStyle = wmlChild ns "pStyle" el >>= wmlAttr ns "val"
++      isLgl = isJust (wmlChild ns "isLgl" el)
++      lvlRestart = wmlChild ns "lvlRestart" el >>= wmlAttr ns "val"
++      picId = wmlChild ns "lvlPicBulletId" el >>= wmlAttr ns "val"
++      pPr = wmlChild ns "pPr" el >>= parseParaProps ns
++      rPr = fmap (\_ -> elemToRunStyle ns el Nothing) (wmlChild ns "rPr" el)
++  return $ NumberingLevelDef ilvl start numFmt lvlText lvlJc suff pStyle isLgl lvlRestart picId pPr rPr
++
++parseAbstractNumDef :: NameSpaces -> Element -> Maybe NumberingAbstractDef
++parseAbstractNumDef ns el = do
++  aid <- findWmlAttr "abstractNumId" el <|> findAttrByName ns "w" "abstractNumId" el
++  let mlt = wmlChild ns "multiLevelType" el >>= wmlAttr ns "val"
++      lvls = mapMaybe (parseLevelDef ns) (findWmlChildren "lvl" el ++ filter (not . isWmlElem "lvl") (findChildrenByName ns "w" "lvl" el))
++  return $ NumberingAbstractDef aid mlt lvls
++
++parseNumDef :: NameSpaces -> Element -> Maybe NumberingNumDef
++parseNumDef ns el = do
++  nid <- findWmlAttr "numId" el <|> findAttrByName ns "w" "numId" el
++  aid <- wmlChild ns "abstractNumId" el >>= wmlAttr ns "val"
++  let ovs = mapMaybe parseOv (findWmlChildren "lvlOverride" el ++ filter (not . isWmlElem "lvlOverride") (findChildrenByName ns "w" "lvlOverride" el))
++      parseOv o = do
++        il <- findWmlAttr "ilvl" o <|> findAttrByName ns "w" "ilvl" o
++        let so = wmlChild ns "startOverride" o >>= wmlAttr ns "val"
++            lv = wmlChild ns "lvl" o >>= parseLevelDef ns
++        return $ NumberingLvlOverrideDef il so lv
++  return $ NumberingNumDef nid aid ovs
++
++findAttrLocal :: Text -> Element -> Maybe Text
++findAttrLocal name el =
++  case find (\a -> qName (XL.attrKey a) == name) (elAttribs el) of
++    Just a  -> Just (XL.attrVal a)
++    Nothing -> Nothing
++
++parsePicBulletDef :: Archive -> FilePath -> [(Text, FilePath)] -> NameSpaces -> Element -> Maybe NumberingPicBulletDef
++parsePicBulletDef archive _partPath rels ns el = do
++  pid <- findWmlAttr "numPicBulletId" el
++         <|> findAttrByName ns "w" "numPicBulletId" el
++         <|> findAttrLocal "numPicBulletId" el
++  let ims = findElementsByQName "imagedata" el ++ findElementsByQName "blip" el
++  rid <- foldr (<|>) Nothing (map (\e -> findAttrLocal "id" e <|> findAttrLocal "embed" e) ims)
++  archPath <- lookup rid rels
++  entry <- findEntryByPath archPath archive
++  let mediaName = fromMaybe archPath (stripPrefix "word/" archPath)
++      shapes = findElementsByQName "shape" el
++      st = foldr (<|>) Nothing (map (findAttrLocal "style") shapes)
++  return $ NumberingPicBulletDef
++    { npbId = pid
++    , npbTarget = T.pack mediaName
++    , npbMediaPath = mediaName
++    , npbBytes = fromEntry entry
++    , npbStyle = st
++    }
++
++findElementsByQName :: Text -> Element -> [Element]
++findElementsByQName name el =
++  [el | qName (elName el) == name] ++ concatMap (findElementsByQName name) (elChildren el)
++
+ 
+-- 
+2.39.5 (Apple Git-154)
+

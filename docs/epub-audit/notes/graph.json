@@ -1,0 +1,1315 @@
+{
+ "before-preview/Notes-js.epub": [
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-1",
+   "target": "EPUB/Text/notes.xhtml#fn-7",
+   "back": [
+    "ch001.xhtml#fnref-7-1"
+   ],
+   "label": "一/1",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-8-1",
+   "target": "EPUB/Text/notes.xhtml#fn-8",
+   "back": [
+    "ch001.xhtml#fnref-8-1"
+   ],
+   "label": "二/2",
+   "bodyHash": "efee3d1cb6ab300ce73d16ed1565603b5aa53fca58cd96b854b254d22b32742c",
+   "errors": [
+    "编号",
+    "注体"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-2",
+   "target": "EPUB/Text/notes.xhtml#fn-7",
+   "back": [
+    "ch001.xhtml#fnref-7-1"
+   ],
+   "label": "三/1",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": [
+    "返回错点",
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-7-1",
+   "target": "EPUB/Text/notes.xhtml#en-7",
+   "back": [
+    "ch001.xhtml#enref-7-1"
+   ],
+   "label": "I/I",
+   "bodyHash": "d0148b4000d0312e3bcf72418f6bcfa7d325debfb5bcbfd6103e6931ee1342d9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch002.xhtml#fnref-9-1",
+   "target": "EPUB/Text/notes.xhtml#fn-9",
+   "back": [
+    "ch002.xhtml#fnref-9-1"
+   ],
+   "label": "A/3",
+   "bodyHash": "5fe51f5ca6003ffb897fbcc86f1c9a83e36c1ccc9289d4245dd02fd7985bfa2f",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "errors": [
+    "引用缺失或上下文错位"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch002.xhtml#enref-8-1",
+   "target": "EPUB/Text/notes.xhtml#en-8",
+   "back": [
+    "ch002.xhtml#enref-8-1"
+   ],
+   "label": "II/II",
+   "bodyHash": "6220749c0cb9f888ec9b98c775a21bdafc4214414fa5f9c6b7189b2edfc6bd24",
+   "errors": []
+  }
+ ],
+ "before-preview/Notes-go.epub": [
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-1",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-1",
+   "back": [
+    "ch001.xhtml#xp-ref-1"
+   ],
+   "label": "一/一",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-2",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-2",
+   "back": [
+    "ch001.xhtml#xp-ref-2"
+   ],
+   "label": "二/二",
+   "bodyHash": "efee3d1cb6ab300ce73d16ed1565603b5aa53fca58cd96b854b254d22b32742c",
+   "errors": [
+    "编号",
+    "注体"
+   ]
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-3",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-3",
+   "back": [
+    "ch001.xhtml#xp-ref-3"
+   ],
+   "label": "三/三",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-4",
+   "target": "EPUB/text/ch002.xhtml#xp-endnote-4",
+   "back": [
+    "ch001.xhtml#xp-ref-4"
+   ],
+   "label": "I/I",
+   "bodyHash": "d0148b4000d0312e3bcf72418f6bcfa7d325debfb5bcbfd6103e6931ee1342d9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch002.xhtml#xp-ref-5",
+   "target": "EPUB/text/ch002.xhtml#xp-footnote-5",
+   "back": [
+    "ch002.xhtml#xp-ref-5"
+   ],
+   "label": "A/A",
+   "bodyHash": "5fe51f5ca6003ffb897fbcc86f1c9a83e36c1ccc9289d4245dd02fd7985bfa2f",
+   "errors": [
+    "列表"
+   ]
+  },
+  {
+   "errors": [
+    "引用缺失或上下文错位"
+   ]
+  },
+  {
+   "ref": "EPUB/text/ch002.xhtml#xp-ref-6",
+   "target": "EPUB/text/ch002.xhtml#xp-endnote-6",
+   "back": [
+    "ch002.xhtml#xp-ref-6"
+   ],
+   "label": "II/II",
+   "bodyHash": "6220749c0cb9f888ec9b98c775a21bdafc4214414fa5f9c6b7189b2edfc6bd24",
+   "errors": []
+  }
+ ],
+ "before-preview/C11-脚注与尾注-js.epub": [
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-2-1",
+   "target": "EPUB/Text/notes.xhtml#fn-2",
+   "back": [
+    "ch001.xhtml#fnref-2-1"
+   ],
+   "label": "①/1",
+   "bodyHash": "896ea83baf68815951c92b55aea49cce6fa163e05da0dc3d1a074404a977fd0e",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-3-1",
+   "target": "EPUB/Text/notes.xhtml#fn-3",
+   "back": [
+    "ch001.xhtml#fnref-3-1"
+   ],
+   "label": "②/2",
+   "bodyHash": "c2de0a78a5cdde8433d90c9459a18749743dae14f7d55084f93705fa616ae566",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-4-1",
+   "target": "EPUB/Text/notes.xhtml#fn-4",
+   "back": [
+    "ch001.xhtml#fnref-4-1"
+   ],
+   "label": "③/3",
+   "bodyHash": "9c00c75a8c3149d4c1af05417723ce16c866f143153a7eae56ed6cdc73898a62",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-5-1",
+   "target": "EPUB/Text/notes.xhtml#fn-5",
+   "back": [
+    "ch001.xhtml#fnref-5-1"
+   ],
+   "label": "④/4",
+   "bodyHash": "9f27a526c16f7023ec5c88050e9dd64be80b5c79a7ec5f7e161565b798092da2",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-6-1",
+   "target": "EPUB/Text/notes.xhtml#fn-6",
+   "back": [
+    "ch001.xhtml#fnref-6-1"
+   ],
+   "label": "⑤/5",
+   "bodyHash": "022945a1fca0f2cb7cb4fe3ab1a6e59fe7e2e33afb130f97c5c665f07c106c9d",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-1",
+   "target": "EPUB/Text/notes.xhtml#fn-7",
+   "back": [
+    "ch001.xhtml#fnref-7-1"
+   ],
+   "label": "1/6",
+   "bodyHash": "1cfdb7ff2c51284da8292144bebf320b00197d7141ca7d05ffcdf3d1c3a0dd94",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-8-1",
+   "target": "EPUB/Text/notes.xhtml#fn-8",
+   "back": [
+    "ch001.xhtml#fnref-8-1"
+   ],
+   "label": "2/7",
+   "bodyHash": "e3a788937746424a6687beac383fc3a8f7ca0c4883beab6db40a124a7635c536",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-1-1",
+   "target": "EPUB/Text/ch001.xhtml#en-1",
+   "back": [
+    "#enref-1-1"
+   ],
+   "label": "i/i",
+   "bodyHash": "07a4ad9518ee9e6c295c6fd55bb65ae14c2f4e9fc7064b81a60d839b5fdd0608",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-2-1",
+   "target": "EPUB/Text/ch001.xhtml#en-2",
+   "back": [
+    "#enref-2-1"
+   ],
+   "label": "ii/ii",
+   "bodyHash": "bf446415d728ce2b9a6dfd6e0c06e0a6c5ff593d1b1da4a31496577ad40e517f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-9-1",
+   "target": "EPUB/Text/notes.xhtml#fn-9",
+   "back": [
+    "ch001.xhtml#fnref-9-1"
+   ],
+   "label": "1/8",
+   "bodyHash": "0d9c5fab4edacf80c80fe5da488ba8443e51cb6a20b8bbd963142ea6e3b3c8cb",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-10-1",
+   "target": "EPUB/Text/notes.xhtml#fn-10",
+   "back": [
+    "ch001.xhtml#fnref-10-1"
+   ],
+   "label": "2/9",
+   "bodyHash": "5f14e8a070e8508d77edcbf9267af45f69b8359a21b6790ae8c968768ee403c8",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-11-1",
+   "target": "EPUB/Text/notes.xhtml#fn-11",
+   "back": [
+    "ch001.xhtml#fnref-11-1"
+   ],
+   "label": "3/10",
+   "bodyHash": "96a17272bf041793047ceff9cb3c34233568bf82de23fe8b39a6365bd1c128dd",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-12-1",
+   "target": "EPUB/Text/notes.xhtml#fn-12",
+   "back": [
+    "ch001.xhtml#fnref-12-1"
+   ],
+   "label": "4/11",
+   "bodyHash": "62e79bf6526c979aaa6f9c1dd7347b82726986b5fedeb377e13245ac8c223070",
+   "errors": [
+    "编号"
+   ]
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-3-1",
+   "target": "EPUB/Text/ch001.xhtml#en-3",
+   "back": [
+    "#enref-3-1"
+   ],
+   "label": "iii/iii",
+   "bodyHash": "2f46d9139f5c81c45c855dc031bec5b677caa75bb821a254add94a8c361c70eb",
+   "errors": []
+  }
+ ],
+ "before-preview/C11-脚注与尾注-go.epub": [
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-1",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-1",
+   "back": [
+    "ch001.xhtml#xp-ref-1"
+   ],
+   "label": "①/①",
+   "bodyHash": "896ea83baf68815951c92b55aea49cce6fa163e05da0dc3d1a074404a977fd0e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-2",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-2",
+   "back": [
+    "ch001.xhtml#xp-ref-2"
+   ],
+   "label": "②/②",
+   "bodyHash": "c2de0a78a5cdde8433d90c9459a18749743dae14f7d55084f93705fa616ae566",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-3",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-3",
+   "back": [
+    "ch001.xhtml#xp-ref-3"
+   ],
+   "label": "③/③",
+   "bodyHash": "9c00c75a8c3149d4c1af05417723ce16c866f143153a7eae56ed6cdc73898a62",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-4",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-4",
+   "back": [
+    "ch001.xhtml#xp-ref-4"
+   ],
+   "label": "④/④",
+   "bodyHash": "9f27a526c16f7023ec5c88050e9dd64be80b5c79a7ec5f7e161565b798092da2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-5",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-5",
+   "back": [
+    "ch001.xhtml#xp-ref-5"
+   ],
+   "label": "⑤/⑤",
+   "bodyHash": "022945a1fca0f2cb7cb4fe3ab1a6e59fe7e2e33afb130f97c5c665f07c106c9d",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-6",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-6",
+   "back": [
+    "ch001.xhtml#xp-ref-6"
+   ],
+   "label": "1/1",
+   "bodyHash": "1cfdb7ff2c51284da8292144bebf320b00197d7141ca7d05ffcdf3d1c3a0dd94",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-7",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-7",
+   "back": [
+    "ch001.xhtml#xp-ref-7"
+   ],
+   "label": "2/2",
+   "bodyHash": "e3a788937746424a6687beac383fc3a8f7ca0c4883beab6db40a124a7635c536",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-8",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-8",
+   "back": [
+    "ch001.xhtml#xp-ref-8"
+   ],
+   "label": "i/i",
+   "bodyHash": "07a4ad9518ee9e6c295c6fd55bb65ae14c2f4e9fc7064b81a60d839b5fdd0608",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-9",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-9",
+   "back": [
+    "ch001.xhtml#xp-ref-9"
+   ],
+   "label": "ii/ii",
+   "bodyHash": "bf446415d728ce2b9a6dfd6e0c06e0a6c5ff593d1b1da4a31496577ad40e517f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-10",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-10",
+   "back": [
+    "ch001.xhtml#xp-ref-10"
+   ],
+   "label": "1/1",
+   "bodyHash": "0d9c5fab4edacf80c80fe5da488ba8443e51cb6a20b8bbd963142ea6e3b3c8cb",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-11",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-11",
+   "back": [
+    "ch001.xhtml#xp-ref-11"
+   ],
+   "label": "2/2",
+   "bodyHash": "5f14e8a070e8508d77edcbf9267af45f69b8359a21b6790ae8c968768ee403c8",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-12",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-12",
+   "back": [
+    "ch001.xhtml#xp-ref-12"
+   ],
+   "label": "3/3",
+   "bodyHash": "96a17272bf041793047ceff9cb3c34233568bf82de23fe8b39a6365bd1c128dd",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-13",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-13",
+   "back": [
+    "ch001.xhtml#xp-ref-13"
+   ],
+   "label": "4/4",
+   "bodyHash": "62e79bf6526c979aaa6f9c1dd7347b82726986b5fedeb377e13245ac8c223070",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-14",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-14",
+   "back": [
+    "ch001.xhtml#xp-ref-14"
+   ],
+   "label": "iii/iii",
+   "bodyHash": "2f46d9139f5c81c45c855dc031bec5b677caa75bb821a254add94a8c361c70eb",
+   "errors": []
+  }
+ ],
+ "final-preview/Notes-js.epub": [
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-1",
+   "target": "EPUB/Text/notes.xhtml#fn-7",
+   "back": [
+    "ch001.xhtml#fnref-7-1"
+   ],
+   "label": "一/一",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-8-1",
+   "target": "EPUB/Text/notes.xhtml#fn-8",
+   "back": [
+    "ch001.xhtml#fnref-8-1"
+   ],
+   "label": "※/※",
+   "bodyHash": "9a07d747a63af88587ff9c042900d72f26481f9093daac499b2e3bfa4f218cb9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-ref-3-1",
+   "target": "EPUB/Text/notes.xhtml#fn-7-ref-3",
+   "back": [
+    "ch001.xhtml#fnref-7-ref-3-1"
+   ],
+   "label": "二/二",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-7-1",
+   "target": "EPUB/Text/notes.xhtml#en-7",
+   "back": [
+    "ch001.xhtml#enref-7-1"
+   ],
+   "label": "I/I",
+   "bodyHash": "d0148b4000d0312e3bcf72418f6bcfa7d325debfb5bcbfd6103e6931ee1342d9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch002.xhtml#fnref-9-1",
+   "target": "EPUB/Text/notes.xhtml#fn-9",
+   "back": [
+    "ch002.xhtml#fnref-9-1"
+   ],
+   "label": "A/A",
+   "bodyHash": "5fe51f5ca6003ffb897fbcc86f1c9a83e36c1ccc9289d4245dd02fd7985bfa2f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch002.xhtml#fnref-10-1",
+   "target": "EPUB/Text/notes.xhtml#fn-10",
+   "back": [
+    "ch002.xhtml#fnref-10-1"
+   ],
+   "label": "B/B",
+   "bodyHash": "ca56f1f7fd1514c333b2a55e66a0a73ab7465c74a5fce3b6b1b92fe74a99b83e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch002.xhtml#enref-8-1",
+   "target": "EPUB/Text/notes.xhtml#en-8",
+   "back": [
+    "ch002.xhtml#enref-8-1"
+   ],
+   "label": "II/II",
+   "bodyHash": "6220749c0cb9f888ec9b98c775a21bdafc4214414fa5f9c6b7189b2edfc6bd24",
+   "errors": []
+  }
+ ],
+ "final-preview/Notes-go.epub": [
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-1",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-1",
+   "back": [
+    "ch001.xhtml#xp-ref-1"
+   ],
+   "label": "一/一",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-2",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-2",
+   "back": [
+    "ch001.xhtml#xp-ref-2"
+   ],
+   "label": "※/※",
+   "bodyHash": "9a07d747a63af88587ff9c042900d72f26481f9093daac499b2e3bfa4f218cb9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-3",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-3",
+   "back": [
+    "ch001.xhtml#xp-ref-3"
+   ],
+   "label": "二/二",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-4",
+   "target": "EPUB/text/ch002.xhtml#xp-endnote-4",
+   "back": [
+    "ch001.xhtml#xp-ref-4"
+   ],
+   "label": "I/I",
+   "bodyHash": "d0148b4000d0312e3bcf72418f6bcfa7d325debfb5bcbfd6103e6931ee1342d9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch002.xhtml#xp-ref-5",
+   "target": "EPUB/text/ch002.xhtml#xp-footnote-5",
+   "back": [
+    "ch002.xhtml#xp-ref-5"
+   ],
+   "label": "A/A",
+   "bodyHash": "5fe51f5ca6003ffb897fbcc86f1c9a83e36c1ccc9289d4245dd02fd7985bfa2f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch002.xhtml#xp-ref-6",
+   "target": "EPUB/text/ch002.xhtml#xp-footnote-6",
+   "back": [
+    "ch002.xhtml#xp-ref-6"
+   ],
+   "label": "B/B",
+   "bodyHash": "ca56f1f7fd1514c333b2a55e66a0a73ab7465c74a5fce3b6b1b92fe74a99b83e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch002.xhtml#xp-ref-7",
+   "target": "EPUB/text/ch002.xhtml#xp-endnote-7",
+   "back": [
+    "ch002.xhtml#xp-ref-7"
+   ],
+   "label": "II/II",
+   "bodyHash": "6220749c0cb9f888ec9b98c775a21bdafc4214414fa5f9c6b7189b2edfc6bd24",
+   "errors": []
+  }
+ ],
+ "final-preview/C11-脚注与尾注-js.epub": [
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-2-1",
+   "target": "EPUB/Text/notes.xhtml#fn-2",
+   "back": [
+    "ch001.xhtml#fnref-2-1"
+   ],
+   "label": "①/①",
+   "bodyHash": "896ea83baf68815951c92b55aea49cce6fa163e05da0dc3d1a074404a977fd0e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-3-1",
+   "target": "EPUB/Text/notes.xhtml#fn-3",
+   "back": [
+    "ch001.xhtml#fnref-3-1"
+   ],
+   "label": "②/②",
+   "bodyHash": "c2de0a78a5cdde8433d90c9459a18749743dae14f7d55084f93705fa616ae566",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-4-1",
+   "target": "EPUB/Text/notes.xhtml#fn-4",
+   "back": [
+    "ch001.xhtml#fnref-4-1"
+   ],
+   "label": "③/③",
+   "bodyHash": "9c00c75a8c3149d4c1af05417723ce16c866f143153a7eae56ed6cdc73898a62",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-5-1",
+   "target": "EPUB/Text/notes.xhtml#fn-5",
+   "back": [
+    "ch001.xhtml#fnref-5-1"
+   ],
+   "label": "④/④",
+   "bodyHash": "9f27a526c16f7023ec5c88050e9dd64be80b5c79a7ec5f7e161565b798092da2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-6-1",
+   "target": "EPUB/Text/notes.xhtml#fn-6",
+   "back": [
+    "ch001.xhtml#fnref-6-1"
+   ],
+   "label": "⑤/⑤",
+   "bodyHash": "022945a1fca0f2cb7cb4fe3ab1a6e59fe7e2e33afb130f97c5c665f07c106c9d",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-1",
+   "target": "EPUB/Text/notes.xhtml#fn-7",
+   "back": [
+    "ch001.xhtml#fnref-7-1"
+   ],
+   "label": "1/1",
+   "bodyHash": "1cfdb7ff2c51284da8292144bebf320b00197d7141ca7d05ffcdf3d1c3a0dd94",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-8-1",
+   "target": "EPUB/Text/notes.xhtml#fn-8",
+   "back": [
+    "ch001.xhtml#fnref-8-1"
+   ],
+   "label": "2/2",
+   "bodyHash": "e3a788937746424a6687beac383fc3a8f7ca0c4883beab6db40a124a7635c536",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-1-1",
+   "target": "EPUB/Text/ch001.xhtml#en-1",
+   "back": [
+    "#enref-1-1"
+   ],
+   "label": "i/i",
+   "bodyHash": "07a4ad9518ee9e6c295c6fd55bb65ae14c2f4e9fc7064b81a60d839b5fdd0608",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-2-1",
+   "target": "EPUB/Text/ch001.xhtml#en-2",
+   "back": [
+    "#enref-2-1"
+   ],
+   "label": "ii/ii",
+   "bodyHash": "bf446415d728ce2b9a6dfd6e0c06e0a6c5ff593d1b1da4a31496577ad40e517f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-9-1",
+   "target": "EPUB/Text/notes.xhtml#fn-9",
+   "back": [
+    "ch001.xhtml#fnref-9-1"
+   ],
+   "label": "1/1",
+   "bodyHash": "0d9c5fab4edacf80c80fe5da488ba8443e51cb6a20b8bbd963142ea6e3b3c8cb",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-10-1",
+   "target": "EPUB/Text/notes.xhtml#fn-10",
+   "back": [
+    "ch001.xhtml#fnref-10-1"
+   ],
+   "label": "2/2",
+   "bodyHash": "5f14e8a070e8508d77edcbf9267af45f69b8359a21b6790ae8c968768ee403c8",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-11-1",
+   "target": "EPUB/Text/notes.xhtml#fn-11",
+   "back": [
+    "ch001.xhtml#fnref-11-1"
+   ],
+   "label": "3/3",
+   "bodyHash": "96a17272bf041793047ceff9cb3c34233568bf82de23fe8b39a6365bd1c128dd",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-12-1",
+   "target": "EPUB/Text/notes.xhtml#fn-12",
+   "back": [
+    "ch001.xhtml#fnref-12-1"
+   ],
+   "label": "4/4",
+   "bodyHash": "62e79bf6526c979aaa6f9c1dd7347b82726986b5fedeb377e13245ac8c223070",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-3-1",
+   "target": "EPUB/Text/ch001.xhtml#en-3",
+   "back": [
+    "#enref-3-1"
+   ],
+   "label": "iii/iii",
+   "bodyHash": "2f46d9139f5c81c45c855dc031bec5b677caa75bb821a254add94a8c361c70eb",
+   "errors": []
+  }
+ ],
+ "final-preview/C11-脚注与尾注-go.epub": [
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-1",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-1",
+   "back": [
+    "ch001.xhtml#xp-ref-1"
+   ],
+   "label": "①/①",
+   "bodyHash": "896ea83baf68815951c92b55aea49cce6fa163e05da0dc3d1a074404a977fd0e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-2",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-2",
+   "back": [
+    "ch001.xhtml#xp-ref-2"
+   ],
+   "label": "②/②",
+   "bodyHash": "c2de0a78a5cdde8433d90c9459a18749743dae14f7d55084f93705fa616ae566",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-3",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-3",
+   "back": [
+    "ch001.xhtml#xp-ref-3"
+   ],
+   "label": "③/③",
+   "bodyHash": "9c00c75a8c3149d4c1af05417723ce16c866f143153a7eae56ed6cdc73898a62",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-4",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-4",
+   "back": [
+    "ch001.xhtml#xp-ref-4"
+   ],
+   "label": "④/④",
+   "bodyHash": "9f27a526c16f7023ec5c88050e9dd64be80b5c79a7ec5f7e161565b798092da2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-5",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-5",
+   "back": [
+    "ch001.xhtml#xp-ref-5"
+   ],
+   "label": "⑤/⑤",
+   "bodyHash": "022945a1fca0f2cb7cb4fe3ab1a6e59fe7e2e33afb130f97c5c665f07c106c9d",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-6",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-6",
+   "back": [
+    "ch001.xhtml#xp-ref-6"
+   ],
+   "label": "1/1",
+   "bodyHash": "1cfdb7ff2c51284da8292144bebf320b00197d7141ca7d05ffcdf3d1c3a0dd94",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-7",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-7",
+   "back": [
+    "ch001.xhtml#xp-ref-7"
+   ],
+   "label": "2/2",
+   "bodyHash": "e3a788937746424a6687beac383fc3a8f7ca0c4883beab6db40a124a7635c536",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-8",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-8",
+   "back": [
+    "ch001.xhtml#xp-ref-8"
+   ],
+   "label": "i/i",
+   "bodyHash": "07a4ad9518ee9e6c295c6fd55bb65ae14c2f4e9fc7064b81a60d839b5fdd0608",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-9",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-9",
+   "back": [
+    "ch001.xhtml#xp-ref-9"
+   ],
+   "label": "ii/ii",
+   "bodyHash": "bf446415d728ce2b9a6dfd6e0c06e0a6c5ff593d1b1da4a31496577ad40e517f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-10",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-10",
+   "back": [
+    "ch001.xhtml#xp-ref-10"
+   ],
+   "label": "1/1",
+   "bodyHash": "0d9c5fab4edacf80c80fe5da488ba8443e51cb6a20b8bbd963142ea6e3b3c8cb",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-11",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-11",
+   "back": [
+    "ch001.xhtml#xp-ref-11"
+   ],
+   "label": "2/2",
+   "bodyHash": "5f14e8a070e8508d77edcbf9267af45f69b8359a21b6790ae8c968768ee403c8",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-12",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-12",
+   "back": [
+    "ch001.xhtml#xp-ref-12"
+   ],
+   "label": "3/3",
+   "bodyHash": "96a17272bf041793047ceff9cb3c34233568bf82de23fe8b39a6365bd1c128dd",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-13",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-13",
+   "back": [
+    "ch001.xhtml#xp-ref-13"
+   ],
+   "label": "4/4",
+   "bodyHash": "62e79bf6526c979aaa6f9c1dd7347b82726986b5fedeb377e13245ac8c223070",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-14",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-14",
+   "back": [
+    "ch001.xhtml#xp-ref-14"
+   ],
+   "label": "iii/iii",
+   "bodyHash": "2f46d9139f5c81c45c855dc031bec5b677caa75bb821a254add94a8c361c70eb",
+   "errors": []
+  }
+ ],
+ "final/Notes-js.epub": [
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-1",
+   "target": "EPUB/Text/notes.xhtml#fn-7",
+   "back": [
+    "ch001.xhtml#fnref-7-1"
+   ],
+   "label": "一/一",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-8-1",
+   "target": "EPUB/Text/notes.xhtml#fn-8",
+   "back": [
+    "ch001.xhtml#fnref-8-1"
+   ],
+   "label": "※/※",
+   "bodyHash": "9a07d747a63af88587ff9c042900d72f26481f9093daac499b2e3bfa4f218cb9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-ref-3-1",
+   "target": "EPUB/Text/notes.xhtml#fn-7-ref-3",
+   "back": [
+    "ch001.xhtml#fnref-7-ref-3-1"
+   ],
+   "label": "二/二",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-7-1",
+   "target": "EPUB/Text/notes.xhtml#en-7",
+   "back": [
+    "ch001.xhtml#enref-7-1"
+   ],
+   "label": "I/I",
+   "bodyHash": "d0148b4000d0312e3bcf72418f6bcfa7d325debfb5bcbfd6103e6931ee1342d9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch002.xhtml#fnref-9-1",
+   "target": "EPUB/Text/notes.xhtml#fn-9",
+   "back": [
+    "ch002.xhtml#fnref-9-1"
+   ],
+   "label": "A/A",
+   "bodyHash": "5fe51f5ca6003ffb897fbcc86f1c9a83e36c1ccc9289d4245dd02fd7985bfa2f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch002.xhtml#fnref-10-1",
+   "target": "EPUB/Text/notes.xhtml#fn-10",
+   "back": [
+    "ch002.xhtml#fnref-10-1"
+   ],
+   "label": "B/B",
+   "bodyHash": "ca56f1f7fd1514c333b2a55e66a0a73ab7465c74a5fce3b6b1b92fe74a99b83e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch002.xhtml#enref-8-1",
+   "target": "EPUB/Text/notes.xhtml#en-8",
+   "back": [
+    "ch002.xhtml#enref-8-1"
+   ],
+   "label": "II/II",
+   "bodyHash": "6220749c0cb9f888ec9b98c775a21bdafc4214414fa5f9c6b7189b2edfc6bd24",
+   "errors": []
+  }
+ ],
+ "final/Notes-go.epub": [
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-1",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-1",
+   "back": [
+    "ch001.xhtml#xp-ref-1"
+   ],
+   "label": "一/一",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-2",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-2",
+   "back": [
+    "ch001.xhtml#xp-ref-2"
+   ],
+   "label": "※/※",
+   "bodyHash": "9a07d747a63af88587ff9c042900d72f26481f9093daac499b2e3bfa4f218cb9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-3",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-3",
+   "back": [
+    "ch001.xhtml#xp-ref-3"
+   ],
+   "label": "二/二",
+   "bodyHash": "500839d5510d6fd31efe351ce4df6b3dda009e6509363b3bad7981e83604eab2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-4",
+   "target": "EPUB/text/ch002.xhtml#xp-endnote-4",
+   "back": [
+    "ch001.xhtml#xp-ref-4"
+   ],
+   "label": "I/I",
+   "bodyHash": "d0148b4000d0312e3bcf72418f6bcfa7d325debfb5bcbfd6103e6931ee1342d9",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch002.xhtml#xp-ref-5",
+   "target": "EPUB/text/ch002.xhtml#xp-footnote-5",
+   "back": [
+    "ch002.xhtml#xp-ref-5"
+   ],
+   "label": "A/A",
+   "bodyHash": "5fe51f5ca6003ffb897fbcc86f1c9a83e36c1ccc9289d4245dd02fd7985bfa2f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch002.xhtml#xp-ref-6",
+   "target": "EPUB/text/ch002.xhtml#xp-footnote-6",
+   "back": [
+    "ch002.xhtml#xp-ref-6"
+   ],
+   "label": "B/B",
+   "bodyHash": "ca56f1f7fd1514c333b2a55e66a0a73ab7465c74a5fce3b6b1b92fe74a99b83e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch002.xhtml#xp-ref-7",
+   "target": "EPUB/text/ch002.xhtml#xp-endnote-7",
+   "back": [
+    "ch002.xhtml#xp-ref-7"
+   ],
+   "label": "II/II",
+   "bodyHash": "6220749c0cb9f888ec9b98c775a21bdafc4214414fa5f9c6b7189b2edfc6bd24",
+   "errors": []
+  }
+ ],
+ "final/C11-脚注与尾注-js.epub": [
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-2-1",
+   "target": "EPUB/Text/notes.xhtml#fn-2",
+   "back": [
+    "ch001.xhtml#fnref-2-1"
+   ],
+   "label": "①/①",
+   "bodyHash": "896ea83baf68815951c92b55aea49cce6fa163e05da0dc3d1a074404a977fd0e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-3-1",
+   "target": "EPUB/Text/notes.xhtml#fn-3",
+   "back": [
+    "ch001.xhtml#fnref-3-1"
+   ],
+   "label": "②/②",
+   "bodyHash": "c2de0a78a5cdde8433d90c9459a18749743dae14f7d55084f93705fa616ae566",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-4-1",
+   "target": "EPUB/Text/notes.xhtml#fn-4",
+   "back": [
+    "ch001.xhtml#fnref-4-1"
+   ],
+   "label": "③/③",
+   "bodyHash": "9c00c75a8c3149d4c1af05417723ce16c866f143153a7eae56ed6cdc73898a62",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-5-1",
+   "target": "EPUB/Text/notes.xhtml#fn-5",
+   "back": [
+    "ch001.xhtml#fnref-5-1"
+   ],
+   "label": "④/④",
+   "bodyHash": "9f27a526c16f7023ec5c88050e9dd64be80b5c79a7ec5f7e161565b798092da2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-6-1",
+   "target": "EPUB/Text/notes.xhtml#fn-6",
+   "back": [
+    "ch001.xhtml#fnref-6-1"
+   ],
+   "label": "⑤/⑤",
+   "bodyHash": "022945a1fca0f2cb7cb4fe3ab1a6e59fe7e2e33afb130f97c5c665f07c106c9d",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-7-1",
+   "target": "EPUB/Text/notes.xhtml#fn-7",
+   "back": [
+    "ch001.xhtml#fnref-7-1"
+   ],
+   "label": "1/1",
+   "bodyHash": "1cfdb7ff2c51284da8292144bebf320b00197d7141ca7d05ffcdf3d1c3a0dd94",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-8-1",
+   "target": "EPUB/Text/notes.xhtml#fn-8",
+   "back": [
+    "ch001.xhtml#fnref-8-1"
+   ],
+   "label": "2/2",
+   "bodyHash": "e3a788937746424a6687beac383fc3a8f7ca0c4883beab6db40a124a7635c536",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-1-1",
+   "target": "EPUB/Text/ch001.xhtml#en-1",
+   "back": [
+    "#enref-1-1"
+   ],
+   "label": "i/i",
+   "bodyHash": "07a4ad9518ee9e6c295c6fd55bb65ae14c2f4e9fc7064b81a60d839b5fdd0608",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-2-1",
+   "target": "EPUB/Text/ch001.xhtml#en-2",
+   "back": [
+    "#enref-2-1"
+   ],
+   "label": "ii/ii",
+   "bodyHash": "bf446415d728ce2b9a6dfd6e0c06e0a6c5ff593d1b1da4a31496577ad40e517f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-9-1",
+   "target": "EPUB/Text/notes.xhtml#fn-9",
+   "back": [
+    "ch001.xhtml#fnref-9-1"
+   ],
+   "label": "1/1",
+   "bodyHash": "0d9c5fab4edacf80c80fe5da488ba8443e51cb6a20b8bbd963142ea6e3b3c8cb",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-10-1",
+   "target": "EPUB/Text/notes.xhtml#fn-10",
+   "back": [
+    "ch001.xhtml#fnref-10-1"
+   ],
+   "label": "2/2",
+   "bodyHash": "5f14e8a070e8508d77edcbf9267af45f69b8359a21b6790ae8c968768ee403c8",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-11-1",
+   "target": "EPUB/Text/notes.xhtml#fn-11",
+   "back": [
+    "ch001.xhtml#fnref-11-1"
+   ],
+   "label": "3/3",
+   "bodyHash": "96a17272bf041793047ceff9cb3c34233568bf82de23fe8b39a6365bd1c128dd",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#fnref-12-1",
+   "target": "EPUB/Text/notes.xhtml#fn-12",
+   "back": [
+    "ch001.xhtml#fnref-12-1"
+   ],
+   "label": "4/4",
+   "bodyHash": "62e79bf6526c979aaa6f9c1dd7347b82726986b5fedeb377e13245ac8c223070",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/Text/ch001.xhtml#enref-3-1",
+   "target": "EPUB/Text/ch001.xhtml#en-3",
+   "back": [
+    "#enref-3-1"
+   ],
+   "label": "iii/iii",
+   "bodyHash": "2f46d9139f5c81c45c855dc031bec5b677caa75bb821a254add94a8c361c70eb",
+   "errors": []
+  }
+ ],
+ "final/C11-脚注与尾注-go.epub": [
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-1",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-1",
+   "back": [
+    "ch001.xhtml#xp-ref-1"
+   ],
+   "label": "①/①",
+   "bodyHash": "896ea83baf68815951c92b55aea49cce6fa163e05da0dc3d1a074404a977fd0e",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-2",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-2",
+   "back": [
+    "ch001.xhtml#xp-ref-2"
+   ],
+   "label": "②/②",
+   "bodyHash": "c2de0a78a5cdde8433d90c9459a18749743dae14f7d55084f93705fa616ae566",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-3",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-3",
+   "back": [
+    "ch001.xhtml#xp-ref-3"
+   ],
+   "label": "③/③",
+   "bodyHash": "9c00c75a8c3149d4c1af05417723ce16c866f143153a7eae56ed6cdc73898a62",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-4",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-4",
+   "back": [
+    "ch001.xhtml#xp-ref-4"
+   ],
+   "label": "④/④",
+   "bodyHash": "9f27a526c16f7023ec5c88050e9dd64be80b5c79a7ec5f7e161565b798092da2",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-5",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-5",
+   "back": [
+    "ch001.xhtml#xp-ref-5"
+   ],
+   "label": "⑤/⑤",
+   "bodyHash": "022945a1fca0f2cb7cb4fe3ab1a6e59fe7e2e33afb130f97c5c665f07c106c9d",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-6",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-6",
+   "back": [
+    "ch001.xhtml#xp-ref-6"
+   ],
+   "label": "1/1",
+   "bodyHash": "1cfdb7ff2c51284da8292144bebf320b00197d7141ca7d05ffcdf3d1c3a0dd94",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-7",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-7",
+   "back": [
+    "ch001.xhtml#xp-ref-7"
+   ],
+   "label": "2/2",
+   "bodyHash": "e3a788937746424a6687beac383fc3a8f7ca0c4883beab6db40a124a7635c536",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-8",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-8",
+   "back": [
+    "ch001.xhtml#xp-ref-8"
+   ],
+   "label": "i/i",
+   "bodyHash": "07a4ad9518ee9e6c295c6fd55bb65ae14c2f4e9fc7064b81a60d839b5fdd0608",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-9",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-9",
+   "back": [
+    "ch001.xhtml#xp-ref-9"
+   ],
+   "label": "ii/ii",
+   "bodyHash": "bf446415d728ce2b9a6dfd6e0c06e0a6c5ff593d1b1da4a31496577ad40e517f",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-10",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-10",
+   "back": [
+    "ch001.xhtml#xp-ref-10"
+   ],
+   "label": "1/1",
+   "bodyHash": "0d9c5fab4edacf80c80fe5da488ba8443e51cb6a20b8bbd963142ea6e3b3c8cb",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-11",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-11",
+   "back": [
+    "ch001.xhtml#xp-ref-11"
+   ],
+   "label": "2/2",
+   "bodyHash": "5f14e8a070e8508d77edcbf9267af45f69b8359a21b6790ae8c968768ee403c8",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-12",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-12",
+   "back": [
+    "ch001.xhtml#xp-ref-12"
+   ],
+   "label": "3/3",
+   "bodyHash": "96a17272bf041793047ceff9cb3c34233568bf82de23fe8b39a6365bd1c128dd",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-13",
+   "target": "EPUB/text/ch001.xhtml#xp-footnote-13",
+   "back": [
+    "ch001.xhtml#xp-ref-13"
+   ],
+   "label": "4/4",
+   "bodyHash": "62e79bf6526c979aaa6f9c1dd7347b82726986b5fedeb377e13245ac8c223070",
+   "errors": []
+  },
+  {
+   "ref": "EPUB/text/ch001.xhtml#xp-ref-14",
+   "target": "EPUB/text/ch001.xhtml#xp-endnote-14",
+   "back": [
+    "ch001.xhtml#xp-ref-14"
+   ],
+   "label": "iii/iii",
+   "bodyHash": "2f46d9139f5c81c45c855dc031bec5b677caa75bb821a254add94a8c361c70eb",
+   "errors": []
+  }
+ ]
+}

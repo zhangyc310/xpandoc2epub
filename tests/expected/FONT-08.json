@@ -1,0 +1,22 @@
+{
+  "id": "FONT-08",
+  "input": "tests/fixtures/FONT-08/script-switching.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "CJK/Latin/Arabic in one run; avoid per-character spans that break shaping",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "script-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "中文English中文العربية",
+    "keepContinuousRunsWherePossible": true,
+    "mustNotEmitPerCharacterSpans": true,
+    "capabilityLimit": "shaping-preserving segmentation only"
+  }
+}

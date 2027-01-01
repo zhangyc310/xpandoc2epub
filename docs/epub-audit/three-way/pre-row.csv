@@ -1,0 +1,345 @@
+doc,source,property,word,js,go,wordTrace,jsMatch,goMatch
+C12-审阅,p1/r1,visibility,True,True,True,,=,=
+C12-审阅,p1/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p1/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p1/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p1/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p1/r2,visibility,True,True,True,,=,=
+C12-审阅,p1/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p1/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p1/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p1/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p1/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C12-审阅,p2/r1,visibility,True,True,True,,=,=
+C12-审阅,p2/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p2/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p2/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p2/r2,visibility,True,True,True,,=,=
+C12-审阅,p2/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p2/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p2/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p2/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C12-审阅,p2/r3,visibility,True,True,True,,=,=
+C12-审阅,p2/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p2/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p2/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p2/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p3/r1,visibility,True,True,True,,=,=
+C12-审阅,p3/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p3/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p3/r3,visibility,True,True,True,,=,=
+C12-审阅,p3/r3,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p3/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p3/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p3/r4,visibility,True,True,True,,=,=
+C12-审阅,p3/r4,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p3/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p3/r5,visibility,True,True,True,,=,=
+C12-审阅,p3/r5,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p3/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p3/r6,visibility,True,True,True,,=,=
+C12-审阅,p3/r6,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p3/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p3/r6,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p3/r8,visibility,True,True,True,,=,=
+C12-审阅,p3/r8,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p3/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p4/r1,visibility,True,True,True,,=,=
+C12-审阅,p4/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p4/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p6/r1,visibility,True,True,True,,=,=
+C12-审阅,p6/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p6/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p7/r1,visibility,True,True,True,,=,=
+C12-审阅,p7/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p7/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p7/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p7/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p7/r2,visibility,True,True,True,,=,=
+C12-审阅,p7/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p7/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p7/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p7/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p7/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C12-审阅,p8/r1,visibility,True,True,True,,=,=
+C12-审阅,p8/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p8/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p8/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p8/r2,visibility,True,True,True,,=,=
+C12-审阅,p8/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p8/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p8/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p8/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C12-审阅,p8/r3,visibility,True,True,True,,=,=
+C12-审阅,p8/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p8/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p8/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p8/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p9/r1,visibility,True,True,True,,=,=
+C12-审阅,p9/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p9/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p9/r2,visibility,True,True,True,,=,=
+C12-审阅,p9/r2,b,True,True,True,direct:r=True,=,=
+C12-审阅,p9/r2,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p9/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p9/r2,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C12-审阅,p9/r3,visibility,True,True,True,,=,=
+C12-审阅,p9/r3,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p9/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p9/r4,visibility,True,True,True,,=,=
+C12-审阅,p9/r4,i,True,True,True,direct:r=True,=,=
+C12-审阅,p9/r4,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p9/r4,color,FF0000,FF0000,FF0000,direct:r=FF0000,=,=
+C12-审阅,p9/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p9/r4,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C12-审阅,p9/r5,visibility,True,True,True,,=,=
+C12-审阅,p9/r5,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p9/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p9/r6,visibility,True,True,True,,=,=
+C12-审阅,p9/r6,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p9/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p9/r6,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p9/r7,visibility,True,True,True,,=,=
+C12-审阅,p9/r7,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p9/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p10/r1,visibility,True,True,True,,=,=
+C12-审阅,p10/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p10/r1,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C12-审阅,p11/r1,visibility,True,True,True,,=,=
+C12-审阅,p11/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p11/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p11/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p11/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p11/r2,visibility,True,True,True,,=,=
+C12-审阅,p11/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p11/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p11/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p11/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p11/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C12-审阅,p12/r1,visibility,True,True,True,,=,=
+C12-审阅,p12/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p12/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p12/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p12/r2,visibility,True,True,True,,=,=
+C12-审阅,p12/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p12/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p12/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p12/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C12-审阅,p12/r3,visibility,True,True,True,,=,=
+C12-审阅,p12/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p12/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p12/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p12/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p13/r1,visibility,True,True,True,,=,=
+C12-审阅,p13/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p13/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p14/r1,visibility,True,True,True,,=,=
+C12-审阅,p14/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p14/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p15/r1,visibility,True,True,True,,=,=
+C12-审阅,p15/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p15/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p16/r1,visibility,True,True,True,,=,=
+C12-审阅,p16/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p16/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p18/r1,visibility,True,True,True,,=,=
+C12-审阅,p18/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p18/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p18/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p18/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p18/r2,visibility,True,True,True,,=,=
+C12-审阅,p18/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p18/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p18/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p18/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p18/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C12-审阅,p19/r1,visibility,True,True,True,,=,=
+C12-审阅,p19/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p19/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p19/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p19/r2,visibility,True,True,True,,=,=
+C12-审阅,p19/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p19/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p19/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p19/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C12-审阅,p19/r3,visibility,True,True,True,,=,=
+C12-审阅,p19/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p19/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p19/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p19/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p20/r1,visibility,True,True,True,,=,=
+C12-审阅,p20/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p20/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p21/r1,visibility,True,True,True,,=,=
+C12-审阅,p21/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p21/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p21/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p22/r1,visibility,True,True,True,,=,=
+C12-审阅,p22/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p22/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p22/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p23/r1,visibility,True,True,True,,=,=
+C12-审阅,p23/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p23/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p23/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p24/r1,visibility,True,True,True,,=,=
+C12-审阅,p24/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p24/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p24/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p25/r1,visibility,True,True,True,,=,=
+C12-审阅,p25/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p25/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p26/r1,visibility,True,True,True,,=,=
+C12-审阅,p26/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p26/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p26/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p30/r1,visibility,True,True,True,,=,=
+C12-审阅,p30/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p30/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p30/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p31/r1,visibility,True,True,True,,=,=
+C12-审阅,p31/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p31/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p32/r1,visibility,True,True,True,,=,=
+C12-审阅,p32/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p32/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p32/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p34/r1,visibility,True,True,True,,=,=
+C12-审阅,p34/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p34/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p34/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p34/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p34/r2,visibility,True,True,True,,=,=
+C12-审阅,p34/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p34/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p34/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p34/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p35/r1,visibility,True,True,True,,=,=
+C12-审阅,p35/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p35/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p35/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p35/r2,visibility,True,True,True,,=,=
+C12-审阅,p35/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p35/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p35/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p35/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C12-审阅,p35/r3,visibility,True,True,True,,=,=
+C12-审阅,p35/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p35/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p35/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p35/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p36/r1,visibility,True,True,True,,=,=
+C12-审阅,p36/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p36/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p36/r2,visibility,True,True,True,,=,=
+C12-审阅,p36/r2,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p36/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p36/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p36/r5,visibility,True,True,True,,=,=
+C12-审阅,p36/r5,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p36/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p37/r1,visibility,True,True,True,,=,=
+C12-审阅,p37/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p37/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p37/r2,visibility,True,True,True,,=,=
+C12-审阅,p37/r2,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p37/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p37/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p37/r5,visibility,True,True,True,,=,=
+C12-审阅,p37/r5,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p37/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p38/r1,visibility,True,True,True,,=,=
+C12-审阅,p38/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p38/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p38/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p38/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p38/r2,visibility,True,True,True,,=,=
+C12-审阅,p38/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C12-审阅,p38/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C12-审阅,p38/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C12-审阅,p38/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p38/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C12-审阅,p39/r1,visibility,True,True,True,,=,=
+C12-审阅,p39/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p39/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p39/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p39/r2,visibility,True,True,True,,=,=
+C12-审阅,p39/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p39/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p39/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p39/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C12-审阅,p39/r3,visibility,True,True,True,,=,=
+C12-审阅,p39/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C12-审阅,p39/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C12-审阅,p39/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p39/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p40/r1,visibility,True,True,True,,=,=
+C12-审阅,p40/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p40/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p41/r1,visibility,True,True,True,,=,=
+C12-审阅,p41/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p41/r2,visibility,True,True,True,,=,=
+C12-审阅,p41/r2,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p41/r3,visibility,True,True,True,,=,=
+C12-审阅,p41/r3,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p41/r5,visibility,True,True,True,,=,=
+C12-审阅,p41/r5,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p41/r6,visibility,True,True,True,,=,=
+C12-审阅,p41/r6,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r6,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p41/r7,visibility,True,True,True,,=,=
+C12-审阅,p41/r7,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r8,visibility,True,True,True,,=,=
+C12-审阅,p41/r8,b,True,True,True,direct:r=True,=,=
+C12-审阅,p41/r8,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r8,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C12-审阅,p41/r9,visibility,True,True,True,,=,=
+C12-审阅,p41/r9,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r10,visibility,True,True,True,,=,=
+C12-审阅,p41/r10,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p41/r10,jc,justify,justify,justify,docDefaults=both,=,=
+C12-审阅,p41/r10,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C12-审阅,p42/r1,visibility,True,True,True,,=,=
+C12-审阅,p42/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r1,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p42/r2,visibility,True,True,True,,=,=
+C12-审阅,p42/r2,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r2,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p42/r3,visibility,True,True,True,,=,=
+C12-审阅,p42/r3,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r3,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p42/r4,visibility,True,True,True,,=,=
+C12-审阅,p42/r4,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r4,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p42/r5,visibility,True,True,True,,=,=
+C12-审阅,p42/r5,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r5,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p42/r6,visibility,True,True,True,,=,=
+C12-审阅,p42/r6,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r6,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p42/r7,visibility,True,True,True,,=,=
+C12-审阅,p42/r7,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r7,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p42/r8,visibility,True,True,True,,=,=
+C12-审阅,p42/r8,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r8,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,p42/r9,visibility,True,True,True,,=,=
+C12-审阅,p42/r9,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C12-审阅,p42/r9,jc,justify,justify,start,docDefaults=both,=,!
+C12-审阅,body,tableCount,1,1,1,,=,=
+C12-审阅,t1,rowCount,3,3,4,,=,!
+C12-审阅,t1/r1,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C12-审阅,t1/r2,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C12-审阅,t1/r3,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=

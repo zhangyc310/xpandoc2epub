@@ -1,0 +1,53 @@
+样本,定位,原稿依据及检查,JS实测(首组及通过数),Go实测(首组及通过数),判定,原因,证据
+Type,word/document.xml#p1,逻辑顺序 中文，Book 42《排版》测试。《排版》测试。《排版》测试。《排版》测试。,中文，Book 42《排版》测试。《排版》测试。《排版》测试。《排版》测试。 (12/12),中文，Book 42《排版》测试。《排版》测试。《排版》测试。《排版》测试。 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p1,逐字左右边界,8..298.72 (12/12),8..306.72 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p2,逻辑顺序 東京駅,東京駅 (12/12),東京駅 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p2,逐字左右边界,8..64 (12/12),8..64 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p2,段间不遮挡,72.38 (12/12),149.25 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p3,逻辑顺序 مرحبا (123)، عالم,مرحبا (123)، عالم (12/12),مرحبا (123)، عالم (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p3,逐字左右边界,209.63..312 (12/12),209.66..312 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p3,段间不遮挡,107.56 (12/12),184.44 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p4,逻辑顺序 ID שלום (45) end,ID שלום (45) end (12/12),ID שלום (45) end (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p4,逐字左右边界,8..124.55 (12/12),8..123.64 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p4,段间不遮挡,142.75 (12/12),219.63 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p5,逻辑顺序 重点X2i,重点X2i (12/12),重点X2i (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p5,逐字左右边界,8..63.73 (12/12),8..63.73 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p5,段间不遮挡,181.27 (12/12),258.14 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p6,逻辑顺序 TestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatin,TestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatin (12/12),TestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatin (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p6,逐字左右边界,8..306.91 (12/12),8..805.06 (0/12),失败,"go 320-100,320-125,320-150,320-200,390-100,390-125,390-150,390-200,768-100,768-125,768-150,768-200",Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p6,段间不遮挡,221.06 (12/12),297.94 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p7,逻辑顺序 繁體直書,繁體直書 (12/12),繁體直書 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p7,逐字左右边界,19.58..36.58 (12/12),282.81..304.81 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p7,段间不遮挡,328.83 (12/12),331.13 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p1,"语言 [0,3) zh-CN",['zh-CN'] (12/12),['zh-CN'] (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p1,"语言 [3,10) en-US",['zh-CN'] (0/12),['en-US'] (12/12),失败,"js 320-100,320-125,320-150,320-200,390-100,390-125,390-150,390-200,768-100,768-125,768-150,768-200",Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p2,"语言 [0,3) ja-JP",['ja-JP'] (12/12),['ja-JP'] (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p3,"语言 [0,5) ar-SA",['ar-SA'] (12/12),['ar-SA'] (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p4,"语言 [3,7) he-IL",['he-IL'] (12/12),['he-IL'] (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p7,"语言 [0,4) zh-TW",['zh-TW'] (12/12),['zh-TW'] (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p1,kinsoku 行尾行首,['测试'] (12/12),['测试'] (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p1,U+00A0 同行,Book 42 (12/12),Book 42 (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p2,東京→とうきょう,"['東京', 'とうきょう'] (12/12)","['東京', 'とうきょう'] (12/12)",通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p2,駅→えき,"['駅', 'えき'] (12/12)","['駅', 'えき'] (12/12)",通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p3,bidi 段和 rtl 隔离,rtl (12/12),rtl (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p3,数字递增 123,"[245.33, 254.22, 263.13] (12/12)","[245.34, 254.23, 263.14] (12/12)",通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p4,数字递增 45,"[65.83, 74.72] (12/12)","[33.33, 42.22] (12/12)",通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p4,括号组在希伯来文左侧且隔离,"[83.63, 28.45] (0/12)","[51.13, 60.89] (12/12)",失败,"js 320-100,320-125,320-150,320-200,390-100,390-125,390-150,390-200,768-100,768-125,768-150,768-200",Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p5,dot,dot (12/12),dot (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p5,20 twip,1.33333px (12/12),1.33333px (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p5,上下标 2/i,"['2', 'i'] (12/12)","['2', 'i'] (12/12)",通过,符合该项检查,Type-js/range.json | Type-go/range.json
+Type,word/document.xml#p7,tbRl 纵向推进,sideways-rl (12/12),vertical-rl (12/12),通过,符合该项检查,Type-js/range.json | Type-go/range.json
+C14,word/document.xml#p3,拼→pīn,"['拼', 'pīn'] (1/1)","['拼', 'pīn'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p3,音→yīn,"['音', 'yīn'] (1/1)","['音', 'yīn'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p3,指→zhǐ,"['指', 'zhǐ'] (1/1)","['指', 'zhǐ'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p3,南→nán,"['南', 'nán'] (1/1)","['南', 'nán'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p4,长→zhǎng,"['长', 'zhǎng'] (1/1)","['长', 'zhǎng'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p4,大→dà,"['大', 'dà'] (1/1)","['大', 'dà'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p4,银→yín,"['银', 'yín'] (1/1)","['银', 'yín'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p4,行→háng,"['行', 'háng'] (1/1)","['行', 'háng'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p4,重→chóng,"['重', 'chóng'] (1/1)","['重', 'chóng'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p4,复→fù,"['复', 'fù'] (1/1)","['复', 'fù'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C14,word/document.xml#p5,饕餮→tāo tiè,"['饕餮', 'tāo tiè'] (1/1)","['饕餮', 'tāo tiè'] (1/1)",通过,符合该项检查,C14-js/range.json | C14-go/range.json
+C16,word/document.xml#p4,bidi مرحبا بالعالم، هذه فقرة من اليمين إلى اليسار.,rtl مرحبا بالعالم، هذه فقرة من اليمين إلى اليسار. (1/1),rtl مرحبا بالعالم، هذه فقرة من اليمين إلى اليسار. (1/1),通过,符合该项检查,C16-js/range.json | C16-go/range.json
+C16,word/document.xml#p5,"bidi שלום עולם, זו פסקה מימין לשמאל.","rtl שלום עולם, זו פסקה מימין לשמאל. (1/1)","rtl שלום עולם, זו פסקה מימין לשמאל. (1/1)",通过,符合该项检查,C16-js/range.json | C16-go/range.json
+C16,word/document.xml#p7,bidi السعر 120 دولار في عام 2026 Word 2016 .,rtl السعر 120 دولار في عام 2026 Word 2016 . (1/1),rtl السعر 120 دولار في عام 2026 Word 2016 . (1/1),通过,符合该项检查,C16-js/range.json | C16-go/range.json

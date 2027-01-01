@@ -1,0 +1,20 @@
+{
+  "id": "CAP-08",
+  "file": "atypical-part-targets.docx",
+  "variable": "styles/theme relationship targets are non-default paths; decoy same-name parts exist",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "atypical-run": {
+      "sourceObjectId": "atypical-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "AtypicalParts",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

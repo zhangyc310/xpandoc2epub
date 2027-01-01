@@ -1,0 +1,24 @@
+{
+  "id": "FONT-01",
+  "file": "ascii-eastasia-mixed.docx",
+  "variable": "one run Hello中文 with ascii=Times New Roman, eastAsia=楷体",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "mixed-run": {
+      "sourceObjectId": "mixed-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "Hello中文",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "rFonts.eastAsia": "楷体",
+        "sz.val": "24"
+      }
+    }
+  }
+}

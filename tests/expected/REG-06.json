@@ -1,0 +1,29 @@
+{
+  "id": "REG-06",
+  "input": "tests/fixtures/REG-06/matrix-and-integral.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "controlled n-ary integral plus 2x2 matrix in one display math",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "int"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "astTypesInclude": [
+      "Math"
+    ],
+    "mathType": "DisplayMath",
+    "mathTeXMustMatch": [
+      "a",
+      "b",
+      "c",
+      "d"
+    ],
+    "mustNotOnlyCheckMathTag": true
+  }
+}

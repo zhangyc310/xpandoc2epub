@@ -1,0 +1,110 @@
+样本,定位,原稿依据,JS,Go,判定,原因,证据（相对阶段目录）
+Objects,word/document.xml p1 O0A…O0Z,embeddings/one.bin media/wide.png 13262b49570fc0b7846e83f59ed7330ce221f20b642d6ba912410f6d2e56887b,preview,preview,预览,按段锚点和图片哈希核对,"books/Objects-{js,go}.epub"
+Objects,word/document.xml p2 O1A…O1Z,embeddings/two.bin media/tall.png 3241dd5e1e65516b0ac68b7929aafd4baccff7de7ee0c4f95920434d9a07d52d,preview,preview,预览,按段锚点和图片哈希核对,"books/Objects-{js,go}.epub"
+Objects,word/document.xml p3 O2A…O2Z,embeddings/one.bin media/wide.png 13262b49570fc0b7846e83f59ed7330ce221f20b642d6ba912410f6d2e56887b,preview,preview,预览,按段锚点和图片哈希核对,"books/Objects-{js,go}.epub"
+Objects,word/document.xml p4 O3A…O3Z,embeddings/two.bin media/wide.png 13262b49570fc0b7846e83f59ed7330ce221f20b642d6ba912410f6d2e56887b,preview,preview,预览,按段锚点和图片哈希核对,"books/Objects-{js,go}.epub"
+Objects,word/document.xml p5 O4A…O4Z,embeddings/lost.bin  ,diagnostic,diagnostic,明确失败,无缓存或预览，需提示,"books/Objects-{js,go}.epub"
+Objects,word/document.xml p6 O5A…O5Z,https://example.invalid/no-cache  ,diagnostic,diagnostic,明确失败,无缓存或预览，需提示,"books/Objects-{js,go}.epub"
+Objects,word/document.xml p7 O6A…O6Z,embeddings/one.bin media/wide.png 13262b49570fc0b7846e83f59ed7330ce221f20b642d6ba912410f6d2e56887b,preview,preview,预览,按段锚点和图片哈希核对,"books/Objects-{js,go}.epub"
+extensions,word/document.xml body p2 #1,"word/embeddings/eq0.bin multi(x,i,2,pre(),a,b)",structured,structured,ok,legacy postscript,formulas.csv
+extensions,word/document.xml body p4 #2,"word/embeddings/eq1.bin multi(x,pre(),a,b,c,d)",structured,structured,ok,legacy rightorder,formulas.csv
+extensions,word/document.xml body p6 #3,"word/embeddings/eq2.bin multi(12,pre(),,n)",structured,structured,ok,legacy -digitbase,formulas.csv
+extensions,word/document.xml body p8 #4,"word/embeddings/eq3.bin scripts(,scripts(S,0,),)",structured,structured,ok,legacy scriptbase,formulas.csv
+extensions,word/document.xml body p10 #5,"word/embeddings/eq4.bin a+multi(,pre(),b,)",structured,structured,ok,legacy semptybase,formulas.csv
+extensions,word/document.xml body p12 #6,"word/embeddings/eq5.bin multi(x,pre(),,‵)+enclose:horizontalstrike(y)",structured,structured,ok,legacy ntalstrike,formulas.csv
+extensions,word/document.xml body p14 #7,"word/embeddings/eq6.bin limits(limits(←,,→),b,a)",structured,structured,ok,legacy owslength0,formulas.csv
+extensions,word/document.xml body p16 #8,"word/embeddings/eq7.bin limits(limits(←,,→),b,a)",structured,structured,ok,legacy wslength16,formulas.csv
+extensions,word/document.xml body p18 #9,"word/embeddings/eq8.bin limits(limits(←,,→),b,a)",structured,structured,ok,legacy wslength32,formulas.csv
+extensions,word/document.xml body p20 #10,"word/embeddings/eq9.bin limits(limits(↽,,⇀),b,a)",structured,structured,ok,legacy onslength0,formulas.csv
+extensions,word/document.xml body p22 #11,"word/embeddings/eq10.bin limits(limits(↽,,⇀),b,a)",structured,structured,ok,legacy nslength16,formulas.csv
+extensions,word/document.xml body p24 #12,"word/embeddings/eq11.bin limits(limits(↽,,⇀),b,a)",structured,structured,ok,legacy nslength32,formulas.csv
+extensions,word/document.xml body p26 #13,"word/embeddings/eq12.bin table(row(a,b),row(c,d))",structured,structured,ok,legacy edgestyles,formulas.csv
+extensions,word/document.xml body p28 #14,"word/embeddings/eq13.bin multi(x,pre(),i,n)",structured,structured,ok,legacy 3prescript,formulas.csv
+extensions,word/document.xml body p30 #15,word/embeddings/eq14.bin x,structured,structured,ok,legacy yspacefont,formulas.csv
+extensions-invalid,word/document.xml body p2 #1,word/embeddings/eq0.bin failed,failed,failed,ok,legacy garrowkind,formulas.csv
+extensions-invalid,word/document.xml body p4 #2,word/embeddings/eq1.bin failed,failed,failed,ok,legacy rowlengths,formulas.csv
+extensions-invalid,word/document.xml body p6 #3,word/embeddings/eq2.bin failed,failed,failed,ok,legacy scriptslot,formulas.csv
+extensions-invalid,word/document.xml body p8 #4,word/embeddings/eq3.bin failed,failed,failed,ok,legacy arrowlabel,formulas.csv
+extensions-invalid,word/document.xml body p10 #5,word/embeddings/eq4.bin failed,failed,failed,ok,legacy nlyscripts,formulas.csv
+fallbacks,word/document.xml body p1 #1,word/embeddings/eq0.bin preview,preview,preview,ok,legacy n-version:,formulas.csv
+fallbacks,word/document.xml body p2 #2,word/embeddings/eq1.bin preview,preview,preview,ok,legacy character:,formulas.csv
+fallbacks,word/document.xml body p3 #3,word/embeddings/eq2.bin preview,preview,preview,ok,legacy truncated:,formulas.csv
+fallbacks,word/document.xml body p4 #4,word/embeddings/eq3.bin preview,preview,preview,ok,legacy endempty:,formulas.csv
+fallbacks,word/document.xml body p5 #5,word/embeddings/eq4.bin preview,preview,preview,ok,legacy enddeep:,formulas.csv
+fallbacks,word/document.xml body p7 #6,word/embeddings/eq5.bin preview,preview,preview,ok,legacy MFfallback,formulas.csv
+fallbacks,word/document.xml body p9 #7,word/embeddings/eq6.bin preview,preview,preview,ok,legacy yclicchain,formulas.csv
+fallbacks,word/document.xml body p11 #8,word/embeddings/eq7.bin preview,preview,preview,ok,legacy alidlength,formulas.csv
+fallbacks,word/document.xml body p13 #9, preview,preview,preview,ok,legacy lationship,formulas.csv
+fallbacks,word/document.xml body p15 #10,word/embeddings/eq9.bin failed,failed,failed,ok,legacy othdamaged,formulas.csv
+fallbacks,word/document.xml body p17 #11,word/embeddings/eq10.bin failed,failed,failed,ok,legacy nopreview,formulas.csv
+public-samples,word/document.xml body p2 #1,word/embeddings/eq0.bin ⌈⌉,structured,structured,ok,legacy 3/ceil.bin,formulas.csv
+public-samples,word/document.xml body p4 #2,word/embeddings/eq1.bin D=|K1−K2|,structured,structured,ok,legacy /fence.bin,formulas.csv
+public-samples,word/document.xml body p6 #3,word/embeddings/eq2.bin ⌊⌋,structured,structured,ok,legacy /floor.bin,formulas.csv
+public-samples,word/document.xml body p8 #4,"word/embeddings/eq3.bin fraction(2d,204d)⋅100%=0,98%",structured,structured,ok,legacy 3/frac.bin,formulas.csv
+public-samples,word/document.xml body p10 #5,"word/embeddings/eq4.bin fraction(απ(r+b),180)+e+f",structured,structured,ok,legacy _nudge.bin,formulas.csv
+public-samples,word/document.xml body p12 #6,"word/embeddings/eq5.bin A=limits(lim,table(row(n→∞),row(Δscripts(x,k,)→0)),)limits(∑,k=1,n)f(scripts(limits(x,,~),k,))Δscripts(x,k,)",structured,structured,ok,legacy embell.bin,formulas.csv
+public-samples,word/document.xml body p14 #7,"word/embeddings/eq6.bin scripts(ω,rs,*)={table(row(1ifregionsrandsshareacommonboundary(edge)),row(0otherwise))",structured,structured,ok,legacy ix_2x1.bin,formulas.csv
+public-samples,word/document.xml body p16 #8,"word/embeddings/eq7.bin table(row(a+c+root(b2+f2,)),row(+root((a−c−f)2+b2,)))",structured,structured,ok,legacy 3/pile.bin,formulas.csv
+public-samples,word/document.xml body p18 #9,"word/embeddings/eq8.bin scripts(δ,j,*)",structured,structured,ok,legacy subsup.bin,formulas.csv
+public-samples,word/document.xml body p20 #10,"word/embeddings/eq9.bin root((l2+e2),)",structured,structured,ok,legacy _nudge.bin,formulas.csv
+public-samples,word/document.xml body p22 #11,"word/embeddings/eq10.bin scripts(σ,t,)=root(scripts(σ,R,2)+scripts(σ,P,2),)",structured,structured,ok,legacy 3/sqrt.bin,formulas.csv
+public-samples,word/document.xml body p24 #12,"word/embeddings/eq11.bin table(row(limits(min,w,b,ξ,)fraction(1,2)scripts(w,,T)w+Climits(∑,i=1,l)scripts(ξ,i,)),row(subjecttoscripts(y,i,)(scripts(w,,T)ϕ(scripts(x,i,))+b)≥1−scripts(ξ,i,)),row(scripts(ξ,i,)≥0,∀i))",structured,structured,ok,legacy e5/299.bin,formulas.csv
+public-samples,word/document.xml body p26 #13,"word/embeddings/eq12.bin table(row(alimits(→,,b)c+alimits(→,b,)c+alimits(→,c,b)d+alimits(←,,b)c+alimits(←,b,)c),row(alimits(←,c,b)d+alimits(↔,,b)c+alimits(↔,b,)c+alimits(↔,c,b)d+alimits(limits(←,,→),,b)c),row(alimits(limits(←,,→),b,)c+alimits(limits(←,,→),c,b)d+alimits(limits(←,,→),,b)c+alimits(limits(←,,→),b,)c+alimits(limits(←,,→),c,b)d),row(alimits(limits(←,,→),,b)c+alimits(limits(←,,→),b,)c+alimits(limits(←,,→),c,b)d+alimits(limits(↽,,⇀),,b)c+alimits(limits(↽,,⇀),b,)c),row(alimits(limits(↽,,⇀),c,b)d+alimits(limits(↽,,⇀),,b)c+alimits(limits(↽,,⇀),b,)c+alimits(limits(↽,,⇀),c,b)d+alimits(limits(↽,,⇀),,b)c),row(alimits(limits(↽,,⇀),b,)c+alimits(limits(↽,,⇀),c,b)d))",structured,structured,ok,legacy arrows.bin,formulas.csv
+public-samples,word/document.xml body p28 #14,word/embeddings/eq13.bin r(r>1),structured,structured,ok,legacy bedded.bin,formulas.csv
+public-samples,word/document.xml body p30 #15,"word/embeddings/eq14.bin scripts(a,,′)scripts(b,,″)scripts(c,,‴)multi(d,pre(),,‵)enclose:updiagonalstrike(e)enclose:horizontalstrike(f)enclose:updiagonalstrike downdiagonalstrike(g)enclose:updiagonalstrike(h)enclose:downdiagonalstrike(i)−limits(j,,˙)−limits(k,,¨)−limits(l,,⃛)−limits(m,,⃜)−limits(n,˙,)−limits(o,¨,)−limits(p,⃛,)−limits(q,,⌢)−limits(r,⃜,)−limits(s,,¯)−limits(t,,~)−limits(u,,⌣)−limits(v,,^)−limits(x,¯,)−limits(y,~,)−limits(z,⌢,)−limits(a,⌣,)−limits(b,,→)−limits(c,,←)−limits(d,,↔)−limits(e,,⇀)−limits(f,,↼)−limits(g,→,)−limits(h,←,)−limits(i,↔,)−limits(j,⇀,)−limits(k,↼,)",structured,structured,ok,legacy hments.bin,formulas.csv
+public-samples,word/document.xml body p32 #16,"word/embeddings/eq15.bin scripts(p,r,)=fraction(m,r)limits(∑,i=0,r−1)fraction(pi,r−i+1)",structured,structured,ok,legacy ation1.bin,formulas.csv
+public-samples,word/document.xml body p34 #17,"word/embeddings/eq16.bin limits(⋃,b,a)c",structured,structured,ok,legacy tion10.bin,formulas.csv
+public-samples,word/document.xml body p36 #18,"word/embeddings/eq17.bin (a−bscripts(),,c)",structured,structured,ok,legacy tion11.bin,formulas.csv
+public-samples,word/document.xml body p38 #19,"word/embeddings/eq18.bin (a−bscripts(),,c)+scripts((b+c),,2)",structured,structured,ok,legacy tion12.bin,formulas.csv
+public-samples,word/document.xml body p40 #20,"word/embeddings/eq19.bin (a+bscripts(),,c)+[d+fscripts(],,4)+multi(c,pre(),b,a)+multi(f,pre(),e,d)+scripts((g−h),,i)+scripts(j,k,)+multi(m,pre(),l,)+multi(o,pre(),,n)+scripts(p,,r)",structured,structured,ok,legacy tion13.bin,formulas.csv
+public-samples,word/document.xml body p42 #21,"word/embeddings/eq20.bin fraction(−b±root(scripts(b,,2)−4ac,),2a)",structured,structured,ok,legacy ation2.bin,formulas.csv
+public-samples,word/document.xml body p44 #22,"word/embeddings/eq21.bin limits(∑,b=4,i=3)tlimits(⋂,i=1,n)scripts(X,i,){[(±≠≤∂→→θπ⟨d|b⟩)]}(table(row(scripts(a,11,),…,scripts(a,1n,)),row(⋮,⋱,⋮),row(scripts(a,m1,),⋯,scripts(a,mn,))))(table(row(scripts(a,11,),scripts(a,12,),scripts(a,13,)),row(scripts(a,21,),scripts(a,22,),scripts(a,23,)),row(scripts(a,31,),scripts(a,32,),scripts(a,33,))))(table(row(scripts(a,1,),1,0),row(4,⋱,2),row(0,3,scripts(a,n,))))",structured,structured,ok,legacy ation3.bin,formulas.csv
+public-samples,word/document.xml body p46 #23,"word/embeddings/eq22.bin root(27,3)",structured,structured,ok,legacy ation4.bin,formulas.csv
+public-samples,word/document.xml body p48 #24,"word/embeddings/eq23.bin alimits(limits(↽,,⇀),b,a)c",structured,structured,ok,legacy ation5.bin,formulas.csv
+public-samples,word/document.xml body p50 #25,"word/embeddings/eq24.bin alimits(↔,,c)b",structured,structured,ok,legacy ation6.bin,formulas.csv
+public-samples,word/document.xml body p52 #26,"word/embeddings/eq25.bin scripts(⋃,a,c)b",structured,structured,ok,legacy ation7.bin,formulas.csv
+public-samples,word/document.xml body p54 #27,"word/embeddings/eq26.bin limits(⋃,a,)b",structured,structured,ok,legacy ation8.bin,formulas.csv
+public-samples,word/document.xml body p56 #28,word/embeddings/eq27.bin ⋃s,structured,structured,ok,legacy ation9.bin,formulas.csv
+public-samples,word/document.xml body p58 #29,"word/embeddings/eq28.bin table(row((a)+[b]+{c}+⟨d⟩+|e|+‖f‖+⌊g⌋+),row(⌈h⌉+[i)+(j]+|k⟩+⟨l|+[m[+]n]+),row(]o[+⟦p⟧+(r+s)+[t+u]+{v+x}+),row(⟨y+z⟩+|a+b|+‖a+b‖+⟦a+b⟧+⟨a|b⟩+),row(limits(limits(a,,⏞),,b)+limits(limits(b,⏟,),c,)+limits(limits(a,,⎴),,b)+limits(limits(a,⎵,),b,)))",structured,structured,ok,legacy fences.bin,formulas.csv
+public-samples,word/document.xml body p60 #30,"word/embeddings/eq29.bin table(row(∫a+limits(∫,c,a)b+scripts(∫,c,a)b+∫a+limits(∫,b,)a),row(∬a+limits(∬,b,)a+scripts(∬,b,)a),row(∭a+limits(∭,b,)a+scripts(∭,b,)a),row(∮a+limits(∮,b,)a+scripts(∮,b,)a),row(∯a+limits(∯,b,)a+scripts(∯,b,)a),row(∰a+limits(∰,b,)a+scripts(∰,b,)a),row(∳a+limits(∳,b,)a+scripts(∳,b,)a+∲a),row(limits(∲,b,)a+scripts(∲,b,)a))",structured,structured,ok,legacy egrals.bin,formulas.csv
+public-samples,word/document.xml body p62 #31,"word/embeddings/eq30.bin scripts(E,eq,)=scripts(E,,∅)(I)−scripts(E,,∅)(II)+fraction(RT,scripts(z,r,)F)lnscripts(a,M(I),ν(Iscripts(),+,))−fraction(RT,scripts(z,r,)F)lnscripts(a,M(II),ν(IIscripts(),+,))",structured,structured,ok,legacy omment.bin,formulas.csv
+public-samples,word/document.xml body p64 #32,"word/embeddings/eq31.bin scripts(P,sti,)=0,8*root(fraction(scripts(S,A,),scripts(,scripts(S,0,),)),)",structured,structured,ok,legacy ac_sub.bin,formulas.csv
+public-samples,word/document.xml body p66 #33,"word/embeddings/eq32.bin table(row(1),row(2),row(3))",structured,structured,ok,legacy border.bin,formulas.csv
+public-samples,word/document.xml body p68 #34,"word/embeddings/eq33.bin table(row(,,,,,,,),row(,,,,,,,),row(,,,,,,,),row(,,,,,,,),row(,,,,,,,),row(,,,,,,,),row(,,,,,,,),row(,,,,,,,))",structured,structured,ok,legacy order2.bin,formulas.csv
+public-samples,word/document.xml body p70 #35,"word/embeddings/eq34.bin table(row(1,−7),row(2,5))",structured,structured,ok,legacy matrix.bin,formulas.csv
+public-samples,word/document.xml body p72 #36,"word/embeddings/eq35.bin scripts(E,eq,)=E(Iscripts(),Rechts,)−E(IIscripts(),Links,)",structured,structured,ok,legacy omment.bin,formulas.csv
+public-samples,word/document.xml body p74 #37,word/embeddings/eq36.bin abcdefg,structured,structured,ok,legacy /sizes.bin,formulas.csv
+structures,word/document.xml body p2 #1,"word/embeddings/eq0.bin fraction(a,b)",structured,structured,ok,legacy 3-fraction,formulas.csv
+structures,word/document.xml body p3 #2,"word/embeddings/eq1.bin scripts(x,i,2)",structured,structured,ok,legacy 3-scripts:,formulas.csv
+structures,word/document.xml body p5 #3,"word/embeddings/eq2.bin scripts(12,,2)",structured,structured,ok,legacy ber-script,formulas.csv
+structures,word/document.xml body p8 #4,"word/embeddings/eq4.bin limits(∑,i,n)x",structured,structured,ok,legacy rootv3-sum,formulas.csv
+structures,word/document.xml body p10 #5,"word/embeddings/eq5.bin scripts(∫,0,1)x",structured,structured,ok,legacy 3-integral,formulas.csv
+structures,word/document.xml body p11 #6,"word/embeddings/eq6.bin table(row(a,b),row(c,d))",structured,structured,ok,legacy ,formulas.csv
+structures,word/document.xml body p13 #7,word/embeddings/eq7.bin (x),structured,structured,ok,legacy v3-fences,formulas.csv
+structures,word/document.xml body p15 #8,"word/embeddings/eq8.bin limits(x,,¯)",structured,structured,ok,legacy v3-accent,formulas.csv
+structures,word/document.xml body p17 #9,word/embeddings/eq9.bin sin(x),structured,structured,ok,legacy 3-function,formulas.csv
+structures,word/document.xml body p19 #10,"word/embeddings/eq10.bin table(row(a=b),row(c=d))",structured,structured,ok,legacy -multiline,formulas.csv
+structures,word/document.xml body p21 #11,"word/embeddings/eq11.bin fraction(a,b)",structured,structured,ok,legacy 5-fraction,formulas.csv
+structures,word/document.xml body p22 #12,"word/embeddings/eq12.bin scripts(x,i,2)",structured,structured,ok,legacy 5-scripts:,formulas.csv
+structures,word/document.xml body p24 #13,"word/embeddings/eq13.bin scripts(12,,2)",structured,structured,ok,legacy ber-script,formulas.csv
+structures,word/document.xml body p27 #14,"word/embeddings/eq15.bin limits(∑,i,n)x",structured,structured,ok,legacy rootv5-sum,formulas.csv
+structures,word/document.xml body p29 #15,"word/embeddings/eq16.bin scripts(∫,0,1)x",structured,structured,ok,legacy 5-integral,formulas.csv
+structures,word/document.xml body p30 #16,"word/embeddings/eq17.bin table(row(a,b),row(c,d))",structured,structured,ok,legacy ,formulas.csv
+structures,word/document.xml body p32 #17,word/embeddings/eq18.bin (x),structured,structured,ok,legacy v5-fences,formulas.csv
+structures,word/document.xml body p34 #18,"word/embeddings/eq19.bin limits(x,,¯)",structured,structured,ok,legacy v5-accent,formulas.csv
+structures,word/document.xml body p36 #19,word/embeddings/eq20.bin sin(x),structured,structured,ok,legacy 5-function,formulas.csv
+structures,word/document.xml body p38 #20,"word/embeddings/eq21.bin table(row(a=b),row(c=d))",structured,structured,ok,legacy -multiline,formulas.csv
+structures,word/document.xml body p40 #21,"word/media/preview22.wmf α+scripts(x,,2)",structured,structured,ok,legacy acycomment,formulas.csv
+structures,word/document.xml body p42 #22,"word/media/preview23.wmf α+scripts(x,,2)",structured,structured,ok,legacy kedcomment,formulas.csv
+structures,word/document.xml body p43 #23,"word/embeddings/eq24.bin α+scripts(x,,2)",structured,structured,ok,legacy trepeated:,formulas.csv
+structures,word/document.xml body p43 #24,"word/embeddings/eq24.bin α+scripts(x,,2)",structured,structured,ok,legacy ,formulas.csv
+structures,word/document.xml body p44 #25, x,structured,structured,ok,OMML end,formulas.csv
+structures,word/footnotes.xml footnote:4 p1 #1,"word/embeddings/eq3.bin root(x,3)",structured,structured,ok,legacy ,formulas.csv
+structures,word/footnotes.xml footnote:15 p1 #1,"word/embeddings/eq14.bin root(x,3)",structured,structured,ok,legacy ,formulas.csv
+C09-图表,word/document.xml p4,各地区季度销售额（万元）,barChart,barChart,ok,源工作表、缓存和 SVG 点位,workbooks/segments.csv
+C09-图表,word/document.xml p6,季度销售额构成（万元）,barChart,barChart,ok,源工作表、缓存和 SVG 点位,workbooks/segments.csv
+C09-图表,word/document.xml p10,上半年访问与注册,lineChart,lineChart,ok,源工作表、缓存和 SVG 点位,workbooks/segments.csv
+C09-图表,word/document.xml p12,销售额与增长率,barChart+lineChart,barChart+lineChart,ok,源工作表、缓存和 SVG 点位,workbooks/segments.csv
+C09-图表,word/document.xml p16,产品销售占比,pieChart,pieChart,ok,源工作表、缓存和 SVG 点位,workbooks/segments.csv
+C09-图表,word/document.xml p18,产品销售占比（圆环）,doughnutChart,doughnutChart,ok,源工作表、缓存和 SVG 点位,workbooks/segments.csv
+C09-图表,word/document.xml p22,投入与产出,scatterChart,scatterChart,ok,源工作表、缓存和 SVG 点位,workbooks/segments.csv

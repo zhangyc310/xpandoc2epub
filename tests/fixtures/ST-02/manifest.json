@@ -1,0 +1,20 @@
+{
+  "id": "ST-02",
+  "file": "paragraph-style-14pt.docx",
+  "variable": "paragraph style rPr 14pt; run has no direct size; pPr/rPr not used for body",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "para-style-run": {
+      "sourceObjectId": "para-style-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ParaStyleFourteen",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "id": "ST-03",
+  "input": "tests/fixtures/ST-03/basedon-chain-abc.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "styles A→B→C provide font, size, color respectively",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "chain-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ChainABC",
+    "effectiveFontAscii": "Georgia",
+    "effectiveSizePt": 14,
+    "effectiveColorRgb": "0000FF",
+    "provenance": {
+      "font": {
+        "layer": "paragraph-style",
+        "styleId": "StyleA",
+        "property": "rFonts.ascii"
+      },
+      "size": {
+        "layer": "paragraph-style",
+        "styleId": "StyleB",
+        "property": "sz",
+        "sourceValue": "28"
+      },
+      "color": {
+        "layer": "paragraph-style",
+        "styleId": "StyleC",
+        "property": "color.val",
+        "sourceValue": "0000FF"
+      }
+    },
+    "provenanceMayDifferPerProperty": true
+  }
+}

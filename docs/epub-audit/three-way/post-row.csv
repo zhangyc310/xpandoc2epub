@@ -1,0 +1,2589 @@
+doc,source,property,word,js,go,wordTrace,jsMatch,goMatch
+C03-样式,p1/r1,visibility,True,True,True,,=,=
+C03-样式,p1/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p1/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C03-样式,p1/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p1/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p1/r2,visibility,True,True,True,,=,=
+C03-样式,p1/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p1/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C03-样式,p1/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p1/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p1/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C03-样式,p2/r1,visibility,True,True,True,,=,=
+C03-样式,p2/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C03-样式,p2/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p2/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p3/r1,visibility,True,True,True,,=,=
+C03-样式,p3/r1,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p3/r1,sz,25.1429,25.1429,52.678349999999995,docDefaults=10.5 > paragraph:1=22.0,=,!
+C03-样式,p3/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p3/r1,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p3/r2,visibility,True,True,True,,=,=
+C03-样式,p3/r2,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p3/r2,sz,25.1429,25.1429,52.678349999999995,docDefaults=10.5 > paragraph:1=22.0,=,!
+C03-样式,p3/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p3/r2,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p3/r3,visibility,True,True,True,,=,=
+C03-样式,p3/r3,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p3/r3,sz,25.1429,25.1429,52.678349999999995,docDefaults=10.5 > paragraph:1=22.0,=,!
+C03-样式,p3/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p3/r3,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r1,visibility,True,True,True,,=,=
+C03-样式,p4/r1,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r1,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r1,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r1,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r2,visibility,True,True,True,,=,=
+C03-样式,p4/r2,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r2,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r2,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r2,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r3,visibility,True,True,True,,=,=
+C03-样式,p4/r3,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r3,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r3,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p4/r3,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r4,visibility,True,True,True,,=,=
+C03-样式,p4/r4,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r4,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r4,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r4,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r5,visibility,True,True,True,,=,=
+C03-样式,p4/r5,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r5,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r5,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r5,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r6,visibility,True,True,True,,=,=
+C03-样式,p4/r6,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r6,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r6,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r6,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r7,visibility,True,True,True,,=,=
+C03-样式,p4/r7,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r7,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r7,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r7,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p4/r7,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r8,visibility,True,True,True,,=,=
+C03-样式,p4/r8,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r8,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r8,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r8,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p4/r9,visibility,True,True,True,,=,=
+C03-样式,p4/r9,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p4/r9,sz,20.5714,20.5714,35.2659,docDefaults=10.5 > paragraph:1=22.0 > paragraph:a4=18.0,=,!
+C03-样式,p4/r9,color,2E74B5,2E74B5,2E74B5,paragraph:a4=2E74B5,=,=
+C03-样式,p4/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p4/r9,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p4/r9,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p5/r1,visibility,True,True,True,,=,=
+C03-样式,p5/r1,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r1,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p5/r1,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p5/r2,visibility,True,True,True,,=,=
+C03-样式,p5/r2,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r2,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p5/r3,visibility,True,True,True,,=,=
+C03-样式,p5/r3,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r3,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p5/r4,visibility,True,True,True,,=,=
+C03-样式,p5/r4,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r4,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p5/r5,visibility,True,True,True,,=,=
+C03-样式,p5/r5,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r5,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p5/r5,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p5/r6,visibility,True,True,True,,=,=
+C03-样式,p5/r6,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r6,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p5/r7,visibility,True,True,True,,=,=
+C03-样式,p5/r7,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r7,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p5/r8,visibility,True,True,True,,=,=
+C03-样式,p5/r8,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r8,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p5/r9,visibility,True,True,True,,=,=
+C03-样式,p5/r9,sz,12.0,12.0,20.5716,docDefaults=10.5,=,!
+C03-样式,p5/r9,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p5/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r1,visibility,True,True,True,,=,=
+C03-样式,p6/r1,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r1,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r1,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r1,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p6/r2,visibility,True,True,True,,=,=
+C03-样式,p6/r2,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r2,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r2,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r3,visibility,True,True,True,,=,=
+C03-样式,p6/r3,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r3,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r3,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r4,visibility,True,True,True,,=,=
+C03-样式,p6/r4,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r4,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r4,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r5,visibility,True,True,True,,=,=
+C03-样式,p6/r5,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r5,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r5,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r6,visibility,True,True,True,,=,=
+C03-样式,p6/r6,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r6,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r6,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r7,visibility,True,True,True,,=,=
+C03-样式,p6/r7,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r7,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r7,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r8,visibility,True,True,True,,=,=
+C03-样式,p6/r8,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r8,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r8,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r9,visibility,True,True,True,,=,=
+C03-样式,p6/r9,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r9,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r9,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r10,visibility,True,True,True,,=,=
+C03-样式,p6/r10,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r10,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r10,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r10,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r11,visibility,True,True,True,,=,=
+C03-样式,p6/r11,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r11,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r11,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r11,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r12,visibility,True,True,True,,=,=
+C03-样式,p6/r12,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r12,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r12,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r12,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r13,visibility,True,True,True,,=,=
+C03-样式,p6/r13,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r13,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r13,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r13,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r14,visibility,True,True,True,,=,=
+C03-样式,p6/r14,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r14,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r14,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r14,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r15,visibility,True,True,True,,=,=
+C03-样式,p6/r15,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r15,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r15,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r15,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r16,visibility,True,True,True,,=,=
+C03-样式,p6/r16,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r16,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r16,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r16,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p6/r17,visibility,True,True,True,,=,=
+C03-样式,p6/r17,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p6/r17,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p6/r17,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p6/r17,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r1,visibility,True,True,True,,=,=
+C03-样式,p7/r1,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r1,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r1,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r1,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r1,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p7/r2,visibility,True,True,True,,=,=
+C03-样式,p7/r2,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r2,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r2,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r2,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r3,visibility,True,True,True,,=,=
+C03-样式,p7/r3,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r3,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r3,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r3,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r4,visibility,True,True,True,,=,=
+C03-样式,p7/r4,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r4,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r4,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r4,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r5,visibility,True,True,True,,=,=
+C03-样式,p7/r5,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r5,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r5,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r5,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r6,visibility,True,True,True,,=,=
+C03-样式,p7/r6,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r6,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r6,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r6,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r7,visibility,True,True,True,,=,=
+C03-样式,p7/r7,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r7,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r7,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r7,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r8,visibility,True,True,True,,=,=
+C03-样式,p7/r8,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r8,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r8,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r8,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r9,visibility,True,True,True,,=,=
+C03-样式,p7/r9,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r9,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r9,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r9,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r9,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p7/r10,visibility,True,True,True,,=,=
+C03-样式,p7/r10,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r10,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r10,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r10,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r10,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r11,visibility,True,True,True,,=,=
+C03-样式,p7/r11,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r11,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r11,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r11,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r11,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r12,visibility,True,True,True,,=,=
+C03-样式,p7/r12,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r12,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r12,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r12,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r12,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r13,visibility,True,True,True,,=,=
+C03-样式,p7/r13,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r13,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r13,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r13,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r13,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r14,visibility,True,True,True,,=,=
+C03-样式,p7/r14,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r14,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r14,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r14,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r14,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r15,visibility,True,True,True,,=,=
+C03-样式,p7/r15,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r15,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r15,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r15,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r15,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r16,visibility,True,True,True,,=,=
+C03-样式,p7/r16,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r16,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r16,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r16,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r16,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r17,visibility,True,True,True,,=,=
+C03-样式,p7/r17,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r17,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r17,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r17,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r17,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r18,visibility,True,True,True,,=,=
+C03-样式,p7/r18,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r18,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r18,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r18,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r18,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r19,visibility,True,True,True,,=,=
+C03-样式,p7/r19,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r19,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r19,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r19,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r19,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r19,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p7/r20,visibility,True,True,True,,=,=
+C03-样式,p7/r20,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r20,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r20,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r20,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r20,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p7/r21,visibility,True,True,True,,=,=
+C03-样式,p7/r21,b,True,False,False,paragraph:21=True > paragraph:3=True,!,!
+C03-样式,p7/r21,i,True,True,True,paragraph:3=True,=,=
+C03-样式,p7/r21,sz,13.7143,13.7143,23.511300000000002,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p7/r21,color,C00000,C00000,C00000,paragraph:11=1F4E79 > paragraph:3=C00000,=,=
+C03-样式,p7/r21,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p8/r1,visibility,True,True,True,,=,=
+C03-样式,p8/r1,b,True,True,True,paragraph:2=True,=,=
+C03-样式,p8/r1,sz,18.2857,18.2857,47.7666,docDefaults=10.5 > paragraph:2=16.0,=,!
+C03-样式,p8/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p8/r1,heading,1,1,1,paragraph:2=1,=,=
+C03-样式,p8/r2,visibility,True,True,True,,=,=
+C03-样式,p8/r2,b,True,True,True,paragraph:2=True,=,=
+C03-样式,p8/r2,sz,18.2857,18.2857,47.7666,docDefaults=10.5 > paragraph:2=16.0,=,!
+C03-样式,p8/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p8/r2,heading,1,1,1,paragraph:2=1,=,=
+C03-样式,p8/r3,visibility,True,True,True,,=,=
+C03-样式,p8/r3,b,True,True,True,paragraph:2=True,=,=
+C03-样式,p8/r3,sz,18.2857,18.2857,47.7666,docDefaults=10.5 > paragraph:2=16.0,=,!
+C03-样式,p8/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p8/r3,heading,1,1,1,paragraph:2=1,=,=
+C03-样式,p9/r1,visibility,True,True,True,,=,=
+C03-样式,p9/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p9/r1,sz,13.7143,13.7143,35.826525000000004,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C03-样式,p9/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p9/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p9/r2,visibility,True,True,True,,=,=
+C03-样式,p9/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p9/r2,sz,13.7143,13.7143,35.826525000000004,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C03-样式,p9/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p9/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p9/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C03-样式,p10/r1,visibility,True,True,True,,=,=
+C03-样式,p10/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p10/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p10/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p10/r2,visibility,True,True,True,,=,=
+C03-样式,p10/r2,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p10/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p10/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p10/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C03-样式,p10/r3,visibility,True,True,True,,=,=
+C03-样式,p10/r3,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p10/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p10/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p10/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p11/r1,visibility,True,True,True,,=,=
+C03-样式,p11/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p11/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p11/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p11/r2,visibility,True,True,True,,=,=
+C03-样式,p11/r2,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p11/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p11/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p11/r3,visibility,True,True,True,,=,=
+C03-样式,p11/r3,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p11/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p11/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p12/r1,visibility,True,True,True,,=,=
+C03-样式,p12/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p12/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p12/r2,visibility,True,True,True,,=,=
+C03-样式,p12/r2,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p12/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p12/r3,visibility,True,True,True,,=,=
+C03-样式,p12/r3,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p12/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p12/r4,visibility,True,True,True,,=,=
+C03-样式,p12/r4,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p12/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p12/r5,visibility,True,True,True,,=,=
+C03-样式,p12/r5,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p12/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p13/r1,visibility,True,True,True,,=,=
+C03-样式,p13/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p13/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p13/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p13/r2,visibility,True,True,True,,=,=
+C03-样式,p13/r2,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p13/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p13/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p13/r3,visibility,True,True,True,,=,=
+C03-样式,p13/r3,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p13/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p13/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p14/r1,visibility,True,True,True,,=,=
+C03-样式,p14/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p14/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p14/r2,visibility,True,True,True,,=,=
+C03-样式,p14/r2,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p14/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p14/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C03-样式,p14/r3,visibility,True,True,True,,=,=
+C03-样式,p14/r3,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p14/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p14/r4,visibility,True,True,True,,=,=
+C03-样式,p14/r4,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p14/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p14/r4,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C03-样式,p14/r5,visibility,True,True,True,,=,=
+C03-样式,p14/r5,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p14/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p15/r1,visibility,True,True,True,,=,=
+C03-样式,p15/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p15/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p15/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p16/r1,visibility,True,True,True,,=,=
+C03-样式,p16/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p16/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p16/r2,visibility,True,True,True,,=,=
+C03-样式,p16/r2,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p16/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p16/r3,visibility,True,True,True,,=,=
+C03-样式,p16/r3,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p16/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p16/r4,visibility,True,True,True,,=,=
+C03-样式,p16/r4,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p16/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p16/r5,visibility,True,True,True,,=,=
+C03-样式,p16/r5,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p16/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p17/r1,visibility,True,True,True,,=,=
+C03-样式,p17/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p17/r1,sz,13.7143,13.7143,35.826525000000004,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C03-样式,p17/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p17/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p17/r2,visibility,True,True,True,,=,=
+C03-样式,p17/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p17/r2,sz,13.7143,13.7143,35.826525000000004,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C03-样式,p17/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p17/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p17/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C03-样式,p18/r1,visibility,True,True,True,,=,=
+C03-样式,p18/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p18/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p18/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p18/r2,visibility,True,True,True,,=,=
+C03-样式,p18/r2,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p18/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p18/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p18/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C03-样式,p18/r3,visibility,True,True,True,,=,=
+C03-样式,p18/r3,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p18/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p18/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p18/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p19/r1,visibility,True,True,True,,=,=
+C03-样式,p19/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p19/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p19/r2,visibility,True,True,True,,=,=
+C03-样式,p19/r2,b,True,True,True,character:a6=True,=,=
+C03-样式,p19/r2,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p19/r2,color,C00000,C00000,C00000,character:a6=C00000,=,=
+C03-样式,p19/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p19/r3,visibility,True,True,True,,=,=
+C03-样式,p19/r3,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p19/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p19/r4,visibility,True,True,True,,=,=
+C03-样式,p19/r4,b,False,True,True,character:a6=True > character:a7=False,!,!
+C03-样式,p19/r4,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p19/r4,color,C00000,C00000,C00000,character:a6=C00000 > character:a7=C00000,=,=
+C03-样式,p19/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p19/r4,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C03-样式,p19/r5,visibility,True,True,True,,=,=
+C03-样式,p19/r5,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p19/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p20/r1,visibility,True,True,True,,=,=
+C03-样式,p20/r1,b,True,True,True,paragraph:2=True,=,=
+C03-样式,p20/r1,sz,18.2857,18.2857,47.7666,docDefaults=10.5 > paragraph:2=16.0,=,!
+C03-样式,p20/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p20/r1,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:2=黑体,=,=
+C03-样式,p20/r1,heading,1,1,1,paragraph:2=1,=,=
+C03-样式,p20/r2,visibility,True,True,True,,=,=
+C03-样式,p20/r2,b,True,True,True,paragraph:2=True,=,=
+C03-样式,p20/r2,sz,18.2857,18.2857,47.7666,docDefaults=10.5 > paragraph:2=16.0,=,!
+C03-样式,p20/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p20/r2,heading,1,1,1,paragraph:2=1,=,=
+C03-样式,p20/r3,visibility,True,True,True,,=,=
+C03-样式,p20/r3,b,True,True,True,paragraph:2=True,=,=
+C03-样式,p20/r3,sz,18.2857,18.2857,47.7666,docDefaults=10.5 > paragraph:2=16.0,=,!
+C03-样式,p20/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p20/r3,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:2=黑体,=,=
+C03-样式,p20/r3,heading,1,1,1,paragraph:2=1,=,=
+C03-样式,p21/r1,visibility,True,True,True,,=,=
+C03-样式,p21/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p21/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p21/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p21/r2,visibility,True,True,True,,=,=
+C03-样式,p21/r2,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p21/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p21/r3,visibility,True,True,True,,=,=
+C03-样式,p21/r3,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p21/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p21/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p21/r4,visibility,True,True,True,,=,=
+C03-样式,p21/r4,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p21/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p21/r5,visibility,True,True,True,,=,=
+C03-样式,p21/r5,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p21/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p21/r6,visibility,True,True,True,,=,=
+C03-样式,p21/r6,b,True,True,True,character:20=True,=,=
+C03-样式,p21/r6,sz,18.2857,18.2857,47.7666,docDefaults=10.5 > character:20=16.0,=,!
+C03-样式,p21/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p21/r6,eastAsia,黑体,黑体,Arial,docDefaults=宋体 > character:20=黑体,=,!
+C03-样式,p21/r7,visibility,True,True,True,,=,=
+C03-样式,p21/r7,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p21/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r1,visibility,True,True,True,,=,=
+C03-样式,p22/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p22/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p22/r2,visibility,True,True,True,,=,=
+C03-样式,p22/r2,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p22/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r3,visibility,True,True,True,,=,=
+C03-样式,p22/r3,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p22/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p22/r4,visibility,True,True,True,,=,=
+C03-样式,p22/r4,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p22/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r5,visibility,True,True,True,,=,=
+C03-样式,p22/r5,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p22/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p22/r6,visibility,True,True,True,,=,=
+C03-样式,p22/r6,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p22/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r7,visibility,True,True,True,,=,=
+C03-样式,p22/r7,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p22/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r8,visibility,True,True,True,,=,=
+C03-样式,p22/r8,b,True,True,True,character:10=True,=,=
+C03-样式,p22/r8,sz,25.1429,25.1429,65.67824999999999,docDefaults=10.5 > character:10=22.0,=,!
+C03-样式,p22/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p22/r8,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C03-样式,p22/r9,visibility,True,True,True,,=,=
+C03-样式,p22/r9,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p22/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p23/r1,visibility,True,True,True,,=,=
+C03-样式,p23/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p23/r1,sz,13.7143,13.7143,35.826525000000004,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C03-样式,p23/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p23/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p23/r2,visibility,True,True,True,,=,=
+C03-样式,p23/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p23/r2,sz,13.7143,13.7143,35.826525000000004,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C03-样式,p23/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p23/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p23/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C03-样式,p24/r1,visibility,True,True,True,,=,=
+C03-样式,p24/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p24/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p24/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p25/r1,visibility,True,True,True,,=,=
+C03-样式,p25/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p25/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p25/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p25/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p25/r2,visibility,True,True,True,,=,=
+C03-样式,p25/r2,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p25/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p25/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p25/r3,visibility,True,True,True,,=,=
+C03-样式,p25/r3,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p25/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p25/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p26/r1,visibility,True,True,True,,=,=
+C03-样式,p26/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p26/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p26/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p27/r1,visibility,True,True,True,,=,=
+C03-样式,p27/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p27/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p27/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p28/r1,visibility,True,True,True,,=,=
+C03-样式,p28/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p28/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p28/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p29/r1,visibility,True,True,True,,=,=
+C03-样式,p29/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p29/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p29/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p30/r1,visibility,True,True,True,,=,=
+C03-样式,p30/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p30/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p30/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p31/r1,visibility,True,True,True,,=,=
+C03-样式,p31/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p31/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p32/r1,visibility,True,True,True,,=,=
+C03-样式,p32/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p32/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p33/r1,visibility,True,True,True,,=,=
+C03-样式,p33/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p33/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p34/r1,visibility,True,True,True,,=,=
+C03-样式,p34/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p34/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p34/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p35/r1,visibility,True,True,True,,=,=
+C03-样式,p35/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p35/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p36/r1,visibility,True,True,True,,=,=
+C03-样式,p36/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p36/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p37/r1,visibility,True,True,True,,=,=
+C03-样式,p37/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p37/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p38/r1,visibility,True,True,True,,=,=
+C03-样式,p38/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p38/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p38/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p39/r1,visibility,True,True,True,,=,=
+C03-样式,p39/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p39/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p40/r1,visibility,True,True,True,,=,=
+C03-样式,p40/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p40/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p41/r1,visibility,True,True,True,,=,=
+C03-样式,p41/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p41/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p42/r1,visibility,True,True,True,,=,=
+C03-样式,p42/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p42/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p42/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p43/r1,visibility,True,True,True,,=,=
+C03-样式,p43/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p43/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p44/r1,visibility,True,True,True,,=,=
+C03-样式,p44/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p44/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p45/r1,visibility,True,True,True,,=,=
+C03-样式,p45/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p45/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p46/r1,visibility,True,True,True,,=,=
+C03-样式,p46/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p46/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p46/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p46/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p46/r2,visibility,True,True,True,,=,=
+C03-样式,p46/r2,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p46/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p46/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p46/r3,visibility,True,True,True,,=,=
+C03-样式,p46/r3,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > direct:r=9.0,=,!
+C03-样式,p46/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C03-样式,p46/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p47/r1,visibility,True,True,True,,=,=
+C03-样式,p47/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p47/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p47/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p48/r1,visibility,True,True,True,,=,=
+C03-样式,p48/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p48/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p48/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p49/r1,visibility,True,True,True,,=,=
+C03-样式,p49/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p49/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p49/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p50/r1,visibility,True,True,True,,=,=
+C03-样式,p50/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p50/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p50/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p51/r1,visibility,True,True,True,,=,=
+C03-样式,p51/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p51/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p51/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p52/r1,visibility,True,True,True,,=,=
+C03-样式,p52/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p52/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p52/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p53/r1,visibility,True,True,True,,=,=
+C03-样式,p53/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p53/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p54/r1,visibility,True,True,True,,=,=
+C03-样式,p54/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p54/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p55/r1,visibility,True,True,True,,=,=
+C03-样式,p55/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p55/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p56/r1,visibility,True,True,True,,=,=
+C03-样式,p56/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p56/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p57/r1,visibility,True,True,True,,=,=
+C03-样式,p57/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p57/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p57/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p58/r1,visibility,True,True,True,,=,=
+C03-样式,p58/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p58/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p59/r1,visibility,True,True,True,,=,=
+C03-样式,p59/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p59/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p60/r1,visibility,True,True,True,,=,=
+C03-样式,p60/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p60/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p61/r1,visibility,True,True,True,,=,=
+C03-样式,p61/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p61/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p62/r1,visibility,True,True,True,,=,=
+C03-样式,p62/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p62/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p62/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p63/r1,visibility,True,True,True,,=,=
+C03-样式,p63/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p63/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p64/r1,visibility,True,True,True,,=,=
+C03-样式,p64/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p64/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p65/r1,visibility,True,True,True,,=,=
+C03-样式,p65/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p65/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p66/r1,visibility,True,True,True,,=,=
+C03-样式,p66/r1,sz,12.0,12.0,31.347,docDefaults=10.5,=,!
+C03-样式,p66/r1,jc,center,center,start,docDefaults=both > table:a8=center,=,!
+C03-样式,p68/r1,visibility,True,True,True,,=,=
+C03-样式,p68/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p68/r1,sz,13.7143,13.7143,35.826525000000004,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C03-样式,p68/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p68/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p68/r2,visibility,True,True,True,,=,=
+C03-样式,p68/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C03-样式,p68/r2,sz,13.7143,13.7143,35.826525000000004,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C03-样式,p68/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C03-样式,p68/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p68/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C03-样式,p69/r1,visibility,True,True,True,,=,=
+C03-样式,p69/r1,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p69/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p69/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p69/r2,visibility,True,True,True,,=,=
+C03-样式,p69/r2,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p69/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p69/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p69/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C03-样式,p69/r3,visibility,True,True,True,,=,=
+C03-样式,p69/r3,sz,10.2857,10.2857,26.86755,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C03-样式,p69/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C03-样式,p69/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p69/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p70/r1,visibility,True,True,True,,=,=
+C03-样式,p70/r1,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p70/r1,sz,17.1429,17.1429,24.4908,docDefaults=10.5 > paragraph:1=22.0 > direct:r=15.0,=,!
+C03-样式,p70/r1,color,FF0000,FF0000,FF0000,direct:r=FF0000,=,=
+C03-样式,p70/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p70/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p70/r1,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p70/r2,visibility,True,True,True,,=,=
+C03-样式,p70/r2,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p70/r2,sz,17.1429,17.1429,24.4908,docDefaults=10.5 > paragraph:1=22.0 > direct:r=15.0,=,!
+C03-样式,p70/r2,color,FF0000,FF0000,FF0000,direct:r=FF0000,=,=
+C03-样式,p70/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p70/r2,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p70/r3,visibility,True,True,True,,=,=
+C03-样式,p70/r3,b,True,True,True,paragraph:1=True,=,=
+C03-样式,p70/r3,sz,17.1429,17.1429,24.4908,docDefaults=10.5 > paragraph:1=22.0 > direct:r=15.0,=,!
+C03-样式,p70/r3,color,FF0000,FF0000,FF0000,direct:r=FF0000,=,=
+C03-样式,p70/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p70/r3,heading,0,0,0,paragraph:1=0,=,=
+C03-样式,p71/r1,visibility,True,True,True,,=,=
+C03-样式,p71/r1,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p71/r1,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p71/r1,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C03-样式,p71/r1,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p71/r2,visibility,True,True,True,,=,=
+C03-样式,p71/r2,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p71/r2,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p71/r2,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C03-样式,p71/r3,visibility,True,True,True,,=,=
+C03-样式,p71/r3,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p71/r3,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p71/r3,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C03-样式,p72/r1,visibility,True,True,True,,=,=
+C03-样式,p72/r1,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p72/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p72/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p72/r2,visibility,True,True,True,,=,=
+C03-样式,p72/r2,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p72/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p72/r3,visibility,True,True,True,,=,=
+C03-样式,p72/r3,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p72/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p72/r4,visibility,True,True,True,,=,=
+C03-样式,p72/r4,b,False,False,False,character:a6=True > direct:r=False,=,=
+C03-样式,p72/r4,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p72/r4,color,00B050,00B050,00B050,character:a6=C00000 > direct:r=00B050,=,=
+C03-样式,p72/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p72/r4,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C03-样式,p72/r5,visibility,True,True,True,,=,=
+C03-样式,p72/r5,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p72/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p72/r6,visibility,True,True,True,,=,=
+C03-样式,p72/r6,b,True,True,True,character:a6=True,=,=
+C03-样式,p72/r6,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p72/r6,color,C00000,C00000,C00000,character:a6=C00000,=,=
+C03-样式,p72/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p72/r6,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C03-样式,p72/r7,visibility,True,True,True,,=,=
+C03-样式,p72/r7,sz,12.0,12.0,17.1432,docDefaults=10.5,=,!
+C03-样式,p72/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p73/r1,visibility,True,True,True,,=,=
+C03-样式,p73/r1,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p73/r1,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p73/r1,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p73/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p73/r1,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p73/r2,visibility,True,True,True,,=,=
+C03-样式,p73/r2,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p73/r2,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p73/r2,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p73/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p73/r3,visibility,True,True,True,,=,=
+C03-样式,p73/r3,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p73/r3,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p73/r3,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p73/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p73/r4,visibility,True,True,True,,=,=
+C03-样式,p73/r4,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p73/r4,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p73/r4,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p73/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p73/r4,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p73/r5,visibility,True,True,True,,=,=
+C03-样式,p73/r5,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p73/r5,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p73/r5,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p73/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p74/r1,visibility,True,True,True,,=,=
+C03-样式,p74/r1,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p74/r1,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p74/r1,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p74/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p74/r1,eastAsia,楷体,楷体,楷体,docDefaults=宋体 > paragraph:11=楷体,=,=
+C03-样式,p74/r2,visibility,True,True,True,,=,=
+C03-样式,p74/r2,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p74/r2,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p74/r2,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p74/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p74/r3,visibility,True,True,True,,=,=
+C03-样式,p74/r3,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p74/r3,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p74/r3,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p74/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p74/r4,visibility,True,True,True,,=,=
+C03-样式,p74/r4,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p74/r4,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p74/r4,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p74/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p74/r4,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C03-样式,p74/r5,visibility,True,True,True,,=,=
+C03-样式,p74/r5,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p74/r5,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p74/r5,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p74/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p74/r6,visibility,True,True,True,,=,=
+C03-样式,p74/r6,b,False,False,False,paragraph:21=True > character:a6=False,=,=
+C03-样式,p74/r6,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p74/r6,color,C00000,C00000,C00000,paragraph:11=1F4E79 > character:a6=C00000,=,=
+C03-样式,p74/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,p74/r6,eastAsia,楷体,楷体,Times New Roman,docDefaults=宋体 > paragraph:11=楷体,=,!
+C03-样式,p74/r7,visibility,True,True,True,,=,=
+C03-样式,p74/r7,b,True,True,True,paragraph:21=True,=,=
+C03-样式,p74/r7,sz,13.7143,13.7143,19.593,docDefaults=10.5 > paragraph:21=12.0,=,!
+C03-样式,p74/r7,color,1F4E79,1F4E79,1F4E79,paragraph:11=1F4E79,=,=
+C03-样式,p74/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C03-样式,body,tableCount,2,2,2,,=,=
+C03-样式,t1,rowCount,5,5,5,,=,=
+C03-样式,t1/r1,spans,"[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C03-样式,t1/r2,spans,"[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C03-样式,t1/r3,spans,"[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C03-样式,t1/r4,spans,"[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C03-样式,t1/r5,spans,"[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C03-样式,t2,rowCount,4,4,4,,=,=
+C03-样式,t2/r1,spans,"[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C03-样式,t2/r2,spans,"[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C03-样式,t2/r3,spans,"[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C03-样式,t2/r4,spans,"[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1], [1, 1], [1, 1]]",,=,=
+C04-编号与列表,p1/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p1/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p1/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C04-编号与列表,p1/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p1/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p1/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p1/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p1/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C04-编号与列表,p1/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p1/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p1/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C04-编号与列表,p2/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p2/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p2/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p2/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p2/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p2/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p2/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p2/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p3/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p3/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C04-编号与列表,p3/r1,jc,justify,justify,start,docDefaults=both,=,!
+C04-编号与列表,p3/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p3/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p3/r3,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p4/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p4/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C04-编号与列表,p4/r1,jc,justify,justify,start,docDefaults=both,=,!
+C04-编号与列表,p4/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p5/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p6/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p6/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C04-编号与列表,p6/r1,jc,justify,justify,start,docDefaults=both,=,!
+C04-编号与列表,p6/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p7/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p7/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C04-编号与列表,p7/r1,jc,justify,justify,start,docDefaults=both,=,!
+C04-编号与列表,p7/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p8/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p8/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C04-编号与列表,p8/r1,jc,justify,justify,start,docDefaults=both,=,!
+C04-编号与列表,p8/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p8/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p8/r3,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p9/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p9/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C04-编号与列表,p9/r1,jc,justify,justify,start,docDefaults=both,=,!
+C04-编号与列表,p9/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p10/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p11/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p11/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C04-编号与列表,p11/r1,jc,justify,justify,start,docDefaults=both,=,!
+C04-编号与列表,p11/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p11/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p11/r3,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p12/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p12/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p12/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C04-编号与列表,p12/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p12/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p12/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p12/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p12/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C04-编号与列表,p12/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p12/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p12/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C04-编号与列表,p13/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p13/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p13/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p13/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p13/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p13/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p13/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p13/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p13/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p13/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p13/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p13/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p13/r4,visibility,True,True,True,,=,=
+C04-编号与列表,p13/r4,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p13/r4,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p13/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p13/r5,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p13/r6,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p13/r7,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p13/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p14/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p15/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p16/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p17/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p18/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p19/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p20/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p21/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p22/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p23/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p24/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p25/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p25/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p25/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C04-编号与列表,p25/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p25/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p25/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p25/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p25/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C04-编号与列表,p25/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p25/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p25/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C04-编号与列表,p26/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p26/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p26/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p26/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p26/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p26/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p26/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p26/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p26/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C04-编号与列表,p26/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p26/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C04-编号与列表,p26/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p26/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p26/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p27/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r2,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p27/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r3,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r4,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r4,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r4,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r4,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p27/r5,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r5,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r5,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r6,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r6,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r6,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r7,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r7,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r7,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r7,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C04-编号与列表,p27/r8,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r8,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r8,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r8,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p27/r9,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r9,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r9,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p27/r10,visibility,True,True,True,,=,=
+C04-编号与列表,p27/r10,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > direct:r=9.0,=,=
+C04-编号与列表,p27/r10,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p27/r10,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p28/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p29/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p30/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p31/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p31/r1,sz,12.0,12.0,20.8986,docDefaults=10.5,=,!
+C04-编号与列表,p31/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p32/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p33/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p34/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p35/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p36/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p36/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p36/r1,sz,13.7143,13.7143,20.8986,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C04-编号与列表,p36/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p36/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p36/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p36/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p36/r2,sz,13.7143,13.7143,20.8986,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C04-编号与列表,p36/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p36/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p36/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C04-编号与列表,p37/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p37/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C04-编号与列表,p37/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p37/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p37/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p37/r3,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p38/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p38/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p38/r3,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p39/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p39/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p39/r3,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p40/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p40/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p40/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p40/r3,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p40/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p40/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p41/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p41/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p41/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p41/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p42/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p42/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p43/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p43/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p43/r2,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p43/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p44/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p44/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p44/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p44/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p44/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p44/r2,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p44/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p44/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p44/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p44/r3,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p44/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p44/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p44/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p44/r4,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p44/r5,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p45/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p45/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p46/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p46/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p46/r2,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p46/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p47/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p47/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p47/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p47/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p47/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p47/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p47/r3,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p48/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p48/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p49/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p49/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p49/r2,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p49/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p50/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p50/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p50/r1,sz,13.7143,13.7143,20.8986,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C04-编号与列表,p50/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p50/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p50/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p50/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p50/r2,sz,13.7143,13.7143,20.8986,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C04-编号与列表,p50/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p50/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p50/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C04-编号与列表,p51/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p51/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C04-编号与列表,p51/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p51/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p52/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r2,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r3,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p52/r4,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r4,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r4,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r5,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r5,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r5,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r6,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r6,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r6,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r7,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r7,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r7,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r7,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p52/r8,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r8,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r8,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p52/r9,visibility,True,True,True,,=,=
+C04-编号与列表,p52/r9,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p52/r9,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p52/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p53/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p54/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p54/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p55/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p55/r1,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p55/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p55/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p55/r2,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p55/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p55/r3,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p55/r4,visibility,True,True,True,,=,=
+C04-编号与列表,p55/r4,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p55/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p56/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p56/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p57/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p58/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p58/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p58/r2,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p58/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p59/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p59/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p59/r1,sz,13.7143,13.7143,20.8986,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C04-编号与列表,p59/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p59/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p59/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p59/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p59/r2,sz,13.7143,13.7143,20.8986,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C04-编号与列表,p59/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p59/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p59/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C04-编号与列表,p60/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p60/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C04-编号与列表,p60/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p60/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p61/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p61/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p61/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p61/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p61/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p61/r2,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p61/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p61/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p61/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C04-编号与列表,p61/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p61/r3,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p61/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p61/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p61/r4,visibility,True,True,True,,=,=
+C04-编号与列表,p61/r4,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p61/r4,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p61/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p61/r4,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C04-编号与列表,p61/r5,visibility,True,True,True,,=,=
+C04-编号与列表,p61/r5,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p61/r5,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p61/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p62/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p62/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p62/r2,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p62/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p62/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p63/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p63/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p64/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p64/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p65/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p65/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p66/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p66/r1,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p66/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p66/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p66/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p67/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p67/r1,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p67/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p67/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p68/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p68/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p68/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p68/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p68/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p68/r2,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p68/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p68/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p68/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p68/r3,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p68/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p68/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p69/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p69/r1,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p69/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p69/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p70/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p70/r1,sz,12.0,12.0,18.285600000000002,docDefaults=10.5,=,!
+C04-编号与列表,p70/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p70/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p71/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p71/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p71/r1,sz,13.7143,13.7143,20.8986,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C04-编号与列表,p71/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p71/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p71/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p71/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C04-编号与列表,p71/r2,sz,13.7143,13.7143,20.8986,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C04-编号与列表,p71/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C04-编号与列表,p71/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p71/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C04-编号与列表,p72/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p72/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C04-编号与列表,p72/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p72/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p72/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p72/r2,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C04-编号与列表,p72/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p72/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p72/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C04-编号与列表,p72/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p72/r3,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C04-编号与列表,p72/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C04-编号与列表,p72/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p72/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C04-编号与列表,p73/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p73/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p73/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p73/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p73/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p73/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p73/r3,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p73/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p73/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p74/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p75/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p76/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p76/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p76/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p76/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p76/r2,visibility,True,True,True,,=,=
+C04-编号与列表,p76/r2,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p76/r2,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p76/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p76/r3,visibility,True,True,True,,=,=
+C04-编号与列表,p76/r3,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p76/r3,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p76/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p76/r4,visibility,True,True,True,,=,=
+C04-编号与列表,p76/r4,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p76/r4,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p76/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p76/r5,visibility,True,True,True,,=,=
+C04-编号与列表,p76/r5,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p76/r5,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p76/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p76/r6,visibility,True,True,True,,=,=
+C04-编号与列表,p76/r6,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p76/r6,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p76/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p76/r7,visibility,True,True,True,,=,=
+C04-编号与列表,p76/r7,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p76/r7,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p76/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p76/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p76/r9,visibility,True,True,True,,=,=
+C04-编号与列表,p76/r9,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p76/r9,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p76/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p77/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p78/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p79/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p79/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p79/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p79/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p80/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p81/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p82/r1,visibility,True,True,True,,=,=
+C04-编号与列表,p82/r1,sz,10.2857,10.2857,15.6726,docDefaults=10.5 > direct:r=9.0,=,!
+C04-编号与列表,p82/r1,color,7F7F7F,7F7F7F,7F7F7F,direct:r=7F7F7F,=,=
+C04-编号与列表,p82/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C04-编号与列表,p83/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,p84/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C04-编号与列表,body,tableCount,0,0,0,,=,=
+C10-域与引用,p1/r1,visibility,True,True,True,,=,=
+C10-域与引用,p1/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p1/r1,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C10-域与引用,p1/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p1/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p1/r2,visibility,True,True,True,,=,=
+C10-域与引用,p1/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p1/r2,sz,13.7143,13.7143,13.7143,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,=
+C10-域与引用,p1/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p1/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p1/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p2/r1,visibility,True,True,True,,=,=
+C10-域与引用,p2/r1,sz,10.2857,10.2857,10.2857,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,=
+C10-域与引用,p2/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p2/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p3/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p4/r4,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p4/r5,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p4/r11,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p5/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p5/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p5/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p6/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p6/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p6/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p7/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p7/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p7/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p8/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p8/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p8/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p9/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p9/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p9/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p11/r1,visibility,True,True,True,,=,=
+C10-域与引用,p11/r1,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C10-域与引用,p11/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p11/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p11/r2,visibility,True,True,True,,=,=
+C10-域与引用,p11/r2,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C10-域与引用,p11/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p11/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p11/r3,visibility,True,True,True,,=,=
+C10-域与引用,p11/r3,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C10-域与引用,p11/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p11/r4,visibility,True,True,True,,=,=
+C10-域与引用,p11/r4,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C10-域与引用,p11/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p11/r4,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p11/r5,visibility,True,True,True,,=,=
+C10-域与引用,p11/r5,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C10-域与引用,p11/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p11/r6,visibility,True,True,True,,=,=
+C10-域与引用,p11/r6,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C10-域与引用,p11/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p11/r7,visibility,True,True,True,,=,=
+C10-域与引用,p11/r7,sz,12.0,12.0,12.0,docDefaults=10.5,=,=
+C10-域与引用,p11/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p11/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p11/r9,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p11/r10,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p11/r11,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p12/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p13/r1,visibility,True,True,True,,=,=
+C10-域与引用,p13/r1,sz,12.0,12.0,15.9996,docDefaults=10.5,=,!
+C10-域与引用,p13/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p14/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p15/r1,visibility,True,True,True,,=,=
+C10-域与引用,p15/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p15/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p16/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p17/r1,visibility,True,True,True,,=,=
+C10-域与引用,p17/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p17/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p17/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p17/r2,visibility,True,True,True,,=,=
+C10-域与引用,p17/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p17/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p17/r3,visibility,True,True,True,,=,=
+C10-域与引用,p17/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p17/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p18/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p19/r1,visibility,True,True,True,,=,=
+C10-域与引用,p19/r1,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p19/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p20/r1,visibility,True,True,True,,=,=
+C10-域与引用,p20/r1,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p20/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p21/r1,visibility,True,True,True,,=,=
+C10-域与引用,p21/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p21/r1,sz,13.7143,13.7143,19.904175000000002,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p21/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p21/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p21/r2,visibility,True,True,True,,=,=
+C10-域与引用,p21/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p21/r2,sz,13.7143,13.7143,19.904175000000002,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p21/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p21/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p21/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p22/r1,visibility,True,True,True,,=,=
+C10-域与引用,p22/r1,sz,10.2857,10.2857,14.926874999999999,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p22/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p22/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p22/r2,visibility,True,True,True,,=,=
+C10-域与引用,p22/r2,sz,10.2857,10.2857,14.926874999999999,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p22/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p22/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p22/r3,visibility,True,True,True,,=,=
+C10-域与引用,p22/r3,sz,10.2857,10.2857,14.926874999999999,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p22/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p22/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p22/r4,visibility,True,True,True,,=,=
+C10-域与引用,p22/r4,sz,10.2857,10.2857,14.926874999999999,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p22/r4,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p22/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p22/r5,visibility,True,True,True,,=,=
+C10-域与引用,p22/r5,sz,10.2857,10.2857,14.926874999999999,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p22/r5,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p22/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p22/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p24/r1,visibility,True,True,True,,=,=
+C10-域与引用,p24/r1,sz,11.4286,11.4286,16.586550000000003,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p24/r1,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p24/r1,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:a3=黑体,=,=
+C10-域与引用,p24/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p24/r6,visibility,True,True,True,,=,=
+C10-域与引用,p24/r6,sz,11.4286,11.4286,16.586550000000003,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p24/r6,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p24/r8,visibility,True,True,True,,=,=
+C10-域与引用,p24/r8,sz,11.4286,11.4286,16.586550000000003,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p24/r8,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p24/r14,visibility,True,True,True,,=,=
+C10-域与引用,p24/r14,sz,11.4286,11.4286,16.586550000000003,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p24/r14,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p24/r16,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p24/r17,visibility,True,True,True,,=,=
+C10-域与引用,p24/r17,sz,11.4286,11.4286,16.586550000000003,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p24/r17,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p24/r17,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:a3=黑体,=,=
+C10-域与引用,p25/r1,visibility,True,True,True,,=,=
+C10-域与引用,p25/r1,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p25/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p25/r2,visibility,True,True,True,,=,=
+C10-域与引用,p25/r2,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p25/r3,visibility,True,True,True,,=,=
+C10-域与引用,p25/r3,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p25/r4,visibility,True,True,True,,=,=
+C10-域与引用,p25/r4,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p25/r5,visibility,True,True,True,,=,=
+C10-域与引用,p25/r5,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p25/r6,visibility,True,True,True,,=,=
+C10-域与引用,p25/r6,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p25/r6,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p25/r7,visibility,True,True,True,,=,=
+C10-域与引用,p25/r7,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p25/r7,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p25/r8,visibility,True,True,True,,=,=
+C10-域与引用,p25/r8,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p25/r8,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p25/r9,visibility,True,True,True,,=,=
+C10-域与引用,p25/r9,sz,12.0,12.0,17.415525000000002,docDefaults=10.5,=,!
+C10-域与引用,p25/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p26/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p27/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p28/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p28/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p28/r6,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p28/r8,visibility,True,True,True,,=,=
+C10-域与引用,p28/r8,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p28/r8,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p28/r14,visibility,True,True,True,,=,=
+C10-域与引用,p28/r14,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p28/r14,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p28/r16,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p28/r17,visibility,True,True,True,,=,=
+C10-域与引用,p28/r17,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p28/r17,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p28/r17,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:a3=黑体,=,=
+C10-域与引用,p29/r1,visibility,True,True,True,,=,=
+C10-域与引用,p29/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p29/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p29/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p30/r1,visibility,True,True,True,,=,=
+C10-域与引用,p30/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p30/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p30/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p31/r1,visibility,True,True,True,,=,=
+C10-域与引用,p31/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p31/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p31/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p32/r1,visibility,True,True,True,,=,=
+C10-域与引用,p32/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p32/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p32/r2,visibility,True,True,True,,=,=
+C10-域与引用,p32/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p32/r2,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p32/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p33/r1,visibility,True,True,True,,=,=
+C10-域与引用,p33/r1,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p33/r1,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p33/r1,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:a3=黑体,=,=
+C10-域与引用,p33/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p33/r6,visibility,True,True,True,,=,=
+C10-域与引用,p33/r6,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p33/r6,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p33/r8,visibility,True,True,True,,=,=
+C10-域与引用,p33/r8,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p33/r8,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p33/r14,visibility,True,True,True,,=,=
+C10-域与引用,p33/r14,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p33/r14,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p33/r16,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p33/r17,visibility,True,True,True,,=,=
+C10-域与引用,p33/r17,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p33/r17,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p33/r17,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:a3=黑体,=,=
+C10-域与引用,p34/r1,visibility,True,True,True,,=,=
+C10-域与引用,p34/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p34/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p34/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p35/r1,visibility,True,True,True,,=,=
+C10-域与引用,p35/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p35/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p35/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p36/r1,visibility,True,True,True,,=,=
+C10-域与引用,p36/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p36/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p36/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p37/r1,visibility,True,True,True,,=,=
+C10-域与引用,p37/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p37/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p38/r1,visibility,True,True,True,,=,=
+C10-域与引用,p38/r1,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p38/r1,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p38/r1,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:a3=黑体,=,=
+C10-域与引用,p38/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p38/r6,visibility,True,True,True,,=,=
+C10-域与引用,p38/r6,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p38/r6,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p38/r8,visibility,True,True,True,,=,=
+C10-域与引用,p38/r8,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p38/r8,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p38/r14,visibility,True,True,True,,=,=
+C10-域与引用,p38/r14,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p38/r14,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p38/r16,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p38/r17,visibility,True,True,True,,=,=
+C10-域与引用,p38/r17,sz,11.4286,11.4286,17.415525000000002,docDefaults=10.5 > paragraph:a3=10.0,=,!
+C10-域与引用,p38/r17,jc,center,center,center,docDefaults=both > direct:p=center,=,=
+C10-域与引用,p38/r17,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:a3=黑体,=,=
+C10-域与引用,p39/r1,visibility,True,True,True,,=,=
+C10-域与引用,p39/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p39/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p39/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p40/r1,visibility,True,True,True,,=,=
+C10-域与引用,p40/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p40/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p40/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p41/r1,visibility,True,True,True,,=,=
+C10-域与引用,p41/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p41/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p41/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p42/r1,visibility,True,True,True,,=,=
+C10-域与引用,p42/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p42/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p42/r2,visibility,True,True,True,,=,=
+C10-域与引用,p42/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p42/r2,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p42/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p43/r1,visibility,True,True,True,,=,=
+C10-域与引用,p43/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p43/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p43/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p43/r2,visibility,True,True,True,,=,=
+C10-域与引用,p43/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p43/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p43/r3,visibility,True,True,True,,=,=
+C10-域与引用,p43/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p43/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p43/r4,visibility,True,True,True,,=,=
+C10-域与引用,p43/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p43/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p43/r5,visibility,True,True,True,,=,=
+C10-域与引用,p43/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p43/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p43/r6,visibility,True,True,True,,=,=
+C10-域与引用,p43/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p43/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p43/r7,visibility,True,True,True,,=,=
+C10-域与引用,p43/r7,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p43/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p44/r1,visibility,True,True,True,,=,=
+C10-域与引用,p44/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p44/r1,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p44/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p44/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p44/r2,visibility,True,True,True,,=,=
+C10-域与引用,p44/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p44/r2,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p44/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p44/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p44/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p45/r1,visibility,True,True,True,,=,=
+C10-域与引用,p45/r1,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p45/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p45/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p46/r1,visibility,True,True,True,,=,=
+C10-域与引用,p46/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p46/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p46/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p46/r6,visibility,True,True,True,,=,=
+C10-域与引用,p46/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p46/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p46/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p46/r9,visibility,True,True,True,,=,=
+C10-域与引用,p46/r9,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p46/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p47/r1,visibility,True,True,True,,=,=
+C10-域与引用,p47/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p47/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p47/r2,visibility,True,True,True,,=,=
+C10-域与引用,p47/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p47/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p47/r3,visibility,True,True,True,,=,=
+C10-域与引用,p47/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p47/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p47/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p47/r4,visibility,True,True,True,,=,=
+C10-域与引用,p47/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p47/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p47/r8,visibility,True,True,True,,=,=
+C10-域与引用,p47/r8,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p47/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p47/r8,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p47/r10,visibility,True,True,True,,=,=
+C10-域与引用,p47/r10,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p47/r10,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p47/r11,visibility,True,True,True,,=,=
+C10-域与引用,p47/r11,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p47/r11,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p48/r1,visibility,True,True,True,,=,=
+C10-域与引用,p48/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p48/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p48/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p48/r6,visibility,True,True,True,,=,=
+C10-域与引用,p48/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p48/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p48/r8,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p48/r9,visibility,True,True,True,,=,=
+C10-域与引用,p48/r9,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p48/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p49/r1,visibility,True,True,True,,=,=
+C10-域与引用,p49/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p49/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p49/r5,visibility,True,True,True,,=,=
+C10-域与引用,p49/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p49/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p49/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p49/r6,visibility,True,True,True,,=,=
+C10-域与引用,p49/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p49/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p49/r8,visibility,True,True,True,,=,=
+C10-域与引用,p49/r8,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p49/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p49/r9,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p49/r13,visibility,True,True,True,,=,=
+C10-域与引用,p49/r13,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p49/r13,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p49/r15,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p49/r16,visibility,True,True,True,,=,=
+C10-域与引用,p49/r16,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p49/r16,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p50/r1,visibility,True,True,True,,=,=
+C10-域与引用,p50/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p50/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p50/r5,visibility,True,True,True,,=,=
+C10-域与引用,p50/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p50/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p50/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p50/r6,visibility,True,True,True,,=,=
+C10-域与引用,p50/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p50/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p50/r8,visibility,True,True,True,,=,=
+C10-域与引用,p50/r8,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p50/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p50/r9,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p50/r13,visibility,True,True,True,,=,=
+C10-域与引用,p50/r13,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p50/r13,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p50/r15,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p50/r16,visibility,True,True,True,,=,=
+C10-域与引用,p50/r16,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p50/r16,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r1,visibility,True,True,True,,=,=
+C10-域与引用,p51/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p51/r2,visibility,True,True,True,,=,=
+C10-域与引用,p51/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p51/r3,visibility,True,True,True,,=,=
+C10-域与引用,p51/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p51/r4,visibility,True,True,True,,=,=
+C10-域与引用,p51/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r4,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p51/r5,visibility,True,True,True,,=,=
+C10-域与引用,p51/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p51/r6,visibility,True,True,True,,=,=
+C10-域与引用,p51/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r7,visibility,True,True,True,,=,=
+C10-域与引用,p51/r7,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r8,visibility,True,True,True,,=,=
+C10-域与引用,p51/r8,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p51/r8,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p51/r9,visibility,True,True,True,,=,=
+C10-域与引用,p51/r9,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p51/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p52/r1,visibility,True,True,True,,=,=
+C10-域与引用,p52/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p52/r1,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p52/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p52/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p52/r2,visibility,True,True,True,,=,=
+C10-域与引用,p52/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p52/r2,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p52/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p52/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p52/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p53/r1,visibility,True,True,True,,=,=
+C10-域与引用,p53/r1,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p53/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p53/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p53/r2,visibility,True,True,True,,=,=
+C10-域与引用,p53/r2,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p53/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p53/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p53/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p53/r3,visibility,True,True,True,,=,=
+C10-域与引用,p53/r3,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p53/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p53/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p53/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p54/r1,visibility,True,True,True,,=,=
+C10-域与引用,p54/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p54/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p54/r2,visibility,True,True,True,,=,=
+C10-域与引用,p54/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p54/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p55/r1,visibility,True,True,True,,=,=
+C10-域与引用,p55/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p55/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p55/r2,visibility,True,True,True,,=,=
+C10-域与引用,p55/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p55/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p55/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p56/r1,visibility,True,True,True,,=,=
+C10-域与引用,p56/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p56/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p56/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p56/r2,visibility,True,True,True,,=,=
+C10-域与引用,p56/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p56/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p56/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p56/r3,visibility,True,True,True,,=,=
+C10-域与引用,p56/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p56/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p56/r4,visibility,True,True,True,,=,=
+C10-域与引用,p56/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p56/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p57/r1,visibility,True,True,True,,=,=
+C10-域与引用,p57/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p57/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p57/r2,visibility,True,True,True,,=,=
+C10-域与引用,p57/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p57/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p57/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p58/r1,visibility,True,True,True,,=,=
+C10-域与引用,p58/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p58/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p58/r2,visibility,True,True,True,,=,=
+C10-域与引用,p58/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p58/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p58/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p58/r3,visibility,True,True,True,,=,=
+C10-域与引用,p58/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p58/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p58/r4,visibility,True,True,True,,=,=
+C10-域与引用,p58/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p58/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p58/r4,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p59/r1,visibility,True,True,True,,=,=
+C10-域与引用,p59/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p59/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p60/r1,visibility,True,True,True,,=,=
+C10-域与引用,p60/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p60/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p60/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p60/r2,visibility,True,True,True,,=,=
+C10-域与引用,p60/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p60/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p60/r3,visibility,True,True,True,,=,=
+C10-域与引用,p60/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p60/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p60/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p60/r4,visibility,True,True,True,,=,=
+C10-域与引用,p60/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p60/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p60/r5,visibility,True,True,True,,=,=
+C10-域与引用,p60/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p60/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p60/r6,visibility,True,True,True,,=,=
+C10-域与引用,p60/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p60/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p61/r1,visibility,True,True,True,,=,=
+C10-域与引用,p61/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p61/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p61/r2,visibility,True,True,True,,=,=
+C10-域与引用,p61/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p61/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p62/r1,visibility,True,True,True,,=,=
+C10-域与引用,p62/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p62/r1,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p62/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p62/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p62/r2,visibility,True,True,True,,=,=
+C10-域与引用,p62/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p62/r2,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p62/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p62/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p62/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p63/r1,visibility,True,True,True,,=,=
+C10-域与引用,p63/r1,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p63/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p63/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p63/r2,visibility,True,True,True,,=,=
+C10-域与引用,p63/r2,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p63/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p63/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p63/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p63/r3,visibility,True,True,True,,=,=
+C10-域与引用,p63/r3,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p63/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p63/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p63/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p64/r1,visibility,True,True,True,,=,=
+C10-域与引用,p64/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p64/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p64/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p64/r2,visibility,True,True,True,,=,=
+C10-域与引用,p64/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p64/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p64/r3,visibility,True,True,True,,=,=
+C10-域与引用,p64/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p64/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p64/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p64/r4,visibility,True,True,True,,=,=
+C10-域与引用,p64/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p64/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p64/r5,visibility,True,True,True,,=,=
+C10-域与引用,p64/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p64/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p65/r1,visibility,True,True,True,,=,=
+C10-域与引用,p65/r1,b,True,True,True,direct:r=True,=,=
+C10-域与引用,p65/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p65/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p65/r1,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C10-域与引用,p66/r1,visibility,True,True,True,,=,=
+C10-域与引用,p66/r1,b,True,True,True,direct:r=True,=,=
+C10-域与引用,p66/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p66/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p66/r1,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C10-域与引用,p67/r1,visibility,True,True,True,,=,=
+C10-域与引用,p67/r1,b,True,True,True,direct:r=True,=,=
+C10-域与引用,p67/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p67/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p67/r1,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C10-域与引用,p68/r1,visibility,True,True,True,,=,=
+C10-域与引用,p68/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p68/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p68/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p69/r1,visibility,True,True,True,,=,=
+C10-域与引用,p69/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p69/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p69/r2,visibility,True,True,True,,=,=
+C10-域与引用,p69/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p69/r2,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p69/r2,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p69/r3,visibility,True,True,True,,=,=
+C10-域与引用,p69/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p69/r3,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p69/r4,visibility,True,True,True,,=,=
+C10-域与引用,p69/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p69/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p69/r4,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p69/r5,visibility,True,True,True,,=,=
+C10-域与引用,p69/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p69/r5,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p69/r6,visibility,True,True,True,,=,=
+C10-域与引用,p69/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p69/r6,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p69/r6,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p69/r7,visibility,True,True,True,,=,=
+C10-域与引用,p69/r7,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p69/r7,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p70/r10,visibility,True,True,True,,=,=
+C10-域与引用,p70/r10,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p70/r10,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p70/r11,visibility,True,True,True,,=,=
+C10-域与引用,p70/r11,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p70/r11,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p70/r11,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p70/r12,visibility,True,True,True,,=,=
+C10-域与引用,p70/r12,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p70/r12,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p70/r13,visibility,True,True,True,,=,=
+C10-域与引用,p70/r13,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p70/r13,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p70/r13,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p70/r14,visibility,True,True,True,,=,=
+C10-域与引用,p70/r14,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p70/r14,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p70/r15,visibility,True,True,True,,=,=
+C10-域与引用,p70/r15,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p70/r15,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p70/r15,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p71/r1,visibility,True,True,True,,=,=
+C10-域与引用,p71/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p71/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p71/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p72/r1,visibility,True,True,True,,=,=
+C10-域与引用,p72/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p72/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p73/r4,visibility,True,True,True,,=,=
+C10-域与引用,p73/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p73/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p74/r1,visibility,True,True,True,,=,=
+C10-域与引用,p74/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p74/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p74/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p75/r1,visibility,True,True,True,,=,=
+C10-域与引用,p75/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p75/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p76/r4,visibility,True,True,True,,=,=
+C10-域与引用,p76/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p76/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p77/r1,visibility,True,True,True,,=,=
+C10-域与引用,p77/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p77/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p77/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p78/r1,visibility,True,True,True,,=,=
+C10-域与引用,p78/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p78/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p78/r1,ascii,Consolas,Consolas,Consolas,docDefaults=Times New Roman > direct:r=Consolas,=,=
+C10-域与引用,p79/r4,visibility,True,True,True,,=,=
+C10-域与引用,p79/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p79/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p80/r1,visibility,True,True,True,,=,=
+C10-域与引用,p80/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p80/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p80/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p81/r1,visibility,True,True,True,,=,=
+C10-域与引用,p81/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p81/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p81/r1,ascii,Consolas,Consolas,Consolas,docDefaults=Times New Roman > direct:r=Consolas,=,=
+C10-域与引用,p82/r4,visibility,True,True,True,,=,=
+C10-域与引用,p82/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p82/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p83/r1,visibility,True,True,True,,=,=
+C10-域与引用,p83/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p83/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p83/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p84/r1,visibility,True,True,True,,=,=
+C10-域与引用,p84/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p84/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p84/r1,ascii,Consolas,Consolas,Consolas,docDefaults=Times New Roman > direct:r=Consolas,=,=
+C10-域与引用,p85/r4,visibility,True,True,True,,=,=
+C10-域与引用,p85/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p85/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p85/r4,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p86/r1,visibility,True,True,True,,=,=
+C10-域与引用,p86/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p86/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p86/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p87/r1,visibility,True,True,True,,=,=
+C10-域与引用,p87/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p87/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p87/r1,ascii,Consolas,Consolas,Consolas,docDefaults=Times New Roman > direct:r=Consolas,=,=
+C10-域与引用,p88/r4,visibility,True,True,True,,=,=
+C10-域与引用,p88/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p88/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p88/r4,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p88/r5,visibility,True,True,True,,=,=
+C10-域与引用,p88/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p88/r5,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p88/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p89/r1,visibility,True,True,True,,=,=
+C10-域与引用,p89/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p89/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p89/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p90/r1,visibility,True,True,True,,=,=
+C10-域与引用,p90/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p90/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p90/r1,ascii,Consolas,Consolas,Consolas,docDefaults=Times New Roman > direct:r=Consolas,=,=
+C10-域与引用,p91/r4,visibility,True,True,True,,=,=
+C10-域与引用,p91/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p91/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p92/r1,visibility,True,True,True,,=,=
+C10-域与引用,p92/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p92/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p92/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p93/r1,visibility,True,True,True,,=,=
+C10-域与引用,p93/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p93/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p93/r1,ascii,Consolas,Consolas,Consolas,docDefaults=Times New Roman > direct:r=Consolas,=,=
+C10-域与引用,p94/r4,visibility,True,True,True,,=,=
+C10-域与引用,p94/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p94/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p94/r4,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p94/r5,visibility,True,True,True,,=,=
+C10-域与引用,p94/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p94/r5,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p94/r6,visibility,True,True,True,,=,=
+C10-域与引用,p94/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p94/r6,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p94/r6,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p95/r1,visibility,True,True,True,,=,=
+C10-域与引用,p95/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p95/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p95/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p96/r1,visibility,True,True,True,,=,=
+C10-域与引用,p96/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p96/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p96/r1,ascii,Consolas,Consolas,Consolas,docDefaults=Times New Roman > direct:r=Consolas,=,=
+C10-域与引用,p97/r4,visibility,True,True,True,,=,=
+C10-域与引用,p97/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p97/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p97/r5,visibility,True,True,True,,=,=
+C10-域与引用,p97/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p97/r5,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p97/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p97/r6,visibility,True,True,True,,=,=
+C10-域与引用,p97/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p97/r6,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p98/r1,visibility,True,True,True,,=,=
+C10-域与引用,p98/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p98/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p98/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p99/r1,visibility,True,True,True,,=,=
+C10-域与引用,p99/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p99/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p99/r1,ascii,Consolas,Consolas,Consolas,docDefaults=Times New Roman > direct:r=Consolas,=,=
+C10-域与引用,p100/r4,visibility,True,True,True,,=,=
+C10-域与引用,p100/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p100/r4,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p101/r1,visibility,True,True,True,,=,=
+C10-域与引用,p101/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p101/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p101/r2,visibility,True,True,True,,=,=
+C10-域与引用,p101/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p101/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p101/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p101/r3,visibility,True,True,True,,=,=
+C10-域与引用,p101/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p101/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p102/r1,visibility,True,True,True,,=,=
+C10-域与引用,p102/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p102/r1,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p102/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p102/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p102/r2,visibility,True,True,True,,=,=
+C10-域与引用,p102/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p102/r2,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p102/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p102/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p102/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p102/r3,visibility,True,True,True,,=,=
+C10-域与引用,p102/r3,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p102/r3,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p102/r3,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p102/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p102/r3,ascii,Arial,Arial,Arial,docDefaults=Times New Roman > paragraph:ProbeTitle=Arial,=,=
+C10-域与引用,p102/r4,visibility,True,True,True,,=,=
+C10-域与引用,p102/r4,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p102/r4,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p102/r4,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p102/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p102/r4,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p103/r1,visibility,True,True,True,,=,=
+C10-域与引用,p103/r1,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p103/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p103/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p103/r2,visibility,True,True,True,,=,=
+C10-域与引用,p103/r2,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p103/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p103/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p103/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p103/r3,visibility,True,True,True,,=,=
+C10-域与引用,p103/r3,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p103/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p103/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p103/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p103/r4,visibility,True,True,True,,=,=
+C10-域与引用,p103/r4,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p103/r4,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p103/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p103/r4,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p103/r5,visibility,True,True,True,,=,=
+C10-域与引用,p103/r5,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p103/r5,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p103/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p103/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p104/r1,visibility,True,True,True,,=,=
+C10-域与引用,p104/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p104/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p104/r2,visibility,True,True,True,,=,=
+C10-域与引用,p104/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p104/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p104/r6,visibility,True,True,True,,=,=
+C10-域与引用,p104/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p104/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p104/r8,visibility,True,True,True,,=,=
+C10-域与引用,p104/r8,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p104/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p104/r9,visibility,True,True,True,,=,=
+C10-域与引用,p104/r9,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p104/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p104/r13,visibility,True,True,True,,=,=
+C10-域与引用,p104/r13,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p104/r13,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p104/r15,visibility,True,True,True,,=,=
+C10-域与引用,p104/r15,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p104/r15,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p105/r1,visibility,True,True,True,,=,=
+C10-域与引用,p105/r1,b,True,True,True,direct:r=True,=,=
+C10-域与引用,p105/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p105/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p105/r1,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C10-域与引用,p106/r1,visibility,True,True,True,,=,=
+C10-域与引用,p106/r1,b,True,True,True,direct:r=True,=,=
+C10-域与引用,p106/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p106/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p106/r1,eastAsia,宋体,宋体,Times New Roman,docDefaults=宋体,=,!
+C10-域与引用,p107/r1,visibility,True,True,True,,=,=
+C10-域与引用,p107/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p107/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p107/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p108/r1,visibility,True,True,True,,=,=
+C10-域与引用,p108/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p108/r1,jc,right,right,right,docDefaults=both > direct:p=right,=,=
+C10-域与引用,p109/r1,visibility,True,True,True,,=,=
+C10-域与引用,p109/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p109/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p109/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p110/r1,visibility,True,True,True,,=,=
+C10-域与引用,p110/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p110/r1,jc,right,right,right,docDefaults=both > direct:p=right,=,=
+C10-域与引用,p111/r1,visibility,True,True,True,,=,=
+C10-域与引用,p111/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p111/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p111/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p112/r1,visibility,True,True,True,,=,=
+C10-域与引用,p112/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p112/r1,jc,right,right,right,docDefaults=both > direct:p=right,=,=
+C10-域与引用,p113/r1,visibility,True,True,True,,=,=
+C10-域与引用,p113/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p113/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p113/r2,visibility,True,True,True,,=,=
+C10-域与引用,p113/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p113/r2,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p113/r3,visibility,True,True,True,,=,=
+C10-域与引用,p113/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p113/r3,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p114/r4,visibility,True,True,True,,=,=
+C10-域与引用,p114/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p114/r4,jc,right,right,right,docDefaults=both > direct:p=right,=,=
+C10-域与引用,p115/r1,visibility,True,True,True,,=,=
+C10-域与引用,p115/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p115/r1,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p115/r2,visibility,True,True,True,,=,=
+C10-域与引用,p115/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p115/r2,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p115/r3,visibility,True,True,True,,=,=
+C10-域与引用,p115/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p115/r3,jc,justify,justify,start,docDefaults=both,=,!
+C10-域与引用,p116/r4,visibility,True,True,True,,=,=
+C10-域与引用,p116/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p116/r4,jc,right,right,right,docDefaults=both > direct:p=right,=,=
+C10-域与引用,p117/r1,visibility,True,True,True,,=,=
+C10-域与引用,p117/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p117/r2,visibility,True,True,True,,=,=
+C10-域与引用,p117/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p117/r3,visibility,True,True,True,,=,=
+C10-域与引用,p117/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r4,visibility,True,True,True,,=,=
+C10-域与引用,p117/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r5,visibility,True,True,True,,=,=
+C10-域与引用,p117/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p117/r6,visibility,True,True,True,,=,=
+C10-域与引用,p117/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r7,visibility,True,True,True,,=,=
+C10-域与引用,p117/r7,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r21,visibility,True,True,True,,=,=
+C10-域与引用,p117/r21,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r21,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r21,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p117/r23,visibility,True,True,True,,=,=
+C10-域与引用,p117/r23,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r23,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r35,visibility,True,True,True,,=,=
+C10-域与引用,p117/r35,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r35,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p117/r35,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p117/r37,visibility,True,True,True,,=,=
+C10-域与引用,p117/r37,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p117/r37,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p118/r1,visibility,True,True,True,,=,=
+C10-域与引用,p118/r1,b,True,True,True,direct:r=True,=,=
+C10-域与引用,p118/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p118/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p118/r2,visibility,True,True,True,,=,=
+C10-域与引用,p118/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p118/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p118/r3,visibility,True,True,True,,=,=
+C10-域与引用,p118/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p118/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p118/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p118/r4,visibility,True,True,True,,=,=
+C10-域与引用,p118/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p118/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p118/r5,visibility,True,True,True,,=,=
+C10-域与引用,p118/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p118/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p118/r5,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p118/r6,visibility,True,True,True,,=,=
+C10-域与引用,p118/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p118/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p119/r1,visibility,True,True,True,,=,=
+C10-域与引用,p119/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p119/r1,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p119/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p119/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p119/r2,visibility,True,True,True,,=,=
+C10-域与引用,p119/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p119/r2,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p119/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p119/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p119/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p120/r1,visibility,True,True,True,,=,=
+C10-域与引用,p120/r1,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p120/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p120/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p120/r2,visibility,True,True,True,,=,=
+C10-域与引用,p120/r2,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p120/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p120/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p120/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p120/r3,visibility,True,True,True,,=,=
+C10-域与引用,p120/r3,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p120/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p120/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p120/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p121/r1,visibility,True,True,True,,=,=
+C10-域与引用,p121/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p121/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p122/r6,visibility,True,True,True,,=,=
+C10-域与引用,p122/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p122/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p122/r7,visibility,True,True,True,,=,=
+C10-域与引用,p122/r7,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p122/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p122/r7,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p122/r8,visibility,True,True,True,,=,=
+C10-域与引用,p122/r8,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p122/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p122/r29,visibility,True,True,True,,=,=
+C10-域与引用,p122/r29,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p122/r29,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p122/r29,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p122/r31,visibility,True,True,True,,=,=
+C10-域与引用,p122/r31,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p122/r31,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r1,visibility,True,True,True,,=,=
+C10-域与引用,p123/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p123/r14,visibility,True,True,True,,=,=
+C10-域与引用,p123/r14,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r14,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r15,visibility,True,True,True,,=,=
+C10-域与引用,p123/r15,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r15,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r15,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p123/r16,visibility,True,True,True,,=,=
+C10-域与引用,p123/r16,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r16,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r18,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p123/r19,visibility,True,True,True,,=,=
+C10-域与引用,p123/r19,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r19,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r19,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p123/r20,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p123/r26,visibility,True,True,True,,=,=
+C10-域与引用,p123/r26,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r26,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r27,visibility,True,True,True,,=,=
+C10-域与引用,p123/r27,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r27,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r27,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p123/r28,visibility,True,True,True,,=,=
+C10-域与引用,p123/r28,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r28,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r30,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p123/r31,visibility,True,True,True,,=,=
+C10-域与引用,p123/r31,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r31,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r32,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p123/r38,visibility,True,True,True,,=,=
+C10-域与引用,p123/r38,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r38,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r39,visibility,True,True,True,,=,=
+C10-域与引用,p123/r39,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r39,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r39,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p123/r40,visibility,True,True,True,,=,=
+C10-域与引用,p123/r40,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r40,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p123/r42,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p123/r43,visibility,True,True,True,,=,=
+C10-域与引用,p123/r43,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p123/r43,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p124/r1,visibility,True,True,True,,=,=
+C10-域与引用,p124/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p124/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p124/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p125/r1,visibility,True,True,True,,=,=
+C10-域与引用,p125/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p125/r1,jc,right,right,right,docDefaults=both > direct:p=right,=,=
+C10-域与引用,p125/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p126/r1,visibility,True,True,True,,=,=
+C10-域与引用,p126/r1,b,True,True,True,direct:r=True,=,=
+C10-域与引用,p126/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p126/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p126/r2,visibility,True,True,True,,=,=
+C10-域与引用,p126/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p126/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p126/r3,visibility,True,True,True,,=,=
+C10-域与引用,p126/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p126/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p126/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p126/r4,visibility,True,True,True,,=,=
+C10-域与引用,p126/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p126/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p127/r1,visibility,True,True,True,,=,=
+C10-域与引用,p127/r1,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p127/r1,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p127/r1,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p127/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p127/r2,visibility,True,True,True,,=,=
+C10-域与引用,p127/r2,b,True,True,True,paragraph:ProbeTitle=True,=,=
+C10-域与引用,p127/r2,sz,13.7143,13.7143,20.898975,docDefaults=10.5 > paragraph:ProbeTitle=12.0,=,!
+C10-域与引用,p127/r2,color,404040,404040,404040,paragraph:ProbeTitle=404040,=,=
+C10-域与引用,p127/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p127/r2,eastAsia,黑体,黑体,黑体,docDefaults=宋体 > paragraph:ProbeTitle=黑体,=,=
+C10-域与引用,p128/r1,visibility,True,True,True,,=,=
+C10-域与引用,p128/r1,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p128/r1,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p128/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p128/r2,visibility,True,True,True,,=,=
+C10-域与引用,p128/r2,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p128/r2,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p128/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p128/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p128/r3,visibility,True,True,True,,=,=
+C10-域与引用,p128/r3,sz,10.2857,10.2857,15.672900000000002,docDefaults=10.5 > paragraph:ProbeCheck=9.0,=,!
+C10-域与引用,p128/r3,color,7F7F7F,7F7F7F,7F7F7F,paragraph:ProbeCheck=7F7F7F,=,=
+C10-域与引用,p128/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p128/r3,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p129/r1,visibility,True,True,True,,=,=
+C10-域与引用,p129/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p129/r1,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p129/r2,visibility,True,True,True,,=,=
+C10-域与引用,p129/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p129/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p129/r3,visibility,True,True,True,,=,=
+C10-域与引用,p129/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p129/r4,visibility,True,True,True,,=,=
+C10-域与引用,p129/r4,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r4,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p129/r4,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p129/r5,visibility,True,True,True,,=,=
+C10-域与引用,p129/r5,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r5,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p129/r6,visibility,True,True,True,,=,=
+C10-域与引用,p129/r6,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r6,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p129/r7,visibility,True,True,True,,=,=
+C10-域与引用,p129/r7,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r7,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p129/r7,eastAsia,宋体,宋体,宋体,docDefaults=宋体,=,=
+C10-域与引用,p129/r8,visibility,True,True,True,,=,=
+C10-域与引用,p129/r8,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r8,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p129/r9,visibility,True,True,True,,=,=
+C10-域与引用,p129/r9,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p129/r9,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p130/r5,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p130/r6,visibility,True,False,False,,!,!
+C10-域与引用,p130/r6,sz,12.0,ambiguous,ambiguous,docDefaults=10.5,?,?
+C10-域与引用,p130/r6,jc,justify,ambiguous,ambiguous,docDefaults=both,?,?
+C10-域与引用,p131/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p131/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p132/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p132/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p133/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p133/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p134/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p134/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p135/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p135/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p136/r1,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p136/r2,alignment,unique,ambiguous,ambiguous,,?,?
+C10-域与引用,p138/r1,visibility,True,True,True,,=,=
+C10-域与引用,p138/r1,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p138/r1,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p138/r2,visibility,True,True,True,,=,=
+C10-域与引用,p138/r2,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p138/r2,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,p138/r2,ascii,Times New Roman,Times New Roman,Times New Roman,docDefaults=Times New Roman,=,=
+C10-域与引用,p138/r3,visibility,True,True,True,,=,=
+C10-域与引用,p138/r3,sz,12.0,12.0,18.285975,docDefaults=10.5,=,!
+C10-域与引用,p138/r3,jc,justify,justify,justify,docDefaults=both,=,=
+C10-域与引用,body,tableCount,5,5,5,,=,=
+C10-域与引用,t1,rowCount,2,2,2,,=,=
+C10-域与引用,t1/r1,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t1/r2,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t2,rowCount,2,2,2,,=,=
+C10-域与引用,t2/r1,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t2/r2,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t3,rowCount,2,2,2,,=,=
+C10-域与引用,t3/r1,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t3/r2,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t4,rowCount,12,12,12,,=,=
+C10-域与引用,t4/r1,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r2,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r3,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r4,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r5,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r6,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r7,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r8,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r9,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r10,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r11,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t4/r12,spans,"[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]","[[1, 1], [1, 1], [1, 1]]",,=,=
+C10-域与引用,t5,rowCount,6,6,6,,=,=
+C10-域与引用,t5/r1,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t5/r2,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t5/r3,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t5/r4,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t5/r5,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=
+C10-域与引用,t5/r6,spans,"[[1, 1], [1, 1]]","[[1, 1], [1, 1]]","[[1, 1], [1, 1]]",,=,=

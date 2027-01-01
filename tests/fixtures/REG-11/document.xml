@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+<w:body>
+<w:p><w:bookmarkStart w:id="7" w:name="destBookmark"/><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/></w:rPr><w:t>BookmarkHere</w:t></w:r><w:bookmarkEnd w:id="7"/></w:p>
+<w:p><w:hyperlink r:id="rIdExtA"><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/></w:rPr><w:t>SameText</w:t></w:r></w:hyperlink><w:hyperlink r:id="rIdExtB"><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/></w:rPr><w:t>SameText</w:t></w:r></w:hyperlink><w:hyperlink w:anchor="destBookmark"><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/></w:rPr><w:t>JumpIn</w:t></w:r></w:hyperlink></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

@@ -1,0 +1,25 @@
+{
+  "id": "COLOR-12",
+  "input": "tests/fixtures/COLOR-12/highlight-and-shading.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "same run has highlight yellow and shd fill 00FFFF; highlight wins display",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "both-bg"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "BothBackgrounds",
+    "sourceHighlight": "yellow",
+    "sourceShdFill": "00FFFF",
+    "keepBothSourceFields": true,
+    "displayBackgroundFollowsHighlight": true,
+    "effectiveHighlightRgb": "FFFF00",
+    "mustNotKeepOnlyUnsourcedBackground": true
+  }
+}

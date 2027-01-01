@@ -1,0 +1,195 @@
+{
+  "@type": "earl:report",
+  "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+  "dct:title": "Ace Report",
+  "dct:description": "Report on automated accessibility checks for EPUB",
+  "dct:date": "12/28/2026, 2:21:50 PM",
+  "earl:assertedBy": {
+    "@type": "earl:software",
+    "doap:name": "DAISY Ace",
+    "doap:description": "DAISY Accessibility Checker for EPUB",
+    "doap:homepage": "http://daisy.github.io/ace",
+    "doap:created": "2017-07-01",
+    "doap:release": {
+      "doap:revision": "1.4.6"
+    }
+  },
+  "outlines": {
+    "toc": "<ol class=\"toc\" xmlns=\"http://www.w3.org/1999/xhtml\"><li id=\"toc-li-1\">svg</li></ol>",
+    "headings": "<ul><li><span class=\"toc-h1\">svg</span><li><span class=\"toc-h1\">svg</span><li><span class=\"toc-h1\">svg</span></li></ul>",
+    "html": "<ol><li></li></ol>"
+  },
+  "data": {
+    "images": [
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "作者标注的蓝色矩形",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"作者标注的蓝色矩形\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bsvg%5D/4/2/6)"
+      },
+      {
+        "src": "EPUB/media/file1.svg",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file1.svg\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bsvg%5D/6/2/6)"
+      },
+      {
+        "src": "EPUB/media/file2.svg",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file2.svg\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bsvg%5D/8/2/6)"
+      },
+      {
+        "src": "EPUB/media/file3.svg",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file3.svg\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bsvg%5D/10/2/6)"
+      },
+      {
+        "src": "EPUB/media/file4.png",
+        "alt": "脚注色块",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file4.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"脚注色块\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bsvg%5D/16/4%5Bxp-footnote-1%5D/2/8)"
+      },
+      {
+        "src": "EPUB/media/file4.png",
+        "alt": "尾注色块",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file4.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"尾注色块\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bsvg%5D/18/4/2%5Bxp-endnote-2%5D/2/8)"
+      }
+    ]
+  },
+  "properties": {
+    "hasManifestFallbacks": false,
+    "hasBindings": false,
+    "hasSVGContentDocuments": false,
+    "hasFormElements": false,
+    "hasMathML": false,
+    "hasPageBreaks": false
+  },
+  "earl:testSubject": {
+    "url": "../svg-go.epub",
+    "metadata": {
+      "dc:identifier": "urn:uuid:8680dafb-011a-4fd6-b157-99499f64f9b0",
+      "dc:title": "svg",
+      "dc:date": "2026-12-28T06:21:00Z",
+      "dc:language": "zh-CN",
+      "dcterms:modified": "2026-12-28T06:21:00Z",
+      "schema:accessMode": "textual",
+      "schema:accessModeSufficient": "textual",
+      "schema:accessibilityFeature": [
+        "alternativeText",
+        "readingOrder",
+        "structuralNavigation",
+        "tableOfContents"
+      ],
+      "schema:accessibilityHazard": "none"
+    },
+    "links": {},
+    "epubVersion": "3.0"
+  },
+  "a11y-metadata": {
+    "missing": [
+      "schema:accessibilitySummary",
+      "a11y:certifiedBy",
+      "a11y:certifierCredential",
+      "a11y:certifierReport",
+      "dcterms:conformsTo"
+    ],
+    "empty": [],
+    "present": [
+      "schema:accessMode",
+      "schema:accessibilityFeature",
+      "schema:accessibilityHazard",
+      "schema:accessModeSufficient"
+    ]
+  },
+  "assertions": [
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "/EPUB/nav.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessibilitySummary' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessibilitysummary",
+            "dct:description": "Ensures a 'schema:accessibilitySummary' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilitySummary' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "EPUB/content.opf",
+        "dct:title": "svg"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "text/title_page.xhtml",
+        "dct:title": "svg"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "text/ch001.xhtml",
+        "dct:title": "ch001.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "nav.xhtml",
+        "dct:title": "svg"
+      }
+    }
+  ],
+  "earl:result": {
+    "earl:outcome": "fail"
+  }
+}

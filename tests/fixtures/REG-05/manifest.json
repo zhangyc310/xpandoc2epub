@@ -1,0 +1,19 @@
+{
+  "id": "REG-05",
+  "file": "display-radical-subscript.docx",
+  "variable": "display oMathPara with radical and subscript; inner oMath not double-registered",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "rad": {
+      "sourceObjectId": "rad",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "x",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

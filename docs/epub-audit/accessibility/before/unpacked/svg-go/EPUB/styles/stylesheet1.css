@@ -1,0 +1,28 @@
+/* EPUB3 note references, section notes and script-optional preview. */
+a.xp-note-ref, .xp-note-back, .xp-note-label, .xp-note-heading {
+  color: #006962;
+  font-family: sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+}
+a.xp-note-ref {
+  vertical-align: super;
+  font-size: .83em;
+  line-height: 0;
+  padding: .08em .22em;
+  border-radius: .25em;
+  white-space: nowrap;
+}
+a.xp-note-ref.xp-roman { font-family: Georgia, serif; font-size: .9em; }
+a.xp-note-ref:hover, a.xp-note-ref:focus, a.xp-note-ref.xp-open {
+  background: #006962;
+  color: white;
+}
+.xp-notes { margin: 1.5em 0 2em; text-align: left; text-indent: 0; }
+.xp-notes::before { content: ""; display: block; width: 32%; border-top: 1px solid currentColor; margin-bottom: .6em; }
+.xp-note-heading { font-size: .88em; }
+.xp-note { margin: .5em 0; line-height: 1.6; scroll-margin-top: 2em; overflow-wrap: anywhere; }
+.xp-note p { margin: .3em 0; }
+.xp-note-label { vertical-align: super; font-size: .86em; line-height: 0; margin-right: .35em; }
+a.xp-note-back { font-size: .8em; white-space: nowrap; margin-left: .4em; }
+.xp-note:target, a.xp-note-ref:target { outline: 1px dotted currentColor; outline-offset: .15em; }

@@ -1,0 +1,49 @@
+from,to,screen,changed_pixels,bbox
+before,scroll,Grid-go-320-200-left.png,10673,"(8, 175, 312, 337)"
+before,scroll,Grid-go-390-100-left.png,7483,"(8, 88, 382, 179)"
+before,scroll,Grid-js-320-200-left.png,11726,"(8, 32, 269, 347)"
+before,scroll,Grid-js-390-100-left.png,5730,"(8, 16, 155, 187)"
+before,scroll,Wide-go-320-200-left.png,13347,"(15, 184, 320, 404)"
+before,scroll,Wide-go-320-200-media.png,21020,"(8, 184, 320, 460)"
+before,scroll,Wide-go-320-200-right.png,19283,"(8, 184, 320, 399)"
+before,scroll,Wide-go-390-100-left.png,7358,"(15, 91, 390, 203)"
+before,scroll,Wide-go-390-100-media.png,11384,"(8, 91, 390, 230)"
+before,scroll,Wide-go-390-100-right.png,12325,"(8, 91, 390, 230)"
+before,scroll,Wide-js-320-200-left.png,16171,"(8, 32, 320, 714)"
+before,scroll,Wide-js-320-200-media.png,28691,"(8, 32, 320, 714)"
+before,scroll,Wide-js-320-200-right.png,27769,"(8, 32, 320, 714)"
+before,scroll,Wide-js-390-100-left.png,13157,"(8, 16, 390, 365)"
+before,scroll,Wide-js-390-100-media.png,19563,"(8, 16, 390, 365)"
+before,scroll,Wide-js-390-100-right.png,21243,"(8, 16, 390, 365)"
+scroll,after,Grid-go-320-200-left.png,0,
+scroll,after,Grid-go-390-100-left.png,0,
+scroll,after,Grid-js-320-200-left.png,0,
+scroll,after,Grid-js-390-100-left.png,0,
+scroll,after,Wide-go-320-200-left.png,0,
+scroll,after,Wide-go-320-200-media.png,0,
+scroll,after,Wide-go-320-200-right.png,0,
+scroll,after,Wide-go-390-100-left.png,0,
+scroll,after,Wide-go-390-100-media.png,0,
+scroll,after,Wide-go-390-100-right.png,0,
+scroll,after,Wide-js-320-200-left.png,15389,"(8, 40, 312, 714)"
+scroll,after,Wide-js-320-200-media.png,20091,"(8, 40, 312, 714)"
+scroll,after,Wide-js-320-200-right.png,22882,"(8, 40, 312, 714)"
+scroll,after,Wide-js-390-100-left.png,10842,"(8, 24, 382, 365)"
+scroll,after,Wide-js-390-100-media.png,15167,"(8, 24, 382, 365)"
+scroll,after,Wide-js-390-100-right.png,18411,"(8, 24, 382, 365)"
+before,after,Grid-go-320-200-left.png,10673,"(8, 175, 312, 337)"
+before,after,Grid-go-390-100-left.png,7483,"(8, 88, 382, 179)"
+before,after,Grid-js-320-200-left.png,11726,"(8, 32, 269, 347)"
+before,after,Grid-js-390-100-left.png,5730,"(8, 16, 155, 187)"
+before,after,Wide-go-320-200-left.png,13347,"(15, 184, 320, 404)"
+before,after,Wide-go-320-200-media.png,21020,"(8, 184, 320, 460)"
+before,after,Wide-go-320-200-right.png,19283,"(8, 184, 320, 399)"
+before,after,Wide-go-390-100-left.png,7358,"(15, 91, 390, 203)"
+before,after,Wide-go-390-100-media.png,11384,"(8, 91, 390, 230)"
+before,after,Wide-go-390-100-right.png,12325,"(8, 91, 390, 230)"
+before,after,Wide-js-320-200-left.png,16716,"(8, 32, 320, 654)"
+before,after,Wide-js-320-200-media.png,24215,"(8, 32, 320, 654)"
+before,after,Wide-js-320-200-right.png,22824,"(8, 32, 320, 654)"
+before,after,Wide-js-390-100-left.png,11359,"(8, 16, 390, 331)"
+before,after,Wide-js-390-100-media.png,15040,"(8, 16, 390, 331)"
+before,after,Wide-js-390-100-right.png,16394,"(8, 16, 390, 331)"

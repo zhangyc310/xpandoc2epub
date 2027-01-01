@@ -1,0 +1,1680 @@
+{
+  "@type": "earl:report",
+  "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+  "dct:title": "Ace Report",
+  "dct:description": "Report on automated accessibility checks for EPUB",
+  "dct:date": "12/28/2026, 2:04:43 PM",
+  "earl:assertedBy": {
+    "@type": "earl:software",
+    "doap:name": "DAISY Ace",
+    "doap:description": "DAISY Accessibility Checker for EPUB",
+    "doap:homepage": "http://daisy.github.io/ace",
+    "doap:created": "2017-07-01",
+    "doap:release": {
+      "doap:revision": "1.4.6"
+    }
+  },
+  "outlines": {
+    "toc": "<ol class=\"toc\" xmlns=\"http://www.w3.org/1999/xhtml\"><li id=\"toc-li-1\">C08-图片与绘图</li></ol>",
+    "headings": "<ul><li><span class=\"toc-h1\">C08-图片与绘图</span><li><span class=\"toc-h1\">C08-图片与绘图</span><li><span class=\"toc-h1\">C08-图片与绘图</span></li></ul>",
+    "html": "<ol><li></li></ol>"
+  },
+  "data": {
+    "images": [
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/8/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:340.157pt;height:auto;aspect-ratio:340.157 / 255.118;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/12/2/2)"
+      },
+      {
+        "src": "EPUB/media/file1.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file1.png\" style=\"border:1pt solid #404040;box-sizing:border-box;width:113.386pt;height:auto;aspect-ratio:113.386 / 85.039;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/14/2/8)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" class=\"docx-wrap-left\" style=\"width:90.709pt;height:auto;aspect-ratio:90.709 / 68.031;max-width:100%;float:left;margin:0pt 9pt 0pt 0;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/20/2/2)"
+      },
+      {
+        "src": "EPUB/media/file2.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file2.png\" class=\"docx-wrap-right\" style=\"width:76.535pt;height:auto;aspect-ratio:76.535 / 76.535;max-width:100%;float:right;margin:0pt 0 0pt 9pt;shape-outside:polygon(29.167% 0%,70.833% 0%,100% 29.167%,100% 70.833%,70.833% 100%,29.167% 100%,0% 70.833%,0% 29.167%,29.167% 0%);shape-margin:6pt;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/22/2/2)"
+      },
+      {
+        "src": "EPUB/media/file2.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file2.png\" class=\"docx-wrap-left\" style=\"width:76.535pt;height:auto;aspect-ratio:76.535 / 76.535;max-width:100%;float:left;margin:0pt 9pt 0pt 0;shape-outside:polygon(29.167% 0%,70.833% 0%,100% 29.167%,100% 70.833%,70.833% 100%,29.167% 100%,0% 70.833%,0% 29.167%,29.167% 0%);shape-margin:6pt;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/24/2/2)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" class=\"docx-wrap-block\" style=\"width:90.709pt;height:auto;aspect-ratio:90.709 / 68.031;max-width:100%;display:block;margin:0pt auto 0pt;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/26/2/2)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:90.709pt;height:auto;aspect-ratio:90.709 / 68.031;max-width:100%;position:absolute;left:37.686%;top:5.669pt;z-index:0;margin:0;pointer-events:none;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/28/2/2)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:90.709pt;height:auto;aspect-ratio:90.709 / 68.031;max-width:100%;position:absolute;left:56.53%;top:5.669pt;z-index:2;margin:0;pointer-events:none;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/30/2/2)"
+      },
+      {
+        "src": "EPUB/media/file3.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file3.png\" style=\"width:113.386pt;height:auto;aspect-ratio:113.386 / 85.039;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/50/2/2/2/2/2/2)"
+      },
+      {
+        "src": "EPUB/media/file3.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file3.png\" style=\"position:absolute;left:-15.385%;top:-11.765%;width:153.846%;height:117.647%;max-width:none;margin:0;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/50/2/2/4/2/2/2/2)"
+      },
+      {
+        "src": "EPUB/media/file3.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file3.png\" style=\"width:113.386pt;height:auto;aspect-ratio:113.386 / 85.039;max-width:100%;width:80.579%;height:65.245%;flex-shrink:0;max-width:none;transform:rotate(30deg);transform-origin:center center;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/50/2/2/6/2/2/2/2)"
+      },
+      {
+        "src": "EPUB/media/file3.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file3.png\" style=\"width:113.386pt;height:auto;aspect-ratio:113.386 / 85.039;max-width:100%;width:100%;height:100%;flex-shrink:0;max-width:none;transform:scale(-1,1);transform-origin:center center;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/50/4/2/2/2/2/2/2)"
+      },
+      {
+        "src": "EPUB/media/file3.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file3.png\" style=\"width:113.386pt;height:auto;aspect-ratio:113.386 / 85.039;max-width:100%;width:100%;height:100%;flex-shrink:0;max-width:none;transform:scale(1,-1);transform-origin:center center;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/50/4/2/4/2/2/2/2)"
+      },
+      {
+        "src": "EPUB/media/file3.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file3.png\" style=\"width:113.386pt;height:auto;aspect-ratio:113.386 / 85.039;max-width:100%;width:133.333%;height:75%;flex-shrink:0;max-width:none;transform:rotate(90deg) scale(-1,1);transform-origin:center center;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/50/4/2/6/2/2/2/2)"
+      },
+      {
+        "src": "EPUB/media/file1.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file1.png\" class=\"docx-drawing-pic\" style=\"position:absolute;left:70.833%;top:0%;width:29.167%;height:58.333%;max-width:none;margin:0;display:block;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/84/2/2/4)"
+      },
+      {
+        "src": "EPUB/media/file1.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file1.png\" class=\"docx-drawing-pic\" style=\"position:absolute;left:70.833%;top:0%;width:29.167%;height:58.333%;max-width:none;margin:0;display:block;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/86/2/2/4)"
+      },
+      {
+        "src": "EPUB/media/file3.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file3.png\" class=\"docx-drawing-pic\" style=\"position:absolute;left:41.429%;top:62.069%;width:17.143%;height:31.034%;max-width:none;margin:0;display:block;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bc08-%E5%9B%BE%E7%89%87%E4%B8%8E%E7%BB%98%E5%9B%BE%5D/132/2/2/4)"
+      }
+    ]
+  },
+  "properties": {
+    "hasManifestFallbacks": false,
+    "hasBindings": false,
+    "hasSVGContentDocuments": false,
+    "hasFormElements": false,
+    "hasMathML": false,
+    "hasPageBreaks": false
+  },
+  "earl:testSubject": {
+    "url": "../C08-图片与绘图-go.epub",
+    "metadata": {
+      "dc:identifier": "urn:uuid:8f980f00-3455-45e8-95aa-010c72fb07d5",
+      "dc:title": "C08-图片与绘图",
+      "dc:date": "2026-12-28T06:04:17Z",
+      "dc:language": "zh-CN",
+      "dcterms:modified": "2026-12-28T06:04:17Z",
+      "schema:accessMode": "textual",
+      "schema:accessModeSufficient": "textual",
+      "schema:accessibilityFeature": [
+        "alternativeText",
+        "readingOrder",
+        "structuralNavigation",
+        "tableOfContents"
+      ],
+      "schema:accessibilityHazard": "none"
+    },
+    "links": {},
+    "epubVersion": "3.0"
+  },
+  "a11y-metadata": {
+    "missing": [
+      "schema:accessibilitySummary",
+      "a11y:certifiedBy",
+      "a11y:certifierCredential",
+      "a11y:certifierReport",
+      "dcterms:conformsTo"
+    ],
+    "empty": [],
+    "present": [
+      "schema:accessMode",
+      "schema:accessibilityFeature",
+      "schema:accessibilityHazard",
+      "schema:accessModeSufficient"
+    ]
+  },
+  "assertions": [
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "/EPUB/nav.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessibilitySummary' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessibilitysummary",
+            "dct:description": "Ensures a 'schema:accessibilitySummary' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilitySummary' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "EPUB/content.opf",
+        "dct:title": "C08-图片与绘图"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "text/title_page.xhtml",
+        "dct:title": "C08-图片与绘图"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/6/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：嵌入型图片与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/6/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/6/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/18/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(9) > p > .docx-s-957a771d.docx-normalized-run"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：四周型、紧密型、穿越型、上下型、衬于文字下方、浮于文字上方</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/34/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(17) > p > .docx-s-957a771d.docx-normalized-run"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：相对页面、页边距、栏、段落、字符</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/48/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(24) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：裁剪、旋转与翻转与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/48/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(24) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/48/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(24) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/56/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(28) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：预设形状与填充线条与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/56/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(28) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/56/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(28) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/68/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(34) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：自由曲线与箭头与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/68/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(34) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/68/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(34) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/80/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(40) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：组合对象与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/80/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(40) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/80/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(40) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/92/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(46) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：文本框与链接文本框与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/92/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(46) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/92/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(46) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/104/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(52) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/104/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(52) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]:nth-child(2)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">SmartArt</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/104/2/8"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(52) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]:nth-child(4)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/104/2/10"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(52) > p > .docx-s-957a771d.docx-normalized-run:nth-child(5)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/114/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(57) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：艺术字与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/114/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(57) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/114/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(57) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/128/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(64) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：绘图画布与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/128/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(64) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/128/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(64) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/138/2/2"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/138/2/4"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]:nth-child(2)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">VML</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/138/2/6"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">旧式形状与</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/138/2/8"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]:nth-child(4)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[c08-图片与绘图]/138/2/10"
+              ],
+              "css": [
+                ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-957a771d.docx-normalized-run:nth-child(5)"
+              ]
+            },
+            "html": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "color-contrast",
+            "dct:description": "Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/css/color.html",
+              "dct:title": "Color",
+              "dct:description": "Elements must meet minimum color contrast ratio thresholds"
+            },
+            "rulesetTags": [
+              "cat.color",
+              "wcag2aa",
+              "wcag143",
+              "TTv5",
+              "TT13.c",
+              "EN-301-549",
+              "EN-9.1.4.3",
+              "ACT",
+              "RGAAv4",
+              "RGAA-3.2.1"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "text/ch001.xhtml",
+        "dct:title": "ch001.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "nav.xhtml",
+        "dct:title": "C08-图片与绘图"
+      }
+    }
+  ],
+  "earl:result": {
+    "earl:outcome": "fail"
+  }
+}

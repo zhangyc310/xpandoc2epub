@@ -1,0 +1,30 @@
+{
+  "id": "FONT-04",
+  "input": "tests/fixtures/FONT-04/theme-font-major-minor.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "same rFonts element has explicit names and theme tokens; Chinese themeFontLang",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "theme-font-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ThemeFont中文",
+    "sourceFontAscii": "Consolas",
+    "sourceFontAsciiTheme": "minorAscii",
+    "sourceFontEastAsia": "宋体",
+    "sourceFontEastAsiaTheme": "minorEastAsia",
+    "isoSameElementThemeSupersedesExplicit": true,
+    "mustNotUseExplicitAlwaysWinsSimplification": true,
+    "resolvedAsciiFace": "Calibri",
+    "resolvedAsciiProvenance": "theme:minorAscii",
+    "resolvedEastAsiaFace": "楷体",
+    "resolvedEastAsiaProvenance": "theme:minorEastAsia",
+    "themeFontLangEastAsia": "zh-CN"
+  }
+}

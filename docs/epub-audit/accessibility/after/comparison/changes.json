@@ -1,0 +1,959 @@
+{
+ "boundary-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "boundary-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "word-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "word-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "svg-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  },
+  {
+   "file": "EPUB/Text/notes.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  }
+ ],
+ "svg-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  }
+ ],
+ "graph-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "graph-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  }
+ ],
+ "loop-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "loop-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  }
+ ],
+ "C08-图片与绘图-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "C08-图片与绘图-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  }
+ ],
+ "C09-图表-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "C09-图表-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  }
+ ],
+ "C13-公式-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  }
+ ],
+ "C13-公式-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  }
+ ],
+ "public-samples-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  }
+ ],
+ "public-samples-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  }
+ ],
+ "fallbacks-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [
+    [
+     320,
+     100
+    ],
+    [
+     320,
+     125
+    ],
+    [
+     320,
+     150
+    ],
+    [
+     320,
+     200
+    ],
+    [
+     390,
+     100
+    ],
+    [
+     390,
+     125
+    ],
+    [
+     390,
+     150
+    ],
+    [
+     390,
+     200
+    ],
+    [
+     768,
+     100
+    ],
+    [
+     768,
+     125
+    ],
+    [
+     768,
+     150
+    ],
+    [
+     768,
+     200
+    ]
+   ],
+   "changedXML": true
+  }
+ ],
+ "fallbacks-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  }
+ ],
+ "structures-js": [
+  {
+   "file": "EPUB/Text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/Text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  },
+  {
+   "file": "EPUB/Text/notes.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  }
+ ],
+ "structures-go": [
+  {
+   "file": "EPUB/text/title_page.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": false
+  },
+  {
+   "file": "EPUB/text/ch001.xhtml",
+   "changedGeometry": [],
+   "changedViews": [],
+   "changedXML": true
+  }
+ ]
+}

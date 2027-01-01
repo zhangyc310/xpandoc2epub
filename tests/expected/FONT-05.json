@@ -1,0 +1,28 @@
+{
+  "id": "FONT-05",
+  "input": "tests/fixtures/FONT-05/theme-font-missing-part.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "asciiTheme=minorAscii but package has no theme part",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "missing-theme-font"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "UnresolvedThemeFont",
+    "sourceFontAsciiTheme": "minorAscii",
+    "sourceFontAscii": "Consolas",
+    "keepUnresolvedThemeToken": true,
+    "mustNotForgeCalibriAsPreservedSource": true,
+    "fallback": {
+      "recorded": true,
+      "mayUseExplicitAsciiIfPolicySaysSo": "Consolas"
+    },
+    "diagnosticCode": "DOCX_THEME_UNRESOLVED"
+  }
+}

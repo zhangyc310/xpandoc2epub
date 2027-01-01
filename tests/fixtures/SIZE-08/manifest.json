@@ -1,0 +1,43 @@
+{
+  "id": "SIZE-08",
+  "file": "cover-48-body-12-heading-18.docx",
+  "variable": "cover 48pt + heading 18pt + long 12pt body; auto base must pick 12pt",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "cover-run": {
+      "sourceObjectId": "cover-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "COVER FORTY EIGHT",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "96"
+      }
+    },
+    "heading-run": {
+      "sourceObjectId": "heading-run",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "Heading Eighteen",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    },
+    "body-run": {
+      "sourceObjectId": "body-run",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "runIndex": 0,
+      "text": "Body twelve point candidate text that should dominate auto base by character count. Body twelve point candidate text that should dominate auto base by character count. Body twelve point candidate text that should dominate auto base by character count. Body twelve point candidate text that should dominate auto base by character count. ",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    }
+  }
+}

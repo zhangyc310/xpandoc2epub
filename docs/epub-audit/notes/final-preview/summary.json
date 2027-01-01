@@ -1,0 +1,39 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "fb8601f15afea12028c4fe1ff43b0081396d361c3606723ec102c398f3c63fae",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "Notes",
+      "engine": "js",
+      "inputSha256": "aa2715afbef28f5d87d268a3d932776e6dc2578761aba9ef0b9a84a9c6477810",
+      "epubSha256": "75eb833cd45dc860c92bbe61a18f4977941ab69ed3c1ae5b20dcd7308a96f8a3",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "Notes",
+      "engine": "go",
+      "inputSha256": "aa2715afbef28f5d87d268a3d932776e6dc2578761aba9ef0b9a84a9c6477810",
+      "epubSha256": "76e22ccd40caf3d94cfdfa7cf08c47cdde62e4eafb6ac7e5e50adc4a86862a6e",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C11-脚注与尾注",
+      "engine": "js",
+      "inputSha256": "461e66af4882e942446d8cad2ad73bd0252d10c6ae9d470f6041ea5b95270c1b",
+      "epubSha256": "571aa150f6c59055cf9d5f9f49815c7aafcc43291b7d4c65b70bd7b4d1d4a956",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C11-脚注与尾注",
+      "engine": "go",
+      "inputSha256": "461e66af4882e942446d8cad2ad73bd0252d10c6ae9d470f6041ea5b95270c1b",
+      "epubSha256": "8609290ff768f51c6a5a1057f44a093936aa4a1da154453a2f60fb6bfd19dace",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

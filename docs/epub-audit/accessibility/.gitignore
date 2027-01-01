@@ -1,0 +1,6 @@
+__pycache__/
+**/*.ace/data/
+**/*.ace/report-html-files/
+**/*.ace/report.html
+~$*
+.DS_Store

@@ -1,0 +1,1026 @@
+{
+ "boundary-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml",
+   "media-1": "EPUB/Media/media_1.png",
+   "media-2": "EPUB/Media/media_2.png"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-12-05T13:45:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "8dd1ed589e8e35e1de9bd9e97a8f96234b040fae01f817bf2df060279b1b6688",
+   "EPUB/toc.ncx": "e7ff7bca68dbcbd8a8a48fc6dd090d995808593c276909f8473e6c35a1cb5c9f",
+   "EPUB/Styles/styles.css": "e862fed1c20856ea4f0a6aeff3d2c8d5e3ed8970cad30ce95bf86d73fa36b3f2",
+   "EPUB/Text/title_page.xhtml": "7242a4433ca7270887112e88d47a07142dcb75c0f6b0abca6e0018948034da2f",
+   "EPUB/Text/ch001.xhtml": "c38d0f0936e9280ab2085de23c27eb43b6b88ae24275c692b7679e773ae50b71",
+   "EPUB/Media/media_1.png": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+   "EPUB/Media/media_2.png": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb"
+  }
+ },
+ "boundary-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml",
+   "file1_png": "EPUB/media/file1.png",
+   "file0_png": "EPUB/media/file0.png"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:21Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "02fc4b45c9d4a7bb221caa6200d8fc52285145137d5e8b751f67fd967f16d23c",
+   "EPUB/nav.xhtml": "e1f23c5c7ea77fd5d88d1c5d7f86de72934245ff457747f5e18a3a7a5cd052b9",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "a528bf3c63d23ea68bccb05657b8566e20f2212c228e4613ae96568e4c108801",
+   "EPUB/text/title_page.xhtml": "2fd4e8da3b5ac8eb6ee0008a23563b86ecea483f8346822b47e1cbf2e24800a4",
+   "EPUB/text/ch001.xhtml": "2eb24bff54f79ce9b8d6b42fbc9f3fb84d7e6f4f274b6fb387bc9061b8fdd678",
+   "EPUB/media/file1.png": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb",
+   "EPUB/media/file0.png": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+  }
+ },
+ "word-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml",
+   "media-1": "EPUB/Media/media_1.png",
+   "media-2": "EPUB/Media/media_2.png"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-12-28T06:03:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "7e3b2ed56794ca1e3f45e2cae60c9721c05565bfdcdc5f232d93e677a9b1a57c",
+   "EPUB/toc.ncx": "54feb4d07c634c8b55668d403710e6d1c37bbd835b616daf1150a3af721f6895",
+   "EPUB/Styles/styles.css": "e862fed1c20856ea4f0a6aeff3d2c8d5e3ed8970cad30ce95bf86d73fa36b3f2",
+   "EPUB/Text/title_page.xhtml": "ad355f8b0cd6c30ca0c1e1cd31d1799688c9a469f732b29ed4f38d2bdcd0781c",
+   "EPUB/Text/ch001.xhtml": "184288e38ca8839eb99bc598fd52d6579d2fe5e09530fb2bc02350ce3feb2647",
+   "EPUB/Media/media_1.png": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+   "EPUB/Media/media_2.png": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb"
+  }
+ },
+ "word-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml",
+   "file1_png": "EPUB/media/file1.png",
+   "file0_png": "EPUB/media/file0.png"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:21Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "073b937fd0e6f8b4696de44be064f9924e7135054a49b944faf0676565ab8449",
+   "EPUB/nav.xhtml": "aa23cc4ef7fc14488e3074db2858c3e1844b02f4f18ee62d53850f3924d832b3",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "a658a621550253dba9ebf80ab18e0d740c548fb2c0ee80118d6ae948486720d1",
+   "EPUB/text/title_page.xhtml": "1e5fa0fe819dc6d603c940582bf33f7453900bce1a31f67214e72642a4ddee15",
+   "EPUB/text/ch001.xhtml": "f580c611b1015777fada146ca45502efce9f6d39e55a45602f286003de0605d8",
+   "EPUB/media/file1.png": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb",
+   "EPUB/media/file0.png": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+  }
+ },
+ "svg-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml",
+   "EPUB/Text/notes.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml",
+   "notes": "EPUB/Text/notes.xhtml",
+   "media-1": "EPUB/Media/media_1.svg",
+   "media-2": "EPUB/Media/media_2.svg",
+   "media-3": "EPUB/Media/media_3.svg",
+   "media-4": "EPUB/Media/media_4.svg",
+   "media-5": "EPUB/Media/media_5.png"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-12-28T06:03:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "b545612e48fba512607243de7341a101f28f0b93716c9cad5332100b9ba50e55",
+   "EPUB/toc.ncx": "33bbce1ec861e7ad7f019f91c6d120f45dfc78d1d22f4c2a61a5c6fc62921395",
+   "EPUB/Styles/styles.css": "0101dbccbc25ace58ea150473c99dfeb32b1c59a99d4b8a4e79688e449d91494",
+   "EPUB/Text/title_page.xhtml": "2dd527d0245f694d97f9063ef88ac489b787798659d1640c4332aa244f1987b2",
+   "EPUB/Text/ch001.xhtml": "93235f86ac7fae68e1aff066bc715b4e1c7a75f84ba1b29de6a89b3f5f3096b8",
+   "EPUB/Text/notes.xhtml": "b56b94acc333e8548dcf8299439a463aeac994352b8d46c3c82749481b2fbf28",
+   "EPUB/Media/media_1.svg": "5ef9818968873e81390eba160c70162cb223fe3fffd1400bd74067c28e77f2e6",
+   "EPUB/Media/media_2.svg": "5ef9818968873e81390eba160c70162cb223fe3fffd1400bd74067c28e77f2e6",
+   "EPUB/Media/media_3.svg": "070fea701f2c9abad578e04b54113c84405756e9d5ac3fc37e44ba03cda5759b",
+   "EPUB/Media/media_4.svg": "ba62e3d9e1809e301b9691ec5b371c5641bdc9fd168ff60702138ceffac14a88",
+   "EPUB/Media/media_5.png": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+  }
+ },
+ "svg-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "stylesheet3": "EPUB/styles/stylesheet3.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml",
+   "file4_png": "EPUB/media/file4.png",
+   "file3_svg": "EPUB/media/file3.svg",
+   "file2_svg": "EPUB/media/file2.svg",
+   "file1_svg": "EPUB/media/file1.svg",
+   "file0_svg": "EPUB/media/file0.svg"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:23Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "7f829de40fabeabf81e34eaa51958062298d92ee3fb89c70779571ef21b7ec63",
+   "EPUB/nav.xhtml": "29dad4fdeb628e9bd0658e79549e85652d1aeb7209b0629ddf8eeb4096647795",
+   "EPUB/styles/stylesheet1.css": "b8573948c937365cee2f3208a9635227a12f1bf308a0860ff297c47aad6ad16f",
+   "EPUB/styles/stylesheet2.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet3.css": "6b9111b644cd58782a529824e6a389751c52d246502ff27fee25571c1acb1f85",
+   "EPUB/text/title_page.xhtml": "98ffdb53e4804fc00cb146ac4605a2587491788f0a6877af1b89f83e8c92dcd7",
+   "EPUB/text/ch001.xhtml": "e4c77ab1916cf3150016955c96733bc698590c68d07ffb1bdb34d6802bfcba4c",
+   "EPUB/media/file4.png": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+   "EPUB/media/file3.svg": "5936a78b46bbc8bbdeef2a5b0f9d1625842ab569859e91f00ebe72f8604610f3",
+   "EPUB/media/file2.svg": "e4812bc7b3c69c413709f39cc4a1d4b4defff4121dc247e450a4d1d206111e6f",
+   "EPUB/media/file1.svg": "9aee26e407b129a8377d1a349c2316a3e5919cfa3259991a15965551bc4a63df",
+   "EPUB/media/file0.svg": "9aee26e407b129a8377d1a349c2316a3e5919cfa3259991a15965551bc4a63df"
+  }
+ },
+ "graph-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-12-28T01:51:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "58dc7c8375a6d933b9d8055f04f3f52782bc84dda4acc2b47e305d6f16f5f883",
+   "EPUB/toc.ncx": "afd5d9b91d45fa2a078aaa2bd476633cd3c20c50eed0007a6c3106261e98645c",
+   "EPUB/Styles/styles.css": "0831671b7c937b7614978a1f48d5041af2228b68c41cbb57840389cedcc4bf64",
+   "EPUB/Text/title_page.xhtml": "365adc1d8efe72e73dc4d2e1f5733881b94435db51e1714eda099e5f9fedb4d3",
+   "EPUB/Text/ch001.xhtml": "d6c733035ace70361b227faf66693c121da27626087f1371043871662419c390"
+  }
+ },
+ "graph-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:26Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "e335b907394c57f78d716370e8fd865f330e625a75fe62dc136183ae3585c842",
+   "EPUB/nav.xhtml": "fe07a64d26cd952d2f5eefdc3beb8c668b03fba22111562ae99f806d6f89ed88",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "ffb7046a5d3bd66960826f340ed12d129a4beae43a374fc003dddf8fdc17a5bc",
+   "EPUB/text/title_page.xhtml": "db60ebedecb8673dff1e8db141ce70c14a7fa11505265b17d38257a2413bddb3",
+   "EPUB/text/ch001.xhtml": "cffe0ab5770d9e2f2e55300609d642779826256cbb5883e2f9fe655b5372a304"
+  }
+ },
+ "loop-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-12-28T02:05:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "ab488b89ea968a13a66902d64cfe2be9e565fdaab7ab6f206b1cd4ffe1843fa6",
+   "EPUB/toc.ncx": "06aa422697faed9dfa7a36efe4da7b9ce89d2d4213e147cb3fc51933ea2af9e5",
+   "EPUB/Styles/styles.css": "f9445d5161c14060d2191f31b4bdada38ea2128fbaae7f4d05fb9c563e468b77",
+   "EPUB/Text/title_page.xhtml": "b9ffd1b14ded7c5be9266fdb8adaa6832614b4b2726669623d332a3b20e3d41a",
+   "EPUB/Text/ch001.xhtml": "897371228eb5c0734d44d78fc5c06d4dab5323c355f5856379c8557940aa99c3"
+  }
+ },
+ "loop-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:28Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "959b65606b3ee1fc88905dcf6f3ee11b389822824eafb5f786f96a24f2478362",
+   "EPUB/nav.xhtml": "fa37fed90587de3aae670b8294e1cabe634a141b22ae8ef0b449b063ec1be682",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "ffb7046a5d3bd66960826f340ed12d129a4beae43a374fc003dddf8fdc17a5bc",
+   "EPUB/text/title_page.xhtml": "b20a1df1cca829fdf671ef26e6e710fdf7389b40685511742b4bff376f729202",
+   "EPUB/text/ch001.xhtml": "4259a5a405ad153e8f4e4a4be6d05e5dae0168be3ab38cc2a645d47e0564d521"
+  }
+ },
+ "C08-图片与绘图-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml",
+   "media-1": "EPUB/Media/media_1.png",
+   "media-2": "EPUB/Media/media_2.png",
+   "media-3": "EPUB/Media/media_3.png",
+   "media-4": "EPUB/Media/media_4.png"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-12-05T13:45:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "7ce2c33a47ba7c0a7e2351f08334813783cb87ef2d0f087558bda8a10c7e9d7f",
+   "EPUB/toc.ncx": "bc4ea0b1f1fb3805e2a338fde5997ca7eb5b4f0e32cdd71d6bc7fb370c1b217d",
+   "EPUB/Styles/styles.css": "aa0a595fdea4465b00eddd520aafba1379d78b50d39f8ddee4aa22b4d739ebaf",
+   "EPUB/Text/title_page.xhtml": "28f054f643507f3e17d4441ef3f80db70ea713514de7e46e1d2571be48e25b11",
+   "EPUB/Text/ch001.xhtml": "52aa193befe981fe7c4a61a6e1e1b8da1eeb5261c554d77f72de2727c3b414b9",
+   "EPUB/Media/media_1.png": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+   "EPUB/Media/media_2.png": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb",
+   "EPUB/Media/media_3.png": "8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb",
+   "EPUB/Media/media_4.png": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0"
+  }
+ },
+ "C08-图片与绘图-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml",
+   "file3_png": "EPUB/media/file3.png",
+   "file2_png": "EPUB/media/file2.png",
+   "file1_png": "EPUB/media/file1.png",
+   "file0_png": "EPUB/media/file0.png"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:32Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "1e312fb5d11398c301190c54856a75f4649f6903aeaf93c4cb3dbfd360b539ed",
+   "EPUB/nav.xhtml": "88d76167edf8a4bd1411cb9ffb372e183b4b5e0ab7f201f7cb1c1cb007c61c2e",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "1f8edd5a061001b84b19e2c2a89dcb63b3ceed24c6f088f0e8c4cf6d96039cac",
+   "EPUB/text/title_page.xhtml": "e1455250e37873d8da5f0c5cdab390144dd90887096272faa5a3756c4a7e1ff7",
+   "EPUB/text/ch001.xhtml": "409d1ee14d361a67a67d2d178ea19b2032ee5c1f9cbbe58da426b28cc3359f3f",
+   "EPUB/media/file3.png": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+   "EPUB/media/file2.png": "8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb",
+   "EPUB/media/file1.png": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb",
+   "EPUB/media/file0.png": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+  }
+ },
+ "C09-图表-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-12-05T13:45:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "4d751cda5d491cc0661cccbbd16f503db41c05ce4d247202936904d272321fe8",
+   "EPUB/toc.ncx": "1b235d8b291959156ee2619afac2f210417fd3209e641cfc5e63a3bb4bd9a531",
+   "EPUB/Styles/styles.css": "98cd556fa10571b260d2ff3b07904814bce11087d61db4dec80e9e2c1a1dfd36",
+   "EPUB/Text/title_page.xhtml": "8b9c1ec7f0101928210d50141bd3c2d15c965183f1822b21dac11f953c32948f",
+   "EPUB/Text/ch001.xhtml": "f801a4bc02cea51c48a5a257da531209bece059fd3575b47678a02accdeddd8d"
+  }
+ },
+ "C09-图表-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:32Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "3f17ba9a26e893d03da35c54ac41086fd6b5e9a8b479a701e0858053fe860628",
+   "EPUB/nav.xhtml": "c41aefef942d4617158d215ad75c551383a62c7bcf5f70a8fa3ba68d86578100",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "03e5349a1c6f5a20f26b99a2db66ff6678849980f3e299e34021f75872a9edb2",
+   "EPUB/text/title_page.xhtml": "8283b64a71bf7406ac5006639ea875342b6347b32c31eb123e6412d5a5fb0062",
+   "EPUB/text/ch001.xhtml": "ae0d11904d975ecb08778df6592f601dc54a8bf1b19d6a89e7ce84ee24f63c6d"
+  }
+ },
+ "C13-公式-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml",
+   "media-1": "EPUB/Media/media_1.png"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "MathML"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-12-05T13:37:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "cd3af3e3ef20190671d6dd30c9266fcff5b65a88c7450907a68d0ebe46d494d1",
+   "EPUB/toc.ncx": "5b4e7e0e1f4b1734266f007eb323a44f934ac578edf9ced281693654ef24ec5c",
+   "EPUB/Styles/styles.css": "13b791d85fe94221aec17cb483d110ed4a44762bad478e95a1aba25ba1b6a872",
+   "EPUB/Text/title_page.xhtml": "5fac196754501e40b77882d088bb37230eeeca777c7215e6bbb98db7cbd07624",
+   "EPUB/Text/ch001.xhtml": "1e6b1633fbf4217457cf7e839c909dea201f2a773fceab7192566837ff2ed573",
+   "EPUB/Media/media_1.png": "fc938f33148293226f476b34b0cd376eb1207add57ab85e314f021d7542120b0"
+  }
+ },
+ "C13-公式-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml",
+   "file0_png": "EPUB/media/file0.png"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:34Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "MathML"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "927acd055373a7c1dc972166c498a16ea94e9b57ce8621e588f4570a6fac380a",
+   "EPUB/nav.xhtml": "4b95ff7c6112322e2cfeba6a863d4fc238109cfd1d0b4d51430dbf20e3c8f2cc",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "98183db0823d6f6107f4fe137b74b61d0fb01d711a1cfeb161e95ce711dcf021",
+   "EPUB/text/title_page.xhtml": "663d912778f1a04ce4052808f8909fa28b65eb17f3b9fbcc63a7af0cd51b1f8e",
+   "EPUB/text/ch001.xhtml": "5f5c45a8f59df9f3d793a696abc50be60119a96c7e812c62b08dae64868955bc",
+   "EPUB/media/file0.png": "fc938f33148293226f476b34b0cd376eb1207add57ab85e314f021d7542120b0"
+  }
+ },
+ "public-samples-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "MathML"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-01-01T00:00:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "759b861b421c699a7d1145e08997eb463093d104340067cd9b6e9ddb6a5a22cc",
+   "EPUB/toc.ncx": "22162f6f600a791b78c2cbf70b1a7a7258b05a7d4d36c5f2fc0655a3b4295c5d",
+   "EPUB/Styles/styles.css": "a02a9fa3eb9b8d251ea4bd1a31e3c5e8f6992db3effbeb77b3456cd19fe12ed8",
+   "EPUB/Text/title_page.xhtml": "5ecf48b9bc4df235ad8821a0e1aec0ffdf0fd284c8afee2a8cb98ba27cd89224",
+   "EPUB/Text/ch001.xhtml": "8d9c5a90471b51970d24a059a4049e3e090d7f0bf4416fb152dd170bb9c69241"
+  }
+ },
+ "public-samples-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:38Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "MathML"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "4dd2bfc6b3272aa04ff12dfeb299dc8476e1f62cd7e06181937b60e4e5baa682",
+   "EPUB/nav.xhtml": "644541b67249a4a88846cf13787f8d49f57cddfbdc4525c610a9c9f96a58e120",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "3a77546658bffba2fae8d166f386ca1af6991095b73bfb327cfdfdefd64ea25b",
+   "EPUB/text/title_page.xhtml": "cc39595562b7a9026ea762d649f87996f5d97662dec2c413a793da9a626afb3f",
+   "EPUB/text/ch001.xhtml": "7b1e8a8097dd513c2151d272089db238d3964399d97fde3431b6d8f2ae104ef1"
+  }
+ },
+ "fallbacks-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-01-01T00:00:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "82190e2bbc1583373b6242f0da65ebadd468f0b82761405a8553b8c3d5e2b444",
+   "EPUB/toc.ncx": "14052d747e01dbf48af3f5f9c6003d8d46b2cd4e49eb45fae5bf4a420b9b9b00",
+   "EPUB/Styles/styles.css": "a02a9fa3eb9b8d251ea4bd1a31e3c5e8f6992db3effbeb77b3456cd19fe12ed8",
+   "EPUB/Text/title_page.xhtml": "9a720a54a13656b9baf242016ca8184ab0a700da40e7736236284fab542e98ce",
+   "EPUB/Text/ch001.xhtml": "266dd61a1b54b485868a60b6267d0d70913f10ea1028082384cbce75450f944c"
+  }
+ },
+ "fallbacks-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml",
+   "file1_svg": "EPUB/media/file1.svg",
+   "file0_svg": "EPUB/media/file0.svg"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:39Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessMode",
+    "visual"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "87dc849e7795561cda723fcbd7a7296c96456f94e367953353b24e213d42edb4",
+   "EPUB/nav.xhtml": "3eadfc8c99a0361f8ffbf239a9db61806dbc8ff72a9c8a54e5c70640e8f6e4a7",
+   "EPUB/styles/stylesheet1.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet2.css": "3a77546658bffba2fae8d166f386ca1af6991095b73bfb327cfdfdefd64ea25b",
+   "EPUB/text/title_page.xhtml": "26a7d302fbe32c1dc24efd2b64c322bf61b55624ee521b2d433692ebad99c0af",
+   "EPUB/text/ch001.xhtml": "35559f26911014ab0bde38999aea8b5b24965c8922342e4ff56621d46a6eada6",
+   "EPUB/media/file1.svg": "0d149873d7e3b02947b8f58c629e8ab2c05bdfcf575827754a08503f87ea08fa",
+   "EPUB/media/file0.svg": "94c045ed2e8b4551090959346d92c8de73e85b29e9a6da668d361b453133b40e"
+  }
+ },
+ "structures-js": {
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml",
+   "EPUB/Text/notes.xhtml"
+  ],
+  "items": {
+   "nav": "EPUB/nav.xhtml",
+   "ncx": "EPUB/toc.ncx",
+   "styles-css": "EPUB/Styles/styles.css",
+   "title-page": "EPUB/Text/title_page.xhtml",
+   "ch001": "EPUB/Text/ch001.xhtml",
+   "notes": "EPUB/Text/notes.xhtml"
+  },
+  "meta": [
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "MathML"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ],
+   [
+    "dcterms:modified",
+    "2026-01-01T00:00:00Z"
+   ]
+  ],
+  "hashes": {
+   "EPUB/nav.xhtml": "e69896c28db3d72ef00bd0d724dba3cce1d5968b76429efe8d5de2dd9e571e69",
+   "EPUB/toc.ncx": "f3adf950a94b191c0636d73a47e2de5ca6beb38f4ba5bd6b3f0313c4273fb9bf",
+   "EPUB/Styles/styles.css": "7bf28a76b47a742e05f95da98276287d62440aa39aaa18b400153e0e08047d41",
+   "EPUB/Text/title_page.xhtml": "9579e996e9d176f4b0b37f39d466248612927af6dbdf45bc565ad0fb8a3310e2",
+   "EPUB/Text/ch001.xhtml": "0e9259f4969e614775a081fc1409db0bd182c6d304fe452481799fe0f44b94fe",
+   "EPUB/Text/notes.xhtml": "0447ee663928b26488b4a82bfc7e3d794a64a544d520ae586521b0ddd1326db1"
+  }
+ },
+ "structures-go": {
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "items": {
+   "ncx": "EPUB/toc.ncx",
+   "nav": "EPUB/nav.xhtml",
+   "stylesheet1": "EPUB/styles/stylesheet1.css",
+   "stylesheet2": "EPUB/styles/stylesheet2.css",
+   "stylesheet3": "EPUB/styles/stylesheet3.css",
+   "title_page_xhtml": "EPUB/text/title_page.xhtml",
+   "ch001_xhtml": "EPUB/text/ch001.xhtml"
+  },
+  "meta": [
+   [
+    "dcterms:modified",
+    "2026-12-28T06:22:40Z"
+   ],
+   [
+    "schema:accessMode",
+    "textual"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "tableOfContents"
+   ],
+   [
+    "schema:accessibilityFeature",
+    "MathML"
+   ],
+   [
+    "schema:accessibilityHazard",
+    "unknown"
+   ]
+  ],
+  "hashes": {
+   "EPUB/toc.ncx": "cac3a36ee8681201b121f27563361fbf75a8981b25261a4dea27e4c2dbb08729",
+   "EPUB/nav.xhtml": "e278e3bf918f747c698348b5116ee03b01793496d5101484de66a85bb3d20563",
+   "EPUB/styles/stylesheet1.css": "b8573948c937365cee2f3208a9635227a12f1bf308a0860ff297c47aad6ad16f",
+   "EPUB/styles/stylesheet2.css": "30bec829383ced4889ba9ff85a9fbd2ac66b4cfd489229180f48f6ba01907e9e",
+   "EPUB/styles/stylesheet3.css": "2296191554b6b84cc218df41e8f4a9fdebcf1807618ba45c9a68e45c33f17512",
+   "EPUB/text/title_page.xhtml": "21cfa234b0d1173937dbed04067a357c77feb1d2d8b7bfbad06041fb58e4859e",
+   "EPUB/text/ch001.xhtml": "7a86b44b8113f6486fd8d0d3c7c536cfa2b8d36aa7cbaa23324dcbc21dac5d0e"
+  }
+ }
+}

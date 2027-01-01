@@ -1,0 +1,67 @@
+packages: @UPSTREAM@
+          @UPSTREAM@/pandoc-lua-engine
+          @UPSTREAM@/pandoc-server
+          @UPSTREAM@/pandoc-cli
+          @SOURCES@/conduit-fad97354ac9285cd2136e13779c991177065bfbca418693f0badbd0240e728ab-conduit-extra-1.3.8.tar.gz
+          @SOURCES@/hslua-f7ca1ccb744720a0192496bb7d20ea27b49c226a03d677926067bebb4cb3e9e2-lua-2.3.4.tar.gz
+          @SOURCES@/ram-42a0502b338aec39e1db033bc0155696b5821187528d2024049ed72b2c000218-ram-0.21.1.tar.gz
+          @SOURCES@/splitmix-c7b52660320a9e900b29da26725d2fbd63d1785492a7acb50fbcad74bd33eb19-splitmix-0.1.3.2.tar.gz
+          @SOURCES@/streaming_-33a6882167b78bfb79983b3ce3a2749cf93286625d92f2c9a4ce14046538cf4a-streaming-commons-0.2.3.1.tar.gz
+          @SOURCES@/xml-3123b46f6c8a9701bec06d580c3c7f0a62caeba555f9a216b00106c43a1ea180-xml-conduit-1.10.1.0.tar.gz
+          @SOURCES@/texmath-0.13.3.3-legacy-math.tar.gz
+constraints: skylighting-format-blaze-html >= 0.1.2.2,
+             skylighting-format-context >= 0.1.0.2,
+             auto-update >= 0.2.6,
+             crypton >= 2.0.1
+
+
+package pandoc
+  flags: +embed_data_files +http
+
+if arch(wasm32)
+  tests: False
+
+  package atomic-counter
+    flags: +no-cmm
+
+  package aeson
+    flags: -ordered-keymap
+
+  package crypton
+    ghc-options: -optc-DARGON2_NO_THREADS
+
+  package digest
+    flags: -pkg-config
+
+  package lua
+    flags: +cross-compile
+    ghc-options: -optc-mllvm
+                 -optc-wasm-enable-sjlj
+                 -optc-mllvm
+                 -optc-wasm-use-legacy-eh=false
+                 -optc-D_WASI_EMULATED_PROCESS_CLOCKS
+                 -optc-D_WASI_EMULATED_SIGNAL
+                 -optc-DLUA_STUB_TMPNAM
+                 -optc-DLUA_STUB_TMPFILE
+                 -optc-DLUA_STUB_SYSTEM
+
+  package pandoc
+    flags: +embed_data_files -http
+
+  package pandoc-cli
+    flags: +lua -repl -server
+    ghc-options: -optl-lwasi-emulated-process-clocks -optl-lwasi-emulated-signal -optl-lsetjmp
+
+  package pandoc-lua-engine
+    flags: -repl
+
+  allow-newer:
+    all:base,
+    all:binary,
+    all:bytestring,
+    all:containers,
+    all:ghc-bignum,
+    all:template-haskell,
+    all:text,
+    all:time
+

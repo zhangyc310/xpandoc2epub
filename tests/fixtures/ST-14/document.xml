@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:tbl>
+<w:tblPr><w:tblStyle w:val="OuterTable"/><w:tblLook w:firstRow="1" w:lastRow="0" w:firstColumn="1" w:lastColumn="0" w:noHBand="1" w:noVBand="1" w:val="06a0"/></w:tblPr>
+<w:tblGrid><w:gridCol w:w="2000"/><w:gridCol w:w="2000"/><w:gridCol w:w="2000"/></w:tblGrid>
+<w:tr>
+<w:tc><w:tcPr><w:gridSpan w:val="2"/></w:tcPr><w:p><w:r><w:t>OUT-R1C1SPAN</w:t></w:r></w:p></w:tc>
+<w:tc><w:p><w:r><w:t>OUT-R1C3</w:t></w:r></w:p></w:tc>
+</w:tr>
+<w:tr>
+<w:tc><w:tcPr><w:vMerge w:val="restart"/></w:tcPr><w:p><w:r><w:t>OUT-R2C1VMERGE</w:t></w:r></w:p></w:tc>
+<w:tc><w:p><w:r><w:t>OUT-R2C2</w:t></w:r></w:p></w:tc>
+<w:tc><w:p><w:r><w:t>OUT-R2C3</w:t></w:r></w:p><w:tbl><w:tblPr><w:tblStyle w:val="InnerTable"/><w:tblW w:w="0" w:type="auto"/><w:tblLook w:firstRow="1" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="1" w:noVBand="1" w:val="0620"/></w:tblPr><w:tblGrid><w:gridCol w:w="1200"/><w:gridCol w:w="1200"/></w:tblGrid><w:tr><w:tc><w:p><w:r><w:t>IN-R1C1</w:t></w:r></w:p></w:tc><w:tc><w:p><w:r><w:t>IN-R1C2</w:t></w:r></w:p></w:tc></w:tr><w:tr><w:tc><w:p><w:r><w:t>IN-R2C1</w:t></w:r></w:p></w:tc><w:tc><w:p><w:r><w:t>IN-R2C2</w:t></w:r></w:p></w:tc></w:tr></w:tbl></w:tc>
+</w:tr>
+<w:tr>
+<w:tc><w:tcPr><w:vMerge w:val="continue"/></w:tcPr><w:p><w:r><w:t></w:t></w:r></w:p></w:tc>
+<w:tc><w:p><w:r><w:t>OUT-R3C2</w:t></w:r></w:p></w:tc>
+<w:tc><w:p><w:r><w:t>OUT-R3C3</w:t></w:r></w:p></w:tc>
+</w:tr>
+</w:tbl>
+<w:sectPr/>
+</w:body>
+</w:document>

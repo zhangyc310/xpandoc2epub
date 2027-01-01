@@ -1,0 +1,26 @@
+{
+  "id": "COLOR-05",
+  "input": "tests/fixtures/COLOR-05/theme-shade-C0504D-BF.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "accent2 srgb C0504D + themeShade BF → cited golden 943634",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "shade-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ShadeGolden",
+    "sourceColorVal": "943634",
+    "sourceThemeColor": "accent2",
+    "sourceThemeShade": "BF",
+    "sourceThemeRgb": "C0504D",
+    "effectiveColorRgb": "943634",
+    "citation": "[MS-OI29500] 2.1.72.a",
+    "expectedNotFromProductionAlgorithm": true
+  }
+}

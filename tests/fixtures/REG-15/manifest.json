@@ -1,0 +1,22 @@
+{
+  "id": "REG-15",
+  "file": "header-textbox-chart.docx",
+  "variable": "header text, a text box, and a chart part; unsupported objects must be reported",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "body": {
+      "sourceObjectId": "body",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "BodyVisibleReg15",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    }
+  }
+}

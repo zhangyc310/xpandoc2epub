@@ -1,0 +1,27 @@
+{
+  "id": "CAP-08",
+  "input": "tests/fixtures/CAP-08/atypical-part-targets.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "styles/theme relationship targets are non-default paths; decoy same-name parts exist",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "atypical-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "AtypicalParts",
+    "resolvePartsViaRelationships": true,
+    "stylesPart": "word/styles/main-styles.xml",
+    "themePart": "word/theme/custom-theme.xml",
+    "mustNotReadDecoyStyles": "word/styles.xml",
+    "mustNotReadDecoyTheme": "word/theme/theme1.xml",
+    "decoyStyleSizeHalfPoints": "144",
+    "realStyleSizeHalfPoints": "24",
+    "sourcePartTraceable": true
+  }
+}

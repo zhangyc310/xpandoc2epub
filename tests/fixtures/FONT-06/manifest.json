@@ -1,0 +1,24 @@
+{
+  "id": "FONT-06",
+  "file": "source-and-reader-font-modes.docx",
+  "variable": "same file run under font mode source and reader",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "mode-run": {
+      "sourceObjectId": "mode-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ReaderVsSource",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Papyrus",
+        "rFonts.hAnsi": "Papyrus",
+        "sz.val": "24",
+        "color.val": "123456"
+      }
+    }
+  }
+}

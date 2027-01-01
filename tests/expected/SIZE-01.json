@@ -1,0 +1,27 @@
+{
+  "id": "SIZE-01",
+  "input": "tests/fixtures/SIZE-01/sz-21-base-12.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "sz=21 (10.5pt) against specified 12pt body base",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "sz21-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "HalfPointTenFive",
+    "sourceSizeHalfPoints": "21",
+    "effectiveSizePt": 10.5,
+    "relativeRatio": 0.875,
+    "cssFontSize": "0.875rem",
+    "derivation": "ISO ST_HpsMeasure: 21 half-points / 2 = 10.5 pt; 10.5/12 = 0.875"
+  },
+  "tolerance": {
+    "ratio": 0.0001
+  }
+}

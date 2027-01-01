@@ -1,0 +1,35 @@
+{
+  "id": "COLOR-07",
+  "file": "theme-missing-with-and-without-val.docx",
+  "variable": "themeColor present, theme part absent; one run has val, one does not",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "with-val": {
+      "sourceObjectId": "with-val",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "HasCachedVal",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "336699",
+        "color.themeColor": "accent1"
+      }
+    },
+    "without-val": {
+      "sourceObjectId": "without-val",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "NoCachedVal",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.themeColor": "accent1"
+      }
+    }
+  }
+}

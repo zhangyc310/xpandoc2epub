@@ -1,0 +1,17 @@
+[32minfo[39m:    Processing docs/epub-audit/accessibility/before/fallbacks-go.epub
+[32minfo[39m:    Parsing EPUB
+[32minfo[39m:    Analyzing accessibility metadata
+[32minfo[39m:    Checking package...
+[32minfo[39m:    Checking documents...
+[32minfo[39m:    - text/title_page.xhtml: No issues found
+[32minfo[39m:    - nav.xhtml: No issues found
+[32minfo[39m:    - text/ch001.xhtml: No issues found
+[58935:1228/140453.789922:ERROR:base/process/process_mac.cc:53] task_policy_set TASK_CATEGORY_POLICY: (os/kern) invalid argument (4)
+[58935:1228/140453.792312:ERROR:base/process/process_mac.cc:98] task_policy_set TASK_SUPPRESSION_POLICY: (os/kern) invalid argument (4)
+[32minfo[39m:    - EPUB/content.opf: 1 issues found
+[32minfo[39m:    Consolidating results...
+[32minfo[39m:    Copying data
+[32minfo[39m:    Saving JSON report
+[32minfo[39m:    Saving HTML report
+[32minfo[39m:    Done.
+[32minfo[39m:    Closing logs.

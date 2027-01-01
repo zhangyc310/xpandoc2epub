@@ -1,0 +1,23 @@
+{
+  "id": "COLOR-03",
+  "file": "themecolor-and-val.docx",
+  "variable": "themeColor accent1 with cached val FF0000; theme accent1 srgb 4F81BD",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "theme-val-run": {
+      "sourceObjectId": "theme-val-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ThemeWinsValCached",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "FF0000",
+        "color.themeColor": "accent1"
+      }
+    }
+  }
+}

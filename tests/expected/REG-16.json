@@ -1,0 +1,23 @@
+{
+  "id": "REG-16",
+  "input": "tests/fixtures/REG-16/repeatable-source-map.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "same file converted three times; source ids and content hash stay stable",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "h"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "StableHeading",
+      "StableBody"
+    ],
+    "repeatableHash": true
+  }
+}

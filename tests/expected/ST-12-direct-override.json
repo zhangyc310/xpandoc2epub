@@ -1,0 +1,54 @@
+{
+  "id": "ST-12-direct-override",
+  "input": "tests/fixtures/ST-12-direct-override/table-first-row-direct-override.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "firstRow on; R1C2 has direct 10pt orange which wins over table firstRow",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "r1c1"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "directWinsOverTableConditional": true,
+    "mustNotUseNthChild": true
+  },
+  "expectByObjectId": {
+    "r1c1": {
+      "effectiveSizePt": 14,
+      "effectiveColorRgb": "0000FF",
+      "provenance": {
+        "size": {
+          "layer": "table-style-firstRow"
+        }
+      }
+    },
+    "r1c2-direct": {
+      "sourceSizeHalfPoints": "20",
+      "effectiveSizePt": 10,
+      "effectiveColorRgb": "FF9900",
+      "provenance": {
+        "size": {
+          "layer": "direct-run"
+        },
+        "color": {
+          "layer": "direct-run"
+        }
+      }
+    },
+    "r2c2": {
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "size": {
+          "layer": "table-style-whole"
+        }
+      }
+    }
+  },
+  "parameterizedOf": "ST-12"
+}

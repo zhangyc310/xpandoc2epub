@@ -1,0 +1,79 @@
+阶段,样本,定位,原稿或参数依据,docx-js,Go,判定,原因,证据
+before,海岸,OPF/title,海岸 Atlas,海岸 Atlas,海岸 Atlas,通过,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,OPF/creator,Lin; Kim,Lin; Kim,Lin; Kim,通过,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,OPF/language,fr-CA,fr-CA,en-US,失败,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,OPF/identifier,urn:example:book12,urn:uuid:23ba63d3-3881-55ab-aab5-15617c23aa70,urn:uuid:a6063fdd-1585-48cb-9376-18ca3bc3ed14,失败,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,OPF/subject,Coast,Coast,Coast,通过,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,OPF/description,Sea & land,Sea & land,无,失败,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,OPF/date,2022-01-02T00:00:00Z,无,2026-12-29T08:31:13Z,未知,创建时间无法证明出版日,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,OPF/closure,container → spine → CSS/媒体,[],[],通过,含 UID、MIME、碎片和私有标记,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,document/blip,"b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf",无,失败,按关系解引用并比较完整 SHA-256 与顺序,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,document/lang,ja-JP,['ja-JP'],[None],失败,日语片段直接语言,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,body,12,12,0,失败,色块可见、文字边界及正文 Retour 点击,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,cover,无封面参数,无,无,不适用,未指定外部封面,before/graphs.json | before/layout.json | before/海岸-*.json
+before,海岸,EPUBCheck,5.3.0,0 messages,0 messages,通过,逐本 JSON,before/graphs.json | before/layout.json | before/海岸-*.json
+before,override,OPF/title,Override,Override,Override,通过,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/override-*.json
+before,override,OPF/creator,Sam,Sam,Sam,通过,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/override-*.json
+before,override,OPF/language,de,de,de,通过,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/override-*.json
+before,override,OPF/identifier,urn:example:book12,urn:uuid:e4d01812-22ee-55cb-b9da-d057128b774a,urn:uuid:a9ec65ad-18bb-4157-a02c-df9e86ef00ba,失败,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/override-*.json
+before,override,OPF/subject,Coast,Coast,Coast,通过,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/override-*.json
+before,override,OPF/description,Sea & land,Sea & land,无,失败,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/override-*.json
+before,override,OPF/date,2022-01-02T00:00:00Z,无,2026-12-29T08:31:57Z,未知,创建时间无法证明出版日,before/graphs.json | before/layout.json | before/override-*.json
+before,override,OPF/closure,container → spine → CSS/媒体,[],[],通过,含 UID、MIME、碎片和私有标记,before/graphs.json | before/layout.json | before/override-*.json
+before,override,document/blip,"b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf",无,失败,按关系解引用并比较完整 SHA-256 与顺序,before/graphs.json | before/layout.json | before/override-*.json
+before,override,document/lang,ja-JP,['ja-JP'],[None],失败,日语片段直接语言,before/graphs.json | before/layout.json | before/override-*.json
+before,override,body,12,12,0,失败,色块可见、文字边界及正文 Retour 点击,before/graphs.json | before/layout.json | before/override-*.json
+before,override,cover,12,12,12,通过,色块可见、文字边界及正文 Retour 点击,before/graphs.json | before/layout.json | before/override-*.json
+before,override,EPUBCheck,5.3.0,0 messages,0 messages,通过,逐本 JSON,before/graphs.json | before/layout.json | before/override-*.json
+before,empty,OPF/title,空,empty,empty,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,OPF/creator,空,无,无,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,OPF/language,空,zh-CN,en-US,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,OPF/identifier,空,urn:uuid:b4cb19d1-d9f7-5f37-86c8-deeae2500e4b,urn:uuid:cd12d97e-8e79-48aa-a4fd-09edb30aa8d5,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,OPF/subject,空,无,无,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,OPF/description,空,无,无,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,OPF/date,2022-01-02T00:00:00Z,无,2026-12-29T08:31:13Z,未知,创建时间无法证明出版日,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,OPF/closure,container → spine → CSS/媒体,[],[],通过,含 UID、MIME、碎片和私有标记,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,document/blip,"b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf",无,失败,按关系解引用并比较完整 SHA-256 与顺序,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,document/lang,ja-JP,['ja-JP'],[None],失败,日语片段直接语言,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,body,12,12,0,失败,色块可见、文字边界及正文 Retour 点击,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,cover,无封面参数,无,无,不适用,未指定外部封面,before/graphs.json | before/layout.json | before/empty-*.json
+before,empty,EPUBCheck,5.3.0,0 messages,0 messages,通过,逐本 JSON,before/graphs.json | before/layout.json | before/empty-*.json
+after,海岸,OPF/title,海岸 Atlas,海岸 Atlas,海岸 Atlas,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,OPF/creator,Lin; Kim,Lin; Kim,Lin; Kim,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,OPF/language,fr-CA,fr-CA,fr-CA,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,OPF/identifier,urn:example:book12,urn:example:book12,urn:example:book12,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,OPF/subject,Coast,Coast,Coast,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,OPF/description,Sea & land,Sea & land,Sea & land,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,OPF/date,2022-01-02T00:00:00Z,无,2026-12-29T08:34:17Z,未知,创建时间无法证明出版日,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,OPF/closure,container → spine → CSS/媒体,[],[],通过,含 UID、MIME、碎片和私有标记,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,document/blip,"b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf",通过,按关系解引用并比较完整 SHA-256 与顺序,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,document/lang,ja-JP,['ja-JP'],['ja-JP'],通过,日语片段直接语言,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,body,12,12,12,通过,色块可见、文字边界及正文 Retour 点击,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,cover,无封面参数,无,无,不适用,未指定外部封面,after/graphs.json | after/layout.json | after/海岸-*.json
+after,海岸,EPUBCheck,5.3.0,0 messages,0 messages,通过,逐本 JSON,after/graphs.json | after/layout.json | after/海岸-*.json
+after,override,OPF/title,Override,Override,Override,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/override-*.json
+after,override,OPF/creator,Sam,Sam,Sam,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/override-*.json
+after,override,OPF/language,de,de,de,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/override-*.json
+after,override,OPF/identifier,urn:example:book12,urn:example:book12,urn:example:book12,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/override-*.json
+after,override,OPF/subject,Coast,Coast,Coast,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/override-*.json
+after,override,OPF/description,Sea & land,Sea & land,Sea & land,通过,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/override-*.json
+after,override,OPF/date,2022-01-02T00:00:00Z,无,2026-12-29T08:34:24Z,未知,创建时间无法证明出版日,after/graphs.json | after/layout.json | after/override-*.json
+after,override,OPF/closure,container → spine → CSS/媒体,[],[],通过,含 UID、MIME、碎片和私有标记,after/graphs.json | after/layout.json | after/override-*.json
+after,override,document/blip,"b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf",通过,按关系解引用并比较完整 SHA-256 与顺序,after/graphs.json | after/layout.json | after/override-*.json
+after,override,document/lang,ja-JP,['ja-JP'],['ja-JP'],通过,日语片段直接语言,after/graphs.json | after/layout.json | after/override-*.json
+after,override,body,12,12,12,通过,色块可见、文字边界及正文 Retour 点击,after/graphs.json | after/layout.json | after/override-*.json
+after,override,cover,12,12,12,通过,色块可见、文字边界及正文 Retour 点击,after/graphs.json | after/layout.json | after/override-*.json
+after,override,EPUBCheck,5.3.0,0 messages,0 messages,通过,逐本 JSON,after/graphs.json | after/layout.json | after/override-*.json
+after,empty,OPF/title,空,empty,empty,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,OPF/creator,空,无,无,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,OPF/language,空,zh-CN,zh-CN,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,OPF/identifier,空,urn:uuid:b4cb19d1-d9f7-5f37-86c8-deeae2500e4b,urn:uuid:e608ab86-bb68-422e-a529-d64adcaf70c9,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,OPF/subject,空,无,无,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,OPF/description,空,无,无,源稿缺失,显式参数优先，其次 core.xml，空值记录回退,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,OPF/date,2022-01-02T00:00:00Z,无,2026-12-29T08:34:17Z,未知,创建时间无法证明出版日,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,OPF/closure,container → spine → CSS/媒体,[],[],通过,含 UID、MIME、碎片和私有标记,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,document/blip,"b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf","b38431cf,7e7802f3,b38431cf",通过,按关系解引用并比较完整 SHA-256 与顺序,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,document/lang,ja-JP,['ja-JP'],['ja-JP'],通过,日语片段直接语言,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,body,12,12,12,通过,色块可见、文字边界及正文 Retour 点击,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,cover,无封面参数,无,无,不适用,未指定外部封面,after/graphs.json | after/layout.json | after/empty-*.json
+after,empty,EPUBCheck,5.3.0,0 messages,0 messages,通过,逐本 JSON,after/graphs.json | after/layout.json | after/empty-*.json

@@ -1,0 +1,27 @@
+样本,定位,原稿依据,docx-js,Go,判定,原因,证据路径
+tiles,"word/document.xml ['wgp', 2]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",四角最大误差 0.0202 px，8/8 色点,四角最大误差 0.0202 px，8/8 色点,通过,裁剪、父子坐标、正文锚点与角标一致,after/views.json | after/pixels.json
+tiles,"word/document.xml ['wgp', 4, 4]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",四角最大误差 0.0177 px，8/8 色点,四角最大误差 0.0177 px，8/8 色点,通过,裁剪、父子坐标、正文锚点与角标一致,after/views.json | after/pixels.json
+tiles,"word/document.xml ['wgp', 4, 6]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",四角最大误差 0.0187 px，8/8 色点,四角最大误差 0.0187 px，8/8 色点,通过,裁剪、父子坐标、正文锚点与角标一致,after/views.json | after/pixels.json
+tiles,"word/document.xml ['wpc', 2]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",四角最大误差 0.0192 px，8/8 色点,四角最大误差 0.0192 px，8/8 色点,通过,裁剪、父子坐标、正文锚点与角标一致,after/views.json | after/pixels.json
+tiles,"word/document.xml ['wpc', 4, 4]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",四角最大误差 0.0200 px，8/8 色点,四角最大误差 0.0200 px，8/8 色点,通过,裁剪、父子坐标、正文锚点与角标一致,after/views.json | after/pixels.json
+tiles,"word/document.xml ['wpc', 4, 6]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",四角最大误差 0.0201 px，8/8 色点,四角最大误差 0.0201 px，8/8 色点,通过,裁剪、父子坐标、正文锚点与角标一致,after/views.json | after/pixels.json
+tiles,"word/document.xml ['wgp', 3]",rect rect,12/12,12/12,通过,按兄弟顺序检查前景或线端,after/views.json v0
+tiles,"word/document.xml ['wgp', 4, 3]",rect img,12/12,12/12,通过,按兄弟顺序检查前景或线端,after/views.json v1
+tiles,"word/document.xml ['wgp', 4, 5]",line marker-end,12/12,12/12,通过,按兄弟顺序检查前景或线端,after/views.json v2
+tiles,"word/document.xml ['wpc', 3]",rect rect,12/12,12/12,通过,按兄弟顺序检查前景或线端,after/views.json v3
+tiles,"word/document.xml ['wpc', 4, 3]",rect img,12/12,12/12,通过,按兄弟顺序检查前景或线端,after/views.json v4
+tiles,"word/document.xml ['wpc', 4, 5]",line marker-end,12/12,12/12,通过,按兄弟顺序检查前景或线端,after/views.json v5
+ports,word/document.xml wpc #101,申请,"[153.543, 7.874, 86.614, 55.118]","[153.543, 7.874, 86.614, 55.118]",通过,按位置、尺寸与文字联合匹配,after/ports.json #101
+ports,word/document.xml wpc #102,复核（组内）,"[15.748, 90.551, 86.614, 55.118]","[15.748, 90.551, 86.614, 55.118]",通过,按位置、尺寸与文字联合匹配,after/ports.json #102
+ports,word/document.xml wpc #103,复核（组外）,"[291.339, 90.551, 86.614, 55.118]","[291.339, 90.551, 86.614, 55.118]",通过,按位置、尺寸与文字联合匹配,after/ports.json #103
+ports,word/document.xml wpc #104,归档,"[153.543, 173.228, 86.614, 55.118]","[153.543, 173.228, 86.614, 55.118]",通过,按位置、尺寸与文字联合匹配,after/ports.json #104
+ports,word/document.xml wpc #110,101:1→102:0 曲线,"[[153.543, 35.433], [106.299, 35.433], [59.055, 62.992], [59.055, 90.551]]","[[153.543, 35.433], [106.299, 35.433], [59.055, 62.992], [59.055, 90.551]]",通过,按端口计算路径并核对方向,after/ports.json #110
+ports,word/document.xml wpc #111,101:3→103:0 折线,"[[240.157, 35.433], [334.645, 35.433], [334.645, 90.551]]","[[240.157, 35.433], [334.645, 35.433], [334.645, 90.551]]",通过,按端口计算路径并核对方向,after/ports.json #111
+ports,word/document.xml wpc #112,102:2→104:1,"[[59.055, 145.669], [153.543, 200.787]]","[[59.055, 145.669], [153.543, 200.787]]",通过,按端口计算路径并核对方向,after/ports.json #112
+ports,word/document.xml wpc #113,103:2→104:3,"[[334.646, 145.669], [240.158, 200.787]]","[[334.646, 145.669], [240.158, 200.787]]",通过,按端口计算路径并核对方向,after/ports.json #113
+ports,word/diagrams/data1.xml parOf,总部 的助理是 助理,总部 的助理是 助理,总部 的助理是 助理,通过,按角色与顺序转可回流正文,"after/ports.json | after/ports-{js,go}.xhtml"
+ports,word/diagrams/data1.xml parOf,总部 下设 研发,总部 下设 研发,总部 下设 研发,通过,按角色与顺序转可回流正文,"after/ports.json | after/ports-{js,go}.xhtml"
+ports,word/diagrams/data1.xml parOf,总部 下设 运营,总部 下设 运营,总部 下设 运营,通过,按角色与顺序转可回流正文,"after/ports.json | after/ports-{js,go}.xhtml"
+ports,word/diagrams/data1.xml parOf,研发 下设 测试,研发 下设 测试,研发 下设 测试,通过,按角色与顺序转可回流正文,"after/ports.json | after/ports-{js,go}.xhtml"
+notch,word/document.xml left,wrapPolygon 与透明凹口,12/12,12/12,通过,文字进入凹口且避开不透明区域,regression/notch-views.json
+notch,word/document.xml right,wrapPolygon 与透明凹口,12/12,12/12,通过,文字进入凹口且避开不透明区域,regression/notch-views.json

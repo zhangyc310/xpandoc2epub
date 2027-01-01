@@ -1,0 +1,33 @@
+{
+  "id": "FONT-01",
+  "input": "tests/fixtures/FONT-01/ascii-eastasia-mixed.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "one run Hello中文 with ascii=Times New Roman, eastAsia=楷体",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "mixed-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "Hello中文",
+    "codePoints": [
+      72,
+      101,
+      108,
+      108,
+      111,
+      20013,
+      25991
+    ],
+    "sourceFontAscii": "Times New Roman",
+    "sourceFontEastAsia": "楷体",
+    "slotsPreserved": true,
+    "mustNotOnlyCheckTwoFontNamesExist": true,
+    "characterSequenceUnchanged": true
+  }
+}

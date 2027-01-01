@@ -1,0 +1,20 @@
+{
+  "id": "ST-03",
+  "file": "basedon-chain-abc.docx",
+  "variable": "styles A→B→C provide font, size, color respectively",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "chain-run": {
+      "sourceObjectId": "chain-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ChainABC",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

@@ -1,0 +1,3563 @@
+{
+ "version": "159.0.8154.113",
+ "layout": [
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 312.046875,
+   "count": 408,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 312.03125,
+   "count": 484,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 312.015625,
+   "count": 573,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 312.03125,
+   "count": 715,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 382.0625,
+   "count": 359,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 382.03125,
+   "count": 426,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 382.046875,
+   "count": 479,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 382.046875,
+   "count": 609,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 760.046875,
+   "count": 249,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 760.03125,
+   "count": 279,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 760.0625,
+   "count": 304,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 760.046875,
+   "count": 357,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 312.03125,
+   "count": 292,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 312.03125,
+   "count": 347,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 312.03125,
+   "count": 420,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 312.03125,
+   "count": 526,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 382.03125,
+   "count": 255,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 382.046875,
+   "count": 305,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 382.03125,
+   "count": 345,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 382.03125,
+   "count": 447,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 760.0625,
+   "count": 170,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 760.03125,
+   "count": 194,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 760.03125,
+   "count": 212,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 760.03125,
+   "count": 254,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 48,
+   "right": 308.5,
+   "count": 109,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 48,
+   "right": 305.109375,
+   "count": 130,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 48,
+   "right": 307.015625,
+   "count": 153,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 48,
+   "right": 311.015625,
+   "count": 200,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 48,
+   "right": 381.765625,
+   "count": 93,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 48,
+   "right": 373.671875,
+   "count": 109,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 48,
+   "right": 377.125,
+   "count": 124,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 48,
+   "right": 379.5625,
+   "count": 153,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 48,
+   "right": 747.21875,
+   "count": 62,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 48,
+   "right": 750.75,
+   "count": 69,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 48,
+   "right": 747.390625,
+   "count": 77,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 48,
+   "right": 733.5,
+   "count": 90,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 202.953125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 251.703125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 300.4375,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 274.609375,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 202.953125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 251.703125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 300.4375,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 365.90625,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 202.953125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 251.703125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 300.4375,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 397.90625,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 180.265625,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 223.34375,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 266.421875,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 297.765625,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 180.265625,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 223.34375,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 266.421875,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 352.546875,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 180.265625,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 223.34375,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 266.421875,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 352.546875,
+   "count": 21,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 71.90625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 87.90625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 103.890625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 135.859375,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 71.90625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 87.90625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 103.890625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 135.859375,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 71.90625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 87.90625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 103.890625,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 135.859375,
+   "count": 10,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 58.125,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 68.609375,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 79.109375,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 100.078125,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 58.125,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 68.609375,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 79.109375,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 100.078125,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 58.125,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 68.609375,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 79.109375,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 100.078125,
+   "count": 5,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 48,
+   "right": 188.515625,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 48,
+   "right": 223.671875,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 48,
+   "right": 258.796875,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 48,
+   "right": 309.453125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 48,
+   "right": 188.515625,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 48,
+   "right": 223.671875,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 48,
+   "right": 258.796875,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 48,
+   "right": 329.03125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 48,
+   "right": 188.515625,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 48,
+   "right": 223.671875,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 48,
+   "right": 258.796875,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 48,
+   "right": 329.03125,
+   "count": 23,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 312.046875,
+   "count": 408,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 312.03125,
+   "count": 484,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 312.015625,
+   "count": 573,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 312.03125,
+   "count": 715,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 382.0625,
+   "count": 359,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 382.03125,
+   "count": 426,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 382.046875,
+   "count": 479,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 382.046875,
+   "count": 609,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 760.046875,
+   "count": 249,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 760.03125,
+   "count": 279,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 760.0625,
+   "count": 304,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 760.046875,
+   "count": 357,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 312.03125,
+   "count": 292,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 312.03125,
+   "count": 347,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 312.03125,
+   "count": 420,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 312.03125,
+   "count": 526,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 382.03125,
+   "count": 255,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 382.046875,
+   "count": 305,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 382.03125,
+   "count": 345,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 382.03125,
+   "count": 447,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 760.0625,
+   "count": 170,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 760.03125,
+   "count": 194,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 760.03125,
+   "count": 212,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 760.03125,
+   "count": 254,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 48,
+   "right": 308.5,
+   "count": 120,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 48,
+   "right": 309.25,
+   "count": 141,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 48,
+   "right": 311.4375,
+   "count": 164,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 48,
+   "right": 311.015625,
+   "count": 211,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 48,
+   "right": 377.046875,
+   "count": 104,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 48,
+   "right": 380.375,
+   "count": 120,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 48,
+   "right": 377.125,
+   "count": 134,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 48,
+   "right": 377.046875,
+   "count": 169,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 48,
+   "right": 758.28125,
+   "count": 73,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 48,
+   "right": 750.75,
+   "count": 80,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 48,
+   "right": 747.390625,
+   "count": 88,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-C11-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 48,
+   "right": 755.625,
+   "count": 101,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 186.953125,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 231.703125,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 276.4375,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 242.609375,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 186.953125,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 231.703125,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 276.4375,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 365.90625,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 186.953125,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 231.703125,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 276.4375,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 365.90625,
+   "count": 22,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 191.578125,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 237.484375,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 283.390625,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 297.765625,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 191.578125,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 237.484375,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 283.390625,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 375.171875,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 191.578125,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 237.484375,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 283.390625,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "f": "EPUB/text/ch002.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 375.171875,
+   "count": 27,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 53.484375,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 64.875,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 76.25,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 99,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 53.484375,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 64.875,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 76.25,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 99,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 53.484375,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 64.875,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 76.25,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch001.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 99,
+   "count": 9,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 8,
+   "right": 58.125,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 8,
+   "right": 68.609375,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 8,
+   "right": 79.109375,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 8,
+   "right": 100.078125,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 8,
+   "right": 58.125,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 8,
+   "right": 68.609375,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 8,
+   "right": 79.109375,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 8,
+   "right": 100.078125,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 8,
+   "right": 58.125,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 8,
+   "right": 68.609375,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 8,
+   "right": 79.109375,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/ch002.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 8,
+   "right": 100.078125,
+   "count": 7,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 100,
+   "left": 48,
+   "right": 195.40625,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 125,
+   "left": 48,
+   "right": 232.265625,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 150,
+   "left": 48,
+   "right": 269.125,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 320,
+   "scale": 200,
+   "left": 48,
+   "right": 306.640625,
+   "count": 32,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 100,
+   "left": 48,
+   "right": 195.40625,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 125,
+   "left": 48,
+   "right": 232.265625,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 150,
+   "left": 48,
+   "right": 269.125,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 390,
+   "scale": 200,
+   "left": 48,
+   "right": 342.796875,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 100,
+   "left": 48,
+   "right": 195.40625,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 125,
+   "left": 48,
+   "right": 232.265625,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 150,
+   "left": 48,
+   "right": 269.125,
+   "count": 31,
+   "overlap": 0
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "f": "EPUB/Text/notes.xhtml",
+   "width": 768,
+   "scale": 200,
+   "left": 48,
+   "right": 342.796875,
+   "count": 31,
+   "overlap": 0
+  }
+ ],
+ "clicks": [
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-2",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-3",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-4",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-5",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-6",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-7",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-8",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-9",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-10",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-11",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-12",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-13",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-14",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-1",
+   "preview": "第一页脚注一，编号应为①。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-2",
+   "preview": "第一页脚注二，编号应为②。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-3",
+   "preview": "第一页脚注三，编号应为③。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-4",
+   "preview": "第二页脚注一，编号应重新从①开始。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-5",
+   "preview": "第二页脚注二，编号应为②。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-6",
+   "preview": "这是一条很长的脚注，用来验证脚注在本页放不下时会续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；\n\n续排部分的第二段：下一页顶部的脚注区应以贯穿版心的续接分隔线开始，而不是普通的短分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文\n\n长脚注到此结束。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "共 3 段 · 可滚动阅读\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-7",
+   "preview": "第二页自己的脚注，编号为 2，排在续排内容之后。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 2 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-8",
+   "preview": "本节尾注一，编号为小写罗马数字 i。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 3 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-9",
+   "preview": "本节尾注二，编号为 ii。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 3 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-10",
+   "preview": "分隔线以上为正文，以下为脚注。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 4 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-11",
+   "preview": "分隔线长度约为版心宽度的三分之一。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 4 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-12",
+   "preview": "续接分隔线与版心同宽。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 4 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-13",
+   "preview": "这条脚注较长，在本页放不下时续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注\n\n续排段落：位于下一页脚注区，上方是续接分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "共 2 段 · 可滚动阅读\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-14",
+   "preview": "全文最后一节的尾注，位于文档末尾，编号为 iii。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 4 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-2-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-3-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-4-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-5-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-6-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-7-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-8-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "enref-1-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "enref-2-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-9-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-10-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-11-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-12-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": false,
+   "id": "enref-3-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-2-1",
+   "preview": "第一页脚注一，编号应为①。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-3-1",
+   "preview": "第一页脚注二，编号应为②。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-4-1",
+   "preview": "第一页脚注三，编号应为③。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-5-1",
+   "preview": "第二页脚注一，编号应重新从①开始。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-6-1",
+   "preview": "第二页脚注二，编号应为②。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-7-1",
+   "preview": "这是一条很长的脚注，用来验证脚注在本页放不下时会续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少； 续排部分的第二段：下一页顶部的脚注区应以贯穿版心的续接分隔线开始，而不是普通的短分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文 长脚注到此结束。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "共 1 段 · 可滚动阅读\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-8-1",
+   "preview": "第二页自己的脚注，编号为 2，排在续排内容之后。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "enref-1-1",
+   "preview": "本节尾注一，编号为小写罗马数字 i。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "enref-2-1",
+   "preview": "本节尾注二，编号为 ii。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-9-1",
+   "preview": "分隔线以上为正文，以下为脚注。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-10-1",
+   "preview": "分隔线长度约为版心宽度的三分之一。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-11-1",
+   "preview": "续接分隔线与版心同宽。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-12-1",
+   "preview": false,
+   "closed": false,
+   "forward": false,
+   "back": false,
+   "error": "locator.click: Timeout 2500ms exceeded.\nCall log:\n  \u001b[2m- waiting for locator('#fnref-12-1')\u001b[22m\n\u001b[2m  -   locator resolved to <a id=\"fnref"
+  },
+  {
+   "key": "before-preview-C11-js",
+   "enabled": true,
+   "id": "enref-3-1",
+   "preview": false,
+   "closed": false,
+   "forward": false,
+   "back": false,
+   "error": "locator.click: Timeout 2500ms exceeded.\nCall log:\n  \u001b[2m- waiting for locator('#enref-3-1')\u001b[22m\n\u001b[2m  -   locator resolved to <a href=\"#en-"
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-2",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-3",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-4",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-5",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-6",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-1",
+   "preview": "footnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-2",
+   "preview": "※footnote8注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-3",
+   "preview": "footnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-4",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-5",
+   "preview": "footnote9注体链接x\n\n列表项",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 2 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-6",
+   "preview": "endnote8注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 2 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-7-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-8-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-7-2",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": false
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": false,
+   "id": "enref-7-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-9-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": false,
+   "id": "enref-8-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-7-1",
+   "preview": "footnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-8-1",
+   "preview": "※footnote8注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-7-2",
+   "preview": "footnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": false,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": true,
+   "id": "enref-7-1",
+   "preview": "endnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-9-1",
+   "preview": "footnote9注体链接图例 1. 列表项",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "before-preview-Notes-js",
+   "enabled": true,
+   "id": "enref-8-1",
+   "preview": "endnote8注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 undefined 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-2",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-3",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-4",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-5",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-6",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-7",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-8",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-9",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-10",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-11",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-12",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-13",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": false,
+   "id": "xp-ref-14",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-1",
+   "preview": "第一页脚注一，编号应为①。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-2",
+   "preview": "第一页脚注二，编号应为②。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-3",
+   "preview": "第一页脚注三，编号应为③。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-4",
+   "preview": "第二页脚注一，编号应重新从①开始。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-5",
+   "preview": "第二页脚注二，编号应为②。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-6",
+   "preview": "这是一条很长的脚注，用来验证脚注在本页放不下时会续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；\n\n续排部分的第二段：下一页顶部的脚注区应以贯穿版心的续接分隔线开始，而不是普通的短分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文\n\n长脚注到此结束。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "共 3 段 · 可滚动阅读\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-7",
+   "preview": "第二页自己的脚注，编号为 2，排在续排内容之后。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 2 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-8",
+   "preview": "本节尾注一，编号为小写罗马数字 i。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 3 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-9",
+   "preview": "本节尾注二，编号为 ii。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 3 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-10",
+   "preview": "分隔线以上为正文，以下为脚注。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 4 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-11",
+   "preview": "分隔线长度约为版心宽度的三分之一。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 4 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-12",
+   "preview": "续接分隔线与版心同宽。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 4 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-13",
+   "preview": "这条脚注较长，在本页放不下时续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注\n\n续排段落：位于下一页脚注区，上方是续接分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "共 2 段 · 可滚动阅读\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-go",
+   "enabled": true,
+   "id": "xp-ref-14",
+   "preview": "全文最后一节的尾注，位于文档末尾，编号为 iii。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 4 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-2-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-3-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-4-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-5-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-6-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-7-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-8-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "enref-1-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "enref-2-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-9-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-10-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-11-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "fnref-12-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": false,
+   "id": "enref-3-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-2-1",
+   "preview": "第一页脚注一，编号应为①。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-3-1",
+   "preview": "第一页脚注二，编号应为②。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-4-1",
+   "preview": "第一页脚注三，编号应为③。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-5-1",
+   "preview": "第二页脚注一，编号应重新从①开始。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-6-1",
+   "preview": "第二页脚注二，编号应为②。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-7-1",
+   "preview": "这是一条很长的脚注，用来验证脚注在本页放不下时会续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少； 续排部分的第二段：下一页顶部的脚注区应以贯穿版心的续接分隔线开始，而不是普通的短分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文 长脚注到此结束。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "共 1 段 · 可滚动阅读\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-8-1",
+   "preview": "第二页自己的脚注，编号为 2，排在续排内容之后。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "enref-1-1",
+   "preview": "本节尾注一，编号为小写罗马数字 i。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "enref-2-1",
+   "preview": "本节尾注二，编号为 ii。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-9-1",
+   "preview": "分隔线以上为正文，以下为脚注。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-10-1",
+   "preview": "分隔线长度约为版心宽度的三分之一。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-11-1",
+   "preview": "续接分隔线与版心同宽。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "fnref-12-1",
+   "preview": "这条脚注较长，在本页放不下时续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注 续排段落：位于下一页脚注区，上方是续接分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "共 1 段 · 可滚动阅读\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-C11-js",
+   "enabled": true,
+   "id": "enref-3-1",
+   "preview": "全文最后一节的尾注，位于文档末尾，编号为 iii。",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-2",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-3",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-4",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-5",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-6",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": false,
+   "id": "xp-ref-7",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-1",
+   "preview": "footnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-2",
+   "preview": "footnote8注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-3",
+   "preview": "footnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-4",
+   "preview": "endnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 1 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-5",
+   "preview": "footnote9注体链接x\n\n列表项",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 2 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-6",
+   "preview": "footnote10注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 2 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-go",
+   "enabled": true,
+   "id": "xp-ref-7",
+   "preview": "endnote8注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "第 2 节\n查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-7-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-8-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-7-ref-3-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": false,
+   "id": "enref-7-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-9-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": false,
+   "id": "fnref-10-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": false,
+   "id": "enref-8-1",
+   "preview": false,
+   "closed": false,
+   "forward": true,
+   "back": true
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-7-1",
+   "preview": "footnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-8-1",
+   "preview": "footnote8注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-7-ref-3-1",
+   "preview": "footnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": true,
+   "id": "enref-7-1",
+   "preview": "endnote7注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-9-1",
+   "preview": "footnote9注体链接图例 1. 列表项",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": true,
+   "id": "fnref-10-1",
+   "preview": "footnote10注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  },
+  {
+   "key": "final-preview-Notes-js",
+   "enabled": true,
+   "id": "enref-8-1",
+   "preview": "endnote8注体",
+   "closed": true,
+   "forward": true,
+   "back": true,
+   "caption": "查看原注 ↘",
+   "clipped": false
+  }
+ ]
+}

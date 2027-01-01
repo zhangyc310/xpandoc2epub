@@ -1,0 +1,59 @@
+{
+  "id": "SIZE-07",
+  "input": "tests/fixtures/SIZE-07/rem-not-tied-to-body.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "body 14pt, heading 18pt; root-rem uses 12pt html root not body",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "body-14"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "scaleEntry": "html",
+    "remDoesNotFollowBody": true,
+    "wrongBodyRelativeWouldBe": "1.285714rem",
+    "correctCssFontSize": "1.5rem",
+    "model": {
+      "htmlRootPx": [
+        12,
+        16,
+        20,
+        24
+      ],
+      "titlePxFromRem": [
+        18,
+        24,
+        30,
+        36
+      ],
+      "bodyCssChangedToPx": 20,
+      "titlePxStill": [
+        18,
+        24,
+        30,
+        36
+      ]
+    }
+  },
+  "expectByObjectId": {
+    "body-14": {
+      "effectiveSizePt": 14,
+      "relativeRatio": 1.1666666666666667,
+      "cssFontSize": "1.166667rem"
+    },
+    "title-run": {
+      "effectiveSizePt": 18,
+      "relativeRatio": 1.5,
+      "cssFontSize": "1.5rem",
+      "semanticType": "Header"
+    }
+  },
+  "tolerance": {
+    "ratio": 0.0001
+  }
+}

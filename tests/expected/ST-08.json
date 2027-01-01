@@ -1,0 +1,36 @@
+{
+  "id": "ST-08",
+  "input": "tests/fixtures/ST-08/numbering-symbol-24pt-red-body-12pt-black.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "numbering lvl rPr 24pt red; list body 12pt black",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "list-body"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ListBodyBlack",
+    "numbering": {
+      "numId": "1",
+      "ilvl": "0",
+      "start": 1,
+      "lvlText": "%1.",
+      "symbolSourceSizeHalfPoints": "48",
+      "symbolEffectiveSizePt": 24,
+      "symbolColorVal": "FF0000",
+      "appliesTo": "numbering-glyph-only"
+    },
+    "body": {
+      "sourceSizeHalfPoints": "24",
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000"
+    },
+    "bodyMustNotInheritNumberingSymbolRpr": true,
+    "listStartAndLevelUnchanged": true
+  }
+}

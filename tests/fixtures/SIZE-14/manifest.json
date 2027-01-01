@@ -1,0 +1,48 @@
+{
+  "id": "SIZE-14",
+  "file": "table-heading-caption-sizes.docx",
+  "variable": "outer body 12pt, table heading 14pt, table caption/note 9pt",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "outer": {
+      "sourceObjectId": "outer",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "OuterBodyTwelve",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "table-head": {
+      "sourceObjectId": "table-head",
+      "part": "word/document.xml",
+      "text": "TableHead",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "28"
+      }
+    },
+    "table-note": {
+      "sourceObjectId": "table-note",
+      "part": "word/document.xml",
+      "text": "TableNoteNine",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "18"
+      }
+    }
+  }
+}

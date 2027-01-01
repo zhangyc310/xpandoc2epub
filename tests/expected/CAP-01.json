@@ -1,0 +1,25 @@
+{
+  "id": "CAP-01",
+  "input": "tests/fixtures/CAP-01/enhancement-off.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "same direct rPr as a capture sample; used with enhancement disabled",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "probe-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "EnhancementOff",
+    "sourceFontAscii": "Times New Roman",
+    "sourceColorVal": "FF0000",
+    "sourceSizeHalfPoints": "24",
+    "projectSourceMetaMustBeAbsent": true,
+    "projectSourceAttrMustBeAbsent": true,
+    "warningsMustNotBeSwallowed": true
+  }
+}

@@ -1,0 +1,45 @@
+{
+  "id": "COLOR-14",
+  "file": "illegal-color-and-pattern-shd.docx",
+  "variable": "CSS injection in color val, illegal hex, patterned shading",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "inject": {
+      "sourceObjectId": "inject",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "InjectColor",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "FF0000;background:url(javascript:alert(1))"
+      }
+    },
+    "badhex": {
+      "sourceObjectId": "badhex",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "BadHex",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "GGHHII"
+      }
+    },
+    "pattern": {
+      "sourceObjectId": "pattern",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "text": "PatternShd",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "shd.val": "horzStripe",
+        "shd.fill": "FFFF00",
+        "shd.color": "FF0000"
+      }
+    }
+  }
+}

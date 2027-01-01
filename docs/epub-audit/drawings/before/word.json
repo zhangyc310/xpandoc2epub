@@ -1,0 +1,1063 @@
+[
+  {
+    "p": 3,
+    "text": "",
+    "kind": "pic",
+    "name": "行内小图",
+    "id": "1",
+    "placement": "inline",
+    "size": [
+      45.354330708661415,
+      34.01574803149607
+    ],
+    "file": "word/media/image1.png",
+    "hash": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "transform": {},
+    "crop": {},
+    "left": "Word一致行内小图",
+    "right": "与文字处在同一行，图"
+  },
+  {
+    "p": 5,
+    "text": "",
+    "kind": "pic",
+    "name": "居中大图",
+    "id": "2",
+    "placement": "inline",
+    "size": [
+      340.15748031496065,
+      255.11811023622047
+    ],
+    "file": "word/media/image1.png",
+    "hash": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "transform": {},
+    "crop": {},
+    "left": "蓝色块，中央数字1：",
+    "right": "带1磅深灰边框的嵌入"
+  },
+  {
+    "p": 6,
+    "text": "",
+    "kind": "pic",
+    "name": "带边框图片",
+    "id": "3",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      85.03937007874016
+    ],
+    "file": "word/media/image2.png",
+    "hash": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb",
+    "transform": {},
+    "crop": {},
+    "left": "深灰边框的嵌入图片：",
+    "right": "C08-02环绕方式"
+  },
+  {
+    "p": 9,
+    "text": "",
+    "kind": "pic",
+    "name": "四周型",
+    "id": "4",
+    "placement": "anchor",
+    "size": [
+      90.70866141732283,
+      68.03149606299213
+    ],
+    "file": "word/media/image1.png",
+    "hash": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "transform": {},
+    "crop": {},
+    "left": "字下方、浮于文字上方",
+    "right": "【四周型】排版引擎需"
+  },
+  {
+    "p": 10,
+    "text": "",
+    "kind": "pic",
+    "name": "紧密型",
+    "id": "5",
+    "placement": "anchor",
+    "size": [
+      76.53543307086615,
+      76.53543307086615
+    ],
+    "file": "word/media/image3.png",
+    "hash": "8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb",
+    "transform": {},
+    "crop": {},
+    "left": "图片之间的距离是否与",
+    "right": "【紧密型】排版引擎需"
+  },
+  {
+    "p": 11,
+    "text": "",
+    "kind": "pic",
+    "name": "穿越型",
+    "id": "6",
+    "placement": "anchor",
+    "size": [
+      76.53543307086615,
+      76.53543307086615
+    ],
+    "file": "word/media/image3.png",
+    "hash": "8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb",
+    "transform": {},
+    "crop": {},
+    "left": "图片之间的距离是否与",
+    "right": "【穿越型】排版引擎需"
+  },
+  {
+    "p": 12,
+    "text": "",
+    "kind": "pic",
+    "name": "上下型",
+    "id": "7",
+    "placement": "anchor",
+    "size": [
+      90.70866141732283,
+      68.03149606299213
+    ],
+    "file": "word/media/image1.png",
+    "hash": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "transform": {},
+    "crop": {},
+    "left": "图片之间的距离是否与",
+    "right": "【上下型】排版引擎需"
+  },
+  {
+    "p": 13,
+    "text": "",
+    "kind": "pic",
+    "name": "衬于文字下方",
+    "id": "8",
+    "placement": "anchor",
+    "size": [
+      90.70866141732283,
+      68.03149606299213
+    ],
+    "file": "word/media/image1.png",
+    "hash": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "transform": {},
+    "crop": {},
+    "left": "图片之间的距离是否与",
+    "right": "【衬于文字下方】排版"
+  },
+  {
+    "p": 14,
+    "text": "",
+    "kind": "pic",
+    "name": "浮于文字上方",
+    "id": "9",
+    "placement": "anchor",
+    "size": [
+      90.70866141732283,
+      68.03149606299213
+    ],
+    "file": "word/media/image1.png",
+    "hash": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "transform": {},
+    "crop": {},
+    "left": "图片之间的距离是否与",
+    "right": "【浮于文字上方】排版"
+  },
+  {
+    "p": 17,
+    "text": "水平相对页面1厘米，垂直相对页面24.5厘米",
+    "kind": "wsp",
+    "name": "文本框",
+    "id": "10",
+    "placement": "anchor",
+    "size": [
+      130.3936220472441,
+      36.8503937007874
+    ],
+    "geometry": "rect",
+    "left": "本段，位于页面底部。",
+    "right": "排版引擎需要在图片周"
+  },
+  {
+    "p": 17,
+    "text": "水平相对页边距右对齐，垂直相对页边距底对齐",
+    "kind": "wsp",
+    "name": "文本框",
+    "id": "11",
+    "placement": "anchor",
+    "size": [
+      130.3936220472441,
+      36.8503937007874
+    ],
+    "geometry": "rect",
+    "left": "本段，位于页面底部。",
+    "right": "排版引擎需要在图片周"
+  },
+  {
+    "p": 22,
+    "text": "水平相对栏居中，垂直相对段落0.2厘米",
+    "kind": "wsp",
+    "name": "文本框",
+    "id": "12",
+    "placement": "anchor",
+    "size": [
+      130.3936220472441,
+      36.8503937007874
+    ],
+    "geometry": "rect",
+    "left": "一行文字，行的起止位",
+    "right": "排版引擎需要在图片周"
+  },
+  {
+    "p": 24,
+    "text": "水平相对页边距左对齐，垂直相对段落0.3厘米",
+    "kind": "wsp",
+    "name": "文本框",
+    "id": "13",
+    "placement": "anchor",
+    "size": [
+      130.3936220472441,
+      36.8503937007874
+    ],
+    "geometry": "rect",
+    "left": "一行文字，行的起止位",
+    "right": "排版引擎需要在图片周"
+  },
+  {
+    "p": 26,
+    "text": "水平相对字符0，垂直相对行0",
+    "kind": "wsp",
+    "name": "文本框",
+    "id": "14",
+    "placement": "anchor",
+    "size": [
+      130.3936220472441,
+      36.8503937007874
+    ],
+    "geometry": "rect",
+    "left": "置锚定了一个文本框：",
+    "right": "排版引擎需要在图片周"
+  },
+  {
+    "p": 30,
+    "text": "",
+    "kind": "pic",
+    "name": "原图",
+    "id": "15",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      85.03937007874016
+    ],
+    "file": "word/media/image4.png",
+    "hash": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "transform": {},
+    "crop": {},
+    "left": "与翻转与Word一致",
+    "right": "原图裁剪：左10%、"
+  },
+  {
+    "p": 32,
+    "text": "",
+    "kind": "pic",
+    "name": "裁剪",
+    "id": "16",
+    "placement": "inline",
+    "size": [
+      73.7007874015748,
+      72.28338582677165
+    ],
+    "file": "word/media/image4.png",
+    "hash": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "transform": {},
+    "crop": {
+      "l": "10000",
+      "t": "10000",
+      "r": "25000",
+      "b": "5000"
+    },
+    "left": "转与Word一致原图",
+    "right": "裁剪：左10%、上1"
+  },
+  {
+    "p": 34,
+    "text": "",
+    "kind": "pic",
+    "name": "旋转",
+    "id": "17",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      85.03937007874016
+    ],
+    "file": "word/media/image4.png",
+    "hash": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "transform": {
+      "rot": "1800000"
+    },
+    "crop": {},
+    "left": "%、右25%、下5%",
+    "right": "顺时针旋转30°水平"
+  },
+  {
+    "p": 36,
+    "text": "",
+    "kind": "pic",
+    "name": "水平翻转",
+    "id": "18",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      85.03937007874016
+    ],
+    "file": "word/media/image4.png",
+    "hash": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "transform": {
+      "flipH": "1"
+    },
+    "crop": {},
+    "left": "5%顺时针旋转30°",
+    "right": "水平翻转：红块在右上"
+  },
+  {
+    "p": 38,
+    "text": "",
+    "kind": "pic",
+    "name": "垂直翻转",
+    "id": "19",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      85.03937007874016
+    ],
+    "file": "word/media/image4.png",
+    "hash": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "transform": {
+      "flipV": "1"
+    },
+    "crop": {},
+    "left": "水平翻转：红块在右上",
+    "right": "垂直翻转：红块在左下"
+  },
+  {
+    "p": 40,
+    "text": "",
+    "kind": "pic",
+    "name": "旋转并翻转",
+    "id": "20",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      85.03937007874016
+    ],
+    "file": "word/media/image4.png",
+    "hash": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "transform": {
+      "rot": "5400000",
+      "flipH": "1"
+    },
+    "crop": {},
+    "left": "垂直翻转：红块在左下",
+    "right": "旋转90°并水平翻转"
+  },
+  {
+    "p": 46,
+    "text": "纯色填充",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "21",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      56.69291338582677
+    ],
+    "geometry": "rect",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆"
+  },
+  {
+    "p": 46,
+    "text": "渐变填充",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "22",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      56.69291338582677
+    ],
+    "geometry": "roundRect",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆"
+  },
+  {
+    "p": 46,
+    "text": "图案填充",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "23",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      56.69291338582677
+    ],
+    "geometry": "ellipse",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆"
+  },
+  {
+    "p": 46,
+    "text": "无填充",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "24",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      56.69291338582677
+    ],
+    "geometry": "triangle",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆"
+  },
+  {
+    "p": 51,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "25",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      56.69291338582677
+    ],
+    "geometry": "star5",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆"
+  },
+  {
+    "p": 51,
+    "text": "阴影",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "26",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      56.69291338582677
+    ],
+    "geometry": "rightArrow",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆"
+  },
+  {
+    "p": 51,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "27",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      56.69291338582677
+    ],
+    "geometry": "heart",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆"
+  },
+  {
+    "p": 51,
+    "text": "点线",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "28",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      56.69291338582677
+    ],
+    "geometry": "cloud",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆"
+  },
+  {
+    "p": 58,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "29",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      70.86614173228347
+    ],
+    "geometry": "custom",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线"
+  },
+  {
+    "p": 58,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "30",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      70.86614173228347
+    ],
+    "geometry": "custom",
+    "tailEnd": "triangle",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线"
+  },
+  {
+    "p": 58,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "31",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      42.51968503937008
+    ],
+    "geometry": "straightConnector1",
+    "headEnd": "oval",
+    "tailEnd": "triangle",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线"
+  },
+  {
+    "p": 59,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "32",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      56.69291338582677
+    ],
+    "geometry": "bentConnector3",
+    "tailEnd": "triangle",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线"
+  },
+  {
+    "p": 59,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "33",
+    "placement": "inline",
+    "size": [
+      113.38582677165354,
+      56.69291338582677
+    ],
+    "geometry": "curvedConnector3",
+    "headEnd": "stealth",
+    "tailEnd": "stealth",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线"
+  },
+  {
+    "p": 59,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "34",
+    "placement": "inline",
+    "size": [
+      85.03937007874016,
+      39.68496062992126
+    ],
+    "geometry": "leftRightArrow",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线"
+  },
+  {
+    "p": 59,
+    "text": "",
+    "kind": "wsp",
+    "name": "形状",
+    "id": "35",
+    "placement": "inline",
+    "size": [
+      39.68496062992126,
+      56.69291338582677
+    ],
+    "geometry": "curvedRightArrow",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线"
+  },
+  {
+    "p": 64,
+    "text": "组内矩形组内椭圆嵌套组合",
+    "kind": "wgp",
+    "name": "组合",
+    "id": "41",
+    "placement": "inline",
+    "size": [
+      340.15748031496065,
+      127.55905511811024
+    ],
+    "children": [
+      {
+        "path": "/2",
+        "kind": "wsp",
+        "box": [
+          0.0,
+          0.0,
+          113.38582677165354,
+          70.86614173228347
+        ],
+        "geometry": "rect",
+        "text": "组内矩形"
+      },
+      {
+        "path": "/3",
+        "kind": "wsp",
+        "box": [
+          127.55905511811024,
+          0.0,
+          99.21259842519684,
+          70.86614173228347
+        ],
+        "geometry": "ellipse",
+        "text": "组内椭圆"
+      },
+      {
+        "path": "/4",
+        "kind": "pic",
+        "box": [
+          240.9448818897638,
+          0.0,
+          99.21259842519684,
+          74.40944881889764
+        ],
+        "file": "word/media/image2.png",
+        "hash": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb"
+      },
+      {
+        "path": "/5/3",
+        "kind": "wsp",
+        "box": [
+          0.0,
+          85.03937007874016,
+          141.73228346456693,
+          42.51968503937008
+        ],
+        "geometry": "rightArrow",
+        "text": "嵌套组合"
+      },
+      {
+        "path": "/5/4",
+        "kind": "wsp",
+        "box": [
+          170.07874015748033,
+          85.03937007874016,
+          42.51968503937008,
+          42.51968503937008
+        ],
+        "geometry": "star5",
+        "text": ""
+      }
+    ],
+    "left": "角星）组成一个整体：",
+    "right": "本段锚定同一组合的浮"
+  },
+  {
+    "p": 68,
+    "text": "组内矩形组内椭圆嵌套组合",
+    "kind": "wgp",
+    "name": "浮动组合",
+    "id": "47",
+    "placement": "anchor",
+    "size": [
+      340.15748031496065,
+      127.55905511811024
+    ],
+    "children": [
+      {
+        "path": "/2",
+        "kind": "wsp",
+        "box": [
+          0.0,
+          0.0,
+          113.38582677165354,
+          70.86614173228347
+        ],
+        "geometry": "rect",
+        "text": "组内矩形"
+      },
+      {
+        "path": "/3",
+        "kind": "wsp",
+        "box": [
+          127.55905511811024,
+          0.0,
+          99.21259842519684,
+          70.86614173228347
+        ],
+        "geometry": "ellipse",
+        "text": "组内椭圆"
+      },
+      {
+        "path": "/4",
+        "kind": "pic",
+        "box": [
+          240.9448818897638,
+          0.0,
+          99.21259842519684,
+          74.40944881889764
+        ],
+        "file": "word/media/image2.png",
+        "hash": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb"
+      },
+      {
+        "path": "/5/3",
+        "kind": "wsp",
+        "box": [
+          0.0,
+          85.03937007874016,
+          141.73228346456693,
+          42.51968503937008
+        ],
+        "geometry": "rightArrow",
+        "text": "嵌套组合"
+      },
+      {
+        "path": "/5/4",
+        "kind": "wsp",
+        "box": [
+          170.07874015748033,
+          85.03937007874016,
+          42.51968503937008,
+          42.51968503937008
+        ],
+        "geometry": "star5",
+        "text": ""
+      }
+    ],
+    "left": "角星）组成一个整体：",
+    "right": "本段锚定同一组合的浮"
+  },
+  {
+    "p": 75,
+    "text": "浮动文本框四周型环绕，水平相对栏右对齐。框内两段文字，第一段加粗。",
+    "kind": "wsp",
+    "name": "文本框",
+    "id": "48",
+    "placement": "anchor",
+    "size": [
+      155.90551181102362,
+      90.70866141732283
+    ],
+    "geometry": "rect",
+    "left": "文本框与Word一致",
+    "right": "排版引擎需要在图片周"
+  },
+  {
+    "p": 79,
+    "text": "链接文本框的文字从这里开始。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与这里已经流到了第二个文本框。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文",
+    "kind": "wsp",
+    "name": "文本框 1",
+    "id": "49",
+    "placement": "inline",
+    "size": [
+      198.4251968503937,
+      85.03937007874016
+    ],
+    "geometry": "rect",
+    "txbx": {
+      "id": "19"
+    },
+    "left": "框本身不含独立文字。",
+    "right": "无边框无填充的文本框"
+  },
+  {
+    "p": 79,
+    "text": "",
+    "kind": "wsp",
+    "name": "文本框 2",
+    "id": "50",
+    "placement": "inline",
+    "size": [
+      198.4251968503937,
+      85.03937007874016
+    ],
+    "geometry": "rect",
+    "linkedTxbx": {
+      "id": "19",
+      "seq": "1"
+    },
+    "left": "框本身不含独立文字。",
+    "right": "无边框无填充的文本框"
+  },
+  {
+    "p": 81,
+    "text": "没有边框也没有底色",
+    "kind": "wsp",
+    "name": "文本框 3",
+    "id": "51",
+    "placement": "inline",
+    "size": [
+      170.07874015748033,
+      34.01574803149607
+    ],
+    "geometry": "rect",
+    "left": "边框无填充的文本框：",
+    "right": "C08-09Smar"
+  },
+  {
+    "p": 86,
+    "text": "",
+    "kind": "relIds",
+    "name": "图示",
+    "id": "52",
+    "placement": "inline",
+    "size": [
+      425.1968503937008,
+      113.38582677165354
+    ],
+    "parts": {
+      "dm": "word/diagrams/data1.xml",
+      "lo": "word/diagrams/layout1.xml",
+      "qs": "word/diagrams/quickStyle1.xml",
+      "cs": "word/diagrams/colors1.xml",
+      "drawing": "word/diagrams/drawing1.xml"
+    },
+    "layout": "urn:microsoft.com/office/officeart/2005/8/layout/default#1",
+    "nodes": [
+      {
+        "parent": "{5A0B6C1E-0000-4000-8000-000000000001}",
+        "id": "{5A0B6C1E-0000-4000-8000-000000000010}",
+        "depth": 1,
+        "order": 0,
+        "text": "需求",
+        "presentation": "{5A0B6C1E-0000-4000-8000-000000000014}",
+        "box": [
+          0,
+          213750,
+          1687500,
+          1012500
+        ]
+      },
+      {
+        "parent": "{5A0B6C1E-0000-4000-8000-000000000001}",
+        "id": "{5A0B6C1E-0000-4000-8000-000000000020}",
+        "depth": 1,
+        "order": 1,
+        "text": "设计",
+        "presentation": "{5A0B6C1E-0000-4000-8000-000000000024}",
+        "box": [
+          1856250,
+          213750,
+          1687500,
+          1012500
+        ]
+      },
+      {
+        "parent": "{5A0B6C1E-0000-4000-8000-000000000001}",
+        "id": "{5A0B6C1E-0000-4000-8000-000000000030}",
+        "depth": 1,
+        "order": 2,
+        "text": "实现",
+        "presentation": "{5A0B6C1E-0000-4000-8000-000000000034}",
+        "box": [
+          3712500,
+          213750,
+          1687500,
+          1012500
+        ]
+      }
+    ],
+    "left": "等距，文字白色居中。",
+    "right": "编辑要点：在Smar"
+  },
+  {
+    "p": 91,
+    "text": "渐变艺术字",
+    "kind": "wsp",
+    "name": "艺术字",
+    "id": "53",
+    "placement": "inline",
+    "size": [
+      283.46456692913387,
+      62.36220472440945
+    ],
+    "geometry": "rect",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向"
+  },
+  {
+    "p": 93,
+    "text": "拱形艺术字",
+    "kind": "wsp",
+    "name": "艺术字",
+    "id": "54",
+    "placement": "inline",
+    "size": [
+      226.77165354330708,
+      113.38582677165354
+    ],
+    "geometry": "rect",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向"
+  },
+  {
+    "p": 95,
+    "text": "波形艺术字",
+    "kind": "wsp",
+    "name": "艺术字",
+    "id": "55",
+    "placement": "inline",
+    "size": [
+      283.46456692913387,
+      68.03149606299213
+    ],
+    "geometry": "rect",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向"
+  },
+  {
+    "p": 101,
+    "text": "开始处理结束",
+    "kind": "wpc",
+    "name": "绘图画布",
+    "id": "62",
+    "placement": "inline",
+    "size": [
+      396.8503937007874,
+      164.40944881889763
+    ],
+    "children": [
+      {
+        "path": "/2",
+        "kind": "wsp",
+        "box": [
+          17.007874015748033,
+          34.01574803149607,
+          90.70866141732283,
+          56.69291338582677
+        ],
+        "geometry": "flowChartTerminator",
+        "text": "开始"
+      },
+      {
+        "path": "/3",
+        "kind": "wsp",
+        "box": [
+          153.0708661417323,
+          34.01574803149607,
+          90.70866141732283,
+          56.69291338582677
+        ],
+        "geometry": "flowChartProcess",
+        "text": "处理"
+      },
+      {
+        "path": "/4",
+        "kind": "wsp",
+        "box": [
+          289.13377952755906,
+          34.01574803149607,
+          90.70866141732283,
+          56.69291338582677
+        ],
+        "geometry": "flowChartTerminator",
+        "text": "结束"
+      },
+      {
+        "path": "/5",
+        "kind": "wsp",
+        "box": [
+          107.71653543307086,
+          62.36220472440945,
+          45.354330708661415,
+          0.0
+        ],
+        "geometry": "straightConnector1",
+        "text": "",
+        "tailEnd": "triangle"
+      },
+      {
+        "path": "/6",
+        "kind": "wsp",
+        "box": [
+          243.7795275590551,
+          62.36220472440945,
+          45.354330708661415,
+          0.0
+        ],
+        "geometry": "straightConnector1",
+        "text": "",
+        "tailEnd": "triangle"
+      },
+      {
+        "path": "/7",
+        "kind": "pic",
+        "box": [
+          164.40944881889763,
+          102.04724409448819,
+          68.03149606299213,
+          51.023622047244096
+        ],
+        "file": "word/media/image4.png",
+        "hash": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0"
+      }
+    ],
+    "left": "浅灰底色、灰色边框：",
+    "right": "编辑要点：移动画布时"
+  },
+  {
+    "p": 109,
+    "text": "VML矩形文本框",
+    "kind": "vml",
+    "name": "rect",
+    "id": "_x0000_s1030",
+    "placement": "vml",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝"
+  },
+  {
+    "p": 109,
+    "text": "",
+    "kind": "vml",
+    "name": "oval",
+    "id": "_x0000_s1029",
+    "placement": "vml",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝"
+  },
+  {
+    "p": 109,
+    "text": "",
+    "kind": "vml",
+    "name": "shape",
+    "id": "_x0000_s1028",
+    "placement": "vml",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝"
+  },
+  {
+    "p": 112,
+    "text": "浮动圆角矩形（四周型）",
+    "kind": "vml",
+    "name": "roundrect",
+    "id": "_x0000_s1027",
+    "placement": "vml",
+    "left": "渐变；三角形为绿色。",
+    "right": "右侧是一个浮动的圆角"
+  },
+  {
+    "p": 114,
+    "text": "",
+    "kind": "vml",
+    "name": "line",
+    "id": "_x0000_s1026",
+    "placement": "vml",
+    "tailEnd": "triangle",
+    "left": "方式与对象的外框。这",
+    "right": "本段起点处有一条紫色"
+  }
+]

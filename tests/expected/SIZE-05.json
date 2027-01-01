@@ -1,0 +1,35 @@
+{
+  "id": "SIZE-05",
+  "input": "tests/fixtures/SIZE-05/heading-inner-smaller.docx",
+  "profile": "container-em",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "18pt heading with inner 12pt fragment; container-em → 2/3em",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "heading-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true
+  },
+  "expectByObjectId": {
+    "heading-run": {
+      "effectiveSizePt": 18,
+      "cssFontSize": "1.5em"
+    },
+    "inner-small": {
+      "sourceSizeHalfPoints": "24",
+      "effectiveSizePt": 12,
+      "relativeRatioToParentHeading": 0.6666666666666666,
+      "cssFontSize": "0.666667em",
+      "cssFontSizeFraction": "2/3em",
+      "relativeRatioToBody": 1
+    }
+  },
+  "tolerance": {
+    "ratio": 0.0001
+  }
+}

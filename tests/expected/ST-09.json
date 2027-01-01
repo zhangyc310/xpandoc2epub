@@ -1,0 +1,45 @@
+{
+  "id": "ST-09",
+  "input": "tests/fixtures/ST-09/linked-style-is-not-basedon.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "linked paragraph/character pair with conflicting size/color",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "para-half"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "linkIsNotBasedOn": true,
+    "mustNotFollowLinkAsInheritance": true,
+    "mustNotReportCycleFromMutualLink": true
+  },
+  "expectByObjectId": {
+    "para-half": {
+      "effectiveSizePt": 16,
+      "effectiveColorRgb": "FF0000",
+      "provenance": {
+        "size": {
+          "layer": "paragraph-style",
+          "styleId": "LinkedPara"
+        }
+      },
+      "mustNotUseLinkedChar": true
+    },
+    "char-half": {
+      "effectiveSizePt": 10,
+      "effectiveColorRgb": "0000FF",
+      "provenance": {
+        "size": {
+          "layer": "character-style",
+          "styleId": "LinkedChar"
+        }
+      },
+      "mustNotUseLinkedPara": true
+    }
+  }
+}

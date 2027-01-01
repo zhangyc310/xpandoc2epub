@@ -1,0 +1,249 @@
+--- before/Grid-go/EPUB/text/ch001.xhtml
++++ scroll/Grid-go/EPUB/text/ch001.xhtml
+@@ -13,6 +13,7 @@
+ <body epub:type="bodymatter">
+ <section id="grid" class="level1 unnumbered">
+ <h1 class="unnumbered">Grid</h1>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-table docx-s-cad980f4">
+ <thead>
+ <tr>
+@@ -40,6 +41,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </section>
+ </body>
+ </html>
+--- before/Grid-js/EPUB/Text/ch001.xhtml
++++ scroll/Grid-js/EPUB/Text/ch001.xhtml
+@@ -8,6 +8,7 @@
+ </head>
+ <body>
+ <section>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-fmt-5d9348bb">
+ <tbody>
+ <tr>
+@@ -43,6 +44,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </section>
+ </body>
+ </html>--- before/Wide-go/EPUB/text/ch001.xhtml
++++ scroll/Wide-go/EPUB/text/ch001.xhtml
+@@ -13,6 +13,7 @@
+ <body epub:type="bodymatter">
+ <section id="wide" class="level1 unnumbered">
+ <h1 class="unnumbered">Wide</h1>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-table docx-s-a97e567a">
+ <thead>
+ <tr>
+@@ -243,6 +244,7 @@
+ <p>
+ <span class="docx-normalized-run docx-s-4d2f0a2f">Nest</span>
+ </p>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-table docx-s-cad980f4">
+ <tbody>
+ <tr>
+@@ -255,6 +257,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </td>
+ <td class="docx-s-96ba15dd">
+ <p>
+@@ -305,6 +308,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </section>
+ </body>
+ </html>
+--- before/Wide-js/EPUB/Text/ch001.xhtml
++++ scroll/Wide-js/EPUB/Text/ch001.xhtml
+@@ -8,6 +8,7 @@
+ </head>
+ <body>
+ <section>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-fmt-3046e689">
+ <thead>
+ <tr>
+@@ -236,6 +237,7 @@
+ <p>
+ <span class="docx-fmt-bf33e18a">Nest</span>
+ </p>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-fmt-5d9348bb">
+ <tbody>
+ <tr>
+@@ -252,6 +254,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ <p>
+ </p>
+ </td>
+@@ -306,6 +309,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </section>
+ </body>
+ </html>--- scroll/Grid-js/EPUB/Styles/styles.css
++++ after/Grid-js/EPUB/Styles/styles.css
+@@ -34,7 +34,7 @@
+   font-size: inherit;
+ }
+ th, td {
+-  border: 1px solid #ccd1d8;
++  border: none;
+   padding: 0.4em 0.6em;
+   vertical-align: top;
+ }
+--- scroll/Wide-js/EPUB/Styles/styles.css
++++ after/Wide-js/EPUB/Styles/styles.css
+@@ -34,7 +34,7 @@
+   font-size: inherit;
+ }
+ th, td {
+-  border: 1px solid #ccd1d8;
++  border: none;
+   padding: 0.4em 0.6em;
+   vertical-align: top;
+ }
+--- before/Grid-go/EPUB/text/ch001.xhtml
++++ after/Grid-go/EPUB/text/ch001.xhtml
+@@ -13,6 +13,7 @@
+ <body epub:type="bodymatter">
+ <section id="grid" class="level1 unnumbered">
+ <h1 class="unnumbered">Grid</h1>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-table docx-s-cad980f4">
+ <thead>
+ <tr>
+@@ -40,6 +41,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </section>
+ </body>
+ </html>
+--- before/Grid-js/EPUB/Styles/styles.css
++++ after/Grid-js/EPUB/Styles/styles.css
+@@ -34,7 +34,7 @@
+   font-size: inherit;
+ }
+ th, td {
+-  border: 1px solid #ccd1d8;
++  border: none;
+   padding: 0.4em 0.6em;
+   vertical-align: top;
+ }
+--- before/Grid-js/EPUB/Text/ch001.xhtml
++++ after/Grid-js/EPUB/Text/ch001.xhtml
+@@ -8,6 +8,7 @@
+ </head>
+ <body>
+ <section>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-fmt-5d9348bb">
+ <tbody>
+ <tr>
+@@ -43,6 +44,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </section>
+ </body>
+ </html>--- before/Wide-go/EPUB/text/ch001.xhtml
++++ after/Wide-go/EPUB/text/ch001.xhtml
+@@ -13,6 +13,7 @@
+ <body epub:type="bodymatter">
+ <section id="wide" class="level1 unnumbered">
+ <h1 class="unnumbered">Wide</h1>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-table docx-s-a97e567a">
+ <thead>
+ <tr>
+@@ -243,6 +244,7 @@
+ <p>
+ <span class="docx-normalized-run docx-s-4d2f0a2f">Nest</span>
+ </p>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-table docx-s-cad980f4">
+ <tbody>
+ <tr>
+@@ -255,6 +257,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </td>
+ <td class="docx-s-96ba15dd">
+ <p>
+@@ -305,6 +308,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </section>
+ </body>
+ </html>
+--- before/Wide-js/EPUB/Styles/styles.css
++++ after/Wide-js/EPUB/Styles/styles.css
+@@ -34,7 +34,7 @@
+   font-size: inherit;
+ }
+ th, td {
+-  border: 1px solid #ccd1d8;
++  border: none;
+   padding: 0.4em 0.6em;
+   vertical-align: top;
+ }
+--- before/Wide-js/EPUB/Text/ch001.xhtml
++++ after/Wide-js/EPUB/Text/ch001.xhtml
+@@ -8,6 +8,7 @@
+ </head>
+ <body>
+ <section>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-fmt-3046e689">
+ <thead>
+ <tr>
+@@ -236,6 +237,7 @@
+ <p>
+ <span class="docx-fmt-bf33e18a">Nest</span>
+ </p>
++<div class="docx-table-scroll" style="max-width:100%;overflow-x:auto">
+ <table class="docx-fmt-5d9348bb">
+ <tbody>
+ <tr>
+@@ -252,6 +254,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ <p>
+ </p>
+ </td>
+@@ -306,6 +309,7 @@
+ </tr>
+ </tbody>
+ </table>
++</div>
+ </section>
+ </body>
+ </html>

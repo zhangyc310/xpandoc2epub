@@ -1,0 +1,3528 @@
+[
+ {
+  "book": "boundary-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "boundary",
+  "area": "OPF"
+ },
+ {
+  "book": "boundary-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "boundary",
+  "area": "OPF"
+ },
+ {
+  "book": "boundary-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "boundary",
+  "area": "OPF"
+ },
+ {
+  "book": "boundary-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "boundary",
+  "area": "OPF"
+ },
+ {
+  "book": "word-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "word",
+  "area": "OPF"
+ },
+ {
+  "book": "word-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "word",
+  "area": "OPF"
+ },
+ {
+  "book": "word-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "word",
+  "area": "OPF"
+ },
+ {
+  "book": "word-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "word",
+  "area": "OPF"
+ },
+ {
+  "book": "svg-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "svg",
+  "area": "OPF"
+ },
+ {
+  "book": "svg-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "svg",
+  "area": "OPF"
+ },
+ {
+  "book": "svg-js",
+  "file": "Text/notes.xhtml",
+  "rule": "epub-type-has-matching-role",
+  "impact": "moderate",
+  "element": "<li epub:type=\"footnote\" id=\"fn-1\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[footnotes]/2/2[fn-1]"
+   ],
+   "css": [
+    "#fn-1"
+   ]
+  },
+  "reason": "Element has no ARIA role matching its epub:type",
+  "source": "svg",
+  "area": "notes"
+ },
+ {
+  "book": "svg-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "svg",
+  "area": "OPF"
+ },
+ {
+  "book": "svg-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "svg",
+  "area": "OPF"
+ },
+ {
+  "book": "graph-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "graph",
+  "area": "OPF"
+ },
+ {
+  "book": "graph-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "graph",
+  "area": "OPF"
+ },
+ {
+  "book": "graph-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "graph",
+  "area": "OPF"
+ },
+ {
+  "book": "graph-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "graph",
+  "area": "OPF"
+ },
+ {
+  "book": "loop-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "loop",
+  "area": "OPF"
+ },
+ {
+  "book": "loop-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "loop",
+  "area": "OPF"
+ },
+ {
+  "book": "loop-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "loop",
+  "area": "OPF"
+ },
+ {
+  "book": "loop-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "loop",
+  "area": "OPF"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "C08-图片与绘图",
+  "area": "OPF"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "C08-图片与绘图",
+  "area": "OPF"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：嵌入型图片与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(2) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(2) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(2) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：四周型、紧密型、穿越型、上下型、衬于文字下方、浮于文字上方</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/16/2"
+   ],
+   "css": [
+    "section:nth-child(1) > .docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(8) > .docx-fmt-ac57099e"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：相对页面、页边距、栏、段落、字符</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/32/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(16) > .docx-fmt-ac57099e"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：裁剪、旋转与翻转与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/8/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(4) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/8/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(4) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/8/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(4) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：预设形状与填充线条与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/16/2"
+   ],
+   "css": [
+    "section:nth-child(3) > .docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(8) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/16/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(8) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/16/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(8) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：自由曲线与箭头与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/28/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(14) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/28/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(14) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/28/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(14) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：组合对象与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/40/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(20) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/40/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(20) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/40/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(20) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：文本框与链接文本框与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/52/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(26) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/52/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(26) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/52/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(26) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/64/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(32) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\">SmartArt</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/64/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(32) > .docx-fmt-dc15e56e[lang=\"en-US\"]:nth-child(2)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/64/8"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(32) > .docx-fmt-dc15e56e[lang=\"en-US\"]:nth-child(4)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/64/10"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(32) > .docx-fmt-ac57099e:nth-child(5)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：艺术字与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/74/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(37) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/74/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(37) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/74/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(37) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：绘图画布与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/88/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(44) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/88/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(44) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/88/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(44) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/98/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(49) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\">VML </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/98/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(49) > .docx-fmt-dc15e56e[lang=\"en-US\"]:nth-child(2)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">旧式形状与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/98/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(49) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/98/8"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(49) > .docx-fmt-dc15e56e[lang=\"en-US\"]:nth-child(4)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/6/98/10"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-paragraph-sized.docx-sized:nth-child(49) > .docx-fmt-ac57099e:nth-child(5)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "C08-图片与绘图",
+  "area": "OPF"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "C08-图片与绘图",
+  "area": "OPF"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：嵌入型图片与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/6/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/6/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/6/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：四周型、紧密型、穿越型、上下型、衬于文字下方、浮于文字上方</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/18/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(9) > p > .docx-s-957a771d.docx-normalized-run"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：相对页面、页边距、栏、段落、字符</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/34/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(17) > p > .docx-s-957a771d.docx-normalized-run"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：裁剪、旋转与翻转与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/48/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(24) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/48/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(24) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/48/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(24) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：预设形状与填充线条与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/56/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(28) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/56/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(28) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/56/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(28) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：自由曲线与箭头与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/68/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(34) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/68/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(34) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/68/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(34) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：组合对象与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/80/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(40) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/80/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(40) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/80/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(40) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：文本框与链接文本框与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/92/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(46) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/92/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(46) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/92/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(46) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/104/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(52) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">SmartArt</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/104/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(52) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]:nth-child(2)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/104/2/8"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(52) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]:nth-child(4)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/104/2/10"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(52) > p > .docx-s-957a771d.docx-normalized-run:nth-child(5)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：艺术字与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/114/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(57) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/114/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(57) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/114/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(57) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：绘图画布与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/128/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(64) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/128/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(64) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/128/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(64) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/138/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">VML</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/138/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]:nth-child(2)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">旧式形状与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/138/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/138/2/8"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]:nth-child(4)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C08-图片与绘图-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c08-图片与绘图]/138/2/10"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(69) > p > .docx-s-957a771d.docx-normalized-run:nth-child(5)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C08-图片与绘图",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "C09-图表",
+  "area": "OPF"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "C09-图表",
+  "area": "OPF"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：柱形图与条形图与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：折线图与组合图与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/16/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(8) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/16/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(8) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/16/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(8) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：饼图与圆环图与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/28/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/28/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/28/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：散点图与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/40/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(20) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/40/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(20) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/40/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(20) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "C09-图表",
+  "area": "OPF"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "C09-图表",
+  "area": "OPF"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：柱形图与条形图与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/6/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/6/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/6/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：折线图与组合图与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/18/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(9) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/18/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(9) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/18/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(9) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：饼图与圆环图与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/30/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(15) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/30/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(15) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/30/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(15) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：散点图与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/42/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(21) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/42/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(21) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C09-图表-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c09-图表]/42/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(21) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C09-图表",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "C13-公式",
+  "area": "OPF"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "C13-公式",
+  "area": "OPF"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：行内公式与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/4/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(2) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：显示公式与公式编号与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/14/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(7) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/14/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(7) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/14/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(7) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：分式、根式、上下标与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/28/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/28/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/28/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(14) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：矩阵与分段函数与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/38/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(19) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/38/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(19) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/38/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(19) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：积分、求和与极限与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/50/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(25) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\"> Word </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/50/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(25) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/50/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(25) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">判定：</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/62/2"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(31) > .docx-fmt-ac57099e:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-dc15e56e\" lang=\"en-US\">Equation 3.0 / MathType OLE </span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/62/4"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(31) > .docx-fmt-dc15e56e[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-fmt-ac57099e\">显示预览图</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2/62/6"
+   ],
+   "css": [
+    ".docx-fmt-00cc2ce3.docx-sized.docx-paragraph-sized:nth-child(31) > .docx-fmt-ac57099e:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/10/14/2"
+   ],
+   "css": [
+    ".docx-fmt-7fd63f10:nth-child(5) > .docx-math-inline:nth-child(7) > math[display=\"inline\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msup><mi>a</mi><mn>2</mn></msup><mo>+</mo><msup><mi>b</mi><mn>2</mn></msup><mo>=</mo><msup><mi>c</mi><mn>2</mn></msup></mrow><annotation encoding=\"application/x-tex\">a^{2}+b^{2}=c^{2}</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/18/2"
+   ],
+   "css": [
+    "div:nth-child(9) > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<span class=\"docx-tab-center\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/24/2"
+   ],
+   "css": [
+    ".docx-tab-row.docx-tab-eq-row.docx-fmt-7fd63f10:nth-child(12) > .docx-tab-center"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/24/2/2/2"
+   ],
+   "css": [
+    ".docx-tab-row.docx-tab-eq-row.docx-fmt-7fd63f10:nth-child(12) > .docx-tab-center > .docx-math-inline > math[display=\"inline\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/30/2"
+   ],
+   "css": [
+    "div:nth-child(15) > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/34/2"
+   ],
+   "css": [
+    "div:nth-child(17) > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/52/2"
+   ],
+   "css": [
+    "div:nth-child(26) > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/54/2"
+   ],
+   "css": [
+    "div:nth-child(27) > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/56/2"
+   ],
+   "css": [
+    "div:nth-child(28) > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/58/2"
+   ],
+   "css": [
+    "div:nth-child(29) > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "C13-公式",
+  "area": "OPF"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "C13-公式",
+  "area": "OPF"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：行内公式与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/6/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/6/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/6/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(3) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：显示公式与公式编号与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/16/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(8) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/16/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(8) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/16/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(8) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：分式、根式、上下标与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/30/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(15) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/30/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(15) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/30/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(15) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：矩阵与分段函数与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/40/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(20) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/40/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(20) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/40/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(20) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：积分、求和与极限与</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/52/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(26) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Word</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/52/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(26) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">一致</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/52/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(26) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">判定：</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/64/2/2"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(32) > p > .docx-s-957a771d.docx-normalized-run:nth-child(1)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-c2d2469c\" lang=\"en-US\">Equation 3.0 / MathType OLE</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/64/2/4"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(32) > p > .docx-s-c2d2469c.docx-normalized-run[lang=\"en-US\"]"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "color-contrast",
+  "impact": "serious",
+  "element": "<span xmlns=\"http://www.w3.org/1999/xhtml\" class=\"docx-normalized-run docx-s-957a771d\">显示预览图</span>",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/64/2/6"
+   ],
+   "css": [
+    ".docx-s-86234053.docx-p:nth-child(32) > p > .docx-s-957a771d.docx-normalized-run:nth-child(3)"
+   ]
+  },
+  "reason": "Element has insufficient color contrast of 4 (foreground color: #7f7f7f, background color: #ffffff, font size: 10.3pt (13.7136px), font weight: normal). Expected contrast ratio of 4.5:1",
+  "source": "C13-公式",
+  "area": "visual-review"
+ },
+ {
+  "book": "C13-公式-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[c13-公式]/58/2"
+   ],
+   "css": [
+    "p:nth-child(29) > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "C13-公式",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "public-samples",
+  "area": "OPF"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "public-samples",
+  "area": "OPF"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/60/2/2"
+   ],
+   "css": [
+    "p:nth-child(30) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/64/2/2"
+   ],
+   "css": [
+    "p:nth-child(32) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><munderover><mo largeop=\"true\">⋃</mo><mi>b</mi><mi>a</mi></munderover><mi>c</mi></mrow><annotation encoding=\"application/x-tex\">\\bigcup\\limits_{b}^{a}c</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/68/2/2"
+   ],
+   "css": [
+    "p:nth-child(34) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>(</mo><mi>a</mi><mo>−</mo><mi>b</mi><msup><mo>)</mo><mi>c</mi></msup></mrow><annotation encoding=\"application/x-tex\">(a-b)^{c}</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/72/2/2"
+   ],
+   "css": [
+    "p:nth-child(36) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/76/2/2"
+   ],
+   "css": [
+    "p:nth-child(38) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/84/2/2"
+   ],
+   "css": [
+    "p:nth-child(42) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/96/2/2"
+   ],
+   "css": [
+    "p:nth-child(48) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mover><mo stretchy=\"true\">↔</mo><mi>c</mi></mover><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">a\\xleftrightarrow{c}b</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/100/2/2"
+   ],
+   "css": [
+    "p:nth-child(50) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><msubsup><mo largeop=\"true\">⋃</mo><mi>a</mi><mi>c</mi></msubsup><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">\\bigcup_{a}^{c}b</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/104/2/2"
+   ],
+   "css": [
+    "p:nth-child(52) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><munder><mo largeop=\"true\">⋃</mo><mi>a</mi></munder><mi>b</mi></mrow><annotation encoding=\"application/x-tex\">\\bigcup\\limits_{a}b</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/108/2/2"
+   ],
+   "css": [
+    "p:nth-child(54) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/132/2/2"
+   ],
+   "css": [
+    "p:nth-child(66) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2/140/2/2"
+   ],
+   "css": [
+    "p:nth-child(70) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mi>a</mi><mi>b</mi><mi>c</mi><mi>d</mi><mi>e</mi><mi>f</mi><mi>g</mi></mrow><annotation encoding=\"application/x-tex\">abcdefg</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/148/2/2"
+   ],
+   "css": [
+    "p:nth-child(74) > .docx-math-block.display.legacy-math > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "public-samples",
+  "area": "OPF"
+ },
+ {
+  "book": "public-samples-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "public-samples",
+  "area": "OPF"
+ },
+ {
+  "book": "public-samples-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[public-samples]/10/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"1\"] > math"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[public-samples]/42/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"9\"] > math"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[public-samples]/62/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"14\"] > math"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[public-samples]/78/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"18\"] > math"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "public-samples-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo>⋃</mo><mi>s</mi></mrow><annotation encoding=\"application/x-tex\">\\bigcup s</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2[public-samples]/114/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"27\"] > math"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "public-samples",
+  "area": "formula"
+ },
+ {
+  "book": "fallbacks-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "fallbacks",
+  "area": "OPF"
+ },
+ {
+  "book": "fallbacks-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "fallbacks",
+  "area": "OPF"
+ },
+ {
+  "book": "fallbacks-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "fallbacks",
+  "area": "OPF"
+ },
+ {
+  "book": "fallbacks-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "fallbacks",
+  "area": "OPF"
+ },
+ {
+  "book": "structures-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "structures",
+  "area": "OPF"
+ },
+ {
+  "book": "structures-js",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "structures",
+  "area": "OPF"
+ },
+ {
+  "book": "structures-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mover accent=\"true\"><mi>x</mi><mo stretchy=\"true\">¯</mo></mover><annotation encoding=\"application/x-tex\">\\overline{x}</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/30/2/2"
+   ],
+   "css": [
+    "p:nth-child(15) > .legacy-math.docx-math-inline[data-math-status=\"converted\"] > math"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "structures",
+  "area": "formula"
+ },
+ {
+  "book": "structures-js",
+  "file": "Text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mover accent=\"true\"><mi>x</mi><mo stretchy=\"true\">¯</mo></mover><annotation encoding=\"application/x-tex\">\\overline{x}</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2/68/2/2"
+   ],
+   "css": [
+    "p:nth-child(34) > .legacy-math.docx-math-inline[data-math-status=\"converted\"] > math"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "structures",
+  "area": "formula"
+ },
+ {
+  "book": "structures-js",
+  "file": "Text/notes.xhtml",
+  "rule": "epub-type-has-matching-role",
+  "impact": "moderate",
+  "element": "<li epub:type=\"footnote\" id=\"fn-4\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[footnotes]/2/2[fn-4]"
+   ],
+   "css": [
+    "#fn-4"
+   ]
+  },
+  "reason": "Element has no ARIA role matching its epub:type",
+  "source": "structures",
+  "area": "notes"
+ },
+ {
+  "book": "structures-js",
+  "file": "Text/notes.xhtml",
+  "rule": "epub-type-has-matching-role",
+  "impact": "moderate",
+  "element": "<li epub:type=\"footnote\" id=\"fn-15\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[footnotes]/2/4[fn-15]"
+   ],
+   "css": [
+    "#fn-15"
+   ]
+  },
+  "reason": "Element has no ARIA role matching its epub:type",
+  "source": "structures",
+  "area": "notes"
+ },
+ {
+  "book": "structures-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessibilitysummary",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessibilitySummary' metadata",
+  "source": "structures",
+  "area": "OPF"
+ },
+ {
+  "book": "structures-go",
+  "file": "EPUB/content.opf",
+  "rule": "metadata-accessmodesufficient",
+  "impact": "moderate",
+  "element": null,
+  "pointer": null,
+  "reason": "Publications should declare the 'schema:accessModeSufficient' metadata",
+  "source": "structures",
+  "area": "OPF"
+ },
+ {
+  "book": "structures-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>x</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(x)</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2[structures]/28/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"7\"] > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "structures",
+  "area": "formula"
+ },
+ {
+  "book": "structures-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[structures]/36/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"9\"] > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "structures",
+  "area": "formula"
+ },
+ {
+  "book": "structures-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>x</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(x)</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2[structures]/66/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"18\"] > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "structures",
+  "area": "formula"
+ },
+ {
+  "book": "structures-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">",
+  "pointer": {
+   "cfi": [
+    "/4/2[structures]/74/2/2"
+   ],
+   "css": [
+    "span[data-math-id=\"20\"] > math[display=\"block\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "structures",
+  "area": "formula"
+ },
+ {
+  "book": "structures-go",
+  "file": "text/ch001.xhtml",
+  "rule": "scrollable-region-focusable",
+  "impact": "serious",
+  "element": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mi>x</mi><annotation encoding=\"application/x-tex\">x</annotation></semantics></math>",
+  "pointer": {
+   "cfi": [
+    "/4/2[structures]/90/2"
+   ],
+   "css": [
+    "p:nth-child(45) > math[display=\"inline\"]"
+   ]
+  },
+  "reason": "Element should have focusable content\nElement should be focusable",
+  "source": "structures",
+  "area": "formula"
+ }
+]

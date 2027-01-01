@@ -1,0 +1,21 @@
+{
+  "id": "SIZE-01",
+  "file": "sz-21-base-12.docx",
+  "variable": "sz=21 (10.5pt) against specified 12pt body base",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "sz21-run": {
+      "sourceObjectId": "sz21-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "HalfPointTenFive",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "21"
+      }
+    }
+  }
+}

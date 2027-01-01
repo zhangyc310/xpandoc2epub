@@ -1,0 +1,30 @@
+# pandoc-plus profile: web
+# 宿主控制独立文档的 html 根字号时，用 root-rem。尚未做视觉验收。
+schema: pandoc-plus-profile/1
+name: web
+capture:
+  enabled: true
+style:
+  font: reader
+  color: reader
+  size:
+    enabled: true
+    mode: relative
+    scaleProfile: root-rem
+    base: auto
+    fallbackPt: 12
+  theme: resolve
+  highlight: preserve
+  shading: solid-only
+output:
+  family: html
+  math: mathml
+  css: classes
+  retainSourceDebugData: false
+conversion:
+  revisionMode: accept
+  strict: false
+security:
+  network: deny
+  embedFonts: false
+  sourceReadOnly: true

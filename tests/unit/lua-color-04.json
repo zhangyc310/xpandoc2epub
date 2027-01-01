@@ -1,0 +1,137 @@
+{
+  "pandoc-api-version": [
+    1,
+    23,
+    1,
+    2
+  ],
+  "meta": {
+    "docx-style-source": {
+      "t": "MetaMap",
+      "c": {
+        "protocol": {
+          "t": "MetaString",
+          "c": "docx-style-source"
+        },
+        "version": {
+          "t": "MetaString",
+          "c": "1.0"
+        },
+        "theme": {
+          "t": "MetaMap",
+          "c": {
+            "fonts": {
+              "t": "MetaMap",
+              "c": {
+                "major": {
+                  "t": "MetaMap",
+                  "c": {
+                    "latin": {
+                      "t": "MetaString",
+                      "c": "Cambria"
+                    }
+                  }
+                },
+                "minor": {
+                  "t": "MetaMap",
+                  "c": {
+                    "latin": {
+                      "t": "MetaString",
+                      "c": "Calibri"
+                    }
+                  }
+                }
+              }
+            },
+            "colors": {
+              "t": "MetaMap",
+              "c": {
+                "accent2": {
+                  "t": "MetaString",
+                  "c": "4F81BD"
+                },
+                "accent1": {
+                  "t": "MetaString",
+                  "c": "C0504D"
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "blocks": [
+    {
+      "t": "Para",
+      "c": [
+        {
+          "t": "Span",
+          "c": [
+            [
+              "",
+              [
+                "docx-source-run"
+              ],
+              [
+                [
+                  "data-docx-rid",
+                  "r-tint"
+                ],
+                [
+                  "data-docx-color",
+                  "D99694"
+                ],
+                [
+                  "data-docx-color-theme",
+                  "accent2"
+                ],
+                [
+                  "data-docx-color-tint",
+                  "99"
+                ]
+              ]
+            ],
+            [
+              {
+                "t": "Str",
+                "c": "Tinted"
+              }
+            ]
+          ]
+        },
+        {
+          "t": "Span",
+          "c": [
+            [
+              "",
+              [
+                "docx-source-run"
+              ],
+              [
+                [
+                  "data-docx-rid",
+                  "r-shade"
+                ],
+                [
+                  "data-docx-color-theme",
+                  "accent1"
+                ],
+                [
+                  "data-docx-color-shade",
+                  "BF"
+                ]
+              ]
+            ],
+            [
+              {
+                "t": "Str",
+                "c": "Shaded"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:pPr><w:pStyle w:val="ParaShaded"/></w:pPr><w:r><w:rPr><w:sz w:val="24"/><w:shd w:val="clear" w:fill="FFFF99"/></w:rPr><w:t>SolidFill</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ParaShaded"/></w:pPr><w:r><w:rPr><w:sz w:val="24"/><w:shd w:val="clear" w:fill="FFFFFF" w:themeFill="accent2"/></w:rPr><w:t>ThemeFill</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ParaShaded"/></w:pPr><w:r><w:rPr><w:sz w:val="24"/><w:shd w:val="nil" w:fill="auto"/></w:rPr><w:t>ExplicitClear</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

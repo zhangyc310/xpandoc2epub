@@ -1,0 +1,23 @@
+{
+  "id": "REG-05",
+  "input": "tests/fixtures/REG-05/display-radical-subscript.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "display oMathPara with radical and subscript; inner oMath not double-registered",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "rad"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "astTypesInclude": [
+      "Math"
+    ],
+    "mathType": "DisplayMath",
+    "mathCount": 1
+  }
+}

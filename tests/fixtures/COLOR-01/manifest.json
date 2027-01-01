@@ -1,0 +1,58 @@
+{
+  "id": "COLOR-01",
+  "file": "direct-rgb-case-variants.docx",
+  "variable": "direct RGB FF0000/00FF00/0000FF and lowercase ff0000",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "red-upper": {
+      "sourceObjectId": "red-upper",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "RedUpper",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    },
+    "green-upper": {
+      "sourceObjectId": "green-upper",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "GreenUpper",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "00FF00"
+      }
+    },
+    "blue-upper": {
+      "sourceObjectId": "blue-upper",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "runIndex": 0,
+      "text": "BlueUpper",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "0000FF"
+      }
+    },
+    "red-lower": {
+      "sourceObjectId": "red-lower",
+      "part": "word/document.xml",
+      "paraIndex": 3,
+      "runIndex": 0,
+      "text": "RedLower",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "ff0000"
+      }
+    }
+  }
+}

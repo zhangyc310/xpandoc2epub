@@ -1,0 +1,23 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "ebe5555d08fe9ff36dedcff953b1f0e843ebee66a5a72b4f7de5f9008b1b6f7c",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "C08-图片与绘图",
+      "engine": "js",
+      "inputSha256": "14442b8c0cd43758c2fe736c96d22f47a0d788c581d1b26059a84744bc4834f2",
+      "epubSha256": "168b45069957a4c61cad6449032b4462125553e45c18a5ed3ddb0d5b85e5983c",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C08-图片与绘图",
+      "engine": "go",
+      "inputSha256": "14442b8c0cd43758c2fe736c96d22f47a0d788c581d1b26059a84744bc4834f2",
+      "epubSha256": "1ac7005ae7230485602cb289594413ddcf87ca2a8c166a0bd02b44da896e03f0",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

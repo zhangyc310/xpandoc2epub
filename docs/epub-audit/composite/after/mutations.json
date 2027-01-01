@@ -1,0 +1,128 @@
+[
+  {
+    "sample": "layers",
+    "engine": "go",
+    "index": 0,
+    "fault": "transform:none",
+    "expected": "corners",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "layers",
+    "engine": "js",
+    "index": 0,
+    "fault": "transform:none",
+    "expected": "corners",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "layers",
+    "engine": "go",
+    "index": 1,
+    "fault": "left:0",
+    "expected": "crop",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "layers",
+    "engine": "js",
+    "index": 1,
+    "fault": "left:0",
+    "expected": "crop",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "layers",
+    "engine": "go",
+    "index": 2,
+    "fault": "copy-previous-frame",
+    "expected": "collision",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "layers",
+    "engine": "js",
+    "index": 2,
+    "fault": "copy-previous-frame",
+    "expected": "collision",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "layers",
+    "engine": "go",
+    "index": 4,
+    "fault": "top:1%",
+    "expected": "corners",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "layers",
+    "engine": "js",
+    "index": 4,
+    "fault": "top:1%",
+    "expected": "corners",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "flow",
+    "engine": "go",
+    "index": 0,
+    "fault": "shape-outside:none",
+    "expected": "wrap",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "flow",
+    "engine": "js",
+    "index": 0,
+    "fault": "shape-outside:none",
+    "expected": "wrap",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "flow",
+    "engine": "go",
+    "index": 1,
+    "fault": "position:relative;top:215px",
+    "expected": "prose",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "flow",
+    "engine": "js",
+    "index": 1,
+    "fault": "position:relative;top:215px",
+    "expected": "prose",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "flow",
+    "engine": "go",
+    "index": 2,
+    "fault": "text-align:left",
+    "expected": "block",
+    "hits": 12,
+    "total": 12
+  },
+  {
+    "sample": "flow",
+    "engine": "js",
+    "index": 2,
+    "fault": "text-align:left",
+    "expected": "block",
+    "hits": 12,
+    "total": 12
+  }
+]

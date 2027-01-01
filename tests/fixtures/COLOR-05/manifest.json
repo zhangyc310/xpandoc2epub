@@ -1,0 +1,24 @@
+{
+  "id": "COLOR-05",
+  "file": "theme-shade-C0504D-BF.docx",
+  "variable": "accent2 srgb C0504D + themeShade BF → cited golden 943634",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "shade-run": {
+      "sourceObjectId": "shade-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ShadeGolden",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "943634",
+        "color.themeColor": "accent2",
+        "color.themeShade": "BF"
+      }
+    }
+  }
+}

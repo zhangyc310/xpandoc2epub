@@ -1,0 +1,34 @@
+{
+  "id": "SIZE-13",
+  "file": "superscript-and-explicit-small.docx",
+  "variable": "superscript with same 12pt and with explicit 8pt; no double shrink",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "super-same": {
+      "sourceObjectId": "super-same",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 1,
+      "text": "2",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "vertAlign.val": "superscript"
+      }
+    },
+    "sub-small": {
+      "sourceObjectId": "sub-small",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 1,
+      "text": "k",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "16",
+        "vertAlign.val": "subscript"
+      }
+    }
+  }
+}

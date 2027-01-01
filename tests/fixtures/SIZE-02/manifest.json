@@ -1,0 +1,21 @@
+{
+  "id": "SIZE-02",
+  "file": "sz-24-base-10.docx",
+  "variable": "sz=24 (12pt) against specified 10pt body base → ratio 1.2",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "sz24-run": {
+      "sourceObjectId": "sz24-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "UserOnePointTwo",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    }
+  }
+}

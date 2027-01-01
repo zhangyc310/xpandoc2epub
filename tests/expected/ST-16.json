@@ -1,0 +1,27 @@
+{
+  "id": "ST-16",
+  "input": "tests/fixtures/ST-16/",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "sequential conversion of ST-16-A then ST-16-B; same styleId Body, different defs",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": null,
+  "expect": {
+    "convertSequence": [
+      "ST-16-A",
+      "ST-16-B"
+    ],
+    "bMustNotReuseAEffectiveValues": true,
+    "cacheKeyMustIncludeDocumentIdentityAndProtocolAndProfile": true,
+    "a": {
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "FF0000"
+    },
+    "b": {
+      "effectiveSizePt": 24,
+      "effectiveColorRgb": "0000FF"
+    }
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "SIZE-09-1",
+  "input": "tests/fixtures/SIZE-09-1/body-12pt-1-run.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "100 characters of 12pt body split into 1 run(s)",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "run-0"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "autoBasePt": 12,
+    "characterCount": 100,
+    "runCount": 1,
+    "statisticsUseCharactersNotRuns": true,
+    "effectiveStyleUnchangedAcrossSplits": true
+  },
+  "parameterizedOf": "SIZE-09"
+}

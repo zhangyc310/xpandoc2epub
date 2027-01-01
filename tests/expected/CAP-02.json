@@ -1,0 +1,25 @@
+{
+  "id": "CAP-02",
+  "input": "tests/fixtures/CAP-02/direct-font-color-size.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "one run: Times New Roman + FF0000 + sz=24",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "direct-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "Hello",
+    "sourceFontAscii": "Times New Roman",
+    "sourceFontHAnsi": "Times New Roman",
+    "sourceColorVal": "FF0000",
+    "sourceSizeHalfPoints": "24",
+    "sourceSizeCsHalfPoints": null,
+    "missingFieldsMustNotBeZero": true
+  }
+}

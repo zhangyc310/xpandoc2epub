@@ -1,0 +1,27 @@
+{
+  "id": "SIZE-03",
+  "input": "tests/fixtures/SIZE-03/size-18pt-title.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "Heading1 18pt vs specified 12pt base, root-rem",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "title-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "sourceSizeHalfPoints": "36",
+    "effectiveSizePt": 18,
+    "relativeRatio": 1.5,
+    "cssFontSize": "1.5rem",
+    "semanticType": "Header",
+    "headingLevel": 1
+  },
+  "tolerance": {
+    "ratio": 0.0001
+  }
+}

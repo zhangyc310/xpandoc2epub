@@ -1,0 +1,220 @@
+--- a/src/Text/TeXMath/Types.hs
++++ b/src/Text/TeXMath/Types.hs
+@@ -22,7 +22,7 @@
+ 
+ module Text.TeXMath.Types (Exp(..), TeXSymbolType(..), ArrayLine,
+                            FractionType(..), TextType(..),
+-                           Alignment(..), DisplayType(..),
++                           Alignment(..), LineStyle(..), DisplayType(..),
+                            Operator(..), FormType(..), Record(..),
+                            Property, Position(..), StrokeType(..),
+                            Env, defaultEnv, InEDelimited)
+@@ -47,6 +47,10 @@
+ data StrokeType = ForwardSlash | BackSlash | XSlash
+                   deriving (Show, Read, Eq, Ord, Data, Typeable)
+ 
++-- | A matrix partition, including independent exterior edges.
++data LineStyle = NoLine | SolidLine | DashedLine | DottedLine
++                 deriving (Show, Read, Eq, Ord, Data, Typeable)
++
+ type ArrayLine = [[Exp]]
+ 
+ data Exp =
+@@ -70,6 +74,17 @@
+   | ESubsup Exp Exp Exp  -- ^ An expression with both a sub and a superscript.
+                    -- First argument is base, second subscript, third
+                    -- superscript.
++  | EMultiscripts Exp [(Exp, Exp)] [(Exp, Exp)]
++                   -- ^ Base, prescript pairs and postscript pairs. Each pair
++                   -- is (sub, sup), nearest to the base first; empty groups
++                   -- denote absent scripts. Emitted directly as mmultiscripts.
++  | EHorizontalStrike Exp -- ^ A horizontal cancellation through the math axis.
++  | EPairedArrows Bool Ordering
++                   -- ^ Opposed arrows (top right, bottom left). True selects
++                   -- harpoons. Ordering compares top and bottom lengths.
++  | EArrayWithLines [Alignment] [ArrayLine] [LineStyle] [LineStyle]
++                   -- ^ Matrix with rows+1 horizontal and cols+1 vertical
++                   -- partitions, including all four independent exterior edges.
+   | EOver Bool Exp Exp  -- ^ An expression with something over it.
+                         -- The first argument is True if the formula is
+                         -- "convertible:" that is, if the material over the
+--- a/src/Text/TeXMath/Writers/MathML.hs
++++ b/src/Text/TeXMath/Writers/MathML.hs
+@@ -132,6 +132,32 @@
+            withAttribute "columnalign" "center" .
+            withAttribute "style" "text-align: center"
+          as'                       = as ++ repeat AlignCenter
++
++-- CSS cell edges also render in MathML Core browsers, which ignore the
++-- deprecated mtable rowlines/columnlines attributes. Emit each partition once
++-- on the top/left cell edge; exterior bottom/right edges remain independent.
++makeArrayWithLines :: Maybe TextType -> [Alignment] -> [ArrayLine]
++                   -> [LineStyle] -> [LineStyle] -> Element
++makeArrayWithLines tt as ls hs vs =
++  withAttribute "style" "border-collapse:collapse;border-spacing:0" .
++  withAttribute "rowspacing" "0" . withAttribute "columnspacing" "0" .
++  unode "mtable" $ zipWith row [0..] ls
++ where
++  rows = length ls
++  cols = maximum (0 : map length ls)
++  at xs i = case drop i xs of x:_ -> x; [] -> NoLine
++  border _ NoLine = ""
++  border side style = "border-" <> side <> ":0.06em " <>
++    (case style of SolidLine -> "solid"; DashedLine -> "dashed";
++                   DottedLine -> "dotted") <> " currentColor;"
++  align i = case drop i as of AlignLeft:_ -> "left"; AlignRight:_ -> "right"; _ -> "center"
++  row i cells = unode "mtr" $ zipWith (cell i) [0..] cells
++  cell i j exps = withAttribute "columnalign" (align j) .
++    withAttribute "style" ("padding:0.25em 0.4em;text-align:" <> align j <> ";" <>
++      border "top" (at hs i) <> border "left" (at vs j) <>
++      (if i == rows - 1 then border "bottom" (at hs rows) else "") <>
++      (if j == cols - 1 then border "right" (at vs cols) else "")) .
++    unode "mtd" $ showExps tt exps
+ 
+ -- Kept as String for Text.XML.Light
+ withAttribute :: String -> T.Text -> Element -> Element
+@@ -234,6 +260,29 @@
+    ESub x y         -> unode "msub" $ showExps tt [x, y]
+    ESuper x y       -> unode "msup" $ showExps tt [x, y]
+    ESubsup x y z    -> unode "msubsup" $ showExps tt [x, y, z]
++   EMultiscripts x pres posts -> unode "mmultiscripts" $
++     [showExp tt x] ++ concatMap scriptPair posts ++
++     (if null pres then [] else [unode "mprescripts" ()] ++ concatMap scriptPair (reverse pres))
++     where scriptPair (sub, sup) = map script [sub, sup]
++           script (EGrouped []) = unode "none" ()
++           script z = showExp tt z
++   EHorizontalStrike x -> withAttribute "notation" "horizontalstrike" .
++     withAttribute "style" "background:linear-gradient(currentColor,currentColor) center / 100% 0.06em no-repeat" .
++     unode "menclose" $ showExp tt x
++   EPairedArrows harpoons order ->
++     -- Font glyph assembly is optional: minsize alone does not preserve unequal
++     -- lengths in MathML Core. Keep mover semantics and normalize width with
++     -- CSS so a missing stretchy arrow font cannot turn equilibrium into equality.
++     let arrow text row scale = withAttribute "stretchy" "false" .
++           withAttribute "style" ("grid-row:" <> row <> ";grid-column:1;transform:scaleX(" <>
++             scale <> ");transform-origin:center") .
++           withAttribute "lspace" "0" . withAttribute "rspace" "0" $ tunode "mo" text
++         top = arrow (if harpoons then "⇀" else "→") "1" (if order == LT then "1.1" else "2")
++         bottom = arrow (if harpoons then "↽" else "←") "2" (if order == GT then "1.1" else "2")
++     in withAttribute "accent" "true" . withAttribute "style"
++       "display:inline-grid;grid-template-columns:2em;grid-template-rows:0.35em 0.35em;align-items:center;justify-items:center;vertical-align:0.1em" $
++       unode "mover" [bottom, top]
++   EArrayWithLines as ls hs vs -> makeArrayWithLines tt as ls hs vs
+    EUnder _ x y     -> unode "munder" $ showExps tt [x] ++ [showExp' tt y]
+    EOver _ x (ESymbol Accent "\8407") -- see #218, gives better rendering for vectors
+                     -> unode "mover" $ showExps tt [x] ++ [showExp' tt (ESymbol Accent "\8594")]
+@@ -244,10 +293,13 @@
+    EBoxed x         -> withAttribute "notation" "box" .
+                        unode "menclose" $ showExp tt x
+    ECancel ForwardSlash x -> withAttribute "notation" "updiagonalstrike" .
++                             withAttribute "style" (strikeStyle ["to top right"]) .
+                              unode "menclose" $ showExp tt x
+    ECancel BackSlash x    -> withAttribute "notation" "downdiagonalstrike" .
++                             withAttribute "style" (strikeStyle ["to bottom right"]) .
+                              unode "menclose" $ showExp tt x
+    ECancel XSlash x       -> withAttribute "notation" "updiagonalstrike downdiagonalstrike" .
++                             withAttribute "style" (strikeStyle ["to top right", "to bottom right"]) .
+                              unode "menclose" $ showExp tt x
+    ESqrt x          -> unode "msqrt" $ showExp tt x
+    ERoot i x        -> unode "mroot" [showExp tt x, showExp tt i]
+@@ -269,3 +321,9 @@
+ -- Kept as String for Text.XML.Light
+ tunode :: String -> T.Text -> Element
+ tunode s = unode s . T.unpack
++
++-- Draw one or both diagonal strikes without replacing mathematical content.
++strikeStyle :: [T.Text] -> T.Text
++strikeStyle directions = "background-image:" <> T.intercalate "," (map gradient directions)
++ where gradient direction = "linear-gradient(" <> direction <>
++         ",transparent calc(50% - 0.03em),currentColor calc(50% - 0.03em),currentColor calc(50% + 0.03em),transparent calc(50% + 0.03em))"
+--- a/src/Text/TeXMath/Writers/Pandoc.hs
++++ b/src/Text/TeXMath/Writers/Pandoc.hs
+@@ -158,3 +158,8 @@
+ expToInlines _ (EBoxed _) = Nothing
+ expToInlines _ (ECancel _ _) = Nothing
+ expToInlines _ (EArray _ _) = Nothing
++
++expToInlines _ EMultiscripts{} = Nothing
++expToInlines _ EHorizontalStrike{} = Nothing
++expToInlines _ EPairedArrows{} = Nothing
++expToInlines _ EArrayWithLines{} = Nothing
+--- a/src/Text/TeXMath/Writers/TeX.hs
++++ b/src/Text/TeXMath/Writers/TeX.hs
+@@ -26,7 +26,7 @@
+ import qualified Text.TeXMath.Shared as S
+ import qualified Data.Text as T
+ import Data.Generics (everywhere, mkT)
+-import Control.Monad (when, unless, foldM_)
++import Control.Monad (when, unless, foldM_, forM_)
+ import Control.Monad.Reader (MonadReader, runReader, Reader, asks, local)
+ import Control.Monad.Writer( MonadWriter, WriterT,
+                              execWriterT, tell, censor)
+@@ -211,6 +211,68 @@
+     Just ps -> tell (replicate (T.length ps) (Token '\''))
+     _ -> do tell [Token '^']
+             tellGroup (writeExp e2)
++-- Legacy MTEF extensions retain source structure in the TeX annotation.
++-- Extra packages: graphicx (scaled arrows), ulem (horizontal strike),
++-- arydshln (dashed/dotted array partitions). These are not EPUB dependencies.
++writeExp (EMultiscripts b pres posts) = tellGroup $ do
++  forM_ (reverse pres) $ \pair -> tell [Grouped []] >> scripts pair
++  (if isFancy b then tellGroup else id) $ writeExp b
++  case posts of
++    [] -> return ()
++    first:rest -> do
++      scripts first
++      forM_ rest $ \pair -> tell [Grouped []] >> scripts pair
++ where
++  scripts (sub, sup) = do
++    unless (sub == EGrouped []) $ tell [Token '_'] >> tellGroup (writeExp sub)
++    unless (sup == EGrouped []) $ tell [Token '^'] >> tellGroup (writeExp sup)
++writeExp (EHorizontalStrike x) = do
++  tell [ControlSeq "\\text"]
++  tellGroup $ do
++    tell [ControlSeq "\\sout"]
++    tellGroup $ do
++      tell [ControlSeq "\\ensuremath"]
++      tellGroup (writeExp x)
++writeExp (EPairedArrows harpoons order) = do
++  tell [ControlSeq "\\mathrel"]
++  tellGroup $ do
++    tell [ControlSeq "\\substack"]
++    tellGroup $ do
++      arrow (if order == LT then "1.1" else "2")
++        (if harpoons then "\\rightharpoonup" else "\\rightarrow")
++      tell [Literal "\\\\[-0.35em]"]
++      arrow (if order == GT then "1.1" else "2")
++        (if harpoons then "\\leftharpoondown" else "\\leftarrow")
++ where
++  arrow scale command = do
++    tell [ControlSeq "\\scalebox", Grouped [Literal scale], Literal "[1]"]
++    tellGroup $ do
++      tell [ControlSeq "\\ensuremath", Grouped [ControlSeq command]]
++writeExp (EArrayWithLines aligns rows hs vs) = do
++  tell [ControlSeq "\\begin", Grouped [Literal "array"],
++        Grouped [Literal columns], Token '\n']
++  forM_ (zip [0..] rows) $ \(i, cells) -> do
++    tell [Literal (horizontal (at hs i))]
++    forM_ (zip [0 :: Int ..] cells) $ \(j, es) -> do
++      when (j > 0) $ tell [Space, Token '&', Space]
++      cell es
++    tell [Literal "\\\\", Token '\n']
++  tell [Literal (horizontal (at hs (length rows))),
++        ControlSeq "\\end", Grouped [Literal "array"]]
++ where
++  count = maximum (0 : map length rows)
++  at xs i = case drop i xs of x:_ -> x; [] -> NoLine
++  align i = case drop i aligns of AlignLeft:_ -> "l"; AlignRight:_ -> "r"; _ -> "c"
++  vertical NoLine = ""
++  vertical SolidLine = "|"
++  vertical DashedLine = ";{3pt/2pt}"
++  vertical DottedLine = ";{0.6pt/2pt}"
++  horizontal NoLine = ""
++  horizontal SolidLine = "\\hline\n"
++  horizontal DashedLine = "\\hdashline[3pt/2pt]\n"
++  horizontal DottedLine = "\\hdashline[0.6pt/2pt]\n"
++  columns = T.concat [vertical (at vs i) <> align i | i <- [0..count-1]]
++         <> vertical (at vs count)
+ writeExp (EOver convertible b e1) = do
+   env <- asks mathEnv
+   case xarrow b of

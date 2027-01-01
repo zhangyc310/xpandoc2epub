@@ -1,0 +1,26 @@
+{
+  "id": "FONT-11",
+  "input": "tests/fixtures/FONT-11/embedded-font-not-distributed.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "DOCX contains an embedded font part; default policy does not copy it",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "embed-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "EmbeddedFaceBody",
+    "sourceFontAscii": "EmbeddedDemo",
+    "diagnosticsCode": "FONT_EMBED_SKIPPED",
+    "cssMustNotContain": [
+      "@font-face",
+      "url("
+    ],
+    "mustNotCopyFontFile": true
+  }
+}

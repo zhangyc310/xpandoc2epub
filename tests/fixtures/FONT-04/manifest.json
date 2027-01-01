@@ -1,0 +1,29 @@
+{
+  "id": "FONT-04",
+  "file": "theme-font-major-minor.docx",
+  "variable": "same rFonts element has explicit names and theme tokens; Chinese themeFontLang",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "theme-font-run": {
+      "sourceObjectId": "theme-font-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ThemeFont中文",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Consolas",
+        "rFonts.hAnsi": "Consolas",
+        "rFonts.eastAsia": "宋体",
+        "rFonts.asciiTheme": "minorAscii",
+        "rFonts.hAnsiTheme": "minorHAnsi",
+        "rFonts.eastAsiaTheme": "minorEastAsia",
+        "sz.val": "24",
+        "lang.val": "en-US",
+        "lang.eastAsia": "zh-CN"
+      }
+    }
+  }
+}

@@ -1,0 +1,830 @@
+[
+  [
+    {
+      "header": false,
+      "cells": [
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "firstRow"
+          ],
+          "effective": {
+            "margin.left": {
+              "w": "140",
+              "type": "dxa"
+            },
+            "border.insideH": {
+              "val": "single",
+              "sz": "8",
+              "color": "777777"
+            },
+            "shd": {
+              "val": "clear",
+              "fill": "CCFFDD"
+            },
+            "margin.top": {
+              "w": "240",
+              "type": "dxa"
+            },
+            "border.right": {
+              "val": "double",
+              "sz": "12",
+              "color": "0000FF"
+            }
+          },
+          "trace": {
+            "margin.left": [
+              [
+                "table:Edges",
+                {
+                  "w": "140",
+                  "type": "dxa"
+                }
+              ]
+            ],
+            "border.insideH": [
+              [
+                "direct:table",
+                {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777"
+                }
+              ]
+            ],
+            "shd": [
+              [
+                "tc:table:Edges/firstRow",
+                {
+                  "val": "clear",
+                  "fill": "CCFFDD"
+                }
+              ]
+            ],
+            "margin.top": [
+              [
+                "tc:table:Edges/firstRow",
+                {
+                  "w": "240",
+                  "type": "dxa"
+                }
+              ]
+            ],
+            "border.right": [
+              [
+                "tc:direct:cell",
+                {
+                  "val": "double",
+                  "sz": "12",
+                  "color": "0000FF"
+                }
+              ]
+            ]
+          },
+          "merge": null,
+          "direction": null,
+          "column": 0,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "neighbor": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "winner": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "reason": "weight"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": {
+                  "val": "double",
+                  "sz": "12",
+                  "color": "0000FF",
+                  "source": "tc:direct:cell",
+                  "property": "border.right"
+                },
+                "neighbor": {
+                  "val": "single",
+                  "sz": "24",
+                  "color": "FF0000",
+                  "source": "tc:direct:cell",
+                  "property": "border.left"
+                },
+                "winner": {
+                  "val": "double",
+                  "sz": "12",
+                  "color": "0000FF",
+                  "source": "tc:direct:cell",
+                  "property": "border.right"
+                },
+                "reason": "weight"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "firstRow"
+          ],
+          "effective": {
+            "margin.left": {
+              "w": "140",
+              "type": "dxa"
+            },
+            "border.insideH": {
+              "val": "single",
+              "sz": "8",
+              "color": "777777"
+            },
+            "shd": {
+              "val": "clear",
+              "fill": "FFDDCC"
+            },
+            "margin.top": {
+              "w": "240",
+              "type": "dxa"
+            },
+            "border.left": {
+              "val": "single",
+              "sz": "24",
+              "color": "FF0000"
+            }
+          },
+          "trace": {
+            "margin.left": [
+              [
+                "table:Edges",
+                {
+                  "w": "140",
+                  "type": "dxa"
+                }
+              ]
+            ],
+            "border.insideH": [
+              [
+                "direct:table",
+                {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777"
+                }
+              ]
+            ],
+            "shd": [
+              [
+                "tc:table:Edges/firstRow",
+                {
+                  "val": "clear",
+                  "fill": "CCFFDD"
+                }
+              ],
+              [
+                "tc:direct:cell",
+                {
+                  "val": "clear",
+                  "fill": "FFDDCC"
+                }
+              ]
+            ],
+            "margin.top": [
+              [
+                "tc:table:Edges/firstRow",
+                {
+                  "w": "240",
+                  "type": "dxa"
+                }
+              ]
+            ],
+            "border.left": [
+              [
+                "tc:direct:cell",
+                {
+                  "val": "single",
+                  "sz": "24",
+                  "color": "FF0000"
+                }
+              ]
+            ]
+          },
+          "merge": null,
+          "direction": null,
+          "column": 1,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "neighbor": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "winner": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "reason": "weight"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": {
+                  "val": "single",
+                  "sz": "24",
+                  "color": "FF0000",
+                  "source": "tc:direct:cell",
+                  "property": "border.left"
+                },
+                "neighbor": {
+                  "val": "double",
+                  "sz": "12",
+                  "color": "0000FF",
+                  "source": "tc:direct:cell",
+                  "property": "border.right"
+                },
+                "winner": {
+                  "val": "double",
+                  "sz": "12",
+                  "color": "0000FF",
+                  "source": "tc:direct:cell",
+                  "property": "border.right"
+                },
+                "reason": "weight"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 0,
+      "gridAfter": 0
+    },
+    {
+      "header": false,
+      "cells": [
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {
+            "margin.left": {
+              "w": "140",
+              "type": "dxa"
+            },
+            "border.insideH": {
+              "val": "single",
+              "sz": "8",
+              "color": "777777"
+            }
+          },
+          "trace": {
+            "margin.left": [
+              [
+                "table:Edges",
+                {
+                  "w": "140",
+                  "type": "dxa"
+                }
+              ]
+            ],
+            "border.insideH": [
+              [
+                "direct:table",
+                {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777"
+                }
+              ]
+            ]
+          },
+          "merge": "restart",
+          "direction": null,
+          "column": 0,
+          "row": 1,
+          "rowspan": 2,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  0
+                ],
+                "local": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "neighbor": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "winner": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "reason": "weight"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "local": {
+                  "val": "single",
+                  "sz": "16",
+                  "color": "008800",
+                  "source": "tc:direct:cell",
+                  "property": "border.bottom"
+                },
+                "neighbor": null,
+                "winner": {
+                  "val": "single",
+                  "sz": "16",
+                  "color": "008800",
+                  "source": "tc:direct:cell",
+                  "property": "border.bottom"
+                },
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {
+            "margin.left": {
+              "w": "140",
+              "type": "dxa"
+            },
+            "border.insideH": {
+              "val": "single",
+              "sz": "8",
+              "color": "777777"
+            }
+          },
+          "trace": {
+            "margin.left": [
+              [
+                "table:Edges",
+                {
+                  "w": "140",
+                  "type": "dxa"
+                }
+              ]
+            ],
+            "border.insideH": [
+              [
+                "direct:table",
+                {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777"
+                }
+              ]
+            ]
+          },
+          "merge": null,
+          "direction": null,
+          "column": 1,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "local": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "neighbor": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "winner": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "reason": "weight"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "local": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "neighbor": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "winner": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "reason": "weight"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 0,
+      "gridAfter": 0
+    },
+    {
+      "header": false,
+      "cells": [
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {
+            "margin.left": {
+              "w": "140",
+              "type": "dxa"
+            },
+            "border.insideH": {
+              "val": "single",
+              "sz": "8",
+              "color": "777777"
+            },
+            "border.bottom": {
+              "val": "single",
+              "sz": "16",
+              "color": "008800"
+            }
+          },
+          "trace": {
+            "margin.left": [
+              [
+                "table:Edges",
+                {
+                  "w": "140",
+                  "type": "dxa"
+                }
+              ]
+            ],
+            "border.insideH": [
+              [
+                "direct:table",
+                {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777"
+                }
+              ]
+            ],
+            "border.bottom": [
+              [
+                "tc:direct:cell",
+                {
+                  "val": "single",
+                  "sz": "16",
+                  "color": "008800"
+                }
+              ]
+            ]
+          },
+          "merge": "continue",
+          "direction": null,
+          "column": 0,
+          "row": 2,
+          "rowspan": 0,
+          "edges": {},
+          "owner": [
+            1,
+            0
+          ]
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {
+            "margin.left": {
+              "w": "140",
+              "type": "dxa"
+            },
+            "border.insideH": {
+              "val": "single",
+              "sz": "8",
+              "color": "777777"
+            }
+          },
+          "trace": {
+            "margin.left": [
+              [
+                "table:Edges",
+                {
+                  "w": "140",
+                  "type": "dxa"
+                }
+              ]
+            ],
+            "border.insideH": [
+              [
+                "direct:table",
+                {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777"
+                }
+              ]
+            ]
+          },
+          "merge": null,
+          "direction": null,
+          "column": 1,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  1
+                ],
+                "local": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "neighbor": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "winner": {
+                  "val": "single",
+                  "sz": "8",
+                  "color": "777777",
+                  "source": "direct:table",
+                  "property": "border.insideH"
+                },
+                "reason": "weight"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 0,
+      "gridAfter": 0
+    }
+  ]
+]

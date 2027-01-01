@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:r="http://schemas.openxmlformats.org/officeDocument/2006/relationships">
+<w:body>
+<w:p><w:bookmarkStart w:id="0" w:name="hereTarget"/><w:hyperlink r:id="rIdExt1"><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/></w:rPr><w:t>AlphaLink</w:t></w:r></w:hyperlink><w:hyperlink r:id="rIdExt2"><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/></w:rPr><w:t>AlphaLink</w:t></w:r></w:hyperlink><w:hyperlink w:anchor="hereTarget"><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:hAnsi="Times New Roman"/><w:sz w:val="24"/></w:rPr><w:t>AlphaLink</w:t></w:r></w:hyperlink><w:bookmarkEnd w:id="0"/></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

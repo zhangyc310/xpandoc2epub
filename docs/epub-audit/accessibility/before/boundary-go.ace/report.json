@@ -1,0 +1,286 @@
+{
+  "@type": "earl:report",
+  "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+  "dct:title": "Ace Report",
+  "dct:description": "Report on automated accessibility checks for EPUB",
+  "dct:date": "12/28/2026, 2:04:51 PM",
+  "earl:assertedBy": {
+    "@type": "earl:software",
+    "doap:name": "DAISY Ace",
+    "doap:description": "DAISY Accessibility Checker for EPUB",
+    "doap:homepage": "http://daisy.github.io/ace",
+    "doap:created": "2017-07-01",
+    "doap:release": {
+      "doap:revision": "1.4.6"
+    }
+  },
+  "outlines": {
+    "toc": "<ol class=\"toc\" xmlns=\"http://www.w3.org/1999/xhtml\"><li id=\"toc-li-1\">boundary</li></ol>",
+    "headings": "<ul><li><span class=\"toc-h1\">boundary</span><li><span class=\"toc-h1\">boundary</span><li><span class=\"toc-h1\">boundary</span></li></ul>",
+    "html": "<ol><li></li></ol>"
+  },
+  "data": {
+    "images": [
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "左侧蓝色区域",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"左侧蓝色区域\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/4/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" title=\"路线总览\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/6/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "入口位于北侧",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" title=\"入口图\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"入口位于北侧\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/8/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "出口",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" title=\"出口\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"出口\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/10/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/12/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/14/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/16/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "冲突装饰",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"冲突装饰\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/18/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"双语 &quot;A&amp;B&quot; &lt;通道&gt; 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café \" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/20/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "图例甲",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"图例甲\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/22/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "图例乙",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"图例乙\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/24/2/4)"
+      },
+      {
+        "src": "EPUB/media/file1.png",
+        "alt": "图例甲",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file1.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"图例甲\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/26/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "访问说明",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:0.62992in;height:0.47244in\" alt=\"访问说明\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/28/2/4/2)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "图 1 北门",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"图 1 北门\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/30/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "北侧入口处有台阶",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"北侧入口处有台阶\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/34/2/6)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "旋转标记",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;width:80.579%;height:65.245%;flex-shrink:0;max-width:none;transform:rotate(30deg) scale(-1,1);transform-origin:center center;\" alt=\"旋转标记\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/36/2/4/2)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "单元格图",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"单元格图\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/38/2/2/2/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "隐藏测试词",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"隐藏测试词\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/40/2/4)"
+      },
+      {
+        "src": "EPUB/media/file0.png",
+        "alt": "",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.png\" style=\"width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;\" alt=\"\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bboundary%5D/44/2/4)"
+      }
+    ]
+  },
+  "properties": {
+    "hasManifestFallbacks": false,
+    "hasBindings": false,
+    "hasSVGContentDocuments": false,
+    "hasFormElements": false,
+    "hasMathML": false,
+    "hasPageBreaks": false
+  },
+  "earl:testSubject": {
+    "url": "../boundary-go.epub",
+    "metadata": {
+      "dc:identifier": "urn:uuid:0c2fcaa7-bb50-4d9f-889f-3c094bb144ca",
+      "dc:title": "boundary",
+      "dc:date": "2026-12-28T06:04:08Z",
+      "dc:language": "zh-CN",
+      "dcterms:modified": "2026-12-28T06:04:08Z",
+      "schema:accessMode": "textual",
+      "schema:accessModeSufficient": "textual",
+      "schema:accessibilityFeature": [
+        "alternativeText",
+        "readingOrder",
+        "structuralNavigation",
+        "tableOfContents"
+      ],
+      "schema:accessibilityHazard": "none"
+    },
+    "links": {},
+    "epubVersion": "3.0"
+  },
+  "a11y-metadata": {
+    "missing": [
+      "schema:accessibilitySummary",
+      "a11y:certifiedBy",
+      "a11y:certifierCredential",
+      "a11y:certifierReport",
+      "dcterms:conformsTo"
+    ],
+    "empty": [],
+    "present": [
+      "schema:accessMode",
+      "schema:accessibilityFeature",
+      "schema:accessibilityHazard",
+      "schema:accessModeSufficient"
+    ]
+  },
+  "assertions": [
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "/EPUB/nav.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessibilitySummary' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessibilitysummary",
+            "dct:description": "Ensures a 'schema:accessibilitySummary' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilitySummary' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "EPUB/content.opf",
+        "dct:title": "boundary"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "text/title_page.xhtml",
+        "dct:title": "boundary"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "text/ch001.xhtml",
+        "dct:title": "ch001.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "nav.xhtml",
+        "dct:title": "boundary"
+      }
+    }
+  ],
+  "earl:result": {
+    "earl:outcome": "fail"
+  }
+}

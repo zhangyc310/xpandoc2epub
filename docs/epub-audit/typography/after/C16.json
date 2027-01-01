@@ -1,0 +1,1232 @@
+[
+ {
+  "id": "word/document.xml#p1",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C16-01  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     17
+    ],
+    "value": "从右到左段落与表格",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p2",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     13
+    ],
+    "value": "判定：从右到左段落与表格与",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     13,
+     19
+    ],
+    "value": " Word ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     19,
+     21
+    ],
+    "value": "一致",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p3",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     16
+    ],
+    "value": "下面两段为从右到左段落（段落方向",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     16,
+     21
+    ],
+    "value": " bidi",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     35
+    ],
+    "value": "），应右对齐、从右向左书写：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p4",
+  "p": {
+   "bidi": {},
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     45
+    ],
+    "value": "مرحبا بالعالم، هذه فقرة من اليمين إلى اليسار.",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p5",
+  "p": {
+   "bidi": {},
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     31
+    ],
+    "value": "שלום עולם, זו פסקה מימין לשמאל.",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {},
+     "lang": {
+      "bidi": "he-IL"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p6",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     27
+    ],
+    "value": "阿拉伯文段落中嵌入数字与英文，数字与英文保持从左到右：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p7",
+  "p": {
+   "bidi": {},
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     28
+    ],
+    "value": "السعر 120 دولار في عام 2026 ",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     28,
+     37
+    ],
+    "value": "Word 2016",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     37,
+     39
+    ],
+    "value": " .",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p8",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     7
+    ],
+    "value": "从右到左表格（",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     7,
+     17
+    ],
+    "value": "bidiVisual",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     17,
+     29
+    ],
+    "value": "）：第一列应位于最右侧。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p9",
+  "p": {
+   "bidi": {}
+  },
+  "cell": {
+   "tcW": {
+    "w": "3000",
+    "type": "dxa"
+   }
+  },
+  "runs": [
+   {
+    "offset": [
+     0,
+     6
+    ],
+    "value": "المنتج",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p10",
+  "p": {
+   "bidi": {}
+  },
+  "cell": {
+   "tcW": {
+    "w": "3000",
+    "type": "dxa"
+   }
+  },
+  "runs": [
+   {
+    "offset": [
+     0,
+     6
+    ],
+    "value": "الكمية",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p11",
+  "p": {
+   "bidi": {}
+  },
+  "cell": {
+   "tcW": {
+    "w": "3000",
+    "type": "dxa"
+   }
+  },
+  "runs": [
+   {
+    "offset": [
+     0,
+     2
+    ],
+    "value": "1 ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     2,
+     5
+    ],
+    "value": "第一列",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p12",
+  "p": {
+   "bidi": {}
+  },
+  "cell": {
+   "tcW": {
+    "w": "3000",
+    "type": "dxa"
+   }
+  },
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "كتاب",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p13",
+  "p": {
+   "bidi": {}
+  },
+  "cell": {
+   "tcW": {
+    "w": "3000",
+    "type": "dxa"
+   }
+  },
+  "runs": [
+   {
+    "offset": [
+     0,
+     2
+    ],
+    "value": "12",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p14",
+  "p": {
+   "bidi": {}
+  },
+  "cell": {
+   "tcW": {
+    "w": "3000",
+    "type": "dxa"
+   }
+  },
+  "runs": [
+   {
+    "offset": [
+     0,
+     2
+    ],
+    "value": "2 ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     2,
+     5
+    ],
+    "value": "第一列",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p15",
+  "p": {},
+  "cell": {},
+  "runs": []
+ },
+ {
+  "id": "word/document.xml#p16",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   },
+   "pageBreakBefore": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C16-02  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     20
+    ],
+    "value": "中日韩与拉丁、阿拉伯混排",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p17",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     16
+    ],
+    "value": "判定：中日韩与拉丁、阿拉伯混排与",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     16,
+     22
+    ],
+    "value": " Word ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     22,
+     24
+    ],
+    "value": "一致",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p18",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     10
+    ],
+    "value": "同一段落混排：中文、",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     10,
+     24
+    ],
+    "value": "English text, ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     24,
+     33
+    ],
+    "value": "日本語のテキスト、",
+    "props": {
+     "rFonts": {
+      "eastAsia": "MS Mincho",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ja-JP"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     33,
+     36
+    ],
+    "value": "한국어",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     36,
+     37
+    ],
+    "value": " ",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     37,
+     41
+    ],
+    "value": "텍스트、",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     41,
+     48
+    ],
+    "value": "العربية",
+    "props": {
+     "rFonts": {
+      "cs": "Arial"
+     },
+     "rtl": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     48,
+     49
+    ],
+    "value": " ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     49,
+     52
+    ],
+    "value": "与数字",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     52,
+     58
+    ],
+    "value": " 12345",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     58,
+     59
+    ],
+    "value": "。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p19",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     12
+    ],
+    "value": "中文与英文之间自动加空：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     12,
+     16
+    ],
+    "value": "Word",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     16,
+     18
+    ],
+    "value": "测试",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     18,
+     22
+    ],
+    "value": "2026",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     22,
+     25
+    ],
+    "value": "年版本",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     25,
+     29
+    ],
+    "value": "v1.2",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     29,
+     32
+    ],
+    "value": "结束。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p20",
+  "p": {
+   "autoSpaceDE": {
+    "val": "0"
+   },
+   "autoSpaceDN": {
+    "val": "0"
+   },
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     7
+    ],
+    "value": "关闭自动加空：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     7,
+     11
+    ],
+    "value": "Word",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     11,
+     13
+    ],
+    "value": "测试",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     13,
+     17
+    ],
+    "value": "2026",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     17,
+     20
+    ],
+    "value": "年版本",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     20,
+     24
+    ],
+    "value": "v1.2",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     24,
+     27
+    ],
+    "value": "结束。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p21",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "日文假名与汉字：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     29
+    ],
+    "value": "東京は日本の首都です。カタカナとひらがな。",
+    "props": {
+     "rFonts": {
+      "eastAsia": "MS Mincho",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ja-JP"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p22",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     3
+    ],
+    "value": "韩文：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     3,
+     8
+    ],
+    "value": "안녕하세요",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     10
+    ],
+    "value": ". ",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     10,
+     15
+    ],
+    "value": "대한민국의",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     15,
+     16
+    ],
+    "value": " ",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     16,
+     19
+    ],
+    "value": "수도는",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     19,
+     20
+    ],
+    "value": " ",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     20,
+     25
+    ],
+    "value": "서울입니다",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     25,
+     26
+    ],
+    "value": ".",
+    "props": {
+     "rFonts": {
+      "eastAsia": "Malgun Gothic",
+      "hint": "eastAsia"
+     },
+     "lang": {
+      "eastAsia": "ko-KR"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p23",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   },
+   "pageBreakBefore": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C16-03  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     12
+    ],
+    "value": "复杂文字",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p24",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     9
+    ],
+    "value": "判定：印地语、泰语",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p25",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     22
+    ],
+    "value": "印地语（天城文，连字与元音符号应正确组合）：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p26",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     48
+    ],
+    "value": "नमस्ते दुनिया। हिन्दी भारत की एक प्रमुख भाषा है।",
+    "props": {
+     "rFonts": {
+      "ascii": "Nirmala UI",
+      "hAnsi": "Nirmala UI",
+      "cs": "Nirmala UI"
+     },
+     "sz": {
+      "val": "28"
+     },
+     "szCs": {
+      "val": "28"
+     },
+     "cs": {},
+     "lang": {
+      "bidi": "hi-IN"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p27",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     23
+    ],
+    "value": "泰语（声调符号叠放正确，无空格长句按词断行）：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p28",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     214
+    ],
+    "value": "สวัสดีชาวโลก ภาษาไทยเป็นภาษาที่ไม่มีการเว้นวรรคระหว่างคำจึงต้องตัดคำตามพจนานุกรมภาษาไทยเป็นภาษาที่ไม่มีการเว้นวรรคระหว่างคำจึงต้องตัดคำตามพจนานุกรมภาษาไทยเป็นภาษาที่ไม่มีการเว้นวรรคระหว่างคำจึงต้องตัดคำตามพจนานุกรม",
+    "props": {
+     "rFonts": {
+      "ascii": "Tahoma",
+      "hAnsi": "Tahoma",
+      "cs": "Tahoma"
+     },
+     "sz": {
+      "val": "28"
+     },
+     "szCs": {
+      "val": "28"
+     },
+     "cs": {},
+     "lang": {
+      "bidi": "th-TH"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ }
+]

@@ -1,0 +1,28 @@
+{
+  "id": "REG-03",
+  "file": "footnotes-endnotes-styled.docx",
+  "variable": "body citations; notes contain style, hyperlink, and a fraction",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "fn1": {
+      "sourceObjectId": "fn1",
+      "part": "word/footnotes.xml",
+      "text": "NoteWithLink",
+      "note": "footnote",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "en1": {
+      "sourceObjectId": "en1",
+      "part": "word/endnotes.xml",
+      "text": "EndnoteKept",
+      "note": "endnote",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

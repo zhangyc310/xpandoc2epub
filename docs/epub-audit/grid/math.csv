@@ -1,0 +1,8 @@
+source,omml,js,go
+probe/C13-公式.docx,18,18,18
+tests/fixtures/CAP-07/namespace-prefix-w2.docx,1,1,1
+tests/fixtures/REG-04/inline-fraction-spaces.docx,1,1,1
+tests/fixtures/REG-05/display-radical-subscript.docx,1,1,1
+tests/fixtures/REG-06/matrix-and-integral.docx,1,1,1
+tests/fixtures/REG-07/math-surrounded-by-run-style.docx,1,1,1
+tests/fixtures/SIZE-10/math-only-no-body-size.docx,1,1,1

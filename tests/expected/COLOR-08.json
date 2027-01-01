@@ -1,0 +1,24 @@
+{
+  "id": "COLOR-08",
+  "input": "tests/fixtures/COLOR-08/auto-overrides-parent-red.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "paragraph style red; run explicit color auto",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "auto-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ExplicitAuto",
+    "sourceColorVal": "auto",
+    "autoIsNotMissing": true,
+    "mustNotInheritParentRed": true,
+    "effectiveColor": "color(auto)",
+    "readerModeUsesReaderForegroundPolicy": true
+  }
+}

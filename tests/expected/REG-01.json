@@ -1,0 +1,56 @@
+{
+  "id": "REG-01",
+  "input": "tests/fixtures/REG-01/heading1-heading2-body-custom.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "Heading1/2, Normal body, custom paragraph style, each with source fonts",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "h1"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "Heading One Title",
+      "First body paragraph.",
+      "Heading Two Title",
+      "Second body paragraph.",
+      "Custom quote paragraph."
+    ],
+    "mustNotDegradeHeadingsToPlainDiv": true,
+    "headingLevelsMatchUpstream": true
+  },
+  "expectByObjectId": {
+    "h1": {
+      "semanticType": "Header",
+      "headingLevel": 1,
+      "sourceFontAscii": "Cambria",
+      "sourceSizeHalfPoints": "36"
+    },
+    "h2": {
+      "semanticType": "Header",
+      "headingLevel": 2,
+      "sourceFontAscii": "Cambria",
+      "sourceSizeHalfPoints": "32"
+    },
+    "body1": {
+      "semanticType": "Para",
+      "sourceFontAscii": "Times New Roman",
+      "sourceSizeHalfPoints": "24"
+    },
+    "body2": {
+      "semanticType": "Para",
+      "sourceFontAscii": "Times New Roman",
+      "sourceSizeHalfPoints": "24"
+    },
+    "custom": {
+      "customStyleName": "My Quote",
+      "sourceFontAscii": "Georgia",
+      "sourceSizeHalfPoints": "24"
+    }
+  }
+}

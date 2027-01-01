@@ -1,0 +1,34 @@
+{
+  "id": "COLOR-07",
+  "input": "tests/fixtures/COLOR-07/theme-missing-with-and-without-val.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "themeColor present, theme part absent; one run has val, one does not",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "with-val"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "mustNotSilentlyBecomeBlack": true,
+    "diagnosticCode": "DOCX_THEME_UNRESOLVED"
+  },
+  "expectByObjectId": {
+    "with-val": {
+      "sourceThemeColor": "accent1",
+      "sourceColorVal": "336699",
+      "fallbackPolicy": "used-explicit-fallback",
+      "effectiveColorRgb": "336699"
+    },
+    "without-val": {
+      "sourceThemeColor": "accent1",
+      "sourceColorVal": null,
+      "effectiveColorRgb": null,
+      "unresolved": true
+    }
+  }
+}

@@ -1,0 +1,64 @@
+{
+  "id": "SIZE-11",
+  "file": "illegal-and-missing-size.docx",
+  "variable": "sz 0, negative, non-numeric, over-budget, and missing as distinct cases",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "sz-zero": {
+      "sourceObjectId": "sz-zero",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "SizeZero",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "0"
+      }
+    },
+    "sz-negative": {
+      "sourceObjectId": "sz-negative",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "SizeNegative",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "-4"
+      }
+    },
+    "sz-nonnumeric": {
+      "sourceObjectId": "sz-nonnumeric",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "runIndex": 0,
+      "text": "SizeNonNumeric",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "not-a-number"
+      }
+    },
+    "sz-overbudget": {
+      "sourceObjectId": "sz-overbudget",
+      "part": "word/document.xml",
+      "paraIndex": 3,
+      "runIndex": 0,
+      "text": "SizeOverBudget",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "999999"
+      }
+    },
+    "sz-missing": {
+      "sourceObjectId": "sz-missing",
+      "part": "word/document.xml",
+      "paraIndex": 4,
+      "runIndex": 0,
+      "text": "SizeMissing",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

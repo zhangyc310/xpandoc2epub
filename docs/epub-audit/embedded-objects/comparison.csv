@@ -1,0 +1,91 @@
+artifact,changed members or pixel bounding box
+books/C09-图表-go.epub,EPUB/content.opf EPUB/toc.ncx
+books/C09-图表-js.epub,same
+books/Objects-go.epub,EPUB/content.opf EPUB/text/ch001.xhtml EPUB/toc.ncx
+books/Objects-js.epub,EPUB/Text/ch001.xhtml EPUB/content.opf EPUB/toc.ncx
+math/extensions-go.epub,EPUB/content.opf EPUB/toc.ncx
+math/extensions-invalid-go.epub,EPUB/content.opf EPUB/toc.ncx
+math/extensions-invalid-js.epub,same
+math/extensions-js.epub,same
+math/fallbacks-go.epub,EPUB/content.opf EPUB/toc.ncx
+math/fallbacks-js.epub,same
+math/public-samples-go.epub,EPUB/content.opf EPUB/toc.ncx
+math/public-samples-js.epub,same
+math/structures-go.epub,EPUB/content.opf EPUB/text/ch001.xhtml EPUB/toc.ncx
+math/structures-js.epub,same
+views/go-320-100.png,"(0, 160, 320, 1411)"
+views/go-320-125.png,"(0, 164, 320, 1524)"
+views/go-320-150.png,"(0, 168, 320, 1622)"
+views/go-320-200.png,"(0, 176, 320, 1886)"
+views/go-390-100.png,"(0, 160, 390, 1485)"
+views/go-390-125.png,"(0, 164, 390, 1617)"
+views/go-390-150.png,"(0, 168, 390, 1716)"
+views/go-390-200.png,"(0, 176, 390, 1903)"
+views/go-768-100.png,"(0, 160, 768, 1451)"
+views/go-768-125.png,"(0, 164, 768, 1497)"
+views/go-768-150.png,"(0, 168, 768, 1548)"
+views/go-768-200.png,"(0, 176, 768, 1639)"
+views/js-320-100.png,"(0, 573, 320, 784)"
+views/js-320-125.png,"(0, 677, 320, 947)"
+views/js-320-150.png,"(0, 717, 320, 1025)"
+views/js-320-200.png,"(0, 798, 320, 1272)"
+views/js-390-100.png,"(39, 573, 351, 625)"
+views/js-390-125.png,"(0, 593, 390, 835)"
+views/js-390-150.png,"(0, 616, 390, 891)"
+views/js-390-200.png,"(0, 663, 390, 1003)"
+views/js-768-100.png,"(39, 573, 351, 625)"
+views/js-768-125.png,"(47, 593, 436, 658)"
+views/js-768-150.png,"(55, 616, 522, 694)"
+views/js-768-200.png,"(71, 663, 693, 766)"
+fallback/views/go-320-100.png,same
+fallback/views/go-320-125.png,same
+fallback/views/go-320-150.png,same
+fallback/views/go-320-200.png,same
+fallback/views/go-390-100.png,same
+fallback/views/go-390-125.png,same
+fallback/views/go-390-150.png,same
+fallback/views/go-390-200.png,same
+fallback/views/go-768-100.png,same
+fallback/views/go-768-125.png,same
+fallback/views/go-768-150.png,same
+fallback/views/go-768-200.png,same
+fallback/views/js-320-100.png,"(7, 633, 276, 1296)"
+fallback/views/js-320-125.png,same
+fallback/views/js-320-150.png,same
+fallback/views/js-320-200.png,same
+fallback/views/js-390-100.png,same
+fallback/views/js-390-125.png,same
+fallback/views/js-390-150.png,same
+fallback/views/js-390-200.png,same
+fallback/views/js-768-100.png,same
+fallback/views/js-768-125.png,same
+fallback/views/js-768-150.png,same
+fallback/views/js-768-200.png,same
+workbooks/go-320-1.png,same
+workbooks/go-320-2.png,same
+workbooks/go-320-3.png,same
+workbooks/go-320-4.png,same
+workbooks/go-320-5.png,same
+workbooks/go-320-6.png,same
+workbooks/go-320-7.png,same
+workbooks/go-768-1.png,same
+workbooks/go-768-2.png,same
+workbooks/go-768-3.png,same
+workbooks/go-768-4.png,same
+workbooks/go-768-5.png,same
+workbooks/go-768-6.png,same
+workbooks/go-768-7.png,same
+workbooks/js-320-1.png,same
+workbooks/js-320-2.png,same
+workbooks/js-320-3.png,same
+workbooks/js-320-4.png,same
+workbooks/js-320-5.png,same
+workbooks/js-320-6.png,same
+workbooks/js-320-7.png,same
+workbooks/js-768-1.png,same
+workbooks/js-768-2.png,same
+workbooks/js-768-3.png,same
+workbooks/js-768-4.png,same
+workbooks/js-768-5.png,same
+workbooks/js-768-6.png,same
+workbooks/js-768-7.png,same

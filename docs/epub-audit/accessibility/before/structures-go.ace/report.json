@@ -1,0 +1,520 @@
+{
+  "@type": "earl:report",
+  "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+  "dct:title": "Ace Report",
+  "dct:description": "Report on automated accessibility checks for EPUB",
+  "dct:date": "12/28/2026, 2:05:01 PM",
+  "earl:assertedBy": {
+    "@type": "earl:software",
+    "doap:name": "DAISY Ace",
+    "doap:description": "DAISY Accessibility Checker for EPUB",
+    "doap:homepage": "http://daisy.github.io/ace",
+    "doap:created": "2017-07-01",
+    "doap:release": {
+      "doap:revision": "1.4.6"
+    }
+  },
+  "outlines": {
+    "toc": "<ol class=\"toc\" xmlns=\"http://www.w3.org/1999/xhtml\"><li id=\"toc-li-1\">structures</li></ol>",
+    "headings": "<ul><li><span class=\"toc-h1\">structures</span><li><span class=\"toc-h1\">structures</span><li><span class=\"toc-h1\">structures</span></li></ul>",
+    "html": "<ol><li></li></ol>"
+  },
+  "data": {},
+  "properties": {
+    "hasManifestFallbacks": false,
+    "hasBindings": false,
+    "hasSVGContentDocuments": false,
+    "hasFormElements": false,
+    "hasMathML": true,
+    "hasPageBreaks": false
+  },
+  "earl:testSubject": {
+    "url": "../structures-go.epub",
+    "metadata": {
+      "dc:identifier": "urn:uuid:4c742eb6-4db6-4ee6-9069-f6b93a324186",
+      "dc:title": "structures",
+      "dc:date": "2026-12-28T06:04:25Z",
+      "dc:language": "en-US",
+      "dcterms:modified": "2026-12-28T06:04:25Z",
+      "schema:accessMode": "textual",
+      "schema:accessModeSufficient": "textual",
+      "schema:accessibilityFeature": [
+        "alternativeText",
+        "readingOrder",
+        "structuralNavigation",
+        "tableOfContents"
+      ],
+      "schema:accessibilityHazard": "none"
+    },
+    "links": {},
+    "epubVersion": "3.0"
+  },
+  "a11y-metadata": {
+    "missing": [
+      "schema:accessibilitySummary",
+      "a11y:certifiedBy",
+      "a11y:certifierCredential",
+      "a11y:certifierReport",
+      "dcterms:conformsTo"
+    ],
+    "empty": [],
+    "present": [
+      "schema:accessMode",
+      "schema:accessibilityFeature",
+      "schema:accessibilityHazard",
+      "schema:accessModeSufficient"
+    ]
+  },
+  "assertions": [
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "/EPUB/nav.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessibilitySummary' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessibilitysummary",
+            "dct:description": "Ensures a 'schema:accessibilitySummary' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilitySummary' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "EPUB/content.opf",
+        "dct:title": "structures"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "text/title_page.xhtml",
+        "dct:title": "structures"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/24/2/2/2/2/2"
+              ],
+              "css": [
+                "span[data-math-id=\"6\"] > span"
+              ]
+            },
+            "html": "<span style=\"display:block;max-width:100%;overflow-x:auto;vertical-align:middle\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/28/2/2"
+              ],
+              "css": [
+                "span[data-math-id=\"7\"] > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>x</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(x)</annotation></semantics></math>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/36/2/2"
+              ],
+              "css": [
+                "span[data-math-id=\"9\"] > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/40/2/2"
+              ],
+              "css": [
+                "span[data-math-id=\"10\"] > span"
+              ]
+            },
+            "html": "<span style=\"display:block;max-width:100%;overflow-x:auto;vertical-align:middle\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/62/2/2/2/2/2"
+              ],
+              "css": [
+                "span[data-math-id=\"17\"] > span"
+              ]
+            },
+            "html": "<span style=\"display:block;max-width:100%;overflow-x:auto;vertical-align:middle\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/66/2/2"
+              ],
+              "css": [
+                "span[data-math-id=\"18\"] > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\"><semantics><mrow><mo stretchy=\"true\" form=\"prefix\">(</mo><mi>x</mi><mo stretchy=\"true\" form=\"postfix\">)</mo></mrow><annotation encoding=\"application/x-tex\">(x)</annotation></semantics></math>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/74/2/2"
+              ],
+              "css": [
+                "span[data-math-id=\"20\"] > math[display=\"block\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"block\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/78/2/2"
+              ],
+              "css": [
+                "span[data-math-id=\"21\"] > span"
+              ]
+            },
+            "html": "<span style=\"display:block;max-width:100%;overflow-x:auto;vertical-align:middle\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element should have focusable content\nElement should be focusable",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2[structures]/90/2"
+              ],
+              "css": [
+                "p:nth-child(45) > math[display=\"inline\"]"
+              ]
+            },
+            "html": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mi>x</mi><annotation encoding=\"application/x-tex\">x</annotation></semantics></math>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "scrollable-region-focusable",
+            "dct:description": "Ensure elements that have scrollable content are accessible by keyboard in Safari",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/accesskeys.html",
+              "dct:title": "Access Keys",
+              "dct:description": "Scrollable region must have keyboard access"
+            },
+            "rulesetTags": [
+              "cat.keyboard",
+              "wcag2a",
+              "wcag211",
+              "wcag213",
+              "TTv5",
+              "TT4.a",
+              "EN-301-549",
+              "EN-9.2.1.1",
+              "EN-9.2.1.3",
+              "RGAAv4",
+              "RGAA-7.3.2"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "text/ch001.xhtml",
+        "dct:title": "ch001.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "nav.xhtml",
+        "dct:title": "structures"
+      }
+    }
+  ],
+  "earl:result": {
+    "earl:outcome": "fail"
+  }
+}

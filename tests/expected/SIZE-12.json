@@ -1,0 +1,34 @@
+{
+  "id": "SIZE-12",
+  "input": "tests/fixtures/SIZE-12/sz-24-szcs-28-mixed.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "mixed script run sz=24 (12pt) and szCs=28 (14pt)",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "mixed-size-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "Hello مرحبا",
+    "sourceSizeHalfPoints": "24",
+    "sourceSizeCsHalfPoints": "28",
+    "latinEffectiveSizePt": 12,
+    "complexScriptEffectiveSizePt": 14,
+    "mustNotApplySzCsToWholeRun": true,
+    "provenance": {
+      "sz": {
+        "layer": "direct-run",
+        "sourceValue": "24"
+      },
+      "szCs": {
+        "layer": "direct-run",
+        "sourceValue": "28"
+      }
+    }
+  }
+}

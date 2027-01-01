@@ -1,0 +1,18 @@
+C08-图片与绘图-js 0 {}
+C08-图片与绘图-go 0 {}
+js 320 54 []
+js 390 54 []
+js 768 54 []
+go 320 54 []
+go 390 54 []
+go 768 54 []
+Traceback (most recent call last):
+  File "/Users/zhangyingchun/wp_themes/a20250102/mindmap53-mammoth-zcode/xpandoc/docs/epub-audit/oracle/drawing_audit.py", line 502, in <module>
+    report(Path(sys.argv[1]), Path(sys.argv[2]), "--baseline" in sys.argv)
+  File "/Users/zhangyingchun/wp_themes/a20250102/mindmap53-mammoth-zcode/xpandoc/docs/epub-audit/oracle/drawing_audit.py", line 459, in report
+    entries = list(compare(src, output(path)))
+  File "/Users/zhangyingchun/wp_themes/a20250102/mindmap53-mammoth-zcode/xpandoc/docs/epub-audit/oracle/drawing_audit.py", line 332, in compare
+    groups(s, n)
+  File "/Users/zhangyingchun/wp_themes/a20250102/mindmap53-mammoth-zcode/xpandoc/docs/epub-audit/oracle/drawing_audit.py", line 268, in groups
+    assert len(shapes) == len(items)
+AssertionError

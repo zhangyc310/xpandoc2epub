@@ -1,0 +1,20 @@
+{
+  "id": "CAP-03",
+  "file": "inherited-only.docx",
+  "variable": "run has no rPr; paragraph style BodyInherit supplies font/size/color",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "inherited-run": {
+      "sourceObjectId": "inherited-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "InheritedOnly",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

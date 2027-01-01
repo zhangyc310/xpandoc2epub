@@ -1,0 +1,24 @@
+{
+  "C10-域与引用-js": [
+    "C10-域与引用-js/EPUB/Text/title_page.xhtml",
+    "C10-域与引用-js/EPUB/Text/ch001.xhtml",
+    "C10-域与引用-js/EPUB/Text/ch002.xhtml",
+    "C10-域与引用-js/EPUB/Text/ch003.xhtml"
+  ],
+  "C10-域与引用-go": [
+    "C10-域与引用-go/EPUB/text/title_page.xhtml",
+    "C10-域与引用-go/EPUB/text/ch001.xhtml",
+    "C10-域与引用-go/EPUB/text/ch002.xhtml",
+    "C10-域与引用-go/EPUB/text/ch003.xhtml"
+  ],
+  "Nav-js": [
+    "Nav-js/EPUB/Text/title_page.xhtml",
+    "Nav-js/EPUB/Text/ch001.xhtml",
+    "Nav-js/EPUB/Text/ch002.xhtml"
+  ],
+  "Nav-go": [
+    "Nav-go/EPUB/text/title_page.xhtml",
+    "Nav-go/EPUB/text/ch001.xhtml",
+    "Nav-go/EPUB/text/ch002.xhtml"
+  ]
+}

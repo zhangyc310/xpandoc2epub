@@ -1,0 +1,19 @@
+{
+  "id": "SIZE-10",
+  "file": "math-only-no-body-size.docx",
+  "variable": "document is an oMath fraction with no body sz; auto base must fall back",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "math-num": {
+      "sourceObjectId": "math-num",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "1",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

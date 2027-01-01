@@ -1,0 +1,79 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "pandoc-plus-profile/1",
+  "title": "pandoc-plus-profile/1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schema", "name"],
+  "properties": {
+    "schema": {
+      "const": "pandoc-plus-profile/1"
+    },
+    "name": {
+      "type": "string",
+      "minLength": 1
+    },
+    "capture": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "enabled": { "type": "boolean" }
+      }
+    },
+    "style": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "font": { "enum": ["source", "reader"] },
+        "color": { "enum": ["source", "reader"] },
+        "size": {
+          "type": "object",
+          "additionalProperties": false,
+          "properties": {
+            "enabled": { "type": "boolean" },
+            "mode": { "enum": ["relative", "absolute", "off"] },
+            "scaleProfile": { "enum": ["root-rem", "container-em"] },
+            "base": {
+              "oneOf": [
+                { "const": "auto" },
+                { "type": "number" },
+                { "type": "string" }
+              ]
+            },
+            "fallbackPt": { "type": "number", "exclusiveMinimum": 0 }
+          }
+        },
+        "theme": { "enum": ["resolve", "ignore"] },
+        "highlight": { "enum": ["preserve", "drop"] },
+        "shading": { "enum": ["solid-only", "drop"] }
+      }
+    },
+    "output": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "family": { "enum": ["html", "epub", "html-epub"] },
+        "math": { "enum": ["mathml"] },
+        "css": { "enum": ["classes"] },
+        "retainSourceDebugData": { "type": "boolean" }
+      }
+    },
+    "conversion": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "revisionMode": { "enum": ["accept", "reject", "all"] },
+        "strict": { "type": "boolean" }
+      }
+    },
+    "security": {
+      "type": "object",
+      "additionalProperties": false,
+      "properties": {
+        "network": { "const": "deny" },
+        "embedFonts": { "type": "boolean" },
+        "sourceReadOnly": { "const": true }
+      }
+    }
+  }
+}

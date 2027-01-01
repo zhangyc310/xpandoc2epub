@@ -1,0 +1,92 @@
+{
+ "boundary-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "boundary-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "word-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "word-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "svg-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml",
+  "EPUB/Text/notes.xhtml"
+ ],
+ "svg-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "graph-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "graph-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "loop-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "loop-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "C08-图片与绘图-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "C08-图片与绘图-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "C09-图表-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "C09-图表-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "C13-公式-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "C13-公式-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "public-samples-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "public-samples-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "fallbacks-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml"
+ ],
+ "fallbacks-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ],
+ "structures-js": [
+  "EPUB/Text/title_page.xhtml",
+  "EPUB/Text/ch001.xhtml",
+  "EPUB/Text/notes.xhtml"
+ ],
+ "structures-go": [
+  "EPUB/text/title_page.xhtml",
+  "EPUB/text/ch001.xhtml"
+ ]
+}

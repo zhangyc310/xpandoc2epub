@@ -1,0 +1,30 @@
+{
+  "id": "COLOR-13",
+  "input": "tests/fixtures/COLOR-13/source-reader-color-with-image.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "direct red text plus 1x1 image; source vs reader color modes",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "red-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "sourceColorVal": "FF0000",
+    "modes": {
+      "source": {
+        "sourceDataUnchanged": true,
+        "cssMayUseSourceRgb": true
+      },
+      "reader": {
+        "sourceDataUnchanged": true,
+        "usesReaderColorPolicy": true
+      }
+    },
+    "imageMustNotBeInvertedOrFiltered": true
+  }
+}

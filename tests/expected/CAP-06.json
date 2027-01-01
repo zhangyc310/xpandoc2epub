@@ -1,0 +1,27 @@
+{
+  "id": "CAP-06",
+  "input": "tests/fixtures/CAP-06/sz-and-szcs.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "same run declares sz=24 and szCs=28 independently",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "dual-size-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "DualSize",
+    "sourceSizeHalfPoints": "24",
+    "sourceSizeCsHalfPoints": "28",
+    "sizeFieldsIndependent": true,
+    "missingFieldsMustNotBeZero": true,
+    "units": {
+      "sz": "half-points",
+      "szCs": "half-points"
+    }
+  }
+}

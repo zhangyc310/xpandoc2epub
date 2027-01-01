@@ -1,0 +1,21 @@
+{
+  "id": "COLOR-09",
+  "file": "undeclared-color-inherits.docx",
+  "variable": "run declares no color; docDefaults 336699 so black/auto must not be invented",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "inherit-run": {
+      "sourceObjectId": "inherit-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "NoDirectColor",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    }
+  }
+}

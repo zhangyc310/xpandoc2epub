@@ -1,0 +1,54 @@
+{
+  "id": "COLOR-02",
+  "input": "tests/fixtures/COLOR-02/color-cascade-layers.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "docDefaults green, para red, char blue, direct black — one property at a time",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "from-defaults"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true
+  },
+  "expectByObjectId": {
+    "from-defaults": {
+      "effectiveColorRgb": "00AA00",
+      "provenance": {
+        "color": {
+          "layer": "docDefaults"
+        }
+      }
+    },
+    "from-para": {
+      "effectiveColorRgb": "FF0000",
+      "provenance": {
+        "color": {
+          "layer": "paragraph-style",
+          "styleId": "ParaRed"
+        }
+      }
+    },
+    "from-char": {
+      "effectiveColorRgb": "0000FF",
+      "provenance": {
+        "color": {
+          "layer": "character-style",
+          "styleId": "CharBlue"
+        }
+      }
+    },
+    "from-direct": {
+      "effectiveColorRgb": "000000",
+      "provenance": {
+        "color": {
+          "layer": "direct-run"
+        }
+      }
+    }
+  }
+}

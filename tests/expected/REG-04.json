@@ -1,0 +1,28 @@
+{
+  "id": "REG-04",
+  "input": "tests/fixtures/REG-04/inline-fraction-spaces.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "inline OMML fraction with surrounding spaces, punctuation, and a font span",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "before"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "Before",
+      "after"
+    ],
+    "astTypesInclude": [
+      "Math"
+    ],
+    "mathType": "InlineMath",
+    "mathCount": 1,
+    "surroundingWhitespaceKept": true
+  }
+}

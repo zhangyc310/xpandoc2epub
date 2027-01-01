@@ -1,0 +1,42 @@
+{
+  "id": "ST-07",
+  "input": "tests/fixtures/ST-07/paragraph-mark-30pt-body-12pt.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "pPr/rPr sz=60 (30pt); body run sz=24 (12pt)",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "body-direct"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "paragraphMark": {
+      "sourceSizeHalfPoints": "60",
+      "effectiveSizePt": 30,
+      "appliesTo": "paragraph-mark-glyph-only"
+    },
+    "mustNotCopyParagraphMarkOntoBody": true
+  },
+  "expectByObjectId": {
+    "body-direct": {
+      "sourceSizeHalfPoints": "24",
+      "effectiveSizePt": 12,
+      "effectiveColorRgb": "000000"
+    },
+    "body-no-rpr": {
+      "sourceSizeHalfPoints": null,
+      "effectiveSizePt": 12,
+      "provenance": {
+        "size": {
+          "layer": "docDefaults",
+          "sourceValue": "24"
+        }
+      },
+      "mustNotBe30pt": true
+    }
+  }
+}

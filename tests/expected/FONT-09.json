@@ -1,0 +1,30 @@
+{
+  "id": "FONT-09",
+  "input": "tests/fixtures/FONT-09/font-name-css-injection.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "font name contains quotes, semicolon, @import and url() CSS injection",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "evil-font-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "EscapedFamily",
+    "sourceFontAscii": "x\"; color:red;}@import url(https://evil.example/);body{background:url(javascript:alert(1))}/*",
+    "cssParserMustSeeSingleFontFamilyDeclaration": true,
+    "cssMustNotContain": [
+      "url(",
+      "@import",
+      "javascript:",
+      "expression(",
+      "background:"
+    ],
+    "noNewCssRules": true,
+    "noEventHandlers": true
+  }
+}

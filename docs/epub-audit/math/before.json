@@ -1,0 +1,39 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "470fc6ebb2e808b6d7f75d7fe93195b828a53b7217810b7833aee46e9459f58d",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "Math",
+      "engine": "js",
+      "inputSha256": "4cec9917d2714192a970769fce5a07fc7ef305b72ca1d5039302195435853a48",
+      "epubSha256": "4b8c0c4b9f3bbe7f29b29f7dbd2af770d4a2a040f219f32ebd57bc04b4bb5a92",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "Math",
+      "engine": "go",
+      "inputSha256": "4cec9917d2714192a970769fce5a07fc7ef305b72ca1d5039302195435853a48",
+      "epubSha256": "cae7d72f886f1a26c1b830f9708ec29b6febfa54ad96ee5096f1beeb2c35a041",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "matrix-and-integral",
+      "engine": "js",
+      "inputSha256": "f8be4fe23904d214b41f033033d3cf8276da5aa4fbb64f521921fa705090ca4e",
+      "epubSha256": "8d37b5aed47050fe98725f32ff302ad7e65f199c701883bd3c74bb27e4d8a1e2",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "matrix-and-integral",
+      "engine": "go",
+      "inputSha256": "f8be4fe23904d214b41f033033d3cf8276da5aa4fbb64f521921fa705090ca4e",
+      "epubSha256": "7b62d71b9ed35a8e03a1789398819a16ecf89e4eef3109e3798d26f652fb18c3",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

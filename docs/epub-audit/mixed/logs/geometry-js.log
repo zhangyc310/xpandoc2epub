@@ -1,0 +1,21 @@
+✔ hidden drawings do not leak their descriptions (72.318583ms)
+✔ labels belong to picture occurrences, including reused resources (17.776125ms)
+✔ chart title and data share an accessible SVG (36.24ms)
+✔ explicit tree and directed feedback (19.868583ms)
+✔ hyperlink does not shift rotation to next table image (13.801542ms)
+✔ one named graphic per fallback, never a structured success (19.303042ms)
+✔ unknown labels remain distinguishable from explicit decoration (13.978666ms)
+✔ scrolling inline matrix wrappers receive keyboard focus (20.251583ms)
+✔ SVG label fallback, explicit priority and note contexts (11.983291ms)
+✔ Word drawing click targets wrap only the two anchors and the textbox picture (11.63925ms)
+✔ top-and-bottom picture clears the preceding floats and centers its transformed child (8.73825ms)
+✔ group and canvas retain six independent clipped picture frames and composed transforms (10.747541ms)
+✔ mixed vector shapes and arrow endpoints inherit the picture group basis (10.605583ms)
+ℹ tests 13
+ℹ suites 0
+ℹ pass 13
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 340.157833

@@ -1,0 +1,445 @@
+From 05fa6466c1878dc734a308d5f2fb86867ca98386 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Fri, 11 Dec 2026 10:10:31 +0800
+Subject: [PATCH] feat(docx-fields): capture fields, webHidden, docVars,
+ docProps, and user bookmarks
+
+---
+ src/Text/Pandoc/Readers/Docx.hs              | 54 ++++++++++++++--
+ src/Text/Pandoc/Readers/Docx/Combine.hs      |  8 ++-
+ src/Text/Pandoc/Readers/Docx/Fields.hs       | 54 ++++++++++++++--
+ src/Text/Pandoc/Readers/Docx/Parse.hs        | 21 +++++++
+ src/Text/Pandoc/Readers/Docx/Parse/Styles.hs |  3 +
+ src/Text/Pandoc/Readers/Docx/StyleData.hs    | 66 +++++++++++++++++++-
+ 6 files changed, 193 insertions(+), 13 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index 0f9a422d7..fe3f4f3fa 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -609,7 +609,8 @@ parPartToInlines' (PlainOMath exps) =
+   return $ math $ writeTeX exps
+ parPartToInlines' (OMathPara exps) =
+   return $ displayMath $ writeTeX exps
+-parPartToInlines' (Field info children) =
++parPartToInlines' (Field info children) = do
++  extStyle <- asks (isEnabled Ext_docx_style_data . docxOptions)
+   case info of
+     HyperlinkField url ->
+       parPartToInlines' $ ExternalHyperLink url "" children
+@@ -620,10 +621,40 @@ parPartToInlines' (Field info children) =
+                           ++ maybe [] (\x -> [("yomi",x)]) (entryYomi ie)
+                           ++ [("bold","") | entryBold ie]
+                           ++ [("italic","") | entryItalic ie])) mempty
+-    PagerefField fieldAnchor True ->
+-      parPartToInlines' $ InternalHyperLink fieldAnchor "" children
+-    CrossrefField fieldAnchor True ->
+-      parPartToInlines' $ InternalHyperLink fieldAnchor "" children
++    PagerefField fieldAnchor True -> do
++      ils <- smushInlines <$> mapM parPartToInlines' children
++      let attr = if extStyle
++                 then ("", ["docx-field", "docx-field-pageref"],
++                       [("data-docx-field", "PAGEREF"), ("data-docx-ref-target", fieldAnchor)])
++                 else ("", [], [])
++      return $ linkWith attr ("#" <> fieldAnchor) "" ils
++    PagerefField fieldAnchor False | extStyle -> do
++      ils <- smushInlines <$> mapM parPartToInlines' children
++      return $ spanWith ("", ["docx-field", "docx-field-pageref"],
++        [("data-docx-field", "PAGEREF"), ("data-docx-ref-target", fieldAnchor)]) ils
++    CrossrefField fieldAnchor True -> do
++      ils <- smushInlines <$> mapM parPartToInlines' children
++      let attr = if extStyle
++                 then ("", ["docx-field", "docx-field-ref"],
++                       [("data-docx-field", "REF"), ("data-docx-ref-target", fieldAnchor)])
++                 else ("", [], [])
++      return $ linkWith attr ("#" <> fieldAnchor) "" ils
++    CrossrefField fieldAnchor False | extStyle -> do
++      ils <- smushInlines <$> mapM parPartToInlines' children
++      return $ spanWith ("", ["docx-field", "docx-field-ref"],
++        [("data-docx-field", "REF"), ("data-docx-ref-target", fieldAnchor)]) ils
++    TocField instr | extStyle -> do
++      ils <- smushInlines <$> mapM parPartToInlines' children
++      return $ spanWith ("", ["docx-field-toc"],
++        [("data-docx-field", "TOC"), ("data-docx-field-instr", instr)]) ils
++    IndexField instr | extStyle -> do
++      ils <- smushInlines <$> mapM parPartToInlines' children
++      return $ spanWith ("", ["docx-field-index"],
++        [("data-docx-field", "INDEX"), ("data-docx-field-instr", instr)]) ils
++    GenericField kind instr | extStyle -> do
++      ils <- smushInlines <$> mapM parPartToInlines' children
++      return $ spanWith ("", ["docx-field"],
++        [("data-docx-field", kind), ("data-docx-field-instr", instr)]) ils
+     EndNoteCite t -> do
+       formattedCite <- smushInlines <$> mapM parPartToInlines' children
+       opts <- asks docxOptions
+@@ -1062,6 +1093,15 @@ rewriteLink' l@(Link attr ils (T.uncons -> Just ('#',target), title)) = do
+     Nothing        -> do
+       modify $ \s -> s{docxAnchorSet = Set.insert target (docxAnchorSet s)}
+       return l
++rewriteLink' (Span (ident, classes, kvs) ils)
++  | any (`elem` classes) ["docx-field-ref", "docx-field-pageref"]
++  , Just target <- lookup "data-docx-ref-target" kvs = do
++      anchorMap <- gets docxAnchorMap
++      let resolved = fromMaybe target (M.lookup target anchorMap)
++      modify $ \st -> st{docxAnchorSet = Set.insert resolved (docxAnchorSet st)}
++      let kvs' = ("data-docx-ref-target", resolved)
++               : filter ((/= "data-docx-ref-target") . fst) kvs
++      return $ Span (ident, classes, kvs') ils
+ rewriteLink' il = return il
+ 
+ rewriteLinks :: PandocMonad m => [Block] -> DocxContext m [Block]
+@@ -1071,7 +1111,9 @@ removeOrphanAnchors'' :: PandocMonad m => Inline -> DocxContext m [Inline]
+ removeOrphanAnchors'' s@(Span (ident, classes, _) ils)
+   | "anchor" `elem` classes = do
+       anchorSet <- gets docxAnchorSet
+-      return $ if ident `Set.member` anchorSet
++      extStyle <- asks (isEnabled Ext_docx_style_data . docxOptions)
++      let isUserBookmark = extStyle && not (T.null ident) && not ("_" `T.isPrefixOf` ident)
++      return $ if ident `Set.member` anchorSet || isUserBookmark
+                then [s]
+                else ils
+ removeOrphanAnchors'' il = return [il]
+diff --git a/src/Text/Pandoc/Readers/Docx/Combine.hs b/src/Text/Pandoc/Readers/Docx/Combine.hs
+index 755acc5d1..2501bcf48 100644
+--- a/src/Text/Pandoc/Readers/Docx/Combine.hs
++++ b/src/Text/Pandoc/Readers/Docx/Combine.hs
+@@ -133,7 +133,13 @@ ilModifierAndInnards ils = case viewl $ unMany ils of
+     Subscript lst     -> Just (Modifier subscript, lst)
+     Link attr lst tgt -> Just (Modifier $ uncurry (linkWith attr) tgt, lst)
+     Span attr@(_, classes, _) lst
+-      | not (any (`elem` classes) ["docx-drawing-obj", "docx-txbx-p"])
++      | not (any (`elem` classes)
++              [ "docx-drawing-obj"
++              , "docx-txbx-p"
++              , "docx-field"
++              , "docx-field-toc"
++              , "docx-field-index"
++              ])
+       -> Just (AttrModifier spanWith attr, lst)
+     _                 -> Nothing
+   _ -> Nothing
+diff --git a/src/Text/Pandoc/Readers/Docx/Fields.hs b/src/Text/Pandoc/Readers/Docx/Fields.hs
+index 89bba8814..6c589e5dd 100644
+--- a/src/Text/Pandoc/Readers/Docx/Fields.hs
++++ b/src/Text/Pandoc/Readers/Docx/Fields.hs
+@@ -37,6 +37,9 @@ data FieldInfo = HyperlinkField URL
+                | PagerefField Anchor Bool
+                | CrossrefField Anchor Bool
+                | IndexrefField IndexEntry
++               | TocField T.Text
++               | IndexField T.Text
++               | GenericField T.Text T.Text
+                | CslCitation T.Text
+                | CslBibliography
+                | EndNoteCite T.Text
+@@ -52,18 +55,56 @@ parseFieldInfo = parse fieldInfo ""
+ fieldInfo :: Parser FieldInfo
+ fieldInfo = do
+   spaces
+-  hyperlink
++  try hyperlink
+     <|>
+-    pageref
++    try pageref
+     <|>
+-    indexref
++    try indexref
+     <|>
+-    crossref
++    try crossref
+     <|>
+-    addIn
++    try addIn
++    <|>
++    try tocField
++    <|>
++    try indexField
++    <|>
++    try formulaField
++    <|>
++    try genericField
+     <|>
+     return UnknownField
+ 
++keywordBoundary :: Parser ()
++keywordBoundary = void (lookAhead space) <|> eof
++
++tocField :: Parser FieldInfo
++tocField = do
++  raw <- getInput
++  _ <- string "TOC" <* keywordBoundary
++  return $ TocField (T.strip raw)
++
++indexField :: Parser FieldInfo
++indexField = do
++  raw <- getInput
++  _ <- string "INDEX" <* keywordBoundary
++  return $ IndexField (T.strip raw)
++
++formulaField :: Parser FieldInfo
++formulaField = do
++  raw <- getInput
++  _ <- char '='
++  return $ GenericField "=" (T.strip raw)
++
++genericField :: Parser FieldInfo
++genericField = do
++  raw <- getInput
++  c <- letter
++  rest <- many (alphaNum <|> char '_')
++  keywordBoundary
++  let kw = T.toUpper $ T.pack (c : rest)
++  return $ GenericField kw (T.strip raw)
++
+ addIn :: Parser FieldInfo
+ addIn = do
+   string "ADDIN"
+@@ -138,6 +179,7 @@ fieldSwitch = try $ do
+ pageref :: Parser FieldInfo
+ pageref = do
+   string "PAGEREF"
++  keywordBoundary
+   spaces
+   farg <- fieldArgument
+   switches <- many fieldSwitch
+@@ -147,6 +189,7 @@ pageref = do
+ crossref :: Parser FieldInfo
+ crossref = do
+   string "REF"
++  keywordBoundary
+   spaces
+   farg <- fieldArgument
+   switches <- many fieldSwitch
+@@ -157,6 +200,7 @@ crossref = do
+ indexref :: Parser FieldInfo
+ indexref = do
+   string "XE"
++  keywordBoundary
+   spaces
+   farg <- fieldArgument
+   switches <- spaces *> many fieldSwitch
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 9036b091d..c16744dcc 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -468,6 +468,7 @@ leftBiasedMergeRunStyle a b = RunStyle
+     , isRTL = isRTL a <|> isRTL b
+     , isForceCTL = isForceCTL a <|> isForceCTL b
+     , isVanish = isVanish a <|> isVanish b
++    , isWebHidden = isWebHidden a <|> isWebHidden b
+     , isCaps = isCaps a <|> isCaps b
+     , isShadow = isShadow a <|> isShadow b
+     , isOutline = isOutline a <|> isOutline b
+@@ -1426,6 +1427,26 @@ elemToParPart ns element
+         FldCharOpen : ancestors | fldCharType == "separate" -> do
+           modify $ \st -> st {stateFldCharState = FldCharContent UnknownField [] : ancestors}
+           return []
++        -- Nested field inside the instruction of an enclosing field (e.g.
++        -- { IF { = 2+2 } > 3 ... }): discard its cached value and keep outer instruction.
++        FldCharFieldInfo _ : FldCharFieldInfo outerT : ancestors | fldCharType == "end" -> do
++          modify $ \st -> st {stateFldCharState = FldCharFieldInfo outerT : ancestors}
++          return []
++        FldCharFieldInfo _ : FldCharOpen : ancestors | fldCharType == "end" -> do
++          modify $ \st -> st {stateFldCharState = FldCharOpen : ancestors}
++          return []
++        FldCharOpen : FldCharFieldInfo outerT : ancestors | fldCharType == "end" -> do
++          modify $ \st -> st {stateFldCharState = FldCharFieldInfo outerT : ancestors}
++          return []
++        FldCharOpen : FldCharOpen : ancestors | fldCharType == "end" -> do
++          modify $ \st -> st {stateFldCharState = FldCharOpen : ancestors}
++          return []
++        FldCharContent _ _ : FldCharFieldInfo outerT : ancestors | fldCharType == "end" -> do
++          modify $ \st -> st {stateFldCharState = FldCharFieldInfo outerT : ancestors}
++          return []
++        FldCharContent _ _ : FldCharOpen : ancestors | fldCharType == "end" -> do
++          modify $ \st -> st {stateFldCharState = FldCharOpen : ancestors}
++          return []
+         -- Some fields have no content, e.g. index XE:
+         FldCharFieldInfo t : ancestors | fldCharType == "end" -> do
+           modify $ \st -> st {stateFldCharState = ancestors}
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+index 9aba24c5e..324201fe7 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+@@ -188,6 +188,7 @@ data RunStyle = RunStyle { isBold         :: Maybe Bool
+                          , isRTL          :: Maybe Bool
+                          , isForceCTL     :: Maybe Bool
+                          , isVanish       :: Maybe Bool
++                         , isWebHidden    :: Maybe Bool
+                          , isCaps         :: Maybe Bool
+                          , isShadow       :: Maybe Bool
+                          , isOutline      :: Maybe Bool
+@@ -243,6 +244,7 @@ defaultRunStyle = RunStyle { isBold = Nothing
+                            , isRTL = Nothing
+                            , isForceCTL = Nothing
+                            , isVanish = Nothing
++                           , isWebHidden = Nothing
+                            , isCaps = Nothing
+                            , isShadow = Nothing
+                            , isOutline = Nothing
+@@ -420,6 +422,7 @@ elemToRunStyle ns element parentStyle
+       , isRTL = checkOnOffWml ns rPr "rtl"
+       , isForceCTL = checkOnOffWml ns rPr "cs"
+       , isVanish = checkOnOffWml ns rPr "vanish"
++      , isWebHidden = checkOnOffWml ns rPr "webHidden"
+       , isCaps = checkOnOffWml ns rPr "caps"
+       , isShadow = checkOnOffWml ns rPr "shadow"
+       , isOutline = checkOnOffWml ns rPr "outline"
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index ebc954a4e..1bd1f4c0e 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -24,6 +24,7 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , ThemeFontSlot(..)
+   , ThemeFontScheme(..)
+   , SettingsSource(..)
++  , DocPropsSource(..)
+   , NumberingLevelRPr(..)
+   , NumberingLevelDef(..)
+   , NumberingAbstractDef(..)
+@@ -168,6 +169,17 @@ data SettingsSource = SettingsSource
+   , ssClrMap             :: [(Text, Text)]
+   , ssDefaultTabStop     :: Maybe Text
+   , ssCharSpacingControl :: Maybe Text
++  , ssDocVars            :: [(Text, Text)]
++  } deriving (Show, Eq)
++
++data DocPropsSource = DocPropsSource
++  { dpPart     :: Text
++  , dpTitle    :: Maybe Text
++  , dpSubject  :: Maybe Text
++  , dpCreator  :: Maybe Text
++  , dpKeywords :: Maybe Text
++  , dpCreated  :: Maybe Text
++  , dpModified :: Maybe Text
+   } deriving (Show, Eq)
+ 
+ data ParaIndent = ParaIndent
+@@ -508,6 +520,7 @@ data StyleSourceDoc = StyleSourceDoc
+   , ssdStyles         :: [StyleGraphEntry]
+   , ssdTheme          :: Maybe ThemeSource
+   , ssdSettings       :: Maybe SettingsSource
++  , ssdDocProps       :: Maybe DocPropsSource
+   , ssdPageLayout     :: Maybe PageLayoutSource
+   , ssdBackground     :: Maybe DocBackgroundSource
+   , ssdSections       :: [SectionSource]
+@@ -526,6 +539,7 @@ emptyStyleSourceDoc = StyleSourceDoc
+   , ssdStyles         = []
+   , ssdTheme          = Nothing
+   , ssdSettings       = Nothing
++  , ssdDocProps       = Nothing
+   , ssdPageLayout     = Nothing
+   , ssdBackground     = Nothing
+   , ssdSections       = []
+@@ -587,6 +601,7 @@ directRPrKVs rs =
+   optBool "data-docx-bold" (isBold rs) ++
+   optBool "data-docx-italic" (isItalic rs) ++
+   optBool "data-docx-vanish" (isVanish rs) ++
++  optBool "data-docx-web-hidden" (isWebHidden rs) ++
+   optBool "data-docx-caps" (isCaps rs) ++
+   optBool "data-docx-dstrike" (isDoubleStrike rs) ++
+   opt "data-docx-u" (rUnderline rs) ++
+@@ -703,6 +718,7 @@ styleSourceToMetaValue doc conflict =
+     [ ("styles", MetaList $ map styleEntryToMeta (ssdStyles doc)) ] ++
+     maybeToList (fmap (\t -> ("theme", themeToMeta t)) (ssdTheme doc)) ++
+     maybeToList (fmap (\s -> ("settings", settingsToMeta s)) (ssdSettings doc)) ++
++    maybeToList (fmap (\dp -> ("doc-props", docPropsToMeta dp)) (ssdDocProps doc)) ++
+     maybeToList (fmap (\pl -> ("page-layout", pageLayoutToMeta pl)) (ssdPageLayout doc)) ++
+     maybeToList (fmap (\bg -> ("background", docBackgroundToMeta bg)) (ssdBackground doc)) ++
+     [ ("sections", MetaList $ map sectionToMeta (ssdSections doc))
+@@ -889,6 +905,7 @@ rPrToMeta rs =
+     optBM "bold" (isBold rs) ++
+     optBM "italic" (isItalic rs) ++
+     optBM "vanish" (isVanish rs) ++
++    optBM "webHidden" (isWebHidden rs) ++
+     optBM "caps" (isCaps rs) ++
+     optBM "dstrike" (isDoubleStrike rs) ++
+     optM "u" (rUnderline rs) ++
+@@ -1149,7 +1166,21 @@ settingsToMeta s =
+         [ (k, MetaString v) | (k, v) <- ssClrMap s ])
+     | not (null (ssClrMap s)) ] ++
+     optM "defaultTabStop" (ssDefaultTabStop s) ++
+-    optM "characterSpacingControl" (ssCharSpacingControl s)
++    optM "characterSpacingControl" (ssCharSpacingControl s) ++
++    [ ("docVars", MetaMap $ M.fromList
++        [ (k, MetaString v) | (k, v) <- ssDocVars s ])
++    | not (null (ssDocVars s)) ]
++
++docPropsToMeta :: DocPropsSource -> MetaValue
++docPropsToMeta dp =
++  MetaMap $ M.fromList $
++    [ ("part", MetaString (dpPart dp)) ] ++
++    optM "title" (dpTitle dp) ++
++    optM "subject" (dpSubject dp) ++
++    optM "creator" (dpCreator dp) ++
++    optM "keywords" (dpKeywords dp) ++
++    optM "created" (dpCreated dp) ++
++    optM "modified" (dpModified dp)
+ 
+ numberingToMeta :: NumberingLevelRPr -> MetaValue
+ numberingToMeta n =
+@@ -1281,6 +1312,7 @@ extractBaseStyleSource archive docXmlPath =
+         parseStylesPart archive stylesPath
+       theme = themePath >>= parseThemePart archive
+       settings = parseSettingsPart archive settingsPath
++      docProps = parseDocPropsPart archive
+       pageLayout = parsePageLayout archive docXmlPath
+       docBg = parseDocBackground archive docXmlPath
+       sections = parseSections archive docXmlPath
+@@ -1295,6 +1327,7 @@ extractBaseStyleSource archive docXmlPath =
+        , ssdStyles         = styles
+        , ssdTheme          = theme
+        , ssdSettings       = settings
++       , ssdDocProps       = docProps
+        , ssdPageLayout     = pageLayout
+        , ssdBackground     = docBg
+        , ssdSections       = sections
+@@ -1709,14 +1742,45 @@ parseSettingsPart archive (Just fp) = do
+       clrPairs = maybe [] (clrMapAttrs ns) clrEl
+       defTabStop = wmlChild ns "defaultTabStop" root >>= wmlAttr ns "val"
+       charSpCtrl = wmlChild ns "characterSpacingControl" root >>= wmlAttr ns "val"
++      docVarsEl = wmlChild ns "docVars" root
++      docVars = maybe [] (\dv -> mapMaybe (\e -> do
++                  k <- wmlAttr ns "name" e
++                  v <- wmlAttr ns "val" e
++                  return (k, v)) (findWmlChildren "docVar" dv ++ filter (not . isWmlElem "docVar") (findChildrenByName ns "w" "docVar" dv))) docVarsEl
+   return $ SettingsSource
+     { ssPart = T.pack fp
+     , ssThemeFontLang = lang
+     , ssClrMap = clrPairs
+     , ssDefaultTabStop = defTabStop
+     , ssCharSpacingControl = charSpCtrl
++    , ssDocVars = docVars
+     }
+ 
++parseDocPropsPart :: Archive -> Maybe DocPropsSource
++parseDocPropsPart archive =
++  let fp = case lookupRelTarget archive "" "package" "relationships/metadata/core-properties"
++             <|> lookupRelTarget archive "" "officeDocument" "relationships/metadata/core-properties" of
++             Just p  -> p
++             Nothing -> "docProps/core.xml"
++  in case archiveElement archive fp of
++       Nothing -> Nothing
++       Just root ->
++         let childTxt nm =
++               case find (\e -> qName (elName e) == nm) (elChildren root) of
++                 Just el ->
++                   let t = T.strip (strContent el)
++                   in if T.null t then Nothing else Just t
++                 Nothing -> Nothing
++         in Just $ DocPropsSource
++              { dpPart = T.pack fp
++              , dpTitle = childTxt "title"
++              , dpSubject = childTxt "subject"
++              , dpCreator = childTxt "creator"
++              , dpKeywords = childTxt "keywords"
++              , dpCreated = childTxt "created"
++              , dpModified = childTxt "modified"
++              }
++
+ clrMapAttrs :: NameSpaces -> Element -> [(Text, Text)]
+ clrMapAttrs ns el =
+   let keys = [ "bg1","t1","bg2","t2"
+-- 
+2.39.5 (Apple Git-154)
+

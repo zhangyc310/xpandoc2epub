@@ -1,0 +1,1238 @@
+{
+ "empty-go-body-320-100.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   17,
+   64,
+   350
+  ]
+ },
+ "empty-go-body-320-125.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   65,
+   69,
+   390
+  ]
+ },
+ "empty-go-body-320-150.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   76,
+   81,
+   429
+  ]
+ },
+ "empty-go-body-320-200.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   103,
+   105,
+   510
+  ]
+ },
+ "empty-go-body-390-100.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   17,
+   64,
+   350
+  ]
+ },
+ "empty-go-body-390-125.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   65,
+   69,
+   390
+  ]
+ },
+ "empty-go-body-390-150.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   76,
+   81,
+   429
+  ]
+ },
+ "empty-go-body-390-200.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   103,
+   105,
+   510
+  ]
+ },
+ "empty-go-body-768-100.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   17,
+   64,
+   350
+  ]
+ },
+ "empty-go-body-768-125.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   65,
+   69,
+   390
+  ]
+ },
+ "empty-go-body-768-150.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   76,
+   81,
+   429
+  ]
+ },
+ "empty-go-body-768-200.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   103,
+   105,
+   510
+  ]
+ },
+ "empty-js-body-320-100.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-320-125.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-320-150.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-320-200.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-390-100.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-390-125.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-390-150.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-390-200.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-768-100.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-768-125.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-768-150.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "empty-js-body-768-200.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-body-320-100.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   125,
+   57,
+   427
+  ]
+ },
+ "override-go-body-320-125.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   159,
+   69,
+   489
+  ]
+ },
+ "override-go-body-320-150.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   189,
+   81,
+   546
+  ]
+ },
+ "override-go-body-320-200.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   253,
+   105,
+   664
+  ]
+ },
+ "override-go-body-390-100.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   125,
+   57,
+   427
+  ]
+ },
+ "override-go-body-390-125.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   159,
+   69,
+   489
+  ]
+ },
+ "override-go-body-390-150.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   189,
+   81,
+   546
+  ]
+ },
+ "override-go-body-390-200.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   253,
+   105,
+   664
+  ]
+ },
+ "override-go-body-768-100.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   125,
+   57,
+   427
+  ]
+ },
+ "override-go-body-768-125.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   159,
+   69,
+   489
+  ]
+ },
+ "override-go-body-768-150.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   189,
+   81,
+   546
+  ]
+ },
+ "override-go-body-768-200.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   253,
+   105,
+   664
+  ]
+ },
+ "override-go-cover-320-100.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-320-125.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-320-150.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-320-200.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-390-100.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-390-125.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-390-150.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-390-200.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-768-100.png": {
+  "before": [
+   768,
+   1025
+  ],
+  "after": [
+   768,
+   1025
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-768-125.png": {
+  "before": [
+   768,
+   1027
+  ],
+  "after": [
+   768,
+   1027
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-768-150.png": {
+  "before": [
+   768,
+   1028
+  ],
+  "after": [
+   768,
+   1028
+  ],
+  "changedBox": null
+ },
+ "override-go-cover-768-200.png": {
+  "before": [
+   768,
+   1031
+  ],
+  "after": [
+   768,
+   1031
+  ],
+  "changedBox": null
+ },
+ "override-js-body-320-100.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-320-125.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-320-150.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-320-200.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-390-100.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-390-125.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-390-150.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-390-200.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-768-100.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-768-125.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-768-150.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-body-768-200.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-320-100.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-320-125.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-320-150.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-320-200.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-390-100.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-390-125.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-390-150.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-390-200.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-768-100.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-768-125.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-768-150.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "override-js-cover-768-200.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-go-body-320-100.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   125,
+   57,
+   427
+  ]
+ },
+ "海岸-go-body-320-125.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   159,
+   69,
+   489
+  ]
+ },
+ "海岸-go-body-320-150.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   189,
+   81,
+   546
+  ]
+ },
+ "海岸-go-body-320-200.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": [
+   8,
+   253,
+   105,
+   664
+  ]
+ },
+ "海岸-go-body-390-100.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   125,
+   57,
+   427
+  ]
+ },
+ "海岸-go-body-390-125.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   159,
+   69,
+   489
+  ]
+ },
+ "海岸-go-body-390-150.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   189,
+   81,
+   546
+  ]
+ },
+ "海岸-go-body-390-200.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": [
+   8,
+   253,
+   105,
+   664
+  ]
+ },
+ "海岸-go-body-768-100.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   125,
+   57,
+   427
+  ]
+ },
+ "海岸-go-body-768-125.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   159,
+   69,
+   489
+  ]
+ },
+ "海岸-go-body-768-150.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   189,
+   81,
+   546
+  ]
+ },
+ "海岸-go-body-768-200.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": [
+   8,
+   253,
+   105,
+   664
+  ]
+ },
+ "海岸-js-body-320-100.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-320-125.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-320-150.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-320-200.png": {
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-390-100.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-390-125.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-390-150.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-390-200.png": {
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-768-100.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-768-125.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-768-150.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ },
+ "海岸-js-body-768-200.png": {
+  "before": [
+   768,
+   844
+  ],
+  "after": [
+   768,
+   844
+  ],
+  "changedBox": null
+ }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "COLOR-13",
+  "file": "source-reader-color-with-image.docx",
+  "variable": "direct red text plus 1x1 image; source vs reader color modes",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "red-run": {
+      "sourceObjectId": "red-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "SourceRed",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    },
+    "pixel": {
+      "sourceObjectId": "pixel",
+      "part": "word/media/pixel.png",
+      "paraIndex": 1,
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

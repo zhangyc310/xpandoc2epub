@@ -1,0 +1,333 @@
+item,property,differentCharacters,firstRun,js,go
+C01-01,fontFamily,240,C01-01,"Arial, 黑体, ""Times New Roman""",Arial
+C01-02,fontFamily,193,C01-02,"Arial, 黑体, ""Times New Roman""",Arial
+C01-02,textAlign,161,初号,justify,start
+C01-03,fontFamily,405,C01-03,"Arial, 黑体, ""Times New Roman""",Arial
+C01-03,textDecorationLine,37,永和九年，岁在癸丑。,underline,none
+C01-04,fontFamily,115,C01-04,"Arial, 黑体, ""Times New Roman""",Arial
+C01-04,textDecorationLine,37,永和九年，岁在癸丑。,line-through,none
+C01-05,fontFamily,68,C01-05,"Arial, 黑体, ""Times New Roman""",Arial
+C01-05,textAlign,28,水分子,justify,start
+C01-06,fontFamily,151,C01-06,"Arial, 黑体, ""Times New Roman""",Arial
+C01-06,display,18,缩放文字,inline,inline-block
+C01-06,marginRight,18,缩放文字,0px,64px
+C01-07,fontFamily,206,C01-07,"Arial, 黑体, ""Times New Roman""",Arial
+C01-08,fontFamily,110,C01-08,"Arial, 黑体, ""Times New Roman""",Arial
+C01-09,fontFamily,54,C01-09,"Arial, 黑体, ""Times New Roman""",Arial
+C01-10,fontFamily,55,C01-10,"Arial, 黑体, ""Times New Roman""",Arial
+C01-10,textAlign,33,下一句是隐藏文字，正常显示时不可见也,justify,start
+C01-11,fontFamily,74,C01-11,"Arial, 黑体, ""Times New Roman""",Arial
+C01-12,fontFamily,184,C01-12,"Arial, 黑体, ""Times New Roman""",Arial
+C01-13,fontFamily,177,C01-13,"Arial, 黑体, ""Times New Roman""",Arial
+C02-01,fontFamily,488,C02-01,"Arial, 黑体, ""Times New Roman""",Arial
+C02-01,textAlign,80,段落是版面排列的基本单位，对齐、缩进,justify,start
+C02-01,display,6,分散对齐短句,inline,block
+C02-02,fontFamily,523,C02-02,"Arial, 黑体, ""Times New Roman""",Arial
+C02-03,fontFamily,461,C02-03,"Arial, 黑体, ""Times New Roman""",Arial
+C02-03,textAlign,80,段落是版面排列的基本单位，对齐、缩进,justify,start
+C02-03,lineHeight,160,段落是版面排列的基本单位，对齐、缩进,27.68px,24px
+C02-04,fontFamily,197,C02-04,"Arial, 黑体, ""Times New Roman""",Arial
+C02-04,textAlign,10,普通段落（段前,justify,start
+C02-05,fontFamily,158,C02-05,"Arial, 黑体, ""Times New Roman""",Arial
+C02-05,textAlign,93,左对齐,justify,start
+C02-05,whiteSpace,83,左对齐,normal,nowrap
+C02-06,fontFamily,281,C02-06,"Arial, 黑体, ""Times New Roman""",Arial
+C02-06,textAlign,173,同一框内的第,justify,start
+C02-07,fontFamily,875,C02-07,"Arial, 黑体, ""Times New Roman""",Arial
+C02-07,textAlign,68,本探针跨,justify,start
+C02-08,fontFamily,351,C02-08,"Arial, 黑体, ""Times New Roman""",Arial
+C02-08,fontSize,2,春,57.6px,67.048px
+C02-08,display,2,春,inline,block
+C02-08,textAlign,300,春,justify,start
+C02-08,lineHeight,2,春,57.6px,56.9908px
+C02-08,float,1,春,none,left
+C02-09,fontFamily,574,C02-09,"Arial, 黑体, ""Times New Roman""",Arial
+C02-09,textAlign,71,他说：,justify,start
+C02-10,fontFamily,128,C02-10,"Arial, 黑体, ""Times New Roman""",Arial
+C02-10,textAlign,57,以下段落均为,justify,start
+C03-01,fontFamily,354,C03-01,"Arial, 黑体, ""Times New Roman""",Arial
+C03-01,fontSize,328,一级标题（标题,33.5232px,70.2378px
+C03-01,lineHeight,328,一级标题（标题,92.8593px,169.133px
+C03-01,textIndent,160,继承层级,32px,54.8576px
+C03-02,fontFamily,520,C03-02,"Arial, 黑体, ""Times New Roman""",Arial
+C03-02,fontSize,520,C03-02,18.2864px,47.7687px
+C03-02,lineHeight,520,C03-02,25.601px,82.7831px
+C03-03,fontFamily,141,C03-03,"Arial, 黑体, ""Times New Roman""",Arial
+C03-03,fontSize,141,C03-03,18.2864px,47.7687px
+C03-03,lineHeight,141,C03-03,25.601px,82.7831px
+C03-03,fontWeight,35,强调字符样式（加粗红色）,700,900
+C03-04,fontFamily,169,C03-04,"Arial, 黑体, ""Times New Roman""",Arial
+C03-04,fontSize,169,C03-04,18.2864px,47.7687px
+C03-04,lineHeight,169,C03-04,25.601px,82.7831px
+C03-04,fontWeight,6,地区,400,700
+C03-04,textAlign,75,地区,center,start
+C03-05,fontFamily,166,C03-05,"Arial, 黑体, ""Times New Roman""",Arial
+C03-05,fontSize,166,C03-05,18.2864px,47.7687px
+C03-05,lineHeight,166,C03-05,25.601px,82.7831px
+C03-05,fontWeight,6,保留样式格式,700,900
+C03-05,textIndent,57,段落样式加粗,36.5728px,45.7152px
+C04-01,fontFamily,85,C04-01,"Arial, 黑体, ""Times New Roman""",Arial
+C04-01,textAlign,61,1,justify,start
+C04-01,marginRight,27,1,6.4px,0px
+C04-01,whiteSpace,27,1,normal,nowrap
+C04-02,fontFamily,93,C04-02,"Arial, 黑体, ""Times New Roman""",Arial
+C04-02,textAlign,65,一、,justify,start
+C04-02,marginRight,25,一、,6.4px,0px
+C04-02,whiteSpace,25,一、,normal,nowrap
+C04-03,fontFamily,126,C04-03,"Arial, 黑体, ""Times New Roman""",Arial
+C04-03,fontSize,50,第1章,24.3808px,37.1515px
+C04-03,display,21,第1章,inline-block,block
+C04-03,lineHeight,50,第1章,34.1331px,52.012px
+C04-03,marginRight,21,第1章,9.75232px,0px
+C04-04,fontFamily,199,C04-04,"Arial, 黑体, ""Times New Roman""",Arial
+C04-04,fontSize,199,C04-04,18.2864px,27.8648px
+C04-04,lineHeight,199,C04-04,25.601px,39.0107px
+C04-04,marginRight,20,1.,6.4px,0px
+C04-04,whiteSpace,20,1.,normal,nowrap
+C04-05,fontFamily,162,C04-05,"Arial, 黑体, ""Times New Roman""",Arial
+C04-05,fontSize,162,C04-05,18.2864px,27.8648px
+C04-05,lineHeight,162,C04-05,25.601px,39.0107px
+C04-05,display,8,第一部分,inline-block,inline
+C04-05,marginRight,22,第一部分,6.4px,0px
+C04-05,whiteSpace,14,1.1,normal,nowrap
+C04-06,fontFamily,162,C04-06,"Arial, 黑体, ""Times New Roman""",Arial
+C04-06,fontSize,162,C04-06,18.2864px,27.8648px
+C04-06,lineHeight,162,C04-06,25.601px,39.0107px
+C04-06,marginRight,6,•,6.4px,0px
+C04-06,whiteSpace,6,•,normal,nowrap
+C04-07,fontFamily,478,C04-07,"Arial, 黑体, ""Times New Roman""",Arial
+C04-07,fontSize,478,C04-07,18.2864px,27.8648px
+C04-07,lineHeight,478,C04-07,25.601px,39.0107px
+C04-07,marginRight,16,1.,6.4px,0px
+C04-07,whiteSpace,8,1.,normal,nowrap
+C04-07,display,8,1.,inline-block,inline
+C04-07,textIndent,8,1.,0px,-56px
+C05-01,fontFamily,576,C05-01,"Arial, 黑体, ""Times New Roman""",Arial
+C05-01,textAlign,543,本探针跨,justify,start
+C05-02,fontFamily,684,C05-02,"Arial, 黑体, ""Times New Roman""",Arial
+C05-02,textAlign,654,上边距,justify,start
+C05-03,fontFamily,186,C05-03,"Arial, 黑体, ""Times New Roman""",Arial
+C05-03,textAlign,158,本探针跨,justify,start
+C05-04,fontFamily,735,C05-04,"Arial, 黑体, ""Times New Roman""",Arial
+C05-04,textAlign,706,本页依次为单栏标题、等宽两栏（带分隔,justify,start
+C05-05,fontFamily,489,C05-05,"Arial, 黑体, ""Times New Roman""",Arial
+C05-05,textAlign,465,公文版心：每行,justify,start
+C05-06,fontFamily,407,C05-06,"Arial, 黑体, ""Times New Roman""",Arial
+C05-06,textAlign,383,页面四周有边框：上、左为外粗内细的双,justify,start
+C05-07,fontFamily,865,C05-07,"Arial, 黑体, ""Times New Roman""",Arial
+C05-07,textAlign,845,本节开启行号：每行编号、每页重新开始,justify,start
+C05-08,fontFamily,291,C05-08,"Arial, 黑体, ""Times New Roman""",Arial
+C05-08,textAlign,267,本探针跨,justify,start
+C05-08,fontSize,4,内部资料,16px,70.4px
+C05-08,fontWeight,4,内部资料,700,400
+C05-08,color,4,内部资料,"rgb(0, 0, 0)","rgb(192, 192, 192)"
+C05-08,display,4,内部资料,inline-block,block
+C05-08,lineHeight,4,内部资料,17.6px,77.44px
+C05-08,whiteSpace,4,内部资料,normal,nowrap
+C05-09,fontFamily,532,C05-09,"Arial, 黑体, ""Times New Roman""",Arial
+C05-09,textAlign,498,本探针跨,justify,start
+C05-10,fontFamily,325,C05-10,"Arial, 黑体, ""Times New Roman""",Arial
+C05-10,textAlign,299,页面颜色为浅黄色（,justify,start
+C07-01,fontFamily,78,C07-01,"Arial, 黑体, ""Times New Roman""",Arial
+C07-01,textAlign,28,纵向合并,justify,start
+C07-02,fontFamily,732,C07-02,"Arial, 黑体, ""Times New Roman""",Arial
+C07-02,fontSize,42,本探针跨,15.9997px,16px
+C07-02,lineHeight,42,本探针跨,22.3995px,22.4px
+C07-02,fontWeight,21,序号,700,400
+C07-02,textAlign,660,序号,justify,start
+C07-03,fontFamily,768,C07-03,"Arial, 黑体, ""Times New Roman""",Arial
+C07-03,fontSize,33,本探针跨,15.9997px,16px
+C07-03,lineHeight,33,本探针跨,22.3995px,22.4px
+C07-03,textAlign,699,第,justify,start
+C07-04,fontFamily,105,C07-04,"Arial, 黑体, ""Times New Roman""",Arial
+C07-04,textAlign,81,外层单元格,justify,start
+C07-05,fontFamily,116,C07-05,"Arial, 黑体, ""Times New Roman""",Arial
+C07-05,fontSize,46,左上角单元格有左上到右下的斜线，,15.9997px,16px
+C07-05,lineHeight,46,左上角单元格有左上到右下的斜线，,22.3995px,22.4px
+C07-05,textAlign,30,研发部,justify,start
+C07-06,fontFamily,153,C07-06,"Arial, 黑体, ""Times New Roman""",Arial
+C07-06,textAlign,73,表格级单元格边距：上下,justify,start
+C07-06,fontSize,34,第二个表格行高至少,15.9997px,16px
+C07-06,lineHeight,34,第二个表格行高至少,22.3995px,22.4px
+C07-06,writingMode,11,旋转,sideways-rl,vertical-rl
+C07-07,fontFamily,280,C07-07,"Arial, 黑体, ""Times New Roman""",Arial
+C07-07,fontSize,95,固定列宽：表格宽,15.9997px,16px
+C07-07,lineHeight,95,固定列宽：表格宽,22.3995px,22.4px
+C07-07,textAlign,147,固定列宽,justify,start
+C07-08,fontFamily,634,C07-08,"Arial, 黑体, ""Times New Roman""",Arial
+C07-08,fontSize,44,第一个表格浮动于页边距右侧，下方段落,15.9997px,16px
+C07-08,lineHeight,44,第一个表格浮动于页边距右侧，下方段落,22.3995px,22.4px
+C07-08,textAlign,556,浮动表格,justify,start
+C07-09,fontFamily,157,C07-09,"Arial, 黑体, ""Times New Roman""",Arial
+C07-09,fontSize,47,单元格边框优先于表格边框；相邻单元格,15.9997px,16px
+C07-09,lineHeight,47,单元格边框优先于表格边框；相邻单元格,22.3995px,22.4px
+C07-09,textAlign,74,表格外框,justify,start
+C07-10,fontFamily,107,C07-10,"Arial, 黑体, ""Times New Roman""",Arial
+C07-10,fontSize,42,左对齐并左缩进,15.9997px,16px
+C07-10,lineHeight,42,左对齐并左缩进,22.3995px,22.4px
+C07-10,textAlign,35,左缩进,justify,start
+C07-11,fontFamily,166,C07-11,"Arial, 黑体, ""Times New Roman""",Arial
+C07-11,fontSize,44,网格,15.9997px,16px
+C07-11,lineHeight,44,网格,22.3995px,22.4px
+C07-11,textAlign,81,1-1,justify,start
+C08-01,fontFamily,120,C08-01,"Arial, 黑体, ""Times New Roman""",Arial
+C08-01,textAlign,94,行内小图,justify,start
+C08-02,fontFamily,978,C08-02,"Arial, 黑体, ""Times New Roman""",Arial
+C08-03,fontFamily,1228,C08-03,"Arial, 黑体, ""Times New Roman""",Arial
+C08-03,textAlign,1101,本页有五个浮动文本框，框内文字写明各,justify,start
+C08-04,fontFamily,136,C08-04,"Arial, 黑体, ""Times New Roman""",Arial
+C08-04,textAlign,43,判读：原图四角为左上红、右上绿、右下,justify,start
+C08-05,fontFamily,132,C08-05,"Arial, 黑体, ""Times New Roman""",Arial
+C08-05,textAlign,98,预设形状与填充、线条（形状均为嵌入型,justify,start
+C08-06,fontFamily,135,C08-06,"Arial, 黑体, ""Times New Roman""",Arial
+C08-06,textAlign,105,自由曲线、连接线与箭头（嵌入型）：,justify,start
+C08-07,fontFamily,133,C08-07,"Arial, 黑体, ""Times New Roman""",Arial
+C08-07,textAlign,121,嵌入型组合：矩形、椭圆、图片与一个嵌,justify,start
+C08-08,fontFamily,622,C08-08,"Arial, 黑体, ""Times New Roman""",Arial
+C08-08,textAlign,531,浮动文本框,justify,start
+C08-09,fontFamily,118,C08-09  SmartArt,"Arial, 黑体, ""Times New Roman""",Arial
+C08-09,textAlign,86,下方是,justify,start
+C08-10,fontFamily,90,C08-10,"Arial, 黑体, ""Times New Roman""",Arial
+C08-10,textAlign,68,艺术字（,justify,start
+C08-11,fontFamily,84,C08-11,"Arial, 黑体, ""Times New Roman""",Arial
+C08-11,textAlign,60,绘图画布内有三个流程图形状、两条箭头,justify,start
+C08-12,fontFamily,325,C08-12  VML,"Arial, 黑体, ""Times New Roman""",Arial
+C08-12,textAlign,243,以下对象使用旧式,justify,start
+C09-01,fontFamily,85,C09-01,"Arial, 黑体, ""Times New Roman""",Arial
+C09-01,textAlign,55,簇状柱形图：三个地区四个季度，蓝、橙,justify,start
+C09-02,fontFamily,96,C09-02,"Arial, 黑体, ""Times New Roman""",Arial
+C09-02,textAlign,66,带数据标记的折线图：访问量为蓝色实线,justify,start
+C09-03,fontFamily,77,C09-03,"Arial, 黑体, ""Times New Roman""",Arial
+C09-03,textAlign,49,饼图：四个扇区，标签为,justify,start
+C09-04,fontFamily,91,C09-04,"Arial, 黑体, ""Times New Roman""",Arial
+C09-04,textAlign,69,散点图：十个蓝色圆点观测值，橙色平滑,justify,start
+C10-01,fontFamily,246,C10-01,"Arial, 黑体, ""Times New Roman""",Arial
+C10-01,textDecorationLine,35,1,underline,none
+C10-01,textAlign,9,1,justify,start
+C10-01,fontSize,135,1,21.3328px,28.443px
+C10-01,display,12,1,inline-block,block
+C10-01,lineHeight,135,1,29.8659px,39.8202px
+C10-01,marginRight,12,1,8.53312px,0px
+C10-02,fontFamily,173,C10-02,"Arial, 黑体, ""Times New Roman""",Arial
+C10-02,fontSize,173,C10-02,18.2864px,26.5389px
+C10-02,lineHeight,173,C10-02,25.601px,37.1545px
+C10-02,display,4,2,inline-block,block
+C10-02,marginRight,4,2,8.53312px,0px
+C10-02,textAlign,26,名称,justify,start
+C10-03,fontFamily,162,C10-03,"Arial, 黑体, ""Times New Roman""",Arial
+C10-03,fontSize,162,C10-03,18.2864px,27.8653px
+C10-03,lineHeight,162,C10-03,25.601px,39.0115px
+C10-03,textDecorationLine,16,1.2,underline,none
+C10-04,fontFamily,538,C10-04,"Arial, 黑体, ""Times New Roman""",Arial
+C10-04,fontSize,538,C10-04,18.2864px,27.8653px
+C10-04,lineHeight,538,C10-04,25.601px,39.0115px
+C10-04,textDecorationLine,63,https://example.co,underline,none
+C10-05,fontFamily,360,C10-05,"Arial, 黑体, ""Times New Roman""",Arial
+C10-05,fontSize,360,C10-05,18.2864px,27.8653px
+C10-05,lineHeight,360,C10-05,25.601px,39.0115px
+C10-05,textAlign,257,域,justify,start
+C10-05,color,2,5,"rgb(0, 0, 0)","rgb(85, 85, 85)"
+C10-05,backgroundColor,2,5,"rgba(128, 128, 128, 0.1)","rgba(0, 0, 0, 0)"
+C10-05,paddingLeft,2,5,2.4px,0px
+C10-06,fontFamily,185,C10-06,"Arial, 黑体, ""Times New Roman""",Arial
+C10-06,fontSize,185,C10-06,18.2864px,27.8653px
+C10-06,lineHeight,185,C10-06,25.601px,39.0115px
+C10-06,textAlign,42,项目,justify,start
+C10-07,fontFamily,143,C10-07,"Arial, 黑体, ""Times New Roman""",Arial
+C10-07,fontSize,143,C10-07,18.2864px,27.8653px
+C10-07,lineHeight,143,C10-07,25.601px,39.0115px
+C10-07,backgroundColor,21,«,"rgba(70, 120, 134, 0.08)","rgba(0, 0, 0, 0)"
+C10-07,paddingLeft,21,«,4px,0px
+C10-07,borderTopStyle,21,«,dashed,none
+C10-07,borderLeftStyle,21,«,dashed,none
+C10-08,fontFamily,142,C10-08,"Arial, 黑体, ""Times New Roman""",Arial
+C10-08,fontSize,142,C10-08,18.2864px,27.8653px
+C10-08,lineHeight,142,C10-08,25.601px,39.0115px
+C10-08,whiteSpace,42,表格,normal,nowrap
+C11-01,fontFamily,739,C11-01,"Arial, 黑体, ""Times New Roman""",Arial
+C11-01,textAlign,697,本探针跨,justify,start
+C11-01,fontSize,5,①,13.3333px,13.28px
+C11-01,fontWeight,5,①,400,600
+C11-01,color,5,①,"rgb(36, 87, 181)","rgb(0, 105, 98)"
+C11-01,verticalAlign,5,①,baseline,super
+C11-01,lineHeight,5,①,18.6667px,0px
+C11-01,paddingLeft,5,①,0px,2.9216px
+C11-01,whiteSpace,5,①,normal,nowrap
+C11-02,fontFamily,1594,C11-02,"Arial, 黑体, ""Times New Roman""",Arial
+C11-02,textAlign,1562,本探针跨,justify,start
+C11-02,fontSize,2,1,13.3333px,13.28px
+C11-02,fontWeight,2,1,400,600
+C11-02,color,2,1,"rgb(36, 87, 181)","rgb(0, 105, 98)"
+C11-02,verticalAlign,2,1,baseline,super
+C11-02,lineHeight,2,1,18.6667px,0px
+C11-02,paddingLeft,2,1,0px,2.9216px
+C11-02,whiteSpace,2,1,normal,nowrap
+C11-03,fontFamily,366,C11-03,"Arial, 黑体, ""Times New Roman""",Arial
+C11-03,textAlign,315,文档设置中尾注位于,justify,start
+C11-03,fontSize,6,i,13.3333px,14.4px
+C11-03,fontWeight,6,i,400,600
+C11-03,color,6,i,"rgb(36, 87, 181)","rgb(0, 105, 98)"
+C11-03,verticalAlign,6,i,baseline,super
+C11-03,lineHeight,35,i,18.6667px,0px
+C11-03,paddingLeft,3,i,0px,3.168px
+C11-03,whiteSpace,3,i,normal,nowrap
+C11-03,marginRight,3,i,0px,4.816px
+C11-04,fontFamily,1316,C11-04,"Arial, 黑体, ""Times New Roman""",Arial
+C11-04,textAlign,1251,本探针跨,justify,start
+C11-04,fontSize,10,1,13.3333px,13.28px
+C11-04,fontWeight,10,1,400,600
+C11-04,color,10,1,"rgb(36, 87, 181)","rgb(0, 105, 98)"
+C11-04,verticalAlign,10,1,baseline,super
+C11-04,lineHeight,34,1,18.6667px,0px
+C11-04,paddingLeft,7,1,0px,2.9216px
+C11-04,whiteSpace,7,1,normal,nowrap
+C11-04,marginRight,3,iii,0px,4.816px
+C12-01,fontFamily,103,C12-01,"Arial, 黑体, ""Times New Roman""",Arial
+C12-02,fontFamily,93,C12-02,"Arial, 黑体, ""Times New Roman""",Arial
+C12-03,fontFamily,89,C12-03,"Arial, 黑体, ""Times New Roman""",Arial
+C12-03,textAlign,36,丙段：这是被移动的段落。,justify,start
+C12-04,fontFamily,79,C12-04,"Arial, 黑体, ""Times New Roman""",Arial
+C12-04,textAlign,24,项目,justify,start
+C12-05,fontFamily,87,C12-05,"Arial, 黑体, ""Times New Roman""",Arial
+C12-06,fontFamily,144,C12-06,"Arial, 黑体, ""Times New Roman""",Arial
+C12-06,textAlign,95,四位审阅者在同一段落留下修订与批注，,justify,start
+C13-01,fontFamily,165,C13-01,"Arial, 黑体, ""Times New Roman""",Arial
+C13-01,textAlign,141,质能方程,justify,start
+C13-02,fontFamily,161,C13-02,"Arial, 黑体, ""Times New Roman""",Arial
+C13-02,textAlign,127,显示公式（独立成段，居中）：,justify,start
+C13-02,whiteSpace,55,F,normal,nowrap
+C13-03,fontFamily,191,C13-03,"Arial, 黑体, ""Times New Roman""",Arial
+C13-03,textAlign,157,x,center,start
+C13-04,fontFamily,193,C13-04,"Arial, 黑体, ""Times New Roman""",Arial
+C13-04,textAlign,163,三阶矩阵（方括号）：,justify,start
+C13-05,fontFamily,214,C13-05,"Arial, 黑体, ""Times New Roman""",Arial
+C13-05,textAlign,182,∫,center,start
+C13-06,fontFamily,141,C13-06,"Arial, 黑体, ""Times New Roman""",Arial
+C13-06,textAlign,98,本探针仅检验旧式公式对象（,justify,start
+C14-01,fontFamily,106,C14-01,"Arial, 黑体, ""Times New Roman""",Arial
+C14-01,display,51,拼,inline,ruby
+C14-02,fontFamily,61,C14-02,"Arial, 黑体, ""Times New Roman""",Arial
+C14-03,fontFamily,98,C14-03,"Arial, 黑体, ""Times New Roman""",Arial
+C14-04,fontFamily,98,C14-04,"Arial, 黑体, ""Times New Roman""",Arial
+C14-05,fontFamily,60,C14-05,"Arial, 黑体, ""Times New Roman""",Arial
+C14-06,fontFamily,234,C14-06,"Arial, 黑体, ""Times New Roman""",Arial
+C14-06,textAlign,124,整节竖排：本节文字方向为自上而下、从,justify,start
+C15-01,fontFamily,104,C15-01,"Arial, 黑体, ""Times New Roman""",Arial
+C15-02,fontFamily,92,C15-02,"Arial, 黑体, ""Times New Roman""",Arial
+C15-02,textAlign,25,姓名,justify,start
+C15-03,fontFamily,104,C15-03,"Arial, 黑体, ""Times New Roman""",Arial
+C15-04,fontFamily,125,C15-04,"Arial, 黑体, ""Times New Roman""",Arial
+C15-05,fontFamily,178,C15-05,"Arial, 黑体, ""Times New Roman""",Arial
+C16-01,fontFamily,140,C16-01,"Arial, 黑体, ""Times New Roman""",Arial
+C16-01,textAlign,87,下面两段为从右到左段落（段落方向,justify,start
+C16-02,fontFamily,198,C16-02,"Arial, 黑体, ""Times New Roman""",Arial
+C16-03,fontFamily,64,C16-03,"Arial, 黑体, ""Times New Roman""",Arial
+C16-03,textAlign,45,印地语（天城文，连字与元音符号应正确,justify,start
+C17-01,fontFamily,167,C17-01,"Arial, 黑体, ""Times New Roman""",Arial
+C17-02,fontFamily,246,C17-02,"Arial, 黑体, ""Times New Roman""",Arial
+C17-02,textDecorationLine,11,带下划线的文字后有空格,underline,none
+C17-02,textAlign,60,表格中按兼容规则调整行高（,justify,start
+C17-03,fontFamily,146,C17-03,"Arial, 黑体, ""Times New Roman""",Arial
+C17-03,textAlign,79,标题,justify,start
+C17-04,fontFamily,230,C17-04,"Arial, 黑体, ""Times New Roman""",Arial
+C17-04,textAlign,90,强调文字颜色,justify,start

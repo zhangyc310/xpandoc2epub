@@ -1,0 +1,561 @@
+From eff6553c383900bf8042904ed6e65c93d66d78b0 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Thu, 10 Dec 2026 06:42:12 +0800
+Subject: [PATCH] Extract structured OOXML table formatting metadata and pad
+ gridAfter alignments
+
+---
+ src/Text/Pandoc/Readers/Docx.hs           |  21 ++-
+ src/Text/Pandoc/Readers/Docx/Parse.hs     | 134 +++++++++++++-
+ src/Text/Pandoc/Readers/Docx/StyleData.hs | 203 ++++++++++++++++++++--
+ 3 files changed, 334 insertions(+), 24 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index 817144b91..ce40b14ec 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -908,9 +908,9 @@ bodyPartToBlocks' (Captioned parstyle parparts bpart) = do
+           -> toCaptioned attr' bls'
+         _ -> captContents
+   pure $ toCaptioned nullAttr (toList bs)
+-bodyPartToBlocks' (Tbl _ _ _ _ []) =
++bodyPartToBlocks' (Tbl _ _ _ _ _ []) =
+   return mempty
+-bodyPartToBlocks' (Tbl mbsty cap grid look parts) = do
++bodyPartToBlocks' (Tbl tid mbsty cap grid look parts) = do
+   let fullCaption = if T.null cap then mempty else plain (text cap)
+   let shortCaption = if T.null cap then Nothing else Just (toList (text cap))
+       cap' = caption shortCaption fullCaption
+@@ -919,6 +919,9 @@ bodyPartToBlocks' (Tbl mbsty cap grid look parts) = do
+   headerCells <- rowsToRows hdr
+   bodyCells <- rowsToRows rows
+ 
++  extStylesEnabled <- asks (isEnabled Ext_styles . docxOptions)
++  extStyleData <- asks (isEnabled Ext_docx_style_data . docxOptions)
++
+   let widths = map (\n -> if n == 0
+                              then ColWidthDefault
+                              else ColWidth n) grid
+@@ -930,12 +933,14 @@ bodyPartToBlocks' (Tbl mbsty cap grid look parts) = do
+       alignments = take numcols $
+                    case rows ++ hdr of
+                      [] -> repeat Pandoc.AlignDefault
+-                     r : _ -> getAlignments r
+-
+-  extStylesEnabled <- asks (isEnabled Ext_styles . docxOptions)
+-  let attr = case mbsty of
+-                Just sty | extStylesEnabled -> ("", [], [("custom-style", sty)])
+-                _ -> nullAttr
++                     r : _ ->
++                       if extStyleData
++                          then getAlignments r ++ repeat Pandoc.AlignDefault
++                          else getAlignments r
++
++  let baseKvs = [ ("custom-style", sty) | Just sty <- [mbsty], extStylesEnabled ]
++             ++ [ ("data-docx-table-id", "tbl" <> T.pack (show tid)) | extStyleData ]
++      attr = if null baseKvs then nullAttr else ("", [], baseKvs)
+   return $ compactifyTable
+          $ tableWith attr cap'
+                  (zip alignments widths)
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 41cee8bb9..344d556ea 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -64,15 +64,21 @@ import Text.Pandoc.Readers.Docx.Parse.Styles
+ import Text.Pandoc.Readers.Docx.StyleData
+     ( SourceContext(..)
+     , StyleSourceDoc
++    , TableCellSource(..)
+     , TableContext(..)
++    , TableRowSource(..)
++    , TableSource(..)
+     , TblBordersSource
+     , extractBaseStyleSource
+     , formatCtxId
+     , formatRid
+     , formatSecId
+     , mergeContexts
++    , mergeTables
+     , parseParaProps
+     , parseTblBorders
++    , parseTblCellMar
++    , parseTblFloat
+     )
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
+@@ -141,6 +147,7 @@ data ReaderState = ReaderState { stateWarnings :: [T.Text]
+                                , stateNextTable :: Int
+                                , stateCurrentCtx :: Maybe SourceContext
+                                , stateContexts :: [SourceContext]
++                               , stateTables :: [TableSource]
+                                , stateTable :: Maybe TableParse
+                                , stateSectionIdx :: Int
+                                }
+@@ -356,7 +363,7 @@ data BodyPart = Paragraph ParagraphStyle [ParPart]
+               | Heading Int ParaStyleName ParagraphStyle T.Text T.Text (Maybe Level)
+                  [ParPart]
+               | ListItem ParagraphStyle T.Text T.Text Bool (Maybe Level) [ParPart]
+-              | Tbl (Maybe T.Text) T.Text TblGrid TblLook [Row]
++              | Tbl Int (Maybe T.Text) T.Text TblGrid TblLook [Row]
+               | Captioned ParagraphStyle [ParPart] BodyPart
+               | HRule
+               deriving Show
+@@ -555,15 +562,18 @@ archiveToDocxWithWarnings archive = do
+                            , stateNextTable = 1
+                            , stateCurrentCtx = Nothing
+                            , stateContexts = []
++                           , stateTables = []
+                            , stateTable = Nothing
+                            , stateSectionIdx = 0
+                            }
+       (eitherDoc, st) = runD (archiveToDocument archive) rEnv rState
+   case eitherDoc of
+     Right doc ->
+-      let src = mergeContexts
+-                  (extractBaseStyleSource archive docXmlPath)
+-                  (stateContexts st)
++      let src = mergeTables
++                  (mergeContexts
++                    (extractBaseStyleSource archive docXmlPath)
++                    (stateContexts st))
++                  (stateTables st)
+       in Right (Docx doc src, stateWarnings st)
+     Left e    -> Left e
+ 
+@@ -1174,7 +1184,12 @@ elemToBodyPart ns element
+           , tpCellBorders = Nothing
+           }
+     oldTbl <- gets stateTable
+-    modify $ \s -> s { stateTable = Just tblParse }
++    let tblSrc = parseTableSource ns tid mbstyle tblProperties gridLits
++                   (lookVal, firstRowA, lastRowA, firstColA, lastColA, noH, noV)
++                   element
++    modify $ \s -> s { stateTable = Just tblParse
++                     , stateTables = tblSrc : stateTables s
++                     }
+     rows <- mapD (elemToRow ns) (elChildren element)
+     modify $ \s -> s { stateTable = oldTbl }
+     let grid = if null grid''
+@@ -1183,7 +1198,7 @@ elemToBodyPart ns element
+                                        _ -> 0
+                        in replicate numcols 0.0
+                   else grid''
+-    return $ Tbl mbstyle (caption <> description) grid tblLook rows
++    return $ Tbl tid mbstyle (caption <> description) grid tblLook rows
+ elemToBodyPart _ _ = throwError WrongElem
+ 
+ lookupRelationship :: DocumentLocation -> RelId -> [Relationship] -> Maybe Target
+@@ -1857,6 +1872,113 @@ gridColLiterals ns element =
+            (findChildrenByName ns "w" "gridCol" element
+             ++ findWmlChildren "gridCol" element)
+ 
++parsePrBool :: NameSpaces -> T.Text -> Element -> Bool
++parsePrBool ns tag prEl =
++  case findChildByName ns "w" tag prEl of
++    Nothing -> False
++    Just el -> case T.toLower <$> findAttrByName ns "w" "val" el of
++      Just "0"     -> False
++      Just "false" -> False
++      Just "off"   -> False
++      _            -> True
++
++parseTableSource :: NameSpaces
++                 -> Int
++                 -> Maybe T.Text
++                 -> Maybe Element
++                 -> [T.Text]
++                 -> (Maybe T.Text, Maybe T.Text, Maybe T.Text,
++                     Maybe T.Text, Maybe T.Text, Maybe T.Text, Maybe T.Text)
++                 -> Element
++                 -> TableSource
++parseTableSource ns tid mbstyle tblPr gridLits
++                 (lookVal, firstRowA, lastRowA, firstColA, lastColA, noH, noV)
++                 tblEl =
++  let trEls = filter (isElem ns "w" "tr") (elChildren tblEl)
++      parseTc tcEl =
++        let tcPr = findChildByName ns "w" "tcPr" tcEl
++            tcWEl = tcPr >>= findChildByName ns "w" "tcW"
++            (cCnfVal, cCnfAttrs) = parseCnfStyle ns (tcPr >>= findChildByName ns "w" "cnfStyle")
++        in TableCellSource
++             { tcsW        = tcWEl >>= findAttrByName ns "w" "w"
++             , tcsWType    = tcWEl >>= findAttrByName ns "w" "type"
++             , tcsGridSpan = tcPr >>= findChildByName ns "w" "gridSpan"
++                                  >>= findAttrByName ns "w" "val"
++             , tcsVMerge   = case tcPr >>= findChildByName ns "w" "vMerge" of
++                               Nothing -> Nothing
++                               Just vm -> Just $ fromMaybe "continue"
++                                                 (findAttrByName ns "w" "val" vm)
++             , tcsVAlign   = tcPr >>= findChildByName ns "w" "vAlign"
++                                  >>= findAttrByName ns "w" "val"
++             , tcsTextDir  = tcPr >>= findChildByName ns "w" "textDirection"
++                                  >>= findAttrByName ns "w" "val"
++             , tcsMar      = tcPr >>= findChildByName ns "w" "tcMar"
++                                  >>= parseTblCellMar ns
++             , tcsBorders  = tcPr >>= findChildByName ns "w" "tcBorders"
++                                  >>= parseTblBorders ns
++             , tcsShd      = tcPr >>= elemToRunShading ns
++             , tcsCnfVal   = cCnfVal
++             , tcsCnfAttrs = cCnfAttrs
++             }
++      parseTr trEl =
++        let trPr = findChildByName ns "w" "trPr" trEl
++            trHEl = trPr >>= findChildByName ns "w" "trHeight"
++            (rCnfVal, rCnfAttrs) = parseCnfStyle ns (trPr >>= findChildByName ns "w" "cnfStyle")
++            gBefore = fromMaybe 0 $
++              trPr >>= findChildByName ns "w" "gridBefore"
++                   >>= findAttrByName ns "w" "val"
++                   >>= stringToInteger
++                   >>= pure . fromIntegral
++            gAfter = fromMaybe 0 $
++              trPr >>= findChildByName ns "w" "gridAfter"
++                   >>= findAttrByName ns "w" "val"
++                   >>= stringToInteger
++                   >>= pure . fromIntegral
++            tcEls = filter (isElem ns "w" "tc") (elChildren trEl)
++        in TableRowSource
++             { trsHeight     = trHEl >>= findAttrByName ns "w" "val"
++             , trsHeightRule = trHEl >>= findAttrByName ns "w" "hRule"
++             , trsHeader     = maybe False (parsePrBool ns "tblHeader") trPr
++             , trsCantSplit  = maybe False (parsePrBool ns "cantSplit") trPr
++             , trsJc         = trPr >>= findChildByName ns "w" "jc"
++                                    >>= findAttrByName ns "w" "val"
++             , trsGridBefore = gBefore
++             , trsGridAfter  = gAfter
++             , trsCnfVal     = rCnfVal
++             , trsCnfAttrs   = rCnfAttrs
++             , trsCells      = map parseTc tcEls
++             }
++      tblWEl = tblPr >>= findChildByName ns "w" "tblW"
++      tblIndEl = tblPr >>= findChildByName ns "w" "tblInd"
++  in TableSource
++       { tsId        = "tbl" <> T.pack (show tid)
++       , tsStyle     = mbstyle
++       , tsW         = tblWEl >>= findAttrByName ns "w" "w"
++       , tsWType     = tblWEl >>= findAttrByName ns "w" "type"
++       , tsInd       = tblIndEl >>= findAttrByName ns "w" "w"
++       , tsIndType   = tblIndEl >>= findAttrByName ns "w" "type"
++       , tsJc        = tblPr >>= findChildByName ns "w" "jc"
++                             >>= findAttrByName ns "w" "val"
++       , tsLayout    = tblPr >>= findChildByName ns "w" "tblLayout"
++                             >>= findAttrByName ns "w" "type"
++       , tsBorders   = tblPr >>= findChildByName ns "w" "tblBorders"
++                             >>= parseTblBorders ns
++       , tsCellMar   = tblPr >>= findChildByName ns "w" "tblCellMar"
++                             >>= parseTblCellMar ns
++       , tsShd       = tblPr >>= elemToRunShading ns
++       , tsFloat     = tblPr >>= findChildByName ns "w" "tblpPr"
++                             >>= parseTblFloat ns
++       , tsGrid      = gridLits
++       , tsLookVal   = lookVal
++       , tsFirstRow  = firstRowA
++       , tsLastRow   = lastRowA
++       , tsFirstCol  = firstColA
++       , tsLastCol   = lastColA
++       , tsNoHBand   = noH
++       , tsNoVBand   = noV
++       , tsRows      = map parseTr trEls
++       }
++
+ elemToRunElem :: NameSpaces -> Element -> D RunElem
+ elemToRunElem ns element
+   | isElem ns "w" "t" element
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index d76f0ceae..d676c4793 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -49,9 +49,15 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , SectionBordersSource(..)
+   , WatermarkSource(..)
+   , SectionSource(..)
++  , TableFloatSource(..)
++  , TableCellSource(..)
++  , TableRowSource(..)
++  , TableSource(..)
+   , parseParaProps
+   , parseTblProps
+   , parseTblBorders
++  , parseTblCellMar
++  , parseTblFloat
+   , emptyStyleSourceDoc
+   , formatRid
+   , formatCtxId
+@@ -61,6 +67,7 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , installStyleSourceMeta
+   , extractBaseStyleSource
+   , mergeContexts
++  , mergeTables
+   ) where
+ 
+ import Codec.Archive.Zip
+@@ -241,6 +248,8 @@ data TblBordersSource = TblBordersSource
+   , tbRight   :: Maybe RunBorder
+   , tbInsideH :: Maybe RunBorder
+   , tbInsideV :: Maybe RunBorder
++  , tbTl2br   :: Maybe RunBorder
++  , tbTr2bl   :: Maybe RunBorder
+   } deriving (Show, Eq)
+ 
+ data TblPropsSource = TblPropsSource
+@@ -413,6 +422,69 @@ data SectionSource = SectionSource
+   , ssWatermark :: Maybe WatermarkSource
+   } deriving (Show)
+ 
++data TableFloatSource = TableFloatSource
++  { tfHorzAnchor     :: Maybe Text
++  , tfVertAnchor     :: Maybe Text
++  , tfXSpec          :: Maybe Text
++  , tfX              :: Maybe Text
++  , tfY              :: Maybe Text
++  , tfLeftFromText   :: Maybe Text
++  , tfRightFromText  :: Maybe Text
++  , tfTopFromText    :: Maybe Text
++  , tfBottomFromText :: Maybe Text
++  } deriving (Show, Eq)
++
++data TableCellSource = TableCellSource
++  { tcsW        :: Maybe Text
++  , tcsWType    :: Maybe Text
++  , tcsGridSpan :: Maybe Text
++  , tcsVMerge   :: Maybe Text
++  , tcsVAlign   :: Maybe Text
++  , tcsTextDir  :: Maybe Text
++  , tcsMar      :: Maybe TblCellMargin
++  , tcsBorders  :: Maybe TblBordersSource
++  , tcsShd      :: Maybe RunShading
++  , tcsCnfVal   :: Maybe Text
++  , tcsCnfAttrs :: [(Text, Text)]
++  } deriving (Show)
++
++data TableRowSource = TableRowSource
++  { trsHeight     :: Maybe Text
++  , trsHeightRule :: Maybe Text
++  , trsHeader     :: Bool
++  , trsCantSplit  :: Bool
++  , trsJc         :: Maybe Text
++  , trsGridBefore :: Int
++  , trsGridAfter  :: Int
++  , trsCnfVal     :: Maybe Text
++  , trsCnfAttrs   :: [(Text, Text)]
++  , trsCells      :: [TableCellSource]
++  } deriving (Show)
++
++data TableSource = TableSource
++  { tsId        :: Text
++  , tsStyle     :: Maybe Text
++  , tsW         :: Maybe Text
++  , tsWType     :: Maybe Text
++  , tsInd       :: Maybe Text
++  , tsIndType   :: Maybe Text
++  , tsJc        :: Maybe Text
++  , tsLayout    :: Maybe Text
++  , tsBorders   :: Maybe TblBordersSource
++  , tsCellMar   :: Maybe TblCellMargin
++  , tsShd       :: Maybe RunShading
++  , tsFloat     :: Maybe TableFloatSource
++  , tsGrid      :: [Text]
++  , tsLookVal   :: Maybe Text
++  , tsFirstRow  :: Maybe Text
++  , tsLastRow   :: Maybe Text
++  , tsFirstCol  :: Maybe Text
++  , tsLastCol   :: Maybe Text
++  , tsNoHBand   :: Maybe Text
++  , tsNoVBand   :: Maybe Text
++  , tsRows      :: [TableRowSource]
++  } deriving (Show)
++
+ data StyleSourceDoc = StyleSourceDoc
+   { ssdDocDefaultsRPr :: Maybe RunStyle
+   , ssdDocDefaultsPPr :: Maybe ParaPropsSource
+@@ -422,6 +494,7 @@ data StyleSourceDoc = StyleSourceDoc
+   , ssdPageLayout     :: Maybe PageLayoutSource
+   , ssdBackground     :: Maybe DocBackgroundSource
+   , ssdSections       :: [SectionSource]
++  , ssdTables         :: [TableSource]
+   , ssdNumberingRPr   :: [NumberingLevelRPr]
+   , ssdNumberingSrc   :: Maybe NumberingSource
+   , ssdContexts       :: [SourceContext]
+@@ -438,6 +511,7 @@ emptyStyleSourceDoc = StyleSourceDoc
+   , ssdPageLayout     = Nothing
+   , ssdBackground     = Nothing
+   , ssdSections       = []
++  , ssdTables         = []
+   , ssdNumberingRPr   = []
+   , ssdNumberingSrc   = Nothing
+   , ssdContexts       = []
+@@ -456,6 +530,9 @@ formatSecId n = "sec" <> T.justifyRight 3 '0' (T.pack (show n))
+ mergeContexts :: StyleSourceDoc -> [SourceContext] -> StyleSourceDoc
+ mergeContexts doc ctxs = doc { ssdContexts = reverse ctxs }
+ 
++mergeTables :: StyleSourceDoc -> [TableSource] -> StyleSourceDoc
++mergeTables doc tbls = doc { ssdTables = reverse tbls }
++
+ -- | Direct rPr only. Inherited-only runs emit rid + context, no rPr keys.
+ runStyleToSourceAttr :: RunStyle -> Attr
+ runStyleToSourceAttr rs =
+@@ -605,6 +682,9 @@ styleSourceToMetaValue doc conflict =
+     maybeToList (fmap (\bg -> ("background", docBackgroundToMeta bg)) (ssdBackground doc)) ++
+     [ ("sections", MetaList $ map sectionToMeta (ssdSections doc))
+     | not (null (ssdSections doc)) ] ++
++    [ ("tables", MetaMap $ M.fromList
++        [ (tsId t, tableSourceToMeta t) | t <- ssdTables doc ])
++    | not (null (ssdTables doc)) ] ++
+     [ ("numbering", numberingAllToMeta (ssdNumberingRPr doc) (ssdNumberingSrc doc)) ] ++
+     [ ("contexts", MetaMap $ M.fromList
+         [ (scId c, contextToMeta c) | c <- ssdContexts doc ]) ] ++
+@@ -883,7 +963,88 @@ tblBordersToMeta b =
+     maybeToList (fmap (\x -> ("bottom", borderMetaMap x)) (tbBottom b)) ++
+     maybeToList (fmap (\x -> ("right", borderMetaMap x)) (tbRight b)) ++
+     maybeToList (fmap (\x -> ("insideH", borderMetaMap x)) (tbInsideH b)) ++
+-    maybeToList (fmap (\x -> ("insideV", borderMetaMap x)) (tbInsideV b))
++    maybeToList (fmap (\x -> ("insideV", borderMetaMap x)) (tbInsideV b)) ++
++    maybeToList (fmap (\x -> ("tl2br", borderMetaMap x)) (tbTl2br b)) ++
++    maybeToList (fmap (\x -> ("tr2bl", borderMetaMap x)) (tbTr2bl b))
++
++tblCellMarToMeta :: TblCellMargin -> MetaValue
++tblCellMarToMeta m =
++  MetaMap $ M.fromList $
++    optM "top" (tcmTop m) ++
++    optM "left" (tcmLeft m) ++
++    optM "bottom" (tcmBottom m) ++
++    optM "right" (tcmRight m)
++
++tblFloatToMeta :: TableFloatSource -> MetaValue
++tblFloatToMeta f =
++  MetaMap $ M.fromList $
++    optM "horzAnchor" (tfHorzAnchor f) ++
++    optM "vertAnchor" (tfVertAnchor f) ++
++    optM "tblpXSpec" (tfXSpec f) ++
++    optM "tblpX" (tfX f) ++
++    optM "tblpY" (tfY f) ++
++    optM "leftFromText" (tfLeftFromText f) ++
++    optM "rightFromText" (tfRightFromText f) ++
++    optM "topFromText" (tfTopFromText f) ++
++    optM "bottomFromText" (tfBottomFromText f)
++
++tableCellSourceToMeta :: TableCellSource -> MetaValue
++tableCellSourceToMeta c =
++  MetaMap $ M.fromList $
++    optM "w" (tcsW c) ++
++    optM "wType" (tcsWType c) ++
++    optM "gridSpan" (tcsGridSpan c) ++
++    optM "vMerge" (tcsVMerge c) ++
++    optM "vAlign" (tcsVAlign c) ++
++    optM "textDirection" (tcsTextDir c) ++
++    maybeToList (fmap (\m -> ("tcMar", tblCellMarToMeta m)) (tcsMar c)) ++
++    maybeToList (fmap (\b -> ("tcBorders", tblBordersToMeta b)) (tcsBorders c)) ++
++    maybe [] shdMeta (tcsShd c) ++
++    optM "cnfStyle" (tcsCnfVal c) ++
++    [ ("cnfStyle-attrs", MetaMap $ M.fromList
++        [ (k, MetaString v) | (k, v) <- tcsCnfAttrs c ])
++    | not (null (tcsCnfAttrs c)) ]
++
++tableRowSourceToMeta :: TableRowSource -> MetaValue
++tableRowSourceToMeta r =
++  MetaMap $ M.fromList $
++    optM "height" (trsHeight r) ++
++    optM "heightRule" (trsHeightRule r) ++
++    [ ("tblHeader", MetaBool True) | trsHeader r ] ++
++    [ ("cantSplit", MetaBool True) | trsCantSplit r ] ++
++    optM "jc" (trsJc r) ++
++    [ ("gridBefore", MetaString (T.pack (show (trsGridBefore r)))) | trsGridBefore r > 0 ] ++
++    [ ("gridAfter", MetaString (T.pack (show (trsGridAfter r)))) | trsGridAfter r > 0 ] ++
++    optM "cnfStyle" (trsCnfVal r) ++
++    [ ("cnfStyle-attrs", MetaMap $ M.fromList
++        [ (k, MetaString v) | (k, v) <- trsCnfAttrs r ])
++    | not (null (trsCnfAttrs r)) ] ++
++    [ ("cells", MetaList $ map tableCellSourceToMeta (trsCells r)) ]
++
++tableSourceToMeta :: TableSource -> MetaValue
++tableSourceToMeta t =
++  MetaMap $ M.fromList $
++    [ ("id", MetaString (tsId t)) ] ++
++    optM "style" (tsStyle t) ++
++    optM "w" (tsW t) ++
++    optM "wType" (tsWType t) ++
++    optM "tblInd" (tsInd t) ++
++    optM "tblIndType" (tsIndType t) ++
++    optM "jc" (tsJc t) ++
++    optM "tblLayout" (tsLayout t) ++
++    maybeToList (fmap (\b -> ("tblBorders", tblBordersToMeta b)) (tsBorders t)) ++
++    maybeToList (fmap (\m -> ("tblCellMar", tblCellMarToMeta m)) (tsCellMar t)) ++
++    maybe [] shdMeta (tsShd t) ++
++    maybeToList (fmap (\f -> ("tblpPr", tblFloatToMeta f)) (tsFloat t)) ++
++    [ ("grid", MetaList $ map MetaString (tsGrid t)) | not (null (tsGrid t)) ] ++
++    optM "tblLook-val" (tsLookVal t) ++
++    optM "firstRow" (tsFirstRow t) ++
++    optM "lastRow" (tsLastRow t) ++
++    optM "firstColumn" (tsFirstCol t) ++
++    optM "lastColumn" (tsLastCol t) ++
++    optM "noHBand" (tsNoHBand t) ++
++    optM "noVBand" (tsNoVBand t) ++
++    [ ("rows", MetaList $ map tableRowSourceToMeta (tsRows t)) ]
+ 
+ tblPropsToMeta :: TblPropsSource -> MetaValue
+ tblPropsToMeta tp =
+@@ -1112,6 +1273,7 @@ extractBaseStyleSource archive docXmlPath =
+        , ssdNumberingRPr   = numbering
+        , ssdNumberingSrc   = numberingSrc
+        , ssdContexts       = []
++       , ssdTables         = []
+        , ssdWarnings       = warns ++ styleWarns ++ missingTheme
+        }
+ 
+@@ -1382,10 +1544,38 @@ parseTblBorders ns bdrEl =
+         , tbRight   = parseSide "right"
+         , tbInsideH = parseSide "insideH"
+         , tbInsideV = parseSide "insideV"
++        , tbTl2br   = parseSide "tl2br"
++        , tbTr2bl   = parseSide "tr2bl"
+         }
+-  in if any isJust [tbTop tb, tbLeft tb, tbBottom tb, tbRight tb, tbInsideH tb, tbInsideV tb]
++  in if any isJust [tbTop tb, tbLeft tb, tbBottom tb, tbRight tb, tbInsideH tb, tbInsideV tb, tbTl2br tb, tbTr2bl tb]
+         then Just tb else Nothing
+ 
++parseTblCellMar :: NameSpaces -> Element -> Maybe TblCellMargin
++parseTblCellMar ns el =
++  let m = TblCellMargin
++        { tcmTop    = wmlChild ns "top" el >>= wmlAttr ns "w"
++        , tcmLeft   = wmlChild ns "left" el >>= wmlAttr ns "w"
++        , tcmBottom = wmlChild ns "bottom" el >>= wmlAttr ns "w"
++        , tcmRight  = wmlChild ns "right" el >>= wmlAttr ns "w"
++        }
++  in if any isJust [tcmTop m, tcmLeft m, tcmBottom m, tcmRight m] then Just m else Nothing
++
++parseTblFloat :: NameSpaces -> Element -> Maybe TableFloatSource
++parseTblFloat ns el =
++  let f = TableFloatSource
++        { tfHorzAnchor     = wmlAttr ns "horzAnchor" el
++        , tfVertAnchor     = wmlAttr ns "vertAnchor" el
++        , tfXSpec          = wmlAttr ns "tblpXSpec" el
++        , tfX              = wmlAttr ns "tblpX" el
++        , tfY              = wmlAttr ns "tblpY" el
++        , tfLeftFromText   = wmlAttr ns "leftFromText" el
++        , tfRightFromText  = wmlAttr ns "rightFromText" el
++        , tfTopFromText    = wmlAttr ns "topFromText" el
++        , tfBottomFromText = wmlAttr ns "bottomFromText" el
++        }
++  in if any isJust [tfHorzAnchor f, tfVertAnchor f, tfXSpec f, tfX f, tfY f, tfLeftFromText f, tfRightFromText f, tfTopFromText f, tfBottomFromText f]
++        then Just f else Nothing
++
+ parseTblProps :: NameSpaces -> Element -> Maybe TblPropsSource
+ parseTblProps ns tblPr =
+   let ind = wmlChild ns "tblInd" tblPr >>= wmlAttr ns "w"
+@@ -1393,14 +1583,7 @@ parseTblProps ns tblPr =
+       rb  = wmlChild ns "tblStyleRowBandSize" tblPr >>= wmlAttr ns "val"
+       cb  = wmlChild ns "tblStyleColBandSize" tblPr >>= wmlAttr ns "val"
+       bdr = wmlChild ns "tblBorders" tblPr >>= parseTblBorders ns
+-      mar = wmlChild ns "tblCellMar" tblPr >>= \el ->
+-        let m = TblCellMargin
+-              { tcmTop    = wmlChild ns "top" el >>= wmlAttr ns "w"
+-              , tcmLeft   = wmlChild ns "left" el >>= wmlAttr ns "w"
+-              , tcmBottom = wmlChild ns "bottom" el >>= wmlAttr ns "w"
+-              , tcmRight  = wmlChild ns "right" el >>= wmlAttr ns "w"
+-              }
+-        in if any isJust [tcmTop m, tcmLeft m, tcmBottom m, tcmRight m] then Just m else Nothing
++      mar = wmlChild ns "tblCellMar" tblPr >>= parseTblCellMar ns
+   in if isJust ind || isJust w || isJust rb || isJust cb || isJust bdr || isJust mar
+         then Just $ TblPropsSource ind w rb cb bdr mar
+         else Nothing
+-- 
+2.39.5 (Apple Git-154)
+

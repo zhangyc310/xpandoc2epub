@@ -1,0 +1,38 @@
+{
+  "id": "COLOR-11",
+  "input": "tests/fixtures/COLOR-11/run-shading-fill-theme-clear.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "solid fill, themeFill, and explicit nil/auto clear",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "solid-fill"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "solidFillSupported": true,
+    "explicitClearMustNotReinherit": true
+  },
+  "expectByObjectId": {
+    "solid-fill": {
+      "sourceShdFill": "FFFF99",
+      "sourceShdVal": "clear",
+      "effectiveFillRgb": "FFFF99"
+    },
+    "theme-fill": {
+      "sourceThemeFill": "accent2",
+      "sourceShdFill": "FFFFFF",
+      "themeFillSupersedesFill": true,
+      "sourceThemeRgb": "4F81BD"
+    },
+    "explicit-clear": {
+      "sourceShdVal": "nil",
+      "sourceShdFill": "auto",
+      "mustNotReinheritParaCCCCCC": true
+    }
+  }
+}

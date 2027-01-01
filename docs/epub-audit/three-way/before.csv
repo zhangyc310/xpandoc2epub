@@ -1,0 +1,50 @@
+doc,source,property,word,js,go,wordTrace,jsMatch,goMatch
+Cascade,p1/r1,visibility,True,True,True,,=,=
+Cascade,p1/r1,sz,12.0,12.0,12.0,docDefaults=12.0,=,=
+Cascade,p1/r1,color,125634,125634,000000,paragraph:Normal=125634,=,!
+Cascade,p1/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,p2/r1,visibility,True,True,True,,=,=
+Cascade,p2/r1,sz,12.0,12.0,12.0,docDefaults=12.0,=,=
+Cascade,p2/r1,color,125634,125634,125634,paragraph:Normal=125634,=,=
+Cascade,p2/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,p3/r1,visibility,True,True,True,,=,=
+Cascade,p3/r1,b,True,True,True,paragraph:Base=True,=,=
+Cascade,p3/r1,sz,18.0,18.0,18.0,docDefaults=12.0 > paragraph:Base=18.0,=,=
+Cascade,p3/r1,color,125634,125634,125634,paragraph:Normal=125634,=,=
+Cascade,p3/r1,jc,center,center,center,paragraph:Base=center,=,=
+Cascade,p3/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,p4/r1,visibility,True,True,True,,=,=
+Cascade,p4/r1,b,True,True,True,paragraph:Base=True,=,=
+Cascade,p4/r1,i,True,True,True,paragraph:Derived=True,=,=
+Cascade,p4/r1,sz,18.0,18.0,18.0,docDefaults=12.0 > paragraph:Base=18.0,=,=
+Cascade,p4/r1,color,2244AA,2244AA,2244AA,paragraph:Normal=125634 > paragraph:Derived=2244AA,=,=
+Cascade,p4/r1,jc,center,center,center,paragraph:Base=center,=,=
+Cascade,p4/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,p5/r1,visibility,True,True,True,,=,=
+Cascade,p5/r1,b,True,True,True,paragraph:Base=True,=,=
+Cascade,p5/r1,i,True,True,True,paragraph:Derived=True,=,=
+Cascade,p5/r1,sz,15.0,15.0,15.0,docDefaults=12.0 > paragraph:Base=18.0 > character:Mark=15.0,=,=
+Cascade,p5/r1,color,A12832,A12832,A12832,paragraph:Normal=125634 > paragraph:Derived=2244AA > character:Mark=A12832,=,=
+Cascade,p5/r1,jc,center,center,center,paragraph:Base=center,=,=
+Cascade,p5/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,p6/r1,visibility,True,True,True,,=,=
+Cascade,p6/r1,b,False,False,False,paragraph:Base=True > direct:r=False,=,=
+Cascade,p6/r1,i,False,False,False,paragraph:Derived=True > direct:r=False,=,=
+Cascade,p6/r1,sz,12.0,12.0,12.0,docDefaults=12.0 > paragraph:Base=18.0 > character:Mark=15.0 > direct:r=12.0,=,=
+Cascade,p6/r1,color,731284,731284,731284,paragraph:Normal=125634 > paragraph:Derived=2244AA > character:Mark=A12832 > direct:r=731284,=,=
+Cascade,p6/r1,jc,right,right,right,paragraph:Base=center > direct:p=right,=,=
+Cascade,p6/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,p7/r1,visibility,False,False,False,character:Secret=True,=,=
+Cascade,p8/r1,visibility,True,True,True,character:Secret=True > direct:r=False,=,=
+Cascade,p8/r1,sz,12.0,12.0,12.0,docDefaults=12.0,=,=
+Cascade,p8/r1,color,125634,125634,000000,paragraph:Normal=125634,=,!
+Cascade,p8/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,p9/r1,visibility,True,True,True,,=,=
+Cascade,p9/r1,sz,12.0,12.0,12.0,docDefaults=12.0,=,=
+Cascade,p9/r1,color,125634,125634,125634,paragraph:Normal=125634,=,=
+Cascade,p9/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,p10/r1,visibility,True,True,True,,=,=
+Cascade,p10/r1,sz,12.0,12.0,12.0,docDefaults=12.0,=,=
+Cascade,p10/r1,color,125634,125634,125634,paragraph:Normal=125634,=,=
+Cascade,p10/r1,ascii,Arial,Arial,Arial,docDefaults=Arial,=,=
+Cascade,body,tableCount,0,0,0,,=,=

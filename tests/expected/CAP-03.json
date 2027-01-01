@@ -1,0 +1,28 @@
+{
+  "id": "CAP-03",
+  "input": "tests/fixtures/CAP-03/inherited-only.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "run has no rPr; paragraph style BodyInherit supplies font/size/color",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "inherited-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "InheritedOnly",
+    "directRprPresent": false,
+    "contextParagraphStyleId": "BodyInherit",
+    "styleDeclaration": {
+      "styleId": "BodyInherit",
+      "sourceFontAscii": "Georgia",
+      "sourceSizeHalfPoints": "28",
+      "sourceColorVal": "00AA00"
+    },
+    "mustNotTreatAsUnformatted": true
+  }
+}

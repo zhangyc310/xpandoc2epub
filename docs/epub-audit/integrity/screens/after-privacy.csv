@@ -1,0 +1,13 @@
+book,story,run,reason,length,digest,status,members
+Integrity-js,body,p2/r2,vanish,15,2874b294bc57f939db14f4a71218e1f868835da4eca91546586458f4399db179,absent,
+Integrity-js,body,p2/r3,webHidden,12,871463d1e58bc0aaad72304e7150dfd0eabc1509bfb23d543ccfa59a5c0f4af5,absent,
+Integrity-js,body,p2/r4,vanish,18,40072874ffb2dd414c54f437225e84994592376839403a99150e06a993c49fa8,absent,
+Integrity-js,body,p4/r1,delText,14,ce43bd7e586f07d2f8b70d6f9cb540436d3ba892ced4dd55e9db848c221d5e67,absent,
+Integrity-js,body,p4/r3,moveFrom,15,7bf9735c4c64df01b09df1ccb36b33eb4d661ac72bf73825b8f5f0f517cfef75,absent,
+Integrity-js,body,p12/r1,deleted-row,13,e09155411d2b64a7ed99a42f58aa1f0cbcfad661a893e44a1e4c72c3c5deb987,absent,
+Integrity-go,body,p2/r2,vanish,15,2874b294bc57f939db14f4a71218e1f868835da4eca91546586458f4399db179,absent,
+Integrity-go,body,p2/r3,webHidden,12,871463d1e58bc0aaad72304e7150dfd0eabc1509bfb23d543ccfa59a5c0f4af5,absent,
+Integrity-go,body,p2/r4,vanish,18,40072874ffb2dd414c54f437225e84994592376839403a99150e06a993c49fa8,absent,
+Integrity-go,body,p4/r1,delText,14,ce43bd7e586f07d2f8b70d6f9cb540436d3ba892ced4dd55e9db848c221d5e67,absent,
+Integrity-go,body,p4/r3,moveFrom,15,7bf9735c4c64df01b09df1ccb36b33eb4d661ac72bf73825b8f5f0f517cfef75,absent,
+Integrity-go,body,p12/r1,deleted-row,13,e09155411d2b64a7ed99a42f58aa1f0cbcfad661a893e44a1e4c72c3c5deb987,absent,

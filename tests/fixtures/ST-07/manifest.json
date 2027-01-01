@@ -1,0 +1,32 @@
+{
+  "id": "ST-07",
+  "file": "paragraph-mark-30pt-body-12pt.docx",
+  "variable": "pPr/rPr sz=60 (30pt); body run sz=24 (12pt)",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "body-direct": {
+      "sourceObjectId": "body-direct",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "BodyTwelve",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "000000"
+      }
+    },
+    "body-no-rpr": {
+      "sourceObjectId": "body-no-rpr",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "BodyNoDirectRpr",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

@@ -1,0 +1,47 @@
+--- before/false/Fonts-go/EPUB/text/ch001.xhtml
++++ after/false/Fonts-go/EPUB/text/ch001.xhtml
+@@ -52 +52 @@
+-<p><span class="docx-normalized-run docx-s-4498ea31">𮯰</span></p>
++<p><span class="docx-normalized-run docx-s-2249c842" lang="zh-CN">𮯰</span></p>
+--- before/false/Fonts-js/EPUB/Styles/styles.css
++++ after/false/Fonts-js/EPUB/Styles/styles.css
+@@ -308,4 +307,0 @@
+-.docx-fmt-3b4a3174 {
+-    font-family: "Georgia", "Times New Roman", "Songti SC";
+-}
+-
+@@ -327,0 +324,4 @@
++}
++
++.docx-fmt-703d69ac {
++    font-family: "Songti SC", "Times New Roman", "Georgia";
+--- before/false/Fonts-js/EPUB/Text/ch001.xhtml
++++ after/false/Fonts-js/EPUB/Text/ch001.xhtml
+@@ -23 +23 @@
+-<p class="docx-fmt-7fd63f10"><span class="docx-fmt-3b4a3174">𮯰</span></p>
++<p class="docx-fmt-7fd63f10"><span class="docx-fmt-703d69ac" lang="zh-CN">𮯰</span></p>
+--- before/true/Fonts-go/EPUB/text/ch001.xhtml
++++ after/true/Fonts-go/EPUB/text/ch001.xhtml
+@@ -12 +12 @@
+-<link rel="stylesheet" type="text/css" href="../wenye-embedded-my8ft0j2/fonts.css"/></head>
++<link rel="stylesheet" type="text/css" href="../wenye-embedded-my8fuy6o/fonts.css"/></head>
+@@ -52 +52 @@
+-<p><span class="docx-normalized-run docx-s-4498ea31">𮯰</span></p>
++<p><span class="docx-normalized-run docx-s-2249c842" lang="zh-CN">𮯰</span></p>
+--- before/true/Fonts-js/EPUB/Styles/styles.css
++++ after/true/Fonts-js/EPUB/Styles/styles.css
+@@ -308,4 +307,0 @@
+-.docx-fmt-3b4a3174 {
+-    font-family: "Georgia", "Times New Roman", "Songti SC";
+-}
+-
+@@ -327,0 +324,4 @@
++}
++
++.docx-fmt-703d69ac {
++    font-family: "Songti SC", "Times New Roman", "Georgia";
+--- before/true/Fonts-js/EPUB/Text/ch001.xhtml
++++ after/true/Fonts-js/EPUB/Text/ch001.xhtml
+@@ -24 +24 @@
+-<p class="docx-fmt-7fd63f10"><span class="docx-fmt-3b4a3174">𮯰</span></p>
++<p class="docx-fmt-7fd63f10"><span class="docx-fmt-703d69ac" lang="zh-CN">𮯰</span></p>

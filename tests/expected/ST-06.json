@@ -1,0 +1,46 @@
+{
+  "id": "ST-06",
+  "input": "tests/fixtures/ST-06/highlight-none-clears.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "paragraph style highlight yellow; run explicit highlight none",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "cleared-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "noneIsNotMissing": true
+  },
+  "expectByObjectId": {
+    "cleared-run": {
+      "sourceHighlight": "none",
+      "effectiveHighlight": "none",
+      "noneIsNotMissing": true,
+      "highlightCleared": true,
+      "provenance": {
+        "highlight": {
+          "layer": "direct-run",
+          "sourceValue": "none",
+          "action": "clear"
+        }
+      }
+    },
+    "inherited-hl-run": {
+      "sourceHighlight": null,
+      "effectiveHighlight": "yellow",
+      "effectiveHighlightRgb": "FFFF00",
+      "provenance": {
+        "highlight": {
+          "layer": "paragraph-style",
+          "styleId": "ParaYellow",
+          "sourceValue": "yellow"
+        }
+      }
+    }
+  }
+}

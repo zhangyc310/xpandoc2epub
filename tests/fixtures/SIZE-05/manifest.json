@@ -1,0 +1,32 @@
+{
+  "id": "SIZE-05",
+  "file": "heading-inner-smaller.docx",
+  "variable": "18pt heading with inner 12pt fragment; container-em → 2/3em",
+  "layer": "L3",
+  "profile": "container-em",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "heading-run": {
+      "sourceObjectId": "heading-run",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "Heading ",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    },
+    "inner-small": {
+      "sourceObjectId": "inner-small",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 1,
+      "text": "inner-twelve",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    }
+  }
+}

@@ -1,0 +1,39 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "198547d362dac7089e160bc9b1f943e3c4b82ca316a874512718682a6e9109c3",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "Type",
+      "engine": "js",
+      "inputSha256": "8410a7fadd28d273fe033b8a213b4c5a96fca28ed9947a6f8de037dda9212f56",
+      "epubSha256": "2b98c99406bce215a1003c1fb750b560e3f0eedf69af4ead6dc44c99a44c8db6",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "Type",
+      "engine": "go",
+      "inputSha256": "8410a7fadd28d273fe033b8a213b4c5a96fca28ed9947a6f8de037dda9212f56",
+      "epubSha256": "68e1dceed08331032e0d4788a9bd1abe4de619ab6ecf0c6697bf38156c31d7db",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C14-中文特殊排版",
+      "engine": "js",
+      "inputSha256": "43da30cb62e357acfe2366310bde67de8a32d73fff3705d12b6882a93bc12f0b",
+      "epubSha256": "abde87a3d8327bea860e73c7f717049592a1b7b156a0e54eafad6fd4018e2903",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C14-中文特殊排版",
+      "engine": "go",
+      "inputSha256": "43da30cb62e357acfe2366310bde67de8a32d73fff3705d12b6882a93bc12f0b",
+      "epubSha256": "7a926a4372267c37ce22abbbfa69eb8f0532e6e71bf713ce42fe37ed57e6120e",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

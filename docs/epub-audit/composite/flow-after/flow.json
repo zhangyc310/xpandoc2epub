@@ -1,0 +1,24 @@
+{
+  "pics": [
+    {
+      "mode": "wrapTight",
+      "side": "left",
+      "href": "https://example.org/"
+    },
+    {
+      "mode": "wrapThrough",
+      "side": "right",
+      "href": "https://example.org/"
+    },
+    {
+      "mode": "wrapTopAndBottom",
+      "side": "center",
+      "href": "https://example.org/"
+    }
+  ],
+  "pages": {
+    "go": "go/flow/EPUB/text/ch001.xhtml",
+    "js": "js/flow/EPUB/Text/ch001.xhtml"
+  },
+  "docx": "281bff7c0530a1cb8020fad206f1070999f5834175a5eac569a3c2bc8a109399"
+}

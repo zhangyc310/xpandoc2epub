@@ -1,0 +1,107 @@
+/* The DOM retains logical reading order even when the reader ignores CSS. */
+.docx-ea-combine { white-space: nowrap; }
+.docx-ea-stack {
+  display: inline-block;
+  vertical-align: middle;
+  line-height: 1.12;
+  text-align: center;
+  text-indent: 0;
+  white-space: nowrap;
+}
+.docx-ea-row { display: block; font-size: 0.5em; text-align-last: justify; }
+.docx-ea-fallback { font-size: 0.75em; }
+.docx-ea-bracket { display: inline-block; transform-origin: center; }
+.docx-ea-vert {
+  display: inline-block;
+  writing-mode: vertical-rl;
+  text-orientation: sideways;
+  transform: rotate(180deg);
+  vertical-align: middle;
+  white-space: nowrap;
+  line-height: 1;
+  max-width: 1em;
+}
+@supports (writing-mode: sideways-lr) {
+  .docx-ea-vert { writing-mode: sideways-lr; transform: none; }
+}
+.docx-vertical {
+  writing-mode: vertical-rl;
+  text-orientation: mixed;
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.docx-section.docx-vertical:not(.docx-book-vertical) {
+  width: 100%;
+  height: auto;
+  height: max-content;
+  max-height: 86vh;
+  max-height: min(86vh, 50em);
+  overflow: auto;
+}
+.docx-section.docx-vertical > p { margin: 0 0 0 0.5em; }
+html:has(.docx-book-vertical) { writing-mode: vertical-rl; text-orientation: mixed; }
+.docx-vertical .docx-ea-vert {
+  display: inline;
+  writing-mode: inherit;
+  text-orientation: inherit;
+  text-combine-upright: all;
+  transform: none;
+  vertical-align: baseline;
+  line-height: inherit;
+  max-width: none;
+}
+.docx-eq-enclosure {
+  display: inline-flex;
+  vertical-align: middle;
+  justify-content: center;
+  align-items: center;
+  line-height: 1;
+  white-space: nowrap;
+  text-indent: 0;
+  text-align: center;
+}
+/* A generated line break keeps the whole word searchable and copyable. */
+.docx-eq-stack {
+  display: inline-block;
+  vertical-align: middle;
+  white-space: nowrap;
+  text-align: center;
+  text-indent: 0;
+  line-height: 0;
+}
+.docx-eq-top::after { content: "\A"; white-space: pre; }
+.docx-eq-enclosure { position: relative; margin: 0 0.03em; }
+.docx-eq-enclosure::before {
+  content: "";
+  position: absolute;
+  top: 0; right: 0; bottom: 0; left: 0;
+  box-sizing: border-box;
+  border: 0.055em solid currentColor;
+}
+.docx-eq-circle::before { border-radius: 50%; }
+.docx-eq-diamond::before {
+  top: 14.65%; right: 14.65%; bottom: 14.65%; left: 14.65%;
+  transform: rotate(45deg);
+}
+.docx-eq-triangle::before { border: none; }
+@supports (clip-path: polygon(50% 0, 100% 100%, 0 100%)) {
+  .docx-eq-triangle::before {
+    background-color: currentColor;
+    clip-path: polygon(50% 0, 100% 100%, 0 100%, 50% 0, 50% 12%, 9% 94%, 91% 94%, 50% 12%);
+  }
+  .docx-eq-triangle .docx-eq-inner { transform: translateY(29%); }
+}
+
+/* Calibre paginated mode can consume wheel and page events. Keep a
+   draggable thumb on overflowing local sections, even on overlay-scrollbar
+   systems. Do not change the paginated flow of a fully vertical book. */
+.calibre-viewer-paginated .docx-section.docx-vertical:not(.docx-book-vertical)::-webkit-scrollbar {
+  height: 14px;
+}
+.calibre-viewer-paginated .docx-section.docx-vertical:not(.docx-book-vertical)::-webkit-scrollbar-thumb {
+  background: #697c89;
+  border-radius: 7px;
+}
+.calibre-viewer-paginated .docx-section.docx-vertical:not(.docx-book-vertical)::-webkit-scrollbar-track {
+  background: #e0e6e9;
+}

@@ -1,0 +1,29 @@
+{
+  "id": "REG-03",
+  "input": "tests/fixtures/REG-03/footnotes-endnotes-styled.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "body citations; notes contain style, hyperlink, and a fraction",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "fn1"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "See note one",
+      "and two",
+      "plus end.",
+      "NoteWithLink",
+      "EndnoteKept"
+    ],
+    "astTypesInclude": [
+      "Note"
+    ],
+    "noteOrderPreserved": true
+  }
+}

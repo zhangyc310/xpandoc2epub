@@ -1,0 +1,33 @@
+{
+  "id": "FONT-06",
+  "input": "tests/fixtures/FONT-06/source-and-reader-font-modes.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "same file run under font mode source and reader",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "mode-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ReaderVsSource",
+    "sourceFontAscii": "Papyrus",
+    "sourceSizeHalfPoints": "24",
+    "modes": {
+      "source": {
+        "cssMayIncludeOriginalFamily": true,
+        "contentUnchanged": true,
+        "sizeUnchanged": true
+      },
+      "reader": {
+        "mustNotForceOriginalFamily": true,
+        "contentUnchanged": true,
+        "sizeUnchanged": true
+      }
+    }
+  }
+}

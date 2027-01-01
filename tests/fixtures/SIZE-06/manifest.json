@@ -1,0 +1,32 @@
+{
+  "id": "SIZE-06",
+  "file": "root-px-four-stops.docx",
+  "variable": "18pt (1.5) and 10.5pt (0.875) runs for html root 12/16/20/24px numerical model",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "r15": {
+      "sourceObjectId": "r15",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "RatioOnePointFive",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    },
+    "r0875": {
+      "sourceObjectId": "r0875",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "RatioZeroEightSevenFive",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "21"
+      }
+    }
+  }
+}

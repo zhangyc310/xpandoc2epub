@@ -1,0 +1,28 @@
+{
+  "id": "REG-14",
+  "file": "semantic-toggles.docx",
+  "variable": "bold, italic, strike, underline, code font, super and subscript",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "b": {
+      "sourceObjectId": "b",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "BoldRun",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "i": {
+      "sourceObjectId": "i",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "ItalicRun",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

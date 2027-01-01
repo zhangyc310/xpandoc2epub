@@ -1,0 +1,27 @@
+{
+  "id": "SIZE-02",
+  "input": "tests/fixtures/SIZE-02/sz-24-base-10.docx",
+  "profile": "root-rem",
+  "baseSizePt": 10,
+  "layer": "L3",
+  "variable": "sz=24 (12pt) against specified 10pt body base → ratio 1.2",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "sz24-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "UserOnePointTwo",
+    "sourceSizeHalfPoints": "24",
+    "effectiveSizePt": 12,
+    "relativeRatio": 1.2,
+    "cssFontSize": "1.2rem",
+    "relativeValuesOnlyFromFilter": true
+  },
+  "tolerance": {
+    "ratio": 0.0001
+  }
+}

@@ -1,0 +1,341 @@
+From d191632bb920b4cbae2cbe6721f782340de4940c Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Thu, 10 Dec 2026 09:30:48 +0800
+Subject: [PATCH] Capture DOCX DrawingML charts (bar, line, combo, pie,
+ doughnut, scatter) under docx_style_data
+
+---
+ src/Text/Pandoc/Readers/Docx/Parse.hs     |  15 +-
+ src/Text/Pandoc/Readers/Docx/StyleData.hs | 272 ++++++++++++++++++++++
+ 2 files changed, 284 insertions(+), 3 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 6bf4ac9b9..9036b091d 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -81,6 +81,7 @@ import Text.Pandoc.Readers.Docx.StyleData
+     , mergeDrawings
+     , mergeTables
+     , parseCanvasMeta
++    , parseChartMeta
+     , parseGroupMeta
+     , parseParaProps
+     , parsePictureDrawingMeta
+@@ -1621,9 +1622,17 @@ elemToParPart' ns element
+ elemToParPart' ns element
+   | isElem ns "w" "r" element
+   , Just drawingElem <- findChildByName ns "w" "drawing" element
+-  , Just _ <- filterElementName
+-                (matchQName "drawingml" "chart" (Just "c") "chart") drawingElem
+-  = return [Chart]
++  , Just chartRef <- filterElementName
++                (matchQName "drawingml" "chart" (Just "c") "chart") drawingElem = do
++    cap <- asks envCaptureStyleData
++    if cap
++       then do
++         arch <- asks envArchive
++         docPath <- asks envDocXmlPath
++         dId <- allocDrawingId (parseChartMeta arch docPath drawingElem chartRef)
++         mbCtx <- currentCtxId
++         return [DrawingObject dId [] [] mbCtx]
++       else return [Chart]
+ elemToParPart' ns element
+   | isElem ns "w" "r" element = do
+     runs <- elemToRun ns element
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index bc84905f7..ebc954a4e 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -76,6 +76,7 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , parseGroupMeta
+   , parseCanvasMeta
+   , parseSmartArtMeta
++  , parseChartMeta
+   , parseVmlMeta
+   ) where
+ 
+@@ -86,6 +87,7 @@ import Data.Foldable (toList)
+ import Data.List (find, isInfixOf, stripPrefix)
+ import qualified Data.Map as M
+ import Data.Maybe (fromMaybe, isJust, mapMaybe, maybeToList)
++import Text.Read (readMaybe)
+ import Data.Text (Text)
+ import qualified Data.Text as T
+ import System.FilePath (normalise, takeDirectory, takeFileName, (</>))
+@@ -2558,3 +2560,273 @@ parseVmlMeta vmlEl =
+          optM "type" (findAttrLocal "type" w) ++
+          optM "anchorx" (findAttrLocal "anchorx" w))]) wrapEl ++
+        maybe [] (\tc -> [("textParas", parseTxbxContentMeta tc)]) txbxCont
++
++parseChartMeta :: Archive -> FilePath -> Element -> Element -> MetaValue
++parseChartMeta archive docXmlPath drawingEl chartRefEl =
++  let frame = parseDrawingFrame drawingEl
++      rels = parsePartRels archive docXmlPath
++      chartRid = findAttrLocal "id" chartRefEl
++      chartPath = chartRid >>= (`lookup` rels)
++      csEl = chartPath >>= archiveElement archive
++      chartEl = csEl >>= findChildLocal "chart"
++      plotAreaEl = chartEl >>= findChildLocal "plotArea"
++      spPrPairs = maybe [] (\cs -> maybe [] (\sp -> [("chartSpPr", metaMapPairs (parseSpPr sp))]) (findChildLocal "spPr" cs)) csEl
++      txPrPairs = maybe [] (\cs -> maybe [] (\tp -> [("chartTxPr", tp)]) (findChildLocal "txPr" cs >>= parseChartTxPr)) csEl
++      roundedPairs = optM "roundedCorners" (csEl >>= findChildLocal "roundedCorners" >>= findAttrLocal "val")
++      stylePairs = optM "chartStyle" (csEl >>= findChildLocal "style" >>= findAttrLocal "val")
++      titlePairs = maybe [] (\ch -> maybe [] (\t -> [("title", parseChartTitle t)]) (findChildLocal "title" ch)) chartEl
++      autoTitleDel = optM "autoTitleDeleted" (chartEl >>= findChildLocal "autoTitleDeleted" >>= findAttrLocal "val")
++      dispBlanks = optM "dispBlanksAs" (chartEl >>= findChildLocal "dispBlanksAs" >>= findAttrLocal "val")
++      legendPairs = maybe [] (\ch -> maybe [] (\lg -> [("legend", parseChartLegend lg)]) (findChildLocal "legend" ch)) chartEl
++      plotSpPrPairs = maybe [] (\pa -> maybe [] (\sp -> [("plotAreaSpPr", metaMapPairs (parseSpPr sp))]) (findChildLocal "spPr" pa)) plotAreaEl
++      plotTags =
++        [ "barChart", "bar3DChart"
++        , "lineChart", "line3DChart"
++        , "areaChart", "area3DChart"
++        , "pieChart", "pie3DChart", "ofPieChart"
++        , "doughnutChart"
++        , "scatterChart"
++        , "bubbleChart"
++        , "radarChart"
++        ]
++      axisTags = ["catAx", "valAx", "dateAx", "serAx"]
++      plots = case plotAreaEl of
++        Nothing -> []
++        Just pa -> map parseChartPlot (filter (\c -> elLocal c `elem` plotTags) (elChildren pa))
++      axes = case plotAreaEl of
++        Nothing -> []
++        Just pa -> map parseChartAxis (filter (\c -> elLocal c `elem` axisTags) (elChildren pa))
++  in metaMapPairs $
++       frame ++
++       [ ("kind", MetaString "chart") ] ++
++       optM "chartPath" (T.pack <$> chartPath) ++
++       roundedPairs ++
++       stylePairs ++
++       spPrPairs ++
++       txPrPairs ++
++       titlePairs ++
++       autoTitleDel ++
++       dispBlanks ++
++       legendPairs ++
++       plotSpPrPairs ++
++       [ ("plots", MetaList plots) | not (null plots) ] ++
++       [ ("axes", MetaList axes) | not (null axes) ]
++  where
++    childVal nm el = findChildLocal nm el >>= findAttrLocal "val"
++
++    parseChartTxPr txPrEl =
++      let pEl = findChildLocal "p" txPrEl
++          defR = pEl >>= findChildLocal "pPr" >>= findChildLocal "defRPr"
++          rPr = defR <|> (pEl >>= findChildLocal "r" >>= findChildLocal "rPr")
++          sz = rPr >>= findAttrLocal "sz"
++          b  = rPr >>= findAttrLocal "b"
++          i  = rPr >>= findAttrLocal "i"
++          fill = rPr >>= parseDrawingFill
++          latin = rPr >>= findChildLocal "latin" >>= findAttrLocal "typeface"
++          ea    = rPr >>= findChildLocal "ea" >>= findAttrLocal "typeface"
++          pairs = optM "sz100" sz ++ optM "bold" b ++ optM "italic" i ++
++                  maybe [] (\f -> [("fill", f)]) fill ++
++                  optM "fontLatin" latin ++ optM "fontEA" ea
++      in if null pairs then Nothing else Just (metaMapPairs pairs)
++
++    parseChartTitle titleEl =
++      let txEl = findChildLocal "tx" titleEl
++          richEl = txEl >>= findChildLocal "rich"
++          bodyPr = richEl >>= findChildLocal "bodyPr"
++          rot = bodyPr >>= findAttrLocal "rot"
++          vert = bodyPr >>= findAttrLocal "vert"
++          richParas = maybe [] (findChildrenLocal "p") richEl
++          paraText p = T.concat [ strContent t | r <- findChildrenLocal "r" p, t <- findChildrenLocal "t" r ]
++          richTxt = T.intercalate "\n" (filter (not . T.null) (map paraText richParas))
++          refTxt = txEl >>= parseSeriesNameFromTx
++          txt = if not (T.null richTxt) then richTxt else fromMaybe "" refTxt
++          firstRPr = case richParas of
++            (p:_) -> (findChildLocal "r" p >>= findChildLocal "rPr")
++                 <|> (findChildLocal "pPr" p >>= findChildLocal "defRPr")
++            []    -> Nothing
++          defRPr = case richParas of
++            (p:_) -> findChildLocal "pPr" p >>= findChildLocal "defRPr"
++            []    -> Nothing
++          sz = (firstRPr >>= findAttrLocal "sz") <|> (defRPr >>= findAttrLocal "sz")
++          b  = (firstRPr >>= findAttrLocal "b") <|> (defRPr >>= findAttrLocal "b")
++          i  = (firstRPr >>= findAttrLocal "i") <|> (defRPr >>= findAttrLocal "i")
++          fill = (firstRPr >>= parseDrawingFill) <|> (defRPr >>= parseDrawingFill)
++          ov = childVal "overlay" titleEl
++      in metaMapPairs $
++           [ ("text", MetaString txt) ] ++
++           optM "sz100" sz ++ optM "bold" b ++ optM "italic" i ++
++           maybe [] (\f -> [("fill", f)]) fill ++
++           optM "rot" rot ++ optM "vert" vert ++ optM "overlay" ov
++
++    parseSeriesNameFromTx txEl =
++      let directV = findChildLocal "v" txEl >>= Just . strContent
++          strCacheV = (findChildLocal "strRef" txEl >>= findChildLocal "strCache")
++                  <|> findChildLocal "strLit" txEl
++                  >>= findChildLocal "pt" >>= findChildLocal "v" >>= Just . strContent
++      in directV <|> strCacheV
++
++    parseChartLegend lgEl =
++      let pos = childVal "legendPos" lgEl
++          ov = childVal "overlay" lgEl
++          sp = findChildLocal "spPr" lgEl >>= Just . metaMapPairs . parseSpPr
++          tp = findChildLocal "txPr" lgEl >>= parseChartTxPr
++      in metaMapPairs $
++           optM "pos" pos ++ optM "overlay" ov ++
++           maybe [] (\s -> [("spPr", s)]) sp ++
++           maybe [] (\t -> [("txPr", t)]) tp
++
++    parseChartDLbls dlEl =
++      let sep = findChildLocal "separator" dlEl >>= Just . strContent
++          nf  = findChildLocal "numFmt" dlEl >>= findAttrLocal "formatCode"
++          sp  = findChildLocal "spPr" dlEl >>= Just . metaMapPairs . parseSpPr
++          tp  = findChildLocal "txPr" dlEl >>= parseChartTxPr
++      in metaMapPairs $
++           optM "showLegendKey" (childVal "showLegendKey" dlEl) ++
++           optM "showVal" (childVal "showVal" dlEl) ++
++           optM "showCatName" (childVal "showCatName" dlEl) ++
++           optM "showSerName" (childVal "showSerName" dlEl) ++
++           optM "showPercent" (childVal "showPercent" dlEl) ++
++           optM "showBubbleSize" (childVal "showBubbleSize" dlEl) ++
++           optM "showLeaderLines" (childVal "showLeaderLines" dlEl) ++
++           optM "dLblPos" (childVal "dLblPos" dlEl) ++
++           optM "separator" sep ++
++           optM "numFmt" nf ++
++           maybe [] (\s -> [("spPr", s)]) sp ++
++           maybe [] (\t -> [("txPr", t)]) tp
++
++    parseChartMarker mkEl =
++      let sp = findChildLocal "spPr" mkEl >>= Just . metaMapPairs . parseSpPr
++      in metaMapPairs $
++           optM "symbol" (childVal "symbol" mkEl) ++
++           optM "size" (childVal "size" mkEl) ++
++           maybe [] (\s -> [("spPr", s)]) sp
++
++    parseChartDPt ptEl =
++      let sp = findChildLocal "spPr" ptEl >>= Just . metaMapPairs . parseSpPr
++      in metaMapPairs $
++           optM "idx" (childVal "idx" ptEl) ++
++           optM "explosion" (childVal "explosion" ptEl) ++
++           maybe [] (\s -> [("spPr", s)]) sp
++
++    parseCachePts cacheEl =
++      let nf = findChildLocal "formatCode" cacheEl >>= Just . strContent
++          ptCount = childVal "ptCount" cacheEl >>= (readMaybe . T.unpack)
++          pts = mapMaybe (\pt -> do
++                  idxStr <- findAttrLocal "idx" pt
++                  idx <- readMaybe (T.unpack idxStr) :: Maybe Int
++                  vEl <- findChildLocal "v" pt
++                  return (idx, strContent vEl)) (findChildrenLocal "pt" cacheEl)
++          maxIdx = case pts of
++            [] -> 0
++            xs -> maximum (map fst xs) + 1
++          len = max (fromMaybe 0 ptCount) maxIdx
++          mp = M.fromList pts
++          dense = [ MetaString (M.findWithDefault "" k mp) | k <- [0 .. len - 1] ]
++      in (dense, nf)
++
++    parseDataContainer el =
++      case (findChildLocal "numRef" el >>= findChildLocal "numCache")
++       <|> findChildLocal "numLit" el
++       <|> (findChildLocal "strRef" el >>= findChildLocal "strCache")
++       <|> findChildLocal "strLit" el of
++        Just cacheEl -> parseCachePts cacheEl
++        Nothing ->
++          case findChildLocal "multiLvlStrRef" el >>= findChildLocal "multiLvlStrCache" of
++            Just ml ->
++              case findChildrenLocal "lvl" ml of
++                (lvl0:_) -> parseCachePts lvl0
++                []       -> ([], Nothing)
++            Nothing -> ([], Nothing)
++
++    parseChartSeries serEl =
++      let nm = findChildLocal "tx" serEl >>= parseSeriesNameFromTx
++          sp = findChildLocal "spPr" serEl >>= Just . metaMapPairs . parseSpPr
++          mk = findChildLocal "marker" serEl >>= Just . parseChartMarker
++          dl = findChildLocal "dLbls" serEl >>= Just . parseChartDLbls
++          dpts = map parseChartDPt (findChildrenLocal "dPt" serEl)
++          (cats, _) = maybe ([], Nothing) parseDataContainer (findChildLocal "cat" serEl)
++          (vals, valFmt) = maybe ([], Nothing) parseDataContainer (findChildLocal "val" serEl)
++          (xVals, xFmt) = maybe ([], Nothing) parseDataContainer (findChildLocal "xVal" serEl)
++          (yVals, yFmt) = maybe ([], Nothing) parseDataContainer (findChildLocal "yVal" serEl)
++          (bSizes, _) = maybe ([], Nothing) parseDataContainer (findChildLocal "bubbleSize" serEl)
++      in metaMapPairs $
++           optM "idx" (childVal "idx" serEl) ++
++           optM "order" (childVal "order" serEl) ++
++           optM "name" nm ++
++           optM "smooth" (childVal "smooth" serEl) ++
++           optM "explosion" (childVal "explosion" serEl) ++
++           optM "invertIfNegative" (childVal "invertIfNegative" serEl) ++
++           maybe [] (\s -> [("spPr", s)]) sp ++
++           maybe [] (\m -> [("marker", m)]) mk ++
++           maybe [] (\d -> [("dLbls", d)]) dl ++
++           [ ("dPts", MetaList dpts) | not (null dpts) ] ++
++           [ ("cats", MetaList cats) | not (null cats) ] ++
++           [ ("vals", MetaList vals) | not (null vals) ] ++
++           optM "valFormat" valFmt ++
++           [ ("xVals", MetaList xVals) | not (null xVals) ] ++
++           optM "xFormat" xFmt ++
++           [ ("yVals", MetaList yVals) | not (null yVals) ] ++
++           optM "yFormat" yFmt ++
++           [ ("bubbleSizes", MetaList bSizes) | not (null bSizes) ]
++
++    parseChartPlot plotEl =
++      let dl = findChildLocal "dLbls" plotEl >>= Just . parseChartDLbls
++          axIds = [ MetaString v | ax <- findChildrenLocal "axId" plotEl, Just v <- [findAttrLocal "val" ax] ]
++          sers = map parseChartSeries (findChildrenLocal "ser" plotEl)
++      in metaMapPairs $
++           [ ("plotType", MetaString (elLocal plotEl)) ] ++
++           optM "barDir" (childVal "barDir" plotEl) ++
++           optM "grouping" (childVal "grouping" plotEl) ++
++           optM "varyColors" (childVal "varyColors" plotEl) ++
++           optM "gapWidth" (childVal "gapWidth" plotEl) ++
++           optM "overlap" (childVal "overlap" plotEl) ++
++           optM "firstSliceAng" (childVal "firstSliceAng" plotEl) ++
++           optM "holeSize" (childVal "holeSize" plotEl) ++
++           optM "scatterStyle" (childVal "scatterStyle" plotEl) ++
++           optM "radarStyle" (childVal "radarStyle" plotEl) ++
++           optM "marker" (childVal "marker" plotEl) ++
++           optM "smooth" (childVal "smooth" plotEl) ++
++           maybe [] (\d -> [("dLbls", d)]) dl ++
++           [ ("axIds", MetaList axIds) | not (null axIds) ] ++
++           [ ("series", MetaList sers) | not (null sers) ]
++
++    parseChartAxis axEl =
++      let sc = findChildLocal "scaling" axEl
++          nfEl = findChildLocal "numFmt" axEl
++          sp = findChildLocal "spPr" axEl >>= Just . metaMapPairs . parseSpPr
++          mg = findChildLocal "majorGridlines" axEl >>= \g ->
++                 Just $ metaMapPairs $
++                   [("show", MetaBool True)] ++
++                   maybe [] parseSpPr (findChildLocal "spPr" g)
++          mng = findChildLocal "minorGridlines" axEl >>= \g ->
++                  Just $ metaMapPairs $
++                    [("show", MetaBool True)] ++
++                    maybe [] parseSpPr (findChildLocal "spPr" g)
++          ttl = findChildLocal "title" axEl >>= Just . parseChartTitle
++          tp = findChildLocal "txPr" axEl >>= parseChartTxPr
++      in metaMapPairs $
++           [ ("axisType", MetaString (elLocal axEl)) ] ++
++           optM "axId" (childVal "axId" axEl) ++
++           optM "axPos" (childVal "axPos" axEl) ++
++           optM "delete" (childVal "delete" axEl) ++
++           optM "orientation" (sc >>= childVal "orientation") ++
++           optM "min" (sc >>= childVal "min") ++
++           optM "max" (sc >>= childVal "max") ++
++           optM "logBase" (sc >>= childVal "logBase") ++
++           optM "majorUnit" (childVal "majorUnit" axEl) ++
++           optM "minorUnit" (childVal "minorUnit" axEl) ++
++           optM "numFmt" (nfEl >>= findAttrLocal "formatCode") ++
++           optM "numFmtSourceLinked" (nfEl >>= findAttrLocal "sourceLinked") ++
++           optM "majorTickMark" (childVal "majorTickMark" axEl) ++
++           optM "minorTickMark" (childVal "minorTickMark" axEl) ++
++           optM "tickLblPos" (childVal "tickLblPos" axEl) ++
++           optM "crossAx" (childVal "crossAx" axEl) ++
++           optM "crosses" (childVal "crosses" axEl) ++
++           optM "crossesAt" (childVal "crossesAt" axEl) ++
++           optM "crossBetween" (childVal "crossBetween" axEl) ++
++           optM "lblAlgn" (childVal "lblAlgn" axEl) ++
++           maybe [] (\s -> [("spPr", s)]) sp ++
++           maybe [] (\g -> [("majorGridlines", g)]) mg ++
++           maybe [] (\g -> [("minorGridlines", g)]) mng ++
++           maybe [] (\t -> [("title", t)]) ttl ++
++           maybe [] (\t -> [("txPr", t)]) tp
+-- 
+2.39.5 (Apple Git-154)
+

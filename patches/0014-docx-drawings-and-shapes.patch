@@ -1,0 +1,1143 @@
+From d6eebfd92c98707e6d1cd5ae41ab46da2cdf99ba Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Thu, 10 Dec 2026 07:16:56 +0800
+Subject: [PATCH] Capture DOCX drawings, shapes, groups, canvases, SmartArt,
+ WordArt, textboxes, and VML
+
+---
+ src/Text/Pandoc/Readers/Docx.hs           |  30 +-
+ src/Text/Pandoc/Readers/Docx/Combine.hs   |   4 +-
+ src/Text/Pandoc/Readers/Docx/Parse.hs     | 228 +++++++--
+ src/Text/Pandoc/Readers/Docx/StyleData.hs | 560 +++++++++++++++++++++-
+ 4 files changed, 772 insertions(+), 50 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index ce40b14ec..0f9a422d7 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -128,7 +128,7 @@ readDocx :: PandocMonad m
+ readDocx opts bytes =
+   case toArchiveOrFail bytes of
+     Right archive ->
+-      case archiveToDocxWithWarnings archive of
++      case archiveToDocxWithWarningsAndCapture (isEnabled Ext_docx_style_data opts) archive of
+         Right (docx, parserWarnings) -> do
+           mapM_ (P.report . DocxParserWarning) parserWarnings
+           (meta, blks) <- docxToOutput opts docx
+@@ -521,9 +521,33 @@ parPartToInlines' (BookMark _ anchor) =
+         unless inHdrBool
+           (modify $ \s -> s { docxAnchorMap = M.insert anchor newAnchor anchorMap})
+         return $ spanWith (newAnchor, ["anchor"], []) mempty
+-parPartToInlines' (Drawing fp title alt bs ext) = do
++parPartToInlines' (Drawing fp title alt bs ext mbDid mbCtx) = do
+   (lift . lift) $ P.insertMedia fp Nothing bs
+-  return $ imageWith (extentToAttr ext) (T.pack fp) title $ text alt
++  extStyle <- asks (isEnabled Ext_docx_style_data . docxOptions)
++  let (ident, classes, kvs) = extentToAttr ext
++      extraKvs = if extStyle
++                    then [ ("data-docx-drawing-id", d) | Just d <- [mbDid] ]
++                      ++ [ ("data-docx-context", c) | Just c <- [mbCtx] ]
++                    else []
++  return $ imageWith (ident, classes, kvs ++ extraKvs) (T.pack fp) title $ text alt
++parPartToInlines' (DrawingObject dId bodyParts childPics mbCtx) = do
++  extStyle <- asks (isEnabled Ext_docx_style_data . docxOptions)
++  txbxBlks <- if null bodyParts
++                 then return mempty
++                 else notePartsToBlocks bodyParts
++  let blockToTxSpan (Para ils)       = spanWith ("", ["docx-txbx-p"], []) (fromList ils)
++      blockToTxSpan (Plain ils)      = spanWith ("", ["docx-txbx-p"], []) (fromList ils)
++      blockToTxSpan (Div _ bs)       = mconcat (map blockToTxSpan bs)
++      blockToTxSpan (BlockQuote bs)  = mconcat (map blockToTxSpan bs)
++      blockToTxSpan _                = mempty
++      txbxInlines = mconcat (map blockToTxSpan (toList txbxBlks))
++  picInlines <- mconcat <$> mapM (\(idx, (fp, bs)) -> do
++    (lift . lift) $ P.insertMedia fp Nothing bs
++    return $ imageWith ("", ["docx-drawing-pic"], [("data-docx-pic-idx", tshow idx)]) (T.pack fp) "" mempty)
++    (zip [(0 :: Int) ..] childPics)
++  let kvs = [("data-docx-drawing-id", dId)]
++         ++ [ ("data-docx-context", c) | Just c <- [mbCtx], extStyle ]
++  return $ spanWith ("", ["docx-drawing-obj"], kvs) (txbxInlines <> picInlines)
+ parPartToInlines' (LegacyMath display source container prog original preview result) = do
+   formulaId <- gets docxLegacyMathId
+   modify $ \s -> s { docxLegacyMathId = formulaId + 1 }
+diff --git a/src/Text/Pandoc/Readers/Docx/Combine.hs b/src/Text/Pandoc/Readers/Docx/Combine.hs
+index 99b2d8d98..755acc5d1 100644
+--- a/src/Text/Pandoc/Readers/Docx/Combine.hs
++++ b/src/Text/Pandoc/Readers/Docx/Combine.hs
+@@ -132,7 +132,9 @@ ilModifierAndInnards ils = case viewl $ unMany ils of
+     Superscript lst   -> Just (Modifier superscript, lst)
+     Subscript lst     -> Just (Modifier subscript, lst)
+     Link attr lst tgt -> Just (Modifier $ uncurry (linkWith attr) tgt, lst)
+-    Span attr lst     -> Just (AttrModifier spanWith attr, lst)
++    Span attr@(_, classes, _) lst
++      | not (any (`elem` classes) ["docx-drawing-obj", "docx-txbx-p"])
++      -> Just (AttrModifier spanWith attr, lst)
+     _                 -> Nothing
+   _ -> Nothing
+ 
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 344d556ea..6bf4ac9b9 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -52,6 +52,7 @@ module Text.Pandoc.Readers.Docx.Parse ( Docx(..)
+                                       , HasParentStyle(..)
+                                       , archiveToDocx
+                                       , archiveToDocxWithWarnings
++                                      , archiveToDocxWithWarningsAndCapture
+                                       , getStyleNames
+                                       , pHeading
+                                       , pStyleIndentation
+@@ -61,8 +62,10 @@ module Text.Pandoc.Readers.Docx.Parse ( Docx(..)
+                                       , extractTarget
+                                       ) where
+ import Text.Pandoc.Readers.Docx.Parse.Styles
++import Text.Pandoc.Definition (MetaValue)
+ import Text.Pandoc.Readers.Docx.StyleData
+-    ( SourceContext(..)
++    ( DrawingSource(..)
++    , SourceContext(..)
+     , StyleSourceDoc
+     , TableCellSource(..)
+     , TableContext(..)
+@@ -71,14 +74,22 @@ import Text.Pandoc.Readers.Docx.StyleData
+     , TblBordersSource
+     , extractBaseStyleSource
+     , formatCtxId
++    , formatDid
+     , formatRid
+     , formatSecId
+     , mergeContexts
++    , mergeDrawings
+     , mergeTables
++    , parseCanvasMeta
++    , parseGroupMeta
+     , parseParaProps
++    , parsePictureDrawingMeta
++    , parseSmartArtMeta
+     , parseTblBorders
+     , parseTblCellMar
+     , parseTblFloat
++    , parseVmlMeta
++    , parseWspMeta
+     )
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
+@@ -137,6 +148,8 @@ data ReaderEnv = ReaderEnv { envNotes         :: Notes
+                            , envDocXmlPath    :: FilePath
+                            , envTextWidth     :: Int
+                            , envPart          :: T.Text
++                           , envArchive       :: Archive
++                           , envCaptureStyleData :: Bool
+                            }
+                deriving Show
+ 
+@@ -145,9 +158,11 @@ data ReaderState = ReaderState { stateWarnings :: [T.Text]
+                                , stateNextRid :: Int
+                                , stateNextCtx :: Int
+                                , stateNextTable :: Int
++                               , stateNextDrawing :: Int
+                                , stateCurrentCtx :: Maybe SourceContext
+                                , stateContexts :: [SourceContext]
+                                , stateTables :: [TableSource]
++                               , stateDrawings :: [DrawingSource]
+                                , stateTable :: Maybe TableParse
+                                , stateSectionIdx :: Int
+                                }
+@@ -209,13 +224,13 @@ mapD f xs =
+   in
+    concatMapM handler xs
+ 
+-unwrapElement :: NameSpaces -> Element -> [Element]
+-unwrapElement ns element
++unwrapElement :: Bool -> NameSpaces -> Element -> [Element]
++unwrapElement cap ns element
+   | isElem ns "w" "sdt" element
+   , Just sdtContent <- findChildByName ns "w" "sdtContent" element
+-  = concatMap (unwrapElement ns) (elChildren sdtContent)
++  = concatMap (unwrapElement cap ns) (elChildren sdtContent)
+   | isElem ns "w" "smartTag" element
+-  = concatMap (unwrapElement ns) (elChildren element)
++  = concatMap (unwrapElement cap ns) (elChildren element)
+   | isElem ns "w" "p" element
+   , _:_ <- findChildrenByName ns "w" "r" element >>= findTextboxes
+   = let result = splitP (elContent element) [] -- handle #9214, #11053
+@@ -224,9 +239,9 @@ unwrapElement ns element
+   | isElem ns "w" "r" element
+   , Just fallback <- findChildByName ns "mc" "AlternateContent" element >>=
+                      findChildByName ns "mc" "Fallback"
+-  = [element{ elContent = concatMap (unwrapContent ns) (elContent fallback) }]
++  = [element{ elContent = concatMap (unwrapContent cap ns) (elContent fallback) }]
+   | otherwise
+-  = [element{ elContent = concatMap (unwrapContent ns) (elContent element) }]
++  = [element{ elContent = concatMap (unwrapContent cap ns) (elContent element) }]
+   where
+     -- Split a w:p's children around textbox-bearing runs, preserving order.
+     -- Non-textbox content is grouped into a copy of the original w:p;
+@@ -237,11 +252,11 @@ unwrapElement ns element
+       , isElem ns "w" "r" el
+       , tbs@(_:_) <- findTextboxes el
+       = [wrapP acc | hasContent acc]
+-        ++ concatMap (unwrapElement ns) (concatMap elChildren tbs)
++        ++ concatMap (unwrapElement cap ns) (concatMap elChildren tbs)
+         ++ splitP cs []
+       | otherwise
+       = splitP cs (acc ++ [c])
+-    wrapP cs = element{ elContent = concatMap (unwrapContent ns) cs }
++    wrapP cs = element{ elContent = concatMap (unwrapContent cap ns) cs }
+     hasContent = any (\case Elem el -> isElem ns "w" "r" el
+                                                   && any (isContentElem . elName)
+                                                          (elChildren el)
+@@ -256,23 +271,31 @@ unwrapElement ns element
+       findChildByName ns "mc" "AlternateContent" run >>=
+       findChildByName ns "mc" "Fallback"
+     findTextboxes run =
+-      findTextboxContent =<<
+-      case findRunFallback run of
+-        Just fallback -> findChildrenByName ns "w" "pict" fallback
+-        Nothing -> findChildrenByName ns "w" "pict" run
++      let contents = findTextboxContent =<<
++            case findRunFallback run of
++              Just fallback -> findChildrenByName ns "w" "pict" fallback
++              Nothing -> findChildrenByName ns "w" "pict" run
++      in if cap
++            then filter hasEmbeddedImg contents
++            else contents
++    hasEmbeddedImg tc =
++      isJust (filterElementName (\n -> qName n `elem` ["drawing", "imagedata"]) tc)
+     findTextboxContent pict =
+       (findChildrenByName ns "v" "shape" pict <>
+        findChildrenByName ns "v" "rect" pict) >>=
+       findChildrenByName ns "v" "textbox" >>=
+       findChildrenByName ns "w" "txbxContent"
+ 
+-unwrapContent :: NameSpaces -> Content -> [Content]
+-unwrapContent ns (Elem element) = map Elem $ unwrapElement ns element
+-unwrapContent _ content = [content]
++unwrapContent :: Bool -> NameSpaces -> Content -> [Content]
++unwrapContent cap ns (Elem element) = map Elem $ unwrapElement cap ns element
++unwrapContent _ _ content = [content]
+ 
+ walkDocument :: NameSpaces -> Element -> Element
+-walkDocument ns element =
+-  element{ elContent = concatMap (unwrapContent ns) (elContent element) }
++walkDocument = walkDocumentWithCapture False
++
++walkDocumentWithCapture :: Bool -> NameSpaces -> Element -> Element
++walkDocumentWithCapture cap ns element =
++  element{ elContent = concatMap (unwrapContent cap ns) (elContent element) }
+ 
+ data Docx = Docx Document StyleSourceDoc
+           deriving Show
+@@ -493,7 +516,8 @@ data ParPart = PlainRun Run
+              | BookMark BookMarkId Anchor
+              | InternalHyperLink Anchor T.Text [ParPart]          -- tooltip
+              | ExternalHyperLink URL T.Text [ParPart]             -- tooltip
+-             | Drawing FilePath T.Text T.Text B.ByteString Extent -- title, alt
++             | Drawing FilePath T.Text T.Text B.ByteString Extent (Maybe T.Text) (Maybe T.Text) -- title, alt, drawingId, ctxId
++             | DrawingObject T.Text [BodyPart] [(FilePath, B.ByteString)] (Maybe T.Text) -- drawingId, txbx paras, child pics, ctxId
+              | LegacyMath Bool FilePath T.Text T.Text B.ByteString
+                  (Maybe (FilePath, B.ByteString, Extent)) (Either MathError Equation)
+              | Chart                                              -- placeholder for now
+@@ -529,7 +553,10 @@ archiveToDocx :: Archive -> Either DocxError Docx
+ archiveToDocx archive = fst <$> archiveToDocxWithWarnings archive
+ 
+ archiveToDocxWithWarnings :: Archive -> Either DocxError (Docx, [T.Text])
+-archiveToDocxWithWarnings archive = do
++archiveToDocxWithWarnings = archiveToDocxWithWarningsAndCapture False
++
++archiveToDocxWithWarningsAndCapture :: Bool -> Archive -> Either DocxError (Docx, [T.Text])
++archiveToDocxWithWarningsAndCapture capture archive = do
+   docXmlPath <- case getDocumentXmlPath archive of
+     Just fp -> Right fp
+     Nothing -> Left DocxError
+@@ -554,26 +581,32 @@ archiveToDocxWithWarnings archive = do
+                        , envDocXmlPath = docXmlPath
+                        , envTextWidth = fromMaybe 9360 textWidth
+                        , envPart = "document"
++                       , envArchive = archive
++                       , envCaptureStyleData = capture
+                        }
+       rState = ReaderState { stateWarnings = []
+                            , stateFldCharState = []
+                            , stateNextRid = 1
+                            , stateNextCtx = 1
+                            , stateNextTable = 1
++                           , stateNextDrawing = 1
+                            , stateCurrentCtx = Nothing
+                            , stateContexts = []
+                            , stateTables = []
++                           , stateDrawings = []
+                            , stateTable = Nothing
+                            , stateSectionIdx = 0
+                            }
+       (eitherDoc, st) = runD (archiveToDocument archive) rEnv rState
+   case eitherDoc of
+     Right doc ->
+-      let src = mergeTables
+-                  (mergeContexts
+-                    (extractBaseStyleSource archive docXmlPath)
+-                    (stateContexts st))
+-                  (stateTables st)
++      let src = mergeDrawings
++                  (mergeTables
++                    (mergeContexts
++                      (extractBaseStyleSource archive docXmlPath)
++                      (stateContexts st))
++                    (stateTables st))
++                  (stateDrawings st)
+       in Right (Docx doc src, stateWarnings st)
+     Left e    -> Left e
+ 
+@@ -618,7 +651,8 @@ archiveToDocument zf = do
+       case listToMaybe $ filter (\e -> qName (elName e) == "body") (elChildren docElem) of
+         Just e -> return e
+         Nothing -> throwError DocxError
+-  let bodyElem' = walkDocument namespaces bodyElem
++  cap <- asks envCaptureStyleData
++  let bodyElem' = walkDocumentWithCapture cap namespaces bodyElem
+   body <- elemToBody namespaces bodyElem'
+   return $ Document namespaces body
+ 
+@@ -1102,6 +1136,7 @@ elemToBodyPart ns element -- pandoc-style horizontal rule
+   , isElem ns "w" "pict" pict
+   , [rect] <- elChildren pict
+   , isElem ns "v" "rect" rect
++  , Nothing <- filterElementName (\n -> qName n == "textbox") rect
+     = return HRule
+ elemToBodyPart ns element
+   | isElem ns "w" "p" element = do
+@@ -1279,8 +1314,8 @@ expandLegacyId rid = do
+       maybe (throwError DocxError) (pure . (,) fp) found
+     _ -> throwError DocxError
+ 
+-legacyDrawing :: FilePath -> T.Text -> T.Text -> B.ByteString -> Extent -> D ParPart
+-legacyDrawing fp title alt bs extent
++legacyDrawing :: FilePath -> T.Text -> T.Text -> B.ByteString -> Extent -> Maybe T.Text -> Maybe T.Text -> D ParPart
++legacyDrawing fp title alt bs extent mbDid mbCtx
+   | map toLowerAscii (takeExtension fp) == ".wmf" =
+       case readWMFMTEF (B.toStrict bs) of
+         Right (Just mtef) -> do
+@@ -1289,8 +1324,8 @@ legacyDrawing fp title alt bs extent
+           pure $ LegacyMath False source "wmf" "" bs
+             (Just (source,bs,extent)) (readMTEF mtef)
+         -- A WMF without an identified equation remains an ordinary image.
+-        _ -> pure $ Drawing fp title alt bs extent
+-  | otherwise = pure $ Drawing fp title alt bs extent
++        _ -> pure $ Drawing fp title alt bs extent mbDid mbCtx
++  | otherwise = pure $ Drawing fp title alt bs extent mbDid mbCtx
+  where
+   toLowerAscii c | c >= 'A' && c <= 'Z' = chr (fromEnum c + 32)
+                 | otherwise = c
+@@ -1325,7 +1360,7 @@ legacyObject ns run object = do
+           then Left (MathError "MATH_EXTERNAL_OBJECT" 0 "linked OLE equations are not read") else result
+     pure [LegacyMath False fp "ole" prog bs preview result']
+   else case preview of
+-    Just (fp,bs,ext) -> (:[]) <$> legacyDrawing fp "" "" bs ext
++    Just (fp,bs,ext) -> (:[]) <$> legacyDrawing fp "" "" bs ext Nothing Nothing
+     Nothing -> pure []
+ 
+ elemToParPart :: NameSpaces -> Element -> D [ParPart]
+@@ -1440,34 +1475,137 @@ elemToParPart ns element = do
+       return []
+     _ -> elemToParPart' ns element
+ 
++allocDrawingId :: MetaValue -> D T.Text
++allocDrawingId mv = do
++  n <- gets stateNextDrawing
++  let dId = formatDid n
++  modify $ \s -> s
++    { stateNextDrawing = n + 1
++    , stateDrawings = DrawingSource dId mv : stateDrawings s
++    }
++  return dId
++
++currentCtxId :: D (Maybe T.Text)
++currentCtxId = fmap scId <$> gets stateCurrentCtx
++
++collectEmbeddedPics :: NameSpaces -> Element -> D [(FilePath, B.ByteString)]
++collectEmbeddedPics ns container =
++  let picEls = filterElementsName (\n -> qName n == "pic") container
++  in mapMaybeM (\pEl ->
++       case findBlip pEl >>= findAttrByName ns "r" "embed" of
++         Just rid -> (Just <$> expandDrawingId rid) `catchError` (\_ -> return Nothing)
++         Nothing  -> return Nothing) picEls
++  where
++    mapMaybeM f xs = catMaybes <$> mapM f xs
++
+ elemToParPart' :: NameSpaces -> Element -> D [ParPart]
++elemToParPart' ns element
++  | isElem ns "w" "r" element
++  , Just drawingElem <- findChildByName ns "w" "drawing" element
++  , Just wpc <- filterElementName (\n -> qName n == "wpc") drawingElem = do
++    cap <- asks envCaptureStyleData
++    if cap
++       then do
++         pics <- collectEmbeddedPics ns wpc
++         dId <- allocDrawingId (parseCanvasMeta drawingElem wpc)
++         mbCtx <- currentCtxId
++         return [DrawingObject dId [] pics mbCtx]
++       else return []
++elemToParPart' ns element
++  | isElem ns "w" "r" element
++  , Just drawingElem <- findChildByName ns "w" "drawing" element
++  , Just wgp <- filterElementName (\n -> qName n == "wgp") drawingElem = do
++    cap <- asks envCaptureStyleData
++    if cap
++       then do
++         pics <- collectEmbeddedPics ns wgp
++         dId <- allocDrawingId (parseGroupMeta drawingElem wgp)
++         mbCtx <- currentCtxId
++         return [DrawingObject dId [] pics mbCtx]
++       else return []
++elemToParPart' ns element
++  | isElem ns "w" "r" element
++  , Just drawingElem <- findChildByName ns "w" "drawing" element
++  , Just relIds <- filterElementName (\n -> qName n == "relIds") drawingElem = do
++    cap <- asks envCaptureStyleData
++    if cap
++       then do
++         arch <- asks envArchive
++         docPath <- asks envDocXmlPath
++         dId <- allocDrawingId (parseSmartArtMeta arch docPath drawingElem relIds)
++         mbCtx <- currentCtxId
++         return [DrawingObject dId [] [] mbCtx]
++       else return [Diagram]
++elemToParPart' ns element
++  | isElem ns "w" "r" element
++  , Just drawingElem <- findChildByName ns "w" "drawing" element
++  , Just wsp <- filterElementName (\n -> qName n == "wsp") drawingElem = do
++    cap <- asks envCaptureStyleData
++    if not cap
++       then return []
++       else do
++         let bodyPrEl = filterElementName (\n -> qName n == "bodyPr") wsp
++             fromWA = bodyPrEl >>= findAttr (QName "fromWordArt" Nothing Nothing)
++             hasWarp = isJust (bodyPrEl >>= filterElementName (\n -> qName n == "prstTxWarp"))
++             isWordArt = fromWA == Just "1" || fromWA == Just "true" || hasWarp
++             txBoxVal = filterElementName (\n -> qName n == "cNvSpPr") wsp
++                        >>= findAttr (QName "txBox" Nothing Nothing)
++             isTxBox = (txBoxVal == Just "1" || txBoxVal == Just "true") && not isWordArt
++             txbxCont = filterElementName (\n -> qName n == "txbxContent") wsp
++         bps <- case (isTxBox, txbxCont) of
++                  (True, Just tc) -> mapD (elemToBodyPart ns) (elChildren tc)
++                  _               -> return []
++         dId <- allocDrawingId (parseWspMeta drawingElem wsp)
++         mbCtx <- currentCtxId
++         return [DrawingObject dId bps [] mbCtx]
+ elemToParPart' ns element
+   | isElem ns "w" "r" element
+   , Just drawingElem <- findChildByName ns "w" "drawing" element
+   , picElems <- filterElementsName
+                  (matchQName "drawingml" "picture" (Just "pic") "pic") drawingElem
+-  = let (title, alt) = getTitleAndAlt ns drawingElem
++  , not (null picElems)
++  = do
++    cap <- asks envCaptureStyleData
++    let (title, alt) = getTitleAndAlt ns drawingElem
+         drawings = map (\el ->
+                         ((findBlip el >>= findAttrByName ns "r" "embed"), el))
+                        picElems
+-    in mapM (\case
+-                (Just s, el) -> do
+-                  (fp, bs) <- expandDrawingId s
+-                  let extent = elemToExtent el <|> elemToExtent element
+-                  legacyDrawing fp title alt bs extent
+-                (Nothing, _) -> throwError WrongElem)
+-            drawings
++    mapM (\case
++             (Just s, el) -> do
++               (fp, bs) <- expandDrawingId s
++               let extent = elemToExtent el <|> elemToExtent element
++               mbDid <- if cap
++                          then Just <$> allocDrawingId (parsePictureDrawingMeta drawingElem el)
++                          else return Nothing
++               mbCtx <- if cap then currentCtxId else return Nothing
++               legacyDrawing fp title alt bs extent mbDid mbCtx
++             (Nothing, _) -> throwError WrongElem)
++         drawings
+ -- The two cases below are an attempt to deal with images in deprecated vml format.
+ -- Todo: check out title and attr for deprecated format.
+ elemToParPart' ns element
+   | isElem ns "w" "r" element
+-  , Just _ <- findChildByName ns "w" "pict" element =
+-    let drawing = findElement (elemName ns "v" "imagedata") element
++  , Just pictElem <- findChildByName ns "w" "pict" element = do
++    cap <- asks envCaptureStyleData
++    let imgData = findElement (elemName ns "v" "imagedata") pictElem
+                   >>= findAttrByName ns "r" "id"
+-    in
+-     case drawing of
+-       Just s -> expandDrawingId s >>= (\(fp, bs) -> (:[]) <$> legacyDrawing fp "" "" bs Nothing)
+-       Nothing -> throwError WrongElem
++        vmlShape = find (\c -> qName (elName c) `elem`
++                          ["rect", "roundrect", "oval", "shape", "line"])
++                        (elChildren pictElem)
++    case (cap, imgData, vmlShape) of
++      (True, Nothing, Just vs) -> do
++        let txbxCont = filterElementName (\n -> qName n == "txbxContent") vs
++        bps <- case txbxCont of
++                 Just tc -> mapD (elemToBodyPart ns) (elChildren tc)
++                 Nothing -> return []
++        dId <- allocDrawingId (parseVmlMeta vs)
++        mbCtx <- currentCtxId
++        return [DrawingObject dId bps [] mbCtx]
++      (_, Just s, _) -> do
++        (fp, bs) <- expandDrawingId s
++        mbCtx <- if cap then currentCtxId else return Nothing
++        (:[]) <$> legacyDrawing fp "" "" bs Nothing Nothing mbCtx
++      _ -> throwError WrongElem
+ elemToParPart' ns element
+   | isElem ns "w" "r" element
+   , Just objectElem <- findChildByName ns "w" "object" element
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index d676c4793..bc84905f7 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -49,6 +49,7 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , SectionBordersSource(..)
+   , WatermarkSource(..)
+   , SectionSource(..)
++  , DrawingSource(..)
+   , TableFloatSource(..)
+   , TableCellSource(..)
+   , TableRowSource(..)
+@@ -62,19 +63,27 @@ module Text.Pandoc.Readers.Docx.StyleData
+   , formatRid
+   , formatCtxId
+   , formatSecId
++  , formatDid
+   , runStyleToSourceAttr
+   , applySourceWrap
+   , installStyleSourceMeta
+   , extractBaseStyleSource
+   , mergeContexts
+   , mergeTables
++  , mergeDrawings
++  , parsePictureDrawingMeta
++  , parseWspMeta
++  , parseGroupMeta
++  , parseCanvasMeta
++  , parseSmartArtMeta
++  , parseVmlMeta
+   ) where
+ 
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
+ import qualified Data.ByteString.Lazy as BL
+ import Data.Foldable (toList)
+-import Data.List (find, stripPrefix)
++import Data.List (find, isInfixOf, stripPrefix)
+ import qualified Data.Map as M
+ import Data.Maybe (fromMaybe, isJust, mapMaybe, maybeToList)
+ import Data.Text (Text)
+@@ -107,6 +116,7 @@ import Text.Pandoc.XML.Light
+     , filterChildrenName
+     , findAttr
+     , parseXMLElement
++    , strContent
+     )
+ import qualified Text.Pandoc.XML.Light as XL
+ 
+@@ -485,6 +495,11 @@ data TableSource = TableSource
+   , tsRows      :: [TableRowSource]
+   } deriving (Show)
+ 
++data DrawingSource = DrawingSource
++  { dsId   :: Text
++  , dsData :: MetaValue
++  } deriving (Show, Eq)
++
+ data StyleSourceDoc = StyleSourceDoc
+   { ssdDocDefaultsRPr :: Maybe RunStyle
+   , ssdDocDefaultsPPr :: Maybe ParaPropsSource
+@@ -495,6 +510,7 @@ data StyleSourceDoc = StyleSourceDoc
+   , ssdBackground     :: Maybe DocBackgroundSource
+   , ssdSections       :: [SectionSource]
+   , ssdTables         :: [TableSource]
++  , ssdDrawings       :: [DrawingSource]
+   , ssdNumberingRPr   :: [NumberingLevelRPr]
+   , ssdNumberingSrc   :: Maybe NumberingSource
+   , ssdContexts       :: [SourceContext]
+@@ -512,6 +528,7 @@ emptyStyleSourceDoc = StyleSourceDoc
+   , ssdBackground     = Nothing
+   , ssdSections       = []
+   , ssdTables         = []
++  , ssdDrawings       = []
+   , ssdNumberingRPr   = []
+   , ssdNumberingSrc   = Nothing
+   , ssdContexts       = []
+@@ -527,12 +544,18 @@ formatCtxId n = "ctx" <> T.justifyRight 6 '0' (T.pack (show n))
+ formatSecId :: Int -> Text
+ formatSecId n = "sec" <> T.justifyRight 3 '0' (T.pack (show n))
+ 
++formatDid :: Int -> Text
++formatDid n = "d" <> T.pack (show n)
++
+ mergeContexts :: StyleSourceDoc -> [SourceContext] -> StyleSourceDoc
+ mergeContexts doc ctxs = doc { ssdContexts = reverse ctxs }
+ 
+ mergeTables :: StyleSourceDoc -> [TableSource] -> StyleSourceDoc
+ mergeTables doc tbls = doc { ssdTables = reverse tbls }
+ 
++mergeDrawings :: StyleSourceDoc -> [DrawingSource] -> StyleSourceDoc
++mergeDrawings doc ds = doc { ssdDrawings = reverse ds }
++
+ -- | Direct rPr only. Inherited-only runs emit rid + context, no rPr keys.
+ runStyleToSourceAttr :: RunStyle -> Attr
+ runStyleToSourceAttr rs =
+@@ -685,6 +708,9 @@ styleSourceToMetaValue doc conflict =
+     [ ("tables", MetaMap $ M.fromList
+         [ (tsId t, tableSourceToMeta t) | t <- ssdTables doc ])
+     | not (null (ssdTables doc)) ] ++
++    [ ("drawings", MetaMap $ M.fromList
++        [ (dsId d, dsData d) | d <- ssdDrawings doc ])
++    | not (null (ssdDrawings doc)) ] ++
+     [ ("numbering", numberingAllToMeta (ssdNumberingRPr doc) (ssdNumberingSrc doc)) ] ++
+     [ ("contexts", MetaMap $ M.fromList
+         [ (scId c, contextToMeta c) | c <- ssdContexts doc ]) ] ++
+@@ -1274,6 +1300,7 @@ extractBaseStyleSource archive docXmlPath =
+        , ssdNumberingSrc   = numberingSrc
+        , ssdContexts       = []
+        , ssdTables         = []
++       , ssdDrawings       = []
+        , ssdWarnings       = warns ++ styleWarns ++ missingTheme
+        }
+ 
+@@ -2000,3 +2027,534 @@ parseHeaderWatermark archive headerPath = do
+       [] -> Nothing
+ 
+ 
++
++------------------------------------------------------------------------
++-- DrawingML, Shapes, Groups, Canvas, SmartArt, WordArt & VML capture
++------------------------------------------------------------------------
++
++elLocal :: Element -> Text
++elLocal = qName . elName
++
++findChildLocal :: Text -> Element -> Maybe Element
++findChildLocal name el = find (\c -> elLocal c == name) (elChildren el)
++
++findChildrenLocal :: Text -> Element -> [Element]
++findChildrenLocal name el = filter (\c -> elLocal c == name) (elChildren el)
++
++metaMapPairs :: [(Text, MetaValue)] -> MetaValue
++metaMapPairs = MetaMap . M.fromList
++
++parseDrawingColor :: Element -> Maybe MetaValue
++parseDrawingColor parent =
++  let cands = [ ("srgb", e) | e <- elChildren parent, elLocal e == "srgbClr" ]
++           ++ [ ("scheme", e) | e <- elChildren parent, elLocal e == "schemeClr" ]
++           ++ [ ("sys", e) | e <- elChildren parent, elLocal e == "sysClr" ]
++           ++ [ ("scrgb", e) | e <- elChildren parent, elLocal e == "scrgbClr" ]
++  in case cands of
++       ((kind, clrEl):_) ->
++         let val = findAttrLocal "val" clrEl <|> findAttrLocal "lastClr" clrEl
++             tint = findChildLocal "tint" clrEl >>= findAttrLocal "val"
++             shade = findChildLocal "shade" clrEl >>= findAttrLocal "val"
++             alpha = findChildLocal "alpha" clrEl >>= findAttrLocal "val"
++             lumMod = findChildLocal "lumMod" clrEl >>= findAttrLocal "val"
++             lumOff = findChildLocal "lumOff" clrEl >>= findAttrLocal "val"
++         in Just $ metaMapPairs $
++              [ ("kind", MetaString kind) ] ++
++              optM "val" val ++
++              optM "tint" tint ++
++              optM "shade" shade ++
++              optM "alpha" alpha ++
++              optM "lumMod" lumMod ++
++              optM "lumOff" lumOff
++       [] -> Nothing
++
++parseDrawingFill :: Element -> Maybe MetaValue
++parseDrawingFill parent
++  | Just _ <- findChildLocal "noFill" parent =
++      Just $ metaMapPairs [("type", MetaString "none")]
++  | Just sf <- findChildLocal "solidFill" parent =
++      Just $ metaMapPairs $
++        [("type", MetaString "solid")] ++
++        maybe [] (\c -> [("color", c)]) (parseDrawingColor sf)
++  | Just gf <- findChildLocal "gradFill" parent =
++      let gsEls = case findChildLocal "gsLst" gf of
++                    Just lst -> findChildrenLocal "gs" lst
++                    Nothing  -> []
++          stops = mapMaybe (\g -> do
++                    pos <- findAttrLocal "pos" g
++                    clr <- parseDrawingColor g
++                    return $ metaMapPairs [("pos", MetaString pos), ("color", clr)]) gsEls
++          linEl = findChildLocal "lin" gf
++          ang = linEl >>= findAttrLocal "ang"
++          rotW = findAttrLocal "rotWithShape" gf
++      in Just $ metaMapPairs $
++           [ ("type", MetaString "gradient")
++           , ("stops", MetaList stops)
++           ] ++ optM "ang" ang ++ optM "rotWithShape" rotW
++  | Just pf <- findChildLocal "pattFill" parent =
++      let prst = findAttrLocal "prst" pf
++          fg = findChildLocal "fgClr" pf >>= parseDrawingColor
++          bg = findChildLocal "bgClr" pf >>= parseDrawingColor
++      in Just $ metaMapPairs $
++           [("type", MetaString "pattern")] ++
++           optM "prst" prst ++
++           maybe [] (\c -> [("fgColor", c)]) fg ++
++           maybe [] (\c -> [("bgColor", c)]) bg
++  | otherwise = Nothing
++
++parseLineEnd :: Element -> MetaValue
++parseLineEnd e = metaMapPairs $
++  optM "type" (findAttrLocal "type" e) ++
++  optM "w" (findAttrLocal "w" e) ++
++  optM "len" (findAttrLocal "len" e)
++
++parseDrawingLine :: Element -> Maybe MetaValue
++parseDrawingLine lnEl =
++  let w = findAttrLocal "w" lnEl
++      cmpd = findAttrLocal "cmpd" lnEl
++      dash = findChildLocal "prstDash" lnEl >>= findAttrLocal "val"
++      fill = parseDrawingFill lnEl
++      headE = fmap parseLineEnd (findChildLocal "headEnd" lnEl)
++      tailE = fmap parseLineEnd (findChildLocal "tailEnd" lnEl)
++      pairs = optM "w" w ++
++              optM "cmpd" cmpd ++
++              optM "prstDash" dash ++
++              maybe [] (\f -> [("fill", f)]) fill ++
++              maybe [] (\h -> [("headEnd", h)]) headE ++
++              maybe [] (\t -> [("tailEnd", t)]) tailE
++  in if null pairs then Nothing else Just (metaMapPairs pairs)
++
++parseDrawingShadow :: Element -> Maybe MetaValue
++parseDrawingShadow shEl =
++  let blur = findAttrLocal "blurRad" shEl
++      dist = findAttrLocal "dist" shEl
++      dir  = findAttrLocal "dir" shEl
++      clr  = parseDrawingColor shEl
++      pairs = optM "blurRad" blur ++ optM "dist" dist ++ optM "dir" dir ++
++              maybe [] (\c -> [("color", c)]) clr
++  in if null pairs then Nothing else Just (metaMapPairs pairs)
++
++parseXfrm :: Element -> MetaValue
++parseXfrm xEl =
++  let offEl = findChildLocal "off" xEl
++      extEl = findChildLocal "ext" xEl
++      chOffEl = findChildLocal "chOff" xEl
++      chExtEl = findChildLocal "chExt" xEl
++  in metaMapPairs $
++       optM "rot" (findAttrLocal "rot" xEl) ++
++       optM "flipH" (findAttrLocal "flipH" xEl) ++
++       optM "flipV" (findAttrLocal "flipV" xEl) ++
++       optM "offX" (offEl >>= findAttrLocal "x") ++
++       optM "offY" (offEl >>= findAttrLocal "y") ++
++       optM "extCx" (extEl >>= findAttrLocal "cx") ++
++       optM "extCy" (extEl >>= findAttrLocal "cy") ++
++       optM "chOffX" (chOffEl >>= findAttrLocal "x") ++
++       optM "chOffY" (chOffEl >>= findAttrLocal "y") ++
++       optM "chExtCx" (chExtEl >>= findAttrLocal "cx") ++
++       optM "chExtCy" (chExtEl >>= findAttrLocal "cy")
++
++parsePt :: Element -> Maybe MetaValue
++parsePt ptEl = do
++  x <- findAttrLocal "x" ptEl
++  y <- findAttrLocal "y" ptEl
++  return $ metaMapPairs [("x", MetaString x), ("y", MetaString y)]
++
++parseCustGeom :: Element -> MetaValue
++parseCustGeom cgEl =
++  let pathLst = findChildLocal "pathLst" cgEl
++      paths = maybe [] (findChildrenLocal "path") pathLst
++      parseCmd c = case elLocal c of
++        "moveTo" ->
++          [ metaMapPairs [("cmd", MetaString "M"), ("pts", MetaList (mapMaybe parsePt (findChildrenLocal "pt" c)))] ]
++        "lnTo" ->
++          [ metaMapPairs [("cmd", MetaString "L"), ("pts", MetaList (mapMaybe parsePt (findChildrenLocal "pt" c)))] ]
++        "cubicBezTo" ->
++          [ metaMapPairs [("cmd", MetaString "C"), ("pts", MetaList (mapMaybe parsePt (findChildrenLocal "pt" c)))] ]
++        "quadBezTo" ->
++          [ metaMapPairs [("cmd", MetaString "Q"), ("pts", MetaList (mapMaybe parsePt (findChildrenLocal "pt" c)))] ]
++        "close" ->
++          [ metaMapPairs [("cmd", MetaString "Z")] ]
++        _ -> []
++      parsePath p = metaMapPairs $
++        optM "w" (findAttrLocal "w" p) ++
++        optM "h" (findAttrLocal "h" p) ++
++        [("cmds", MetaList (concatMap parseCmd (elChildren p)))]
++  in MetaList (map parsePath paths)
++
++parseSpPr :: Element -> [(Text, MetaValue)]
++parseSpPr spPrEl =
++  let xfrm = fmap (\x -> ("xfrm", parseXfrm x)) (findChildLocal "xfrm" spPrEl)
++      prst = findChildLocal "prstGeom" spPrEl >>= \pg -> do
++               p <- findAttrLocal "prst" pg
++               let avs = maybe [] (findChildrenLocal "gd") (findChildLocal "avLst" pg)
++                   avList = mapMaybe (\g -> do
++                              nm <- findAttrLocal "name" g
++                              fm <- findAttrLocal "fmla" g
++                              return $ metaMapPairs [("name", MetaString nm), ("fmla", MetaString fm)]) avs
++               return $ [("prstGeom", MetaString p)] ++
++                        [("avLst", MetaList avList) | not (null avList)]
++      cust = fmap (\cg -> ("custGeom", parseCustGeom cg)) (findChildLocal "custGeom" spPrEl)
++      fill = fmap (\f -> ("fill", f)) (parseDrawingFill spPrEl)
++      ln   = fmap (\l -> ("ln", l)) (findChildLocal "ln" spPrEl >>= parseDrawingLine)
++      shdw = fmap (\s -> ("outerShdw", s))
++                  (findChildLocal "effectLst" spPrEl >>= findChildLocal "outerShdw" >>= parseDrawingShadow)
++  in maybeToList xfrm ++ fromMaybe [] prst ++ maybeToList cust ++
++     maybeToList fill ++ maybeToList ln ++ maybeToList shdw
++
++parseSrcRect :: Element -> Maybe MetaValue
++parseSrcRect srEl =
++  let pairs = optM "l" (findAttrLocal "l" srEl) ++
++              optM "t" (findAttrLocal "t" srEl) ++
++              optM "r" (findAttrLocal "r" srEl) ++
++              optM "b" (findAttrLocal "b" srEl)
++  in if null pairs then Nothing else Just (metaMapPairs pairs)
++
++parseDrawingFrame :: Element -> [(Text, MetaValue)]
++parseDrawingFrame drawingEl =
++  let mbInline = findChildLocal "inline" drawingEl
++      mbAnchor = findChildLocal "anchor" drawingEl
++  in case mbAnchor <|> mbInline of
++       Nothing -> []
++       Just box ->
++         let isAnchor = isJust mbAnchor
++             extEl = findChildLocal "extent" box
++             cx = extEl >>= findAttrLocal "cx"
++             cy = extEl >>= findAttrLocal "cy"
++             dists = optM "distT" (findAttrLocal "distT" box) ++
++                     optM "distB" (findAttrLocal "distB" box) ++
++                     optM "distL" (findAttrLocal "distL" box) ++
++                     optM "distR" (findAttrLocal "distR" box)
++             posInfo pEl =
++               let rf = findAttrLocal "relativeFrom" pEl
++                   al = findChildLocal "align" pEl >>= \e -> Just (strContent e)
++                   po = findChildLocal "posOffset" pEl >>= \e -> Just (strContent e)
++               in metaMapPairs $ optM "relativeFrom" rf ++ optM "align" al ++ optM "posOffset" po
++             wrapPoly wEl = case findChildLocal "wrapPolygon" wEl of
++               Nothing -> []
++               Just wp ->
++                 let pts = mapMaybe parsePt
++                             (maybeToList (findChildLocal "start" wp) ++ findChildrenLocal "lineTo" wp)
++                 in [("polygon", MetaList pts) | not (null pts)]
++             wrapInfo =
++               case findChildLocal "wrapSquare" box of
++                 Just w -> Just $ metaMapPairs $
++                   [("type", MetaString "square")] ++ optM "wrapText" (findAttrLocal "wrapText" w)
++                 Nothing -> case findChildLocal "wrapTight" box of
++                   Just w -> Just $ metaMapPairs $
++                     [("type", MetaString "tight")] ++ optM "wrapText" (findAttrLocal "wrapText" w) ++ wrapPoly w
++                   Nothing -> case findChildLocal "wrapThrough" box of
++                     Just w -> Just $ metaMapPairs $
++                       [("type", MetaString "through")] ++ optM "wrapText" (findAttrLocal "wrapText" w) ++ wrapPoly w
++                     Nothing -> case findChildLocal "wrapTopAndBottom" box of
++                       Just _ -> Just $ metaMapPairs [("type", MetaString "topAndBottom")]
++                       Nothing -> case findChildLocal "wrapNone" box of
++                         Just _ -> Just $ metaMapPairs [("type", MetaString "none")]
++                         Nothing -> Nothing
++         in [ ("placement", MetaString (if isAnchor then "anchor" else "inline")) ] ++
++            optM "cx" cx ++ optM "cy" cy ++ dists ++
++            (if isAnchor
++               then optM "behindDoc" (findAttrLocal "behindDoc" box) ++
++                    maybe [] (\p -> [("positionH", posInfo p)]) (findChildLocal "positionH" box) ++
++                    maybe [] (\p -> [("positionV", posInfo p)]) (findChildLocal "positionV" box) ++
++                    maybe [] (\w -> [("wrap", w)]) wrapInfo
++               else [])
++
++parseWmlRunForDrawing :: Element -> MetaValue
++parseWmlRunForDrawing rEl =
++  let rPr = findChildLocal "rPr" rEl
++      txt = T.concat [ strContent t | t <- elChildren rEl, elLocal t == "t" ]
++      bold = rPr >>= findChildLocal "b" >>= \b ->
++               case T.toLower <$> findAttrLocal "val" b of
++                 Just "0"     -> Nothing
++                 Just "false" -> Nothing
++                 _            -> Just "true"
++      italic = rPr >>= findChildLocal "i" >>= \i ->
++                 case T.toLower <$> findAttrLocal "val" i of
++                   Just "0"     -> Nothing
++                   Just "false" -> Nothing
++                   _            -> Just "true"
++      sz = rPr >>= findChildLocal "sz" >>= findAttrLocal "val"
++      clrEl = rPr >>= findChildLocal "color"
++      clr = clrEl >>= findAttrLocal "val"
++      themeClr = clrEl >>= findAttrLocal "themeColor"
++      rfEl = rPr >>= findChildLocal "rFonts"
++      fAscii = rfEl >>= findAttrLocal "ascii"
++      fEA = rfEl >>= findAttrLocal "eastAsia"
++      w14Fill = rPr >>= findChildLocal "textFill" >>= parseDrawingFill
++      w14Out  = rPr >>= findChildLocal "textOutline" >>= parseDrawingLine
++      w14Shdw = rPr >>= findChildLocal "shadow" >>= parseDrawingShadow
++  in metaMapPairs $
++       [ ("text", MetaString txt) ] ++
++       optM "bold" bold ++
++       optM "italic" italic ++
++       optM "sz" sz ++
++       optM "color" clr ++
++       optM "themeColor" themeClr ++
++       optM "fontAscii" fAscii ++
++       optM "fontEA" fEA ++
++       maybe [] (\f -> [("textFill", f)]) w14Fill ++
++       maybe [] (\o -> [("textOutline", o)]) w14Out ++
++       maybe [] (\s -> [("textShadow", s)]) w14Shdw
++
++parseTxbxContentMeta :: Element -> MetaValue
++parseTxbxContentMeta txbxContEl =
++  let pEls = findChildrenLocal "p" txbxContEl
++      parseP pEl =
++        let jc = findChildLocal "pPr" pEl >>= findChildLocal "jc" >>= findAttrLocal "val"
++            runs = map parseWmlRunForDrawing (findChildrenLocal "r" pEl)
++        in metaMapPairs $
++             optM "jc" jc ++
++             [("runs", MetaList runs)]
++  in MetaList (map parseP pEls)
++
++parseWspPayload :: Element -> [(Text, MetaValue)]
++parseWspPayload wspEl =
++  let cNvSp = findChildLocal "cNvSpPr" wspEl
++      txBoxAttr = cNvSp >>= findAttrLocal "txBox"
++      isConn = isJust (findChildLocal "cNvCnPr" wspEl)
++      spPrPairs = maybe [] parseSpPr (findChildLocal "spPr" wspEl)
++      bodyPrEl = findChildLocal "bodyPr" wspEl
++      fromWA = bodyPrEl >>= findAttrLocal "fromWordArt"
++      warp = bodyPrEl >>= findChildLocal "prstTxWarp" >>= findAttrLocal "prst"
++      bodyPairs = case bodyPrEl of
++        Nothing -> []
++        Just bp ->
++          optM "anchor" (findAttrLocal "anchor" bp) ++
++          optM "lIns" (findAttrLocal "lIns" bp) ++
++          optM "tIns" (findAttrLocal "tIns" bp) ++
++          optM "rIns" (findAttrLocal "rIns" bp) ++
++          optM "bIns" (findAttrLocal "bIns" bp) ++
++          optM "wrap" (findAttrLocal "wrap" bp) ++
++          optM "fromWordArt" fromWA ++
++          optM "prstTxWarp" warp
++      txbxEl = findChildLocal "txbx" wspEl
++      txbxId = txbxEl >>= findAttrLocal "id"
++      linkedEl = findChildLocal "linkedTxbx" wspEl
++      linkedPairs = case linkedEl of
++        Nothing -> []
++        Just lk ->
++          [("linkedTxbx", metaMapPairs $
++             optM "id" (findAttrLocal "id" lk) ++
++             optM "seq" (findAttrLocal "seq" lk))]
++      textParas = txbxEl >>= findChildLocal "txbxContent" >>= Just . parseTxbxContentMeta
++      isWordArt = fromWA == Just "1" || fromWA == Just "true" || isJust warp
++      isTxBox = (txBoxAttr == Just "1" || txBoxAttr == Just "true") && not isWordArt
++      kindStr
++        | isWordArt = "wordart"
++        | isTxBox   = "textbox"
++        | otherwise = "shape"
++  in [ ("kind", MetaString kindStr) ] ++
++     [ ("isConnector", MetaBool True) | isConn ] ++
++     optM "txbxId" txbxId ++
++     linkedPairs ++
++     spPrPairs ++
++     [ ("bodyPr", metaMapPairs bodyPairs) | not (null bodyPairs) ] ++
++     maybe [] (\tp -> [("textParas", tp)]) textParas
++
++parsePictureDrawingMeta :: Element -> Element -> MetaValue
++parsePictureDrawingMeta drawingEl picEl =
++  let frame = parseDrawingFrame drawingEl
++      srcRect = findChildLocal "blipFill" picEl >>= findChildLocal "srcRect" >>= parseSrcRect
++      spPrPairs = maybe [] parseSpPr (findChildLocal "spPr" picEl)
++  in metaMapPairs $
++       frame ++
++       [("kind", MetaString "picture")] ++
++       maybe [] (\sr -> [("srcRect", sr)]) srcRect ++
++       spPrPairs
++
++parseWspMeta :: Element -> Element -> MetaValue
++parseWspMeta drawingEl wspEl =
++  metaMapPairs $ parseDrawingFrame drawingEl ++ parseWspPayload wspEl
++
++parseGroupChildList :: Int -> [Element] -> (Int, [MetaValue])
++parseGroupChildList picIdx [] = (picIdx, [])
++parseGroupChildList picIdx (el:rest) =
++  case elLocal el of
++    "wsp" ->
++      let item = metaMapPairs $ [("childKind", MetaString "shape")] ++ parseWspPayload el
++          (picIdx', restItems) = parseGroupChildList picIdx rest
++      in (picIdx', item : restItems)
++    "pic" ->
++      let srcRect = findChildLocal "blipFill" el >>= findChildLocal "srcRect" >>= parseSrcRect
++          spPrPairs = maybe [] parseSpPr (findChildLocal "spPr" el)
++          item = metaMapPairs $
++                   [ ("childKind", MetaString "pic")
++                   , ("picIdx", MetaString (T.pack (show picIdx)))
++                   ] ++
++                   maybe [] (\sr -> [("srcRect", sr)]) srcRect ++
++                   spPrPairs
++          (picIdx', restItems) = parseGroupChildList (picIdx + 1) rest
++      in (picIdx', item : restItems)
++    tag | tag == "wgp" || tag == "grpSp" ->
++      let xfrm = findChildLocal "grpSpPr" el >>= findChildLocal "xfrm" >>= Just . parseXfrm
++          (picIdx1, subItems) = parseGroupChildList picIdx (elChildren el)
++          item = metaMapPairs $
++                   [ ("childKind", MetaString "group") ] ++
++                   maybe [] (\x -> [("xfrm", x)]) xfrm ++
++                   [ ("children", MetaList subItems) ]
++          (picIdx2, restItems) = parseGroupChildList picIdx1 rest
++      in (picIdx2, item : restItems)
++    _ -> parseGroupChildList picIdx rest
++
++parseGroupMeta :: Element -> Element -> MetaValue
++parseGroupMeta drawingEl wgpEl =
++  let frame = parseDrawingFrame drawingEl
++      xfrm = findChildLocal "grpSpPr" wgpEl >>= findChildLocal "xfrm" >>= Just . parseXfrm
++      (_, children) = parseGroupChildList 0 (elChildren wgpEl)
++  in metaMapPairs $
++       frame ++
++       [ ("kind", MetaString "group") ] ++
++       maybe [] (\x -> [("xfrm", x)]) xfrm ++
++       [ ("children", MetaList children) ]
++
++parseCanvasMeta :: Element -> Element -> MetaValue
++parseCanvasMeta drawingEl wpcEl =
++  let frame = parseDrawingFrame drawingEl
++      bg = findChildLocal "bg" wpcEl >>= parseDrawingFill
++      wholeLn = findChildLocal "whole" wpcEl >>= findChildLocal "ln" >>= parseDrawingLine
++      (_, children) = parseGroupChildList 0 (elChildren wpcEl)
++  in metaMapPairs $
++       frame ++
++       [ ("kind", MetaString "canvas") ] ++
++       maybe [] (\b -> [("bg", b)]) bg ++
++       maybe [] (\l -> [("wholeLn", l)]) wholeLn ++
++       [ ("children", MetaList children) ]
++
++parseSmartArtMeta :: Archive -> FilePath -> Element -> Element -> MetaValue
++parseSmartArtMeta archive docXmlPath drawingEl relIdsEl =
++  let frame = parseDrawingFrame drawingEl
++      rels = parsePartRels archive docXmlPath
++      dmRid = findAttrLocal "dm" relIdsEl
++      csRid = findAttrLocal "cs" relIdsEl
++      dmEl = dmRid >>= (`lookup` rels) >>= archiveElement archive
++      csEl = csRid >>= (`lookup` rels) >>= archiveElement archive
++      -- Locate drawing1.xml via dataModelExt/@relId in data1.xml or relationship Type
++      extDrawingRid = dmEl >>= \d ->
++        let exts = findElementsByQName "dataModelExt" d
++        in foldr (<|>) Nothing (map (findAttrLocal "relId") exts)
++      drawingPath = (extDrawingRid >>= (`lookup` rels))
++                <|> lookupDiagramDrawingRel archive docXmlPath
++      drwEl = drawingPath >>= archiveElement archive
++      shapes = case drwEl >>= findChildLocal "spTree" of
++        Nothing -> []
++        Just tree -> map parseDspShape (findChildrenLocal "sp" tree)
++      nodeColors = case csEl of
++        Nothing -> []
++        Just ce ->
++          let lbls = filter (\e -> elLocal e == "styleLbl") (elChildren ce)
++          in map parseDiagramColorLbl lbls
++      fallbackTexts = case dmEl >>= findChildLocal "ptLst" of
++        Nothing -> []
++        Just pl -> mapMaybe (\pt ->
++          let ty = findAttrLocal "type" pt
++              ts = [ strContent t | t <- findElementsByQName "t" pt ]
++              txt = T.strip (T.concat ts)
++          in if (ty == Nothing || ty == Just "node") && not (T.null txt)
++                then Just (MetaString txt)
++                else Nothing) (findChildrenLocal "pt" pl)
++  in metaMapPairs $
++       frame ++
++       [ ("kind", MetaString "smartart")
++       , ("shapes", MetaList shapes)
++       ] ++
++       [ ("colorLabels", MetaList nodeColors) | not (null nodeColors) ] ++
++       [ ("items", MetaList fallbackTexts) | not (null fallbackTexts) ]
++  where
++    lookupDiagramDrawingRel arch docPath =
++      let dir = takeDirectory docPath
++          relsPath = dir </> "_rels" </> takeFileName docPath ++ ".rels"
++      in case (findEntryByPath (normalise relsPath) arch <|> findEntryByPath relsPath arch) >>= parseEntryXml of
++           Nothing -> Nothing
++           Just relsEl ->
++             let relEls = filterChildrenName (\n -> qName n == "Relationship") relsEl
++                 matchRel r = case findAttr (QName "Type" Nothing Nothing) r of
++                   Just u  -> "diagramDrawing" `isInfixOf` T.unpack u
++                   Nothing -> False
++             in find matchRel relEls >>= findAttr (QName "Target" Nothing Nothing)
++                  >>= Just . resolveRelTarget docPath . T.unpack
++
++    parseDspShape spEl =
++      let spPrPairs = maybe [] parseSpPr (findChildLocal "spPr" spEl)
++          txBody = findChildLocal "txBody" spEl
++          txParas = case txBody of
++            Nothing -> []
++            Just tb -> map parseDmlPara (findChildrenLocal "p" tb)
++      in metaMapPairs $
++           optM "modelId" (findAttrLocal "modelId" spEl) ++
++           spPrPairs ++
++           [ ("textParas", MetaList txParas) | not (null txParas) ]
++
++    parseDmlPara pEl =
++      let pPr = findChildLocal "pPr" pEl
++          algn = pPr >>= findAttrLocal "algn"
++          runs = map parseDmlRun (findChildrenLocal "r" pEl)
++      in metaMapPairs $ optM "jc" algn ++ [("runs", MetaList runs)]
++
++    parseDmlRun rEl =
++      let rPr = findChildLocal "rPr" rEl
++          txt = T.concat [ strContent t | t <- elChildren rEl, elLocal t == "t" ]
++          sz = rPr >>= findAttrLocal "sz"
++          fill = rPr >>= parseDrawingFill
++      in metaMapPairs $
++           [ ("text", MetaString txt) ] ++
++           optM "sz100" sz ++
++           maybe [] (\f -> [("fill", f)]) fill
++
++    parseDiagramColorLbl lblEl =
++      let nm = findAttrLocal "name" lblEl
++          firstClr childNm = findChildLocal childNm lblEl >>= parseDrawingColor
++      in metaMapPairs $
++           optM "name" nm ++
++           maybe [] (\c -> [("fill", c)]) (firstClr "fillClrLst") ++
++           maybe [] (\c -> [("line", c)]) (firstClr "linClrLst") ++
++           maybe [] (\c -> [("txFill", c)]) (firstClr "txFillClrLst")
++
++parseVmlCssMap :: Text -> MetaValue
++parseVmlCssMap raw =
++  let items = map T.strip (T.splitOn ";" raw)
++      pairs = mapMaybe (\item -> case T.breakOn ":" item of
++        (k, rest) | not (T.null rest) ->
++          let key = T.toLower (T.strip k)
++              val = T.dropAround (\c -> c == '"' || c == '\'' || c == ' ') (T.drop 1 rest)
++          in if T.null key then Nothing else Just (key, MetaString val)
++        _ -> Nothing) items
++  in MetaMap (M.fromList pairs)
++
++parseVmlMeta :: Element -> MetaValue
++parseVmlMeta vmlEl =
++  let tag = elLocal vmlEl
++      styleStr = findAttrLocal "style" vmlEl
++      fillEl = findChildLocal "fill" vmlEl
++      strokeEl = findChildLocal "stroke" vmlEl
++      shadowEl = findChildLocal "shadow" vmlEl
++      wrapEl = findChildLocal "wrap" vmlEl
++      txbxCont = findChildLocal "textbox" vmlEl >>= findChildLocal "txbxContent"
++  in metaMapPairs $
++       [ ("kind", MetaString "vml")
++       , ("vmlTag", MetaString tag)
++       ] ++
++       maybe [] (\s -> [("style", parseVmlCssMap s)]) styleStr ++
++       optM "fillcolor" (findAttrLocal "fillcolor" vmlEl) ++
++       optM "strokecolor" (findAttrLocal "strokecolor" vmlEl) ++
++       optM "strokeweight" (findAttrLocal "strokeweight" vmlEl) ++
++       optM "arcsize" (findAttrLocal "arcsize" vmlEl) ++
++       optM "coordsize" (findAttrLocal "coordsize" vmlEl) ++
++       optM "path" (findAttrLocal "path" vmlEl) ++
++       optM "from" (findAttrLocal "from" vmlEl) ++
++       optM "to" (findAttrLocal "to" vmlEl) ++
++       maybe [] (\f -> [("vFill", metaMapPairs $
++         optM "type" (findAttrLocal "type" f) ++
++         optM "color2" (findAttrLocal "color2" f) ++
++         optM "angle" (findAttrLocal "angle" f))]) fillEl ++
++       maybe [] (\s -> [("vStroke", metaMapPairs $
++         optM "dashstyle" (findAttrLocal "dashstyle" s) ++
++         optM "startarrow" (findAttrLocal "startarrow" s) ++
++         optM "endarrow" (findAttrLocal "endarrow" s))]) strokeEl ++
++       maybe [] (\s -> [("vShadow", metaMapPairs $
++         optM "on" (findAttrLocal "on" s) ++
++         optM "color" (findAttrLocal "color" s) ++
++         optM "offset" (findAttrLocal "offset" s))]) shadowEl ++
++       maybe [] (\w -> [("w10Wrap", metaMapPairs $
++         optM "type" (findAttrLocal "type" w) ++
++         optM "anchorx" (findAttrLocal "anchorx" w))]) wrapEl ++
++       maybe [] (\tc -> [("textParas", parseTxbxContentMeta tc)]) txbxCont
+-- 
+2.39.5 (Apple Git-154)
+

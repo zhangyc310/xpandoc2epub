@@ -1,0 +1,216 @@
+{
+  "@type": "earl:report",
+  "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+  "dct:title": "Ace Report",
+  "dct:description": "Report on automated accessibility checks for EPUB",
+  "dct:date": "12/28/2026, 2:04:53 PM",
+  "earl:assertedBy": {
+    "@type": "earl:software",
+    "doap:name": "DAISY Ace",
+    "doap:description": "DAISY Accessibility Checker for EPUB",
+    "doap:homepage": "http://daisy.github.io/ace",
+    "doap:created": "2017-07-01",
+    "doap:release": {
+      "doap:revision": "1.4.6"
+    }
+  },
+  "outlines": {
+    "toc": "<ol class=\"toc\" xmlns=\"http://www.w3.org/1999/xhtml\"><li id=\"toc-li-1\">fallbacks</li></ol>",
+    "headings": "<ul><li><span class=\"toc-h1\">fallbacks</span><li><span class=\"toc-h1\">fallbacks</span><li><span class=\"toc-h1\">fallbacks</span></li></ul>",
+    "html": "<ol><li></li></ol>"
+  },
+  "data": {
+    "images": [
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/4/4/2)"
+      },
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/6/4/2)"
+      },
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/8/4/2)"
+      },
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/10/4/2)"
+      },
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/12/4/2)"
+      },
+      {
+        "src": "EPUB/media/file1.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file1.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/16/2/2)"
+      },
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/20/2/2)"
+      },
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/24/2/2)"
+      },
+      {
+        "src": "EPUB/media/file0.svg",
+        "alt": "原公式预览",
+        "role": null,
+        "html": "<img xmlns=\"http://www.w3.org/1999/xhtml\" src=\"../media/file0.svg\" alt=\"原公式预览\" />",
+        "location": "text/ch001.xhtml#epubcfi(/4/2%5Bfallbacks%5D/28/2/2)"
+      }
+    ]
+  },
+  "properties": {
+    "hasManifestFallbacks": false,
+    "hasBindings": false,
+    "hasSVGContentDocuments": false,
+    "hasFormElements": false,
+    "hasMathML": false,
+    "hasPageBreaks": false
+  },
+  "earl:testSubject": {
+    "url": "../fallbacks-go.epub",
+    "metadata": {
+      "dc:identifier": "urn:uuid:b79cf23c-0809-49cf-af81-c3f885b85a12",
+      "dc:title": "fallbacks",
+      "dc:date": "2026-12-28T06:04:24Z",
+      "dc:language": "en-US",
+      "dcterms:modified": "2026-12-28T06:04:24Z",
+      "schema:accessMode": "textual",
+      "schema:accessModeSufficient": "textual",
+      "schema:accessibilityFeature": [
+        "alternativeText",
+        "readingOrder",
+        "structuralNavigation",
+        "tableOfContents"
+      ],
+      "schema:accessibilityHazard": "none"
+    },
+    "links": {},
+    "epubVersion": "3.0"
+  },
+  "a11y-metadata": {
+    "missing": [
+      "schema:accessibilitySummary",
+      "a11y:certifiedBy",
+      "a11y:certifierCredential",
+      "a11y:certifierReport",
+      "dcterms:conformsTo"
+    ],
+    "empty": [],
+    "present": [
+      "schema:accessMode",
+      "schema:accessibilityFeature",
+      "schema:accessibilityHazard",
+      "schema:accessModeSufficient"
+    ]
+  },
+  "assertions": [
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "/EPUB/nav.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessibilitySummary' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessibilitysummary",
+            "dct:description": "Ensures a 'schema:accessibilitySummary' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilitySummary' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "EPUB/content.opf",
+        "dct:title": "fallbacks"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "text/title_page.xhtml",
+        "dct:title": "fallbacks"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "text/ch001.xhtml",
+        "dct:title": "ch001.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "nav.xhtml",
+        "dct:title": "fallbacks"
+      }
+    }
+  ],
+  "earl:result": {
+    "earl:outcome": "fail"
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "id": "COLOR-04",
+  "file": "theme-tint-4F81BD-99.docx",
+  "variable": "accent2 srgb 4F81BD + themeTint 99 → cited golden 95B3D7",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "tint-run": {
+      "sourceObjectId": "tint-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "TintGolden",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "95B3D7",
+        "color.themeColor": "accent2",
+        "color.themeTint": "99"
+      }
+    }
+  }
+}

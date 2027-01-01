@@ -1,0 +1,29 @@
+{
+  "id": "COLOR-06",
+  "input": "tests/fixtures/COLOR-06/sysclr-lastclr-dark1.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "theme dk1 is sysClr windowText lastClr=000000; run themeColor=dark1",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "sys-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "SystemDark1",
+    "sourceThemeColor": "dark1",
+    "themeSlot": "dk1",
+    "sysClr": "windowText",
+    "lastClr": "000000",
+    "mapping": {
+      "t1": "dark1"
+    },
+    "effectiveColorRgbViaLastClr": "000000",
+    "liveSystemColorNotRequired": true,
+    "mustNotPickWrongSchemeSlot": true
+  }
+}

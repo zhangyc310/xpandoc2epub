@@ -1,0 +1,234 @@
+From 04e3936e28271b318f36138e70df945e7425f88f Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Sat, 12 Dec 2026 09:03:12 +0800
+Subject: [PATCH] feat(docx): carry typed section notes and declare scripted
+ EPUB chapters
+
+---
+ src/Text/Pandoc/Readers/Docx.hs           | 16 ++++++++++--
+ src/Text/Pandoc/Readers/Docx/Parse.hs     | 14 ++++++-----
+ src/Text/Pandoc/Readers/Docx/StyleData.hs | 16 ++++++++++++
+ src/Text/Pandoc/Writers/EPUB.hs           | 30 ++++++++++++++++++-----
+ 4 files changed, 62 insertions(+), 14 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index fe3f4f3fa..83dd8ab1c 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -393,14 +393,26 @@ runToInlines (Run rs runElems)
+           ils = smushInlines (map (runElemToInlines' preserveTab) runElems)
+       transform <- runStyleToTransform rPr
+       wrapSourceRun rs (transform ils)
+-runToInlines (Footnote bps) = note <$> notePartsToBlocks bps
+-runToInlines (Endnote bps) = note <$> notePartsToBlocks bps
++runToInlines (Footnote nid sid bps) = sourceNote "footnote" nid sid bps
++runToInlines (Endnote nid sid bps) = sourceNote "endnote" nid sid bps
+ runToInlines (InlineDrawing fp title alt bs ext) = do
+   (lift . lift) $ P.insertMedia fp Nothing bs
+   return $ imageWith (extentToAttr ext) (T.pack fp) title $ text alt
+ runToInlines InlineChart = return $ spanWith ("", ["chart"], []) $ text "[CHART]"
+ runToInlines InlineDiagram = return $ spanWith ("", ["diagram"], []) $ text "[DIAGRAM]"
+ 
++-- Keep the native Note payload, including tables and multi-paragraph notes.
++sourceNote :: PandocMonad m => T.Text -> T.Text -> T.Text -> [BodyPart]
++           -> DocxContext m Inlines
++sourceNote kind nid sid bps = do
++  capture <- asks (isEnabled Ext_docx_style_data . docxOptions)
++  content <- note <$> notePartsToBlocks bps
++  return $ if capture
++              then spanWith ("", ["docx-source-note"],
++                     [("data-docx-note-kind", kind), ("data-docx-note-id", nid),
++                      ("data-docx-note-section", sid)]) content
++              else content
++
+ extentToAttr :: Extent -> Attr
+ extentToAttr (Just (w, h)) =
+   ("", [], [("width", showDim w), ("height", showDim h)] )
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index c16744dcc..45f8489af 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -530,8 +530,8 @@ data ParPart = PlainRun Run
+              deriving Show
+ 
+ data Run = Run RunStyle [RunElem]
+-         | Footnote [BodyPart]
+-         | Endnote [BodyPart]
++         | Footnote T.Text T.Text [BodyPart]
++         | Endnote T.Text T.Text [BodyPart]
+          | InlineDrawing FilePath T.Text T.Text B.ByteString Extent -- title, alt
+          | InlineChart          -- placeholder
+          | InlineDiagram        -- placeholder
+@@ -1769,18 +1769,20 @@ childElemToRun ns element
+   | isElem ns "w" "footnoteReference" element
+   , Just fnId <- findAttrByName ns "w" "id" element = do
+     notes@(Notes notesNs _ _) <- asks envNotes
++    sid <- gets (formatSecId . stateSectionIdx)
+     case lookupFootnote fnId notes of
+       Just e -> do bps <- local (\r -> r {envLocation=InFootnote, envPart="footnote"}) $ mapD (elemToBodyPart notesNs) (elChildren e)
+-                   return [Footnote bps]
+-      Nothing  -> return [Footnote []]
++                   return [Footnote fnId sid bps]
++      Nothing  -> return [Footnote fnId sid []]
+ childElemToRun ns element
+   | isElem ns "w" "endnoteReference" element
+   , Just enId <- findAttrByName ns "w" "id" element = do
+     notes@(Notes notesNs _ _) <- asks envNotes
++    sid <- gets (formatSecId . stateSectionIdx)
+     case lookupEndnote enId notes of
+       Just e -> do bps <- local (\r -> r {envLocation=InEndnote, envPart="endnote"}) $ mapD (elemToBodyPart notesNs) (elChildren e)
+-                   return [Endnote bps]
+-      Nothing  -> return [Endnote []]
++                   return [Endnote enId sid bps]
++      Nothing  -> return [Endnote enId sid []]
+ childElemToRun _ _ = throwError WrongElem
+ 
+ elemToRun :: NameSpaces -> Element -> D [Run]
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index 1bd1f4c0e..1effe0b61 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -169,6 +169,7 @@ data SettingsSource = SettingsSource
+   , ssClrMap             :: [(Text, Text)]
+   , ssDefaultTabStop     :: Maybe Text
+   , ssCharSpacingControl :: Maybe Text
++  , ssNoteDefaults       :: [(Text, MetaValue)]
+   , ssDocVars            :: [(Text, Text)]
+   } deriving (Show, Eq)
+ 
+@@ -443,6 +444,7 @@ data SectionSource = SectionSource
+   , ssType      :: Maybe Text
+   , ssCols      :: Maybe SectionColsSource
+   , ssPgBorders :: Maybe SectionBordersSource
++  , ssNoteOverrides :: [(Text, MetaValue)]
+   , ssWatermark :: Maybe WatermarkSource
+   } deriving (Show)
+ 
+@@ -802,6 +804,7 @@ sectionToMeta :: SectionSource -> MetaValue
+ sectionToMeta s =
+   MetaMap $ M.fromList $
+     [ ("id", MetaString (ssId s)) ] ++
++    ssNoteOverrides s ++
+     optM "type" (ssType s) ++
+     maybeToList (fmap (\c -> ("cols", sectionColsToMeta c)) (ssCols s)) ++
+     maybeToList (fmap (\b -> ("pgBorders", sectionBordersToMeta b)) (ssPgBorders s)) ++
+@@ -1165,6 +1168,7 @@ settingsToMeta s =
+     [ ("clrSchemeMapping", MetaMap $ M.fromList
+         [ (k, MetaString v) | (k, v) <- ssClrMap s ])
+     | not (null (ssClrMap s)) ] ++
++    ssNoteDefaults s ++
+     optM "defaultTabStop" (ssDefaultTabStop s) ++
+     optM "characterSpacingControl" (ssCharSpacingControl s) ++
+     [ ("docVars", MetaMap $ M.fromList
+@@ -1723,6 +1727,16 @@ parseFontSlot el =
+        , tfsScripts = scripts
+        }
+ 
++-- An empty section override differs from an absent one (Word defaults).
++noteProperties :: NameSpaces -> Element -> [(Text, MetaValue)]
++noteProperties ns el =
++  [ (kind, MetaMap $ M.fromList
++      [ (key, MetaString val)
++      | key <- ["numFmt", "numStart", "numRestart", "pos"]
++      , Just val <- [wmlChild ns key pr >>= wmlAttr ns "val"] ])
++  | kind <- ["footnotePr", "endnotePr"]
++  , Just pr <- [wmlChild ns kind el] ]
++
+ parseSettingsPart :: Archive -> Maybe FilePath -> Maybe SettingsSource
+ parseSettingsPart _ Nothing = Nothing
+ parseSettingsPart archive (Just fp) = do
+@@ -1753,6 +1767,7 @@ parseSettingsPart archive (Just fp) = do
+     , ssClrMap = clrPairs
+     , ssDefaultTabStop = defTabStop
+     , ssCharSpacingControl = charSpCtrl
++    , ssNoteDefaults = noteProperties ns root
+     , ssDocVars = docVars
+     }
+ 
+@@ -1980,6 +1995,7 @@ parseSections archive docXmlPath =
+             , ssType = ty
+             , ssCols = cols
+             , ssPgBorders = bdrs
++            , ssNoteOverrides = noteProperties ns s
+             , ssWatermark = nextWm
+             }
+       in sec : go docRels ns (idx + 1) nextWm rest
+diff --git a/src/Text/Pandoc/Writers/EPUB.hs b/src/Text/Pandoc/Writers/EPUB.hs
+index f6b06c963..9eb700e97 100644
+--- a/src/Text/Pandoc/Writers/EPUB.hs
++++ b/src/Text/Pandoc/Writers/EPUB.hs
+@@ -32,7 +32,7 @@ import qualified Data.Set as Set
+ import qualified Data.Text as T
+ import Data.Text (Text)
+ import qualified Data.Text.Lazy as TL
+-import System.FilePath (takeExtension, takeFileName, makeRelative)
++import System.FilePath (takeBaseName, takeExtension, takeFileName, makeRelative)
+ import Text.HTML.TagSoup (Tag (TagOpen), fromAttrib, parseTags)
+ import Text.Pandoc.Builder (fromList, setMeta)
+ import Text.Pandoc.Writers.Shared (ensureValidXmlIdentifiers)
+@@ -54,7 +54,7 @@ import Text.Pandoc.Shared (normalizeDate, renderTags',
+                            stringify, stringifyInlines, uniqueIdent, tshow)
+ import qualified Text.Pandoc.UTF8 as UTF8
+ import Text.Pandoc.UUID (getRandomUUID)
+-import Text.Pandoc.Walk (walk, walkM)
++import Text.Pandoc.Walk (query, walk, walkM)
+ import Text.Pandoc.Writers.HTML (writeHtmlStringForEPUB)
+ import Text.Printf (printf)
+ import Text.Pandoc.XML.Light
+@@ -465,7 +465,7 @@ pandocToEPUB :: PandocMonad m
+ pandocToEPUB version opts doc = do
+   let doc' = ensureValidXmlIdentifiers doc
+   -- handle pictures
+-  Pandoc meta blocks <- walkM (transformInline version opts) doc' >>=
++  Pandoc sourceMeta blocks <- walkM (transformInline version opts) doc' >>=
+                         walkM (transformBlock version)
+   picEntries <- mapMaybe (snd . snd) <$> gets stMediaPaths
+ 
+@@ -474,7 +474,17 @@ pandocToEPUB version opts doc = do
+ 
+   let writeHtml o = fmap (UTF8.fromTextLazy . TL.fromStrict) .
+                       writeHtmlStringForEPUB version o
+-  metadata <- getEPUBMetadata opts meta
++  sourceMetadata <- getEPUBMetadata opts sourceMeta
++  inputs <- P.getInputFiles
++  -- Use the same nonempty title for OPF, NCX and the synthetic first heading.
++  let fallback = case inputs of
++        [fp] | takeExtension fp == ".docx", not (null (takeBaseName fp)) ->
++          T.pack (takeBaseName fp)
++        _ -> "UNTITLED"
++      needsTitle = epub3 && null (epubTitle sourceMetadata)
++      meta = if needsTitle then setMeta "title" (MetaString fallback) sourceMeta
++                           else sourceMeta
++  metadata <- if needsTitle then getEPUBMetadata opts meta else return sourceMetadata
+ 
+   -- retrieve title of document
+   let plainTitle :: Text
+@@ -591,7 +601,8 @@ pandocToEPUB version opts doc = do
+   let props ent
+         | epub3 = let contents = B.toStrict (fromEntry ent)
+                   in  ["mathml" | "<math" `BS.isInfixOf` contents] ++
+-                      ["svg" | "<svg" `BS.isInfixOf` contents]
++                      ["svg" | "<svg" `BS.isInfixOf` contents] ++
++                      ["scripted" | "<script" `BS.isInfixOf` contents]
+         | otherwise = []
+ 
+   let chapterNode ent = unode "item" !
+@@ -806,7 +817,14 @@ createChapterEntries opts' vars cssvars writeHtml chapters = do
+                                       ("pagetitle", toVal' $
+                                            showChapter num)])
+                             <> cssvars True <> vars } pdoc
+-         where bs = chunkContents chunk
++         where bs = chunkContents chunk ++ preview
++               -- Only a trusted writer variable can supply code, never metadata.
++               preview = case lookupContext "xp-note-preview" vars of
++                 Just script | not (null (query noteLink (chunkContents chunk))) ->
++                   [RawBlock (Format "html") script]
++                 _ -> []
++               noteLink (Link (_,cs,_) _ _) | "xp-note-ref" `elem` cs = [()]
++               noteLink _ = []
+                meta' = setMeta "title" (fromList
+                          (walk removeNote
+                           (chunkHeading chunk))) nullMeta
+-- 
+2.39.5 (Apple Git-154)
+

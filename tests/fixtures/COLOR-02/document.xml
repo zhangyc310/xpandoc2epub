@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:pPr><w:pStyle w:val="Normal"/></w:pPr><w:r><w:t>FromDefaults</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ParaRed"/></w:pPr><w:r><w:t>FromParaRed</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ParaRed"/></w:pPr><w:r><w:rPr><w:rStyle w:val="CharBlue"/></w:rPr><w:t>FromCharBlue</w:t></w:r></w:p>
+<w:p><w:pPr><w:pStyle w:val="ParaRed"/></w:pPr><w:r><w:rPr><w:rStyle w:val="CharBlue"/><w:color w:val="000000"/></w:rPr><w:t>FromDirectBlack</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

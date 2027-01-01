@@ -1,0 +1,6 @@
+# 可从 EPUB 恢复的解包目录及本机中间构建
+/reader/
+/intermediate/
+/after-preview/
+/pre-order/
+*.log

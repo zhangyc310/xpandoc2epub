@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:bookmarkStart w:id="0" w:name="existingBookmark"/><w:pPr><w:pStyle w:val="MyCustom"/></w:pPr><w:r><w:rPr><w:rFonts w:ascii="Palatino Linotype" w:hAnsi="Palatino Linotype"/><w:sz w:val="24"/><w:color w:val="334455"/></w:rPr><w:t>CustomKept</w:t></w:r><w:bookmarkEnd w:id="0"/></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

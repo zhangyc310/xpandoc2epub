@@ -1,0 +1,38 @@
+{
+  "id": "ST-05",
+  "input": "tests/fixtures/ST-05/direct-overrides-char-style.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "character style 14pt blue; direct run 10pt red; font still inherited",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "direct-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "DirectTenRed",
+    "sourceSizeHalfPoints": "20",
+    "sourceColorVal": "FF0000",
+    "effectiveSizePt": 10,
+    "effectiveColorRgb": "FF0000",
+    "effectiveFontAscii": "Cambria",
+    "provenance": {
+      "size": {
+        "layer": "direct-run",
+        "sourceValue": "20"
+      },
+      "color": {
+        "layer": "direct-run",
+        "sourceValue": "FF0000"
+      },
+      "font": {
+        "layer": "docDefaults",
+        "sourceValue": "Cambria"
+      }
+    }
+  }
+}

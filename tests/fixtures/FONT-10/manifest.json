@@ -1,0 +1,23 @@
+{
+  "id": "FONT-10",
+  "file": "missing-font-file.docx",
+  "variable": "declared typeface with no font file in the package or on disk",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "missing-file-run": {
+      "sourceObjectId": "missing-file-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "MissingFileFont",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "DoesNotExistFont-xpandoc-missing",
+        "rFonts.hAnsi": "DoesNotExistFont-xpandoc-missing",
+        "sz.val": "24"
+      }
+    }
+  }
+}

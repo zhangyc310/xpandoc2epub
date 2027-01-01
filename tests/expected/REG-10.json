@@ -1,0 +1,26 @@
+{
+  "id": "REG-10",
+  "input": "tests/fixtures/REG-10/images-and-captions.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "image with before/after captions, alt text, and a repeated embed",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "cap-before"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "CaptionBefore",
+      "CaptionAfter"
+    ],
+    "astTypesInclude": [
+      "Image"
+    ],
+    "imageCount": 2
+  }
+}

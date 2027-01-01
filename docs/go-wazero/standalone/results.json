@@ -1,0 +1,244 @@
+{
+  "binary": "4ab8344dd64196c289d8f88acf0ecee70f154cf8cab933739fb449ad742a4f1d",
+  "tests": {
+    "structures": {
+      "exit": 0,
+      "events": {
+        "OLE_PART_PRESENT": 23,
+        "FONT_FILE_UNVERIFIED": 1,
+        "FORMULA_STATISTICS": 1,
+        "MATH_CONVERTED": 26
+      },
+      "formula": {
+        "code": "FORMULA_STATISTICS",
+        "severity": "info",
+        "stage": "math-resources",
+        "native": 1,
+        "legacy": 26,
+        "converted": 27,
+        "preview": 0,
+        "failed": 0,
+        "total": 27
+      }
+    },
+    "extensions": {
+      "exit": 0,
+      "events": {
+        "OLE_PART_PRESENT": 15,
+        "FONT_FILE_UNVERIFIED": 1,
+        "FORMULA_STATISTICS": 1,
+        "MATH_CONVERTED": 15
+      },
+      "formula": {
+        "code": "FORMULA_STATISTICS",
+        "severity": "info",
+        "stage": "math-resources",
+        "native": 0,
+        "legacy": 15,
+        "converted": 15,
+        "preview": 0,
+        "failed": 0,
+        "total": 15
+      }
+    },
+    "public-samples": {
+      "exit": 0,
+      "events": {
+        "OLE_PART_PRESENT": 37,
+        "FONT_FILE_UNVERIFIED": 1,
+        "FORMULA_STATISTICS": 1,
+        "MATH_CONVERTED": 37
+      },
+      "formula": {
+        "code": "FORMULA_STATISTICS",
+        "severity": "info",
+        "stage": "math-resources",
+        "native": 0,
+        "legacy": 37,
+        "converted": 37,
+        "preview": 0,
+        "failed": 0,
+        "total": 37
+      }
+    },
+    "fallbacks": {
+      "exit": 0,
+      "events": {
+        "OLE_PART_PRESENT": 10,
+        "ENGINE_WARNING": 11,
+        "FONT_FILE_UNVERIFIED": 1,
+        "FORMULA_STATISTICS": 1,
+        "MATH_PREVIEW_FALLBACK": 9,
+        "MATH_FAILED": 2
+      },
+      "formula": {
+        "code": "FORMULA_STATISTICS",
+        "severity": "info",
+        "stage": "math-resources",
+        "native": 0,
+        "legacy": 11,
+        "converted": 0,
+        "preview": 9,
+        "failed": 2,
+        "total": 11
+      },
+      "renderers": {
+        "rtf.js@3.0.9": 8,
+        "emf-to-png@0.2.1": 1
+      }
+    },
+    "extensions-invalid": {
+      "exit": 0,
+      "events": {
+        "OLE_PART_PRESENT": 5,
+        "ENGINE_WARNING": 5,
+        "FONT_FILE_UNVERIFIED": 1,
+        "FORMULA_STATISTICS": 1,
+        "MATH_FAILED": 5
+      },
+      "formula": {
+        "code": "FORMULA_STATISTICS",
+        "severity": "info",
+        "stage": "math-resources",
+        "native": 0,
+        "legacy": 5,
+        "converted": 0,
+        "preview": 0,
+        "failed": 5,
+        "total": 5
+      }
+    },
+    "strict": {
+      "exit": 5
+    },
+    "zotero": {
+      "exit": 0,
+      "events": {
+        "DOCX_THEME_UNRESOLVED": 7,
+        "FONT_FILE_UNVERIFIED": 2,
+        "CITATIONS_FORMATTED": 1,
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "mendeley": {
+      "exit": 0,
+      "events": {
+        "DOCX_THEME_UNRESOLVED": 10,
+        "FONT_FILE_UNVERIFIED": 2,
+        "CITATIONS_FORMATTED": 1,
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "bib": {
+      "exit": 0,
+      "events": {
+        "BASE_SIZE_FALLBACK": 1,
+        "FONT_UNRESOLVED": 1,
+        "CITATIONS_FORMATTED": 1,
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "bibtex": {
+      "exit": 0,
+      "events": {
+        "BASE_SIZE_FALLBACK": 1,
+        "FONT_UNRESOLVED": 1,
+        "CITATIONS_FORMATTED": 1,
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "biblatex": {
+      "exit": 0,
+      "events": {
+        "BASE_SIZE_FALLBACK": 1,
+        "FONT_UNRESOLVED": 1,
+        "CITATIONS_FORMATTED": 1,
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "json": {
+      "exit": 0,
+      "events": {
+        "BASE_SIZE_FALLBACK": 1,
+        "FONT_UNRESOLVED": 1,
+        "CITATIONS_FORMATTED": 1,
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "duplicate": {
+      "exit": 5
+    },
+    "missing": {
+      "exit": 5
+    },
+    "bad-style": {
+      "exit": 5
+    },
+    "unsafe": {
+      "exit": 4
+    },
+    "bad-flag": {
+      "exit": 2
+    },
+    "bad-engine": {
+      "exit": 3
+    },
+    "no-preserve": {
+      "exit": 0,
+      "events": {
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "json-output": {
+      "exit": 0,
+      "events": {
+        "BASE_SIZE_FALLBACK": 1,
+        "FONT_UNRESOLVED": 1,
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "html-output": {
+      "exit": 0,
+      "events": {
+        "BASE_SIZE_FALLBACK": 1,
+        "FONT_UNRESOLVED": 1,
+        "FORMULA_STATISTICS": 1
+      }
+    },
+    "media": {
+      "exit": 0,
+      "events": {
+        "BASE_SIZE_FALLBACK": 1,
+        "FONT_FILE_UNVERIFIED": 1,
+        "IMAGE_COMPRESSED": 1,
+        "FORMULA_STATISTICS": 1,
+        "FONTS_EMBEDDED": 1
+      },
+      "image": {
+        "code": "IMAGE_COMPRESSED",
+        "height": 137,
+        "path": "assets/media/sample.png.jpg",
+        "saved": 1433983,
+        "severity": "info",
+        "width": 2560,
+        "stage": "images"
+      }
+    },
+    "invalid-font": {
+      "exit": 0,
+      "events": {
+        "FONT_EMBED_SKIPPED": 1,
+        "BASE_SIZE_FALLBACK": 1,
+        "FONT_FILE_UNVERIFIED": 1,
+        "FORMULA_STATISTICS": 1,
+        "FONT_INVALID": 1
+      }
+    },
+    "strict-font": {
+      "exit": 5
+    },
+    "budget": {
+      "exit": 7
+    }
+  }
+}

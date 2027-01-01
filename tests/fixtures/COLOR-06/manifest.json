@@ -1,0 +1,22 @@
+{
+  "id": "COLOR-06",
+  "file": "sysclr-lastclr-dark1.docx",
+  "variable": "theme dk1 is sysClr windowText lastClr=000000; run themeColor=dark1",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "sys-run": {
+      "sourceObjectId": "sys-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "SystemDark1",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.themeColor": "dark1"
+      }
+    }
+  }
+}

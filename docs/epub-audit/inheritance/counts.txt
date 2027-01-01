@@ -1,0 +1,19 @@
+alignment {'??': 586, '=?': 4}
+ascii {'==': 197}
+b {'==': 400}
+color {'==': 920, '!!': 1}
+cropLTRB {'==': 1}
+eastAsia {'==': 1302}
+explicitHeader {'==': 2}
+formState {'==': 4}
+heading {'==': 36}
+i {'==': 29}
+jc {'==': 3453, '??': 1, '!!': 1}
+noteBody {'==': 14}
+noteCount {'==': 1}
+rowCount {'==': 33}
+shd {'==': 23}
+spans {'==': 177}
+sz {'==': 3441, '!!': 16, '!=': 2, '??': 1}
+tableCount {'==': 17}
+visibility {'==': 3461, '!!': 1}

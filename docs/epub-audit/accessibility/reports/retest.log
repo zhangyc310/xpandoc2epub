@@ -1,0 +1,32 @@
+1.4.6
+boundary-js 0 {}
+word-js 0 {}
+svg-js 0 {}
+word-go 0 {}
+boundary-go 0 {}
+svg-go 0 {}
+graph-js 0 {}
+loop-js 0 {}
+graph-go 0 {}
+C08-图片与绘图-js 0 {}
+loop-go 0 {}
+C09-图表-js 0 {}
+C13-公式-js 0 {}
+C09-图表-go 0 {}
+C08-图片与绘图-go 0 {}
+public-samples-js 0 {}
+C13-公式-go 0 {}
+fallbacks-js 0 {}
+structures-js 0 {}
+public-samples-go 0 {}
+fallbacks-go 0 {}
+structures-go 0 {}
+/tmp/xpa-check-final Counter({'views': 288, 'AX:image': 170, 'math': 164, 'AX:MathMLMath': 164, 'img': 131, 'drawings-positioned': 102, 'svg': 81, 'AX:SvgRoot': 26, 'textboxes': 22, 'a': 20, 'AX:none': 16, 'view:local-scroll': 12, 'AX:doc-noteref': 8, 'AX:doc-backlink': 8, 'AX:link': 4, 'issues': 0}) Counter({'color-contrast': 130, 'scrollable-region-focusable': 36, 'metadata-accessibilitysummary': 22, 'metadata-accessmodesufficient': 22, 'epub-type-has-matching-role': 3})
+js 7
+go 7
+graph go ok
+graph js ok
+loop go ok
+loop js ok
+injected 48 detected 48
+Bounded checks passed. Remaining Ace findings: {'metadata-accessibilitysummary': 22, 'metadata-accessmodesufficient': 22, 'epub-type-has-matching-role': 3, 'color-contrast': 130, 'scrollable-region-focusable': 36}

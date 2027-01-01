@@ -1,0 +1,55 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "acc537baaa8c379dc7436918b0bdf05e30841381237cd05f284ced2dfde70d52",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "mix",
+      "engine": "js",
+      "inputSha256": "40cf88cdad494e493ea2326148d396fc06753abe216a897842908c5d69bd6205",
+      "epubSha256": "e5bf606ba6166634e9e65435521e1c94445e1aba565f7c1c21674820110c2f3c",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "mix",
+      "engine": "go",
+      "inputSha256": "40cf88cdad494e493ea2326148d396fc06753abe216a897842908c5d69bd6205",
+      "epubSha256": "040111be8c6dae6a159d0e94f7e7d7e882f767e19d839ff4654dff884f4329e0",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "gap",
+      "engine": "js",
+      "inputSha256": "1b38449f7e929b211018095bbb02c6e082be5307b588fda9d558d291785b9985",
+      "epubSha256": "793a588bed5e0e1bb803b5511ed33d2cf183f2c4f5c37484838af3961cab40b2",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "gap",
+      "engine": "go",
+      "inputSha256": "1b38449f7e929b211018095bbb02c6e082be5307b588fda9d558d291785b9985",
+      "epubSha256": "b60bbd4e6b936d486af9d7742706bf141e8882a128864fdbff32375999424864",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "contour",
+      "engine": "js",
+      "inputSha256": "bcbee47b55b41bc6007468767e637a1d332af32ab9213eea296c2b01ba4837b8",
+      "epubSha256": "6c4c026be1ee55dd35572fd261962fe1a5cfc6adae80a0c00de6b97eccacd1b3",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "contour",
+      "engine": "go",
+      "inputSha256": "bcbee47b55b41bc6007468767e637a1d332af32ab9213eea296c2b01ba4837b8",
+      "epubSha256": "4192bba903ad44cf3c9395b4e25e4ab772291b17977bc443d4cf42a177ee8bf3",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

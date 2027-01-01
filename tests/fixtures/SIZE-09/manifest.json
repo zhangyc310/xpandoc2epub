@@ -1,0 +1,120 @@
+{
+  "id": "SIZE-09",
+  "file": "body-12pt-10-runs.docx",
+  "variable": "100 characters of 12pt body split into 10 run(s)",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "run-0": {
+      "sourceObjectId": "run-0",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-1": {
+      "sourceObjectId": "run-1",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 1,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-2": {
+      "sourceObjectId": "run-2",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 2,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-3": {
+      "sourceObjectId": "run-3",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 3,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-4": {
+      "sourceObjectId": "run-4",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 4,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-5": {
+      "sourceObjectId": "run-5",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 5,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-6": {
+      "sourceObjectId": "run-6",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 6,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-7": {
+      "sourceObjectId": "run-7",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 7,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-8": {
+      "sourceObjectId": "run-8",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 8,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    },
+    "run-9": {
+      "sourceObjectId": "run-9",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 9,
+      "text": "abcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    }
+  }
+}

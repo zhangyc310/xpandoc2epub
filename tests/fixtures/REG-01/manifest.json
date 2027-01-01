@@ -1,0 +1,73 @@
+{
+  "id": "REG-01",
+  "file": "heading1-heading2-body-custom.docx",
+  "variable": "Heading1/2, Normal body, custom paragraph style, each with source fonts",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "h1": {
+      "sourceObjectId": "h1",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "Heading One Title",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Cambria",
+        "rFonts.hAnsi": "Cambria",
+        "sz.val": "36",
+        "b": true
+      }
+    },
+    "body1": {
+      "sourceObjectId": "body1",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "First body paragraph.",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "h2": {
+      "sourceObjectId": "h2",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "text": "Heading Two Title",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Cambria",
+        "rFonts.hAnsi": "Cambria",
+        "sz.val": "32",
+        "b": true
+      }
+    },
+    "body2": {
+      "sourceObjectId": "body2",
+      "part": "word/document.xml",
+      "paraIndex": 3,
+      "text": "Second body paragraph.",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "custom": {
+      "sourceObjectId": "custom",
+      "part": "word/document.xml",
+      "paraIndex": 4,
+      "text": "Custom quote paragraph.",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Georgia",
+        "rFonts.hAnsi": "Georgia",
+        "sz.val": "24",
+        "i": true
+      }
+    }
+  }
+}

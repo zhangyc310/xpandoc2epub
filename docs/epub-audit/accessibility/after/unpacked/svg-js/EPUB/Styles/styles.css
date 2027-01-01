@@ -1,0 +1,462 @@
+html {
+  font-family: Georgia, "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  line-height: 1.75;
+}
+body {
+  margin: 0;
+  padding: 1.4em;
+  color: #202630;
+  background: #ffffff;
+  overflow-wrap: break-word;
+}
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.4;
+  margin: 1.6em 0 0.7em;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+h1 { font-size: 2em; }
+h2 { font-size: 1.5em; }
+h3 { font-size: 1.2em; }
+p {
+  margin: 0.8em 0;
+  orphans: 3;
+  widows: 3;
+}
+a { color: #2457b5; }
+img, svg { max-width: 100%; height: auto; }
+figure { margin: 1.2em 0; break-inside: avoid; }
+figcaption, caption { font-size: inherit; color: #505764; }
+table {
+  border-collapse: collapse;
+  max-width: 100%;
+  margin: 1em 0;
+  font-size: inherit;
+}
+th, td {
+  border: 1px solid #ccd1d8;
+  padding: 0.4em 0.6em;
+  vertical-align: top;
+}
+thead { display: table-header-group; }
+.docx-cell-upright, .docx-cell-clockwise, .docx-cell-counterclockwise {
+  -webkit-writing-mode: vertical-rl;
+  writing-mode: vertical-rl;
+  max-inline-size: 24em;
+  overflow-wrap: anywhere;
+}
+.docx-cell-upright { text-orientation: upright; }
+.docx-cell-clockwise { text-orientation: sideways; writing-mode: sideways-rl; }
+.docx-cell-counterclockwise { text-orientation: sideways; writing-mode: sideways-lr; }
+.docx-cell-upright > p, .docx-cell-clockwise > p, .docx-cell-counterclockwise > p {
+  margin-block: 0;
+}
+tfoot { display: table-footer-group; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f5f6f8;
+  padding: 1em;
+}
+blockquote {
+  border-left: 2px solid #b1bdd0;
+  margin: 1em 0;
+  padding-left: 1em;
+}
+math { font-family: "STIX Two Math", "Cambria Math", math; }
+/* Keep long inline expressions local. The matrix wrapper already scrolls.
+   Reserve ink outside the math box for accents and raised fractions. */
+.docx-math-inline:not([style]) > math {
+  max-width: 100%;
+  overflow-x: auto;
+  padding-block: 0.35em;
+  margin-block: -0.35em;
+}
+math[display="block"] {
+  margin: 1em 0;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.docx-math-block {
+  margin: 1em 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.docx-math-failed, .docx-image-missing, .docx-chart-fallback, .docx-eq-fallback {
+  display: inline-block;
+  padding: 0.1em 0.35em;
+  border: 1px dashed #b45309;
+  color: #92400e;
+  background: #fef3c7;
+  font-size: 0.9em;
+}
+ol.docx-list, ul.docx-list {
+  list-style: none;
+  margin: 0.4em 0;
+  padding-inline-start: 0;
+}
+ol.docx-list ol.docx-list, ol.docx-list ul.docx-list,
+ul.docx-list ol.docx-list, ul.docx-list ul.docx-list {
+  margin: 0;
+}
+.docx-list > li {
+  margin: 0;
+}
+.docx-list-marker {
+  text-indent: 0;
+  display: inline-block;
+  margin-inline-end: 0.4em;
+}
+.docx-list-pic-bullet {
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-end: 0.4em;
+}
+.docx-tab {
+  display: inline-block;
+  min-width: 2em;
+}
+.docx-tab-eq-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto) minmax(max-content, 1fr);
+  align-items: center;
+  column-gap: 0.75em;
+}
+.docx-tab-eq-row.docx-tab-has-left {
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr);
+}
+.docx-tab-eq-row > .docx-tab-left {
+  grid-column: 1;
+  justify-self: start;
+  min-width: 0;
+}
+.docx-tab-eq-row > .docx-tab-center {
+  grid-column: 2;
+  justify-self: center;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.docx-tab-eq-row > .docx-tab-right {
+  grid-column: 3;
+  justify-self: end;
+  white-space: nowrap;
+}
+.docx-tab-flex-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 0.5em;
+}
+.docx-tab-leader-row {
+  display: flex;
+  align-items: baseline;
+  column-gap: 0.25em;
+}
+.docx-tab-leader-row > .docx-tab-left,
+.docx-tab-leader-row > .docx-tab-right {
+  flex: 0 0 auto;
+}
+.docx-tab-leader {
+  flex: 1 1 auto;
+  min-width: 1em;
+  overflow: hidden;
+}
+.docx-tab-leader-dot {
+  border-bottom: 1.5pt dotted currentColor;
+  height: 0.7em;
+}
+.docx-tab-leader-hyphen {
+  border-bottom: 1pt dashed currentColor;
+  height: 0.7em;
+}
+.docx-tab-leader-underscore {
+  border-bottom: 1pt solid currentColor;
+  height: 0.85em;
+}
+.docx-tab-leader-middledot {
+  border-bottom: 1.5pt dotted currentColor;
+  height: 0.55em;
+}
+.docx-tab-stop-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.75em;
+}
+.docx-tab-stop-cell {
+  min-width: 0;
+}
+.docx-tab-stop-center {
+  text-align: center;
+  flex: 1 1 auto;
+}
+.docx-tab-stop-right {
+  text-align: right;
+  margin-inline-start: auto;
+}
+.docx-page-break {
+  display: block;
+  height: 0;
+  break-before: page;
+  page-break-before: always;
+}
+.docx-column-break {
+  display: block;
+  height: 0;
+  break-before: column;
+}
+.docx-textbox {
+  border: 1px solid #d1d5db;
+  padding: 0.75em 1em;
+  margin: 0.8em 0;
+}
+.docx-tcy {
+  text-combine-upright: all;
+}
+.docx-combine-chars {
+  display: inline-block;
+  font-size: 0.5em;
+  line-height: 1.1;
+  vertical-align: middle;
+}
+.docx-section-watermark {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 18em;
+  margin: 0.5em 0;
+  padding: 0.5em 0 1em;
+}
+.docx-watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+  overflow: hidden;
+  color: rgba(128, 128, 128, 0.25);
+  text-align: center;
+}
+.docx-watermark-label {
+  display: inline-block;
+  font-size: 4em;
+  line-height: 1.1;
+  white-space: nowrap;
+  opacity: 0.45;
+}
+.docx-watermark-img {
+  max-width: 65%;
+  max-height: 80%;
+  width: 220pt;
+  height: auto;
+  object-fit: contain;
+}
+.docx-watermark-washout {
+  opacity: 0.42;
+  filter: brightness(1.35) contrast(0.72);
+}
+.docx-watermark-body {
+  position: relative;
+  z-index: 1;
+}
+.footnotes, .endnotes {
+  font-size: inherit;
+  margin-top: 2em;
+  border-top: 1px solid #d1d5db;
+  padding-top: 1em;
+}
+.footnotes p, .endnotes p { margin: 0.4em 0; }
+.footnote-ref, .endnote-ref { text-decoration: none; }
+.footnote-back, .endnote-back { text-decoration: none; margin-inline-start: 0.35em; }
+.insertion { text-decoration: underline; background: #e3f3e6; }
+.deletion { text-decoration: line-through; background: #fbe5e5; }
+.comment-start { background: #fff0b3; }
+.comment-end { border-right: 2px solid #d2a63c; }
+.csl-entry { margin-bottom: 0.6em; }
+.hanging-indent .csl-entry { margin-left: 1.5em; text-indent: -1.5em; }
+.csl-left-margin { float: left; padding-right: 0.5em; }
+.csl-right-inline { margin-left: 2em; }
+@supports (width: calc-size(max-content, size * 2)) and (transform: scaleX(2)) {
+  .docx-scaled-run {
+    display: inline-block;
+    width: var(--docx-advance);
+  }
+  .docx-scaled-run > span {
+    display: block;
+    width: var(--docx-inverse);
+    transform: var(--docx-stretch);
+    transform-origin: left center;
+  }
+}
+
+html { line-height: 1.4; } body { margin: 8px; padding: 0; color: inherit; background: transparent; }
+
+.docx-fmt-2865c26c {
+    font-family: "Times New Roman", "宋体";
+}
+
+.docx-fmt-7fd63f10 {
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-a723b8c4 {
+    font-family: "宋体", "Times New Roman";
+}
+
+.docx-fmt-ac12a6b2 {
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-eb3741c2 {
+    color: #467886;
+    text-decoration-line: underline;
+}
+
+
+.docx-toc-entry { margin-top: 0.15em; margin-bottom: 0.15em; }
+.docx-toc-entry a { text-decoration: none; }
+.docx-index-entry { display: flex; align-items: baseline; gap: 0.4em; }
+.docx-index-entry .docx-tab { flex: 1 1 auto; border-bottom: 1px dotted currentColor; opacity: 0.45; min-width: 1.5em; height: 0.8em; overflow: hidden; color: transparent; }
+.docx-index-ref { text-decoration: underline; }
+.docx-field-ref, .docx-field-pageref { text-decoration: underline; }
+.docx-field-mergefield { background: rgba(70, 120, 134, 0.08); border: 1px dashed rgba(70, 120, 134, 0.45); border-radius: 3px; padding: 0 0.25em; }
+.docx-field-print-snapshot { background: rgba(128, 128, 128, 0.1); border-bottom: 1px dotted rgba(128, 128, 128, 0.6); padding: 0 0.15em; border-radius: 2px; }
+
+/* EPUB3 note references, section notes and script-optional preview. */
+a.xp-note-ref, .xp-note-back, .xp-note-label, .xp-note-heading {
+  color: #006962;
+  font-family: sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+}
+a.xp-note-ref {
+  vertical-align: super;
+  font-size: .83em;
+  line-height: 0;
+  padding: .08em .22em;
+  border-radius: .25em;
+  white-space: nowrap;
+}
+a.xp-note-ref.xp-roman { font-family: Georgia, serif; font-size: .9em; }
+a.xp-note-ref:hover, a.xp-note-ref:focus, a.xp-note-ref.xp-open {
+  background: #006962;
+  color: white;
+}
+.xp-notes { margin: 1.5em 0 2em; text-align: left; text-indent: 0; }
+.xp-notes::before { content: ""; display: block; width: 32%; border-top: 1px solid currentColor; margin-bottom: .6em; }
+.xp-note-heading { font-size: .88em; }
+.xp-note { margin: .5em 0; line-height: 1.6; scroll-margin-top: 2em; overflow-wrap: anywhere; }
+.xp-note p { margin: .3em 0; }
+.xp-note-label { vertical-align: super; font-size: .86em; line-height: 0; margin-right: .35em; }
+a.xp-note-back { font-size: .8em; white-space: nowrap; margin-left: .4em; }
+.xp-note:target, a.xp-note-ref:target { outline: 1px dotted currentColor; outline-offset: .15em; }
+
+/* docx-js drawings & shapes (0014) */
+.docx-drawing-svg {
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.docx-drawing-composite {
+  position: relative;
+  max-width: 100%;
+  display: inline-block;
+  vertical-align: middle;
+}
+.docx-drawing-composite.docx-wrap-block {
+  display: block;
+}
+.docx-composite-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.docx-composite-pic {
+  position: absolute;
+  max-width: none;
+  margin: 0;
+  display: block;
+}
+.docx-img-crop {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  max-width: 100%;
+  vertical-align: bottom;
+}
+.docx-img-xfrm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  overflow: visible;
+  vertical-align: middle;
+}
+.docx-textbox {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.docx-txbx-p {
+  display: block;
+  margin: 0;
+}
+.docx-txbx-p + .docx-txbx-p {
+  margin-top: 2pt;
+}
+.docx-txbx-linked {
+  display: flex;
+  gap: 10pt;
+  align-items: stretch;
+  width: 100%;
+  margin: 4pt 0;
+}
+.docx-txbx-linked-cell {
+  min-width: 0;
+  box-sizing: border-box;
+  font-size: 9pt;
+  line-height: 1.35;
+}
+.docx-wrap-host::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.docx-wrap-none-host {
+  position: relative;
+}
+.docx-wrap-none-text {
+  position: relative;
+  z-index: 1;
+}
+.docx-vml-line {
+  position: absolute;
+  left: 0;
+  top: 2pt;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.docx-drw-s-ba8f62aa {
+  aspect-ratio: 45.354 / 34.016;
+  height: auto;
+  max-width: 100%;
+  width: 45.354pt;
+}
+
+.docx-drw-s-d1082b21 {
+  aspect-ratio: 45.352 / 34.013;
+  height: auto;
+  max-width: 100%;
+  width: 45.352pt;
+}

@@ -1,0 +1,29 @@
+{
+  "id": "COLOR-09",
+  "input": "tests/fixtures/COLOR-09/undeclared-color-inherits.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "run declares no color; docDefaults 336699 so black/auto must not be invented",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "inherit-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "NoDirectColor",
+    "sourceColorVal": null,
+    "mustNotInventAuto": true,
+    "mustNotInventBlack": true,
+    "effectiveColorRgb": "336699",
+    "provenance": {
+      "color": {
+        "layer": "docDefaults",
+        "sourceValue": "336699"
+      }
+    }
+  }
+}

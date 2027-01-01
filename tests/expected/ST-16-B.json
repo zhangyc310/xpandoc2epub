@@ -1,0 +1,24 @@
+{
+  "id": "ST-16-B",
+  "input": "tests/fixtures/ST-16-B/cache-isolation-b.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "document B defines style Body as 24pt 0000FF",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "st-16-b-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "DocB-BodyBlue24",
+    "contextParagraphStyleId": "Body",
+    "effectiveSizePt": 24,
+    "effectiveColorRgb": "0000FF",
+    "cacheKeyMustIncludeDocumentIdentity": true
+  },
+  "parameterizedOf": "ST-16"
+}

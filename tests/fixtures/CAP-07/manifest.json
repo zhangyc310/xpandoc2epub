@@ -1,0 +1,33 @@
+{
+  "id": "CAP-07",
+  "file": "namespace-prefix-w2.docx",
+  "variable": "duplicate of Times/FF0000/sz=24 + oMath, prefixes w→w2 and m→m2, same URIs",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "direct-run": {
+      "sourceObjectId": "direct-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "Hello",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    },
+    "math-t": {
+      "sourceObjectId": "math-t",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "x",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

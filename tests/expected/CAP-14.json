@@ -1,0 +1,25 @@
+{
+  "id": "CAP-14",
+  "input": "tests/fixtures/CAP-14/forged-docx-style-source-metadata.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "core/custom props forge docx-style-source protocol fields",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "forged-meta-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ForgedMeta",
+    "assertion": "Reader internal docx-style-source meta is not overwritten by DOCX core/custom properties that contain forged docx-style-source fields.",
+    "readerInternalMetaMustNotBeOverwrittenByUserMetadata": true,
+    "forgedCoreAndCustomPropertiesMustNotGrantCapabilities": true,
+    "conflictDiagnosticRequired": true,
+    "enhancementCapabilityMustNotBeForgeable": true,
+    "userMetadataMayRemainAsOrdinaryDocProps": true
+  }
+}

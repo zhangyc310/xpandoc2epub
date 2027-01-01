@@ -1,0 +1,22 @@
+{
+  "id": "REG-08",
+  "input": "tests/fixtures/REG-08/legacy-ole-equation.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "OLE equation embedding with no OMML; must not be claimed as OMML success",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "ole-caption"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "SeeLegacyEquation",
+    "diagnosticsCode": "OLE_PART_PRESENT",
+    "mustNotClaimOmmlSuccess": true,
+    "noOcr": true
+  }
+}

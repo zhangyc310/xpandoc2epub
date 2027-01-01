@@ -1,0 +1,40 @@
+{
+  "id": "FONT-02",
+  "input": "tests/fixtures/FONT-02/hansi-extended-greek.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "Latin extended + Greek + symbols with ascii vs hAnsi slots",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "hansi-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "caféΑβ±",
+    "codePoints": [
+      99,
+      97,
+      102,
+      233,
+      913,
+      946,
+      177
+    ],
+    "sourceFontAscii": "Times New Roman",
+    "sourceFontHAnsi": "Arial",
+    "sourceFontEastAsia": "宋体",
+    "routing": {
+      "note": "P0 preserves four slots + hint/lang; exact Latin-1 vs hAnsi table is ISO §17.3.2.26",
+      "declaredSlots": {
+        "ascii": "Times New Roman",
+        "hAnsi": "Arial",
+        "eastAsia": "宋体"
+      }
+    },
+    "symbolsMustNotDrop": true
+  }
+}

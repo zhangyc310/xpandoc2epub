@@ -1,0 +1,56 @@
+{
+  "source": "https://github.com/jgm/pandoc/tree/30b135468435dc4fbccfc2694508fa8e3e9ddc33",
+  "license": "GPL-2.0-or-later; see licenses/pandoc-3.13",
+  "files": [
+    {
+      "file": "double_strikeout.docx",
+      "sha256": "ff2f08de9b82c9699be1b8792ad51eebb5e4fd122e6a8102babb3bf0169bf31a",
+      "sourcePath": "test/docx/double_strikeout.docx"
+    },
+    {
+      "file": "field_no_instrText.docx",
+      "sha256": "8aa637621109769a999bfb60c7305890072f90b7d44db9be392a8b2a0a003c73",
+      "sourcePath": "test/docx/field_no_instrText.docx"
+    },
+    {
+      "file": "field_no_instrText_codeblock.docx",
+      "sha256": "c623d11fc533651551e874eecffb6812fdfdd0b099079d3001b38c4349e0cf8a",
+      "sourcePath": "test/docx/field_no_instrText_codeblock.docx"
+    },
+    {
+      "file": "field_tracked_instrText.docx",
+      "sha256": "537f2d52f16568b07319e499eb275d8261d4ee7305674db8c03e2498c537a4cf",
+      "sourcePath": "test/docx/field_tracked_instrText.docx"
+    },
+    {
+      "file": "link_tooltips.docx",
+      "sha256": "8a217ced47458d54baad1109633ac5612e8661877d6f19efb3a54b42bf4869d0",
+      "sourcePath": "test/docx/link_tooltips.docx"
+    },
+    {
+      "file": "notes.docx",
+      "sha256": "887cbbc9d248706b146dba09f543e3d8952cc59abcf054b467c1773bcd120d00",
+      "sourcePath": "test/docx/notes.docx"
+    },
+    {
+      "file": "table_variable_width.docx",
+      "sha256": "d2ae3268a3389787d9bace1f92133cfcc40eaa69c38a9a04111b9ee234e863cd",
+      "sourcePath": "test/docx/table_variable_width.docx"
+    },
+    {
+      "file": "tables-default-widths.docx",
+      "sha256": "7e334208abee8c353e51dfaf5c7df528d44bdbbc0a368d719b5521a28b670786",
+      "sourcePath": "test/docx/golden/tables-default-widths.docx"
+    },
+    {
+      "file": "track_changes_edge_spaces.docx",
+      "sha256": "c6d340a0f08f3cfd25ba52488d8445cdc540754638ba26923b9bf0a661909999",
+      "sourcePath": "test/docx/track_changes_edge_spaces.docx"
+    },
+    {
+      "file": "track_changes_paragraph_mark_in_note.docx",
+      "sha256": "cb80799f5c55cf325d220466d7e548d62fea7ca2f1114b695ce3653cc2b98a69",
+      "sourcePath": "test/docx/track_changes_paragraph_mark_in_note.docx"
+    }
+  ]
+}

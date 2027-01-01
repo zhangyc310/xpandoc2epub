@@ -1,0 +1,21 @@
+{
+  "id": "COLOR-08",
+  "file": "auto-overrides-parent-red.docx",
+  "variable": "paragraph style red; run explicit color auto",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "auto-run": {
+      "sourceObjectId": "auto-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ExplicitAuto",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "color.val": "auto"
+      }
+    }
+  }
+}

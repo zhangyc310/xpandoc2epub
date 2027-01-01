@@ -1,0 +1,31 @@
+{
+  "id": "CAP-07",
+  "input": "tests/fixtures/CAP-07/namespace-prefix-w2.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "duplicate of Times/FF0000/sz=24 + oMath, prefixes w→w2 and m→m2, same URIs",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "direct-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "Hello",
+    "sourceFontAscii": "Times New Roman",
+    "sourceColorVal": "FF0000",
+    "sourceSizeHalfPoints": "24",
+    "namespacePrefixIsNotW": true,
+    "namespaceUriUnchanged": {
+      "w2": "http://schemas.openxmlformats.org/wordprocessingml/2006/main",
+      "m2": "http://schemas.openxmlformats.org/officeDocument/2006/math"
+    },
+    "equivalentToFixture": "CAP-02",
+    "mustNotMissCollectDueToHardcodedPrefix": true,
+    "mathText": "x"
+  },
+  "notes": "Hardcoded w: / m: lookups must still collect rPr and math."
+}

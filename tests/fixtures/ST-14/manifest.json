@@ -1,0 +1,64 @@
+{
+  "id": "ST-14",
+  "file": "merged-and-nested-tables.docx",
+  "variable": "outer merged cells + nested table with its own firstRow style",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "out-span": {
+      "sourceObjectId": "out-span",
+      "part": "word/document.xml",
+      "text": "OUT-R1C1SPAN",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 0,
+        "gridSpan": 2
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "out-r2c1": {
+      "sourceObjectId": "out-r2c1",
+      "part": "word/document.xml",
+      "text": "OUT-R2C1VMERGE",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 0,
+        "vMerge": "restart"
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "in-r1c1": {
+      "sourceObjectId": "in-r1c1",
+      "part": "word/document.xml",
+      "text": "IN-R1C1",
+      "tableIndex": 1,
+      "cell": {
+        "row": 0,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "in-r2c1": {
+      "sourceObjectId": "in-r2c1",
+      "part": "word/document.xml",
+      "text": "IN-R2C1",
+      "tableIndex": 1,
+      "cell": {
+        "row": 1,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

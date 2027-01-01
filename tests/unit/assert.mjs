@@ -1,0 +1,16 @@
+export {
+  AssertionError,
+  NotRunError,
+  assert,
+  assertClose,
+  assertDeepEqual,
+  assertEqual,
+  assertIncludes,
+  assertMatch,
+  assertNotIncludes,
+  assertNotMatch,
+  failedAssertion,
+  getAt,
+  inspectValue,
+  passedAssertion,
+} from '../../scripts/lib/test-assert.mjs';

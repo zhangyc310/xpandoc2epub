@@ -1,0 +1,29 @@
+{
+  "id": "ST-11",
+  "input": "tests/fixtures/ST-11/style-cycle-a-b-a.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "paragraph styles CycleA↔CycleB basedOn cycle",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "cycle-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "CycleText",
+    "cycleDetected": true,
+    "sourceChain": [
+      "CycleA",
+      "CycleB",
+      "CycleA"
+    ],
+    "mustTerminateInBoundedTime": true,
+    "noStackOverflow": true,
+    "doNotInventCycleWinner": true,
+    "diagnosticCode": "DOCX_STYLE_CYCLE"
+  }
+}

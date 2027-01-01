@@ -1,0 +1,25 @@
+{
+  "id": "ST-11-depth",
+  "input": "tests/fixtures/ST-11-depth/style-chain-depth-130.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "basedOn chain of 130 styles (over typical depth budget 128)",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "deep-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "DeepChain",
+    "chainLength": 130,
+    "depthBudgetDefault": 128,
+    "mustTerminateInBoundedTime": true,
+    "diagnosticCode": "DOCX_STYLE_DEPTH",
+    "leafSizeHalfPointsIfFullyWalked": "28"
+  },
+  "parameterizedOf": "ST-11"
+}

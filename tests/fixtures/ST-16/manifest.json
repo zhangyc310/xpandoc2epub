@@ -1,0 +1,9 @@
+{
+  "id": "ST-16",
+  "file": null,
+  "variable": "sequential conversion of ST-16-A then ST-16-B; same styleId Body, different defs",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {}
+}

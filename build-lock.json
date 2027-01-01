@@ -1,0 +1,100 @@
+{
+  "schema": "xpandoc.build-lock/v1",
+  "status": "locked-local-source",
+  "lockedAt": "2026-11-05",
+  "note": "Pandoc 3.13 with seven migrated DOCX patches and texmath 0.13.3.3 legacy math extension; frozen GHC-WASI build.",
+  "host": {
+    "os": "macOS",
+    "macos": "15.7.3",
+    "arch": "arm64"
+  },
+  "pandoc": {
+    "tag": "3.13",
+    "commit": "30b135468435dc4fbccfc2694508fa8e3e9ddc33",
+    "hackage": "https://hackage.haskell.org/package/pandoc-3.13",
+    "releaseUrl": "https://github.com/jgm/pandoc/releases/tag/3.13",
+    "sourceDirectory": "upstream-3.13"
+  },
+  "pandocWasmOfficial": {
+    "assetName": "pandoc-3.13-wasm.zip",
+    "zipUrl": "https://github.com/jgm/pandoc/releases/download/3.13/pandoc-3.13-wasm.zip",
+    "zipSha256": "234d2020a7f3a9aab387bd35df3c17ca2ba0078a82490e2b3ede890d648d64fe",
+    "wasmSha256": "6f4d43505a545fbfbe3ace4cd1204a7a5d5aea4a7a93c22f09056c0a9381bb4a",
+    "placedInDist": true,
+    "distPath": "dist/pandoc-official-3.13.wasm",
+    "patched": false,
+    "extensions": [],
+    "guestVersion": "pandoc 3.13",
+    "featuresLine": "-server -lua",
+    "scriptingEngine": "Lua 5.4",
+    "luaFilter": true,
+    "luaCliSubcommand": false,
+    "wasiModule": "wasi_snapshot_preview1"
+  },
+  "wasmtime": {
+    "version": "48.0.1",
+    "gitDescribe": "7bac2c277 2026-08-24",
+    "preferredPath": "/opt/homebrew/opt/wasmtime/bin/wasmtime",
+    "brewSha256": "754f2c11fba75ae06de291ad2d87f3c6d3d2140997228552490bf90cbd3b3ca0",
+    "license": "Apache-2.0 WITH LLVM-exception"
+  },
+  "node": {
+    "hostVersion": "v25.1.0",
+    "engines": ">=20",
+    "acceptanceVersion": "v24.3.0"
+  },
+  "epubcheck": {
+    "version": "5.3.0",
+    "zipSha256": "6c07e68584b2e2ce2f89fe06e1246dfead3eb36b46b340e7d93524f29dcff6c5",
+    "vendoredInRepo": false
+  },
+  "ghcWasm": {
+    "compilerVersion": "9.12.4.20260731",
+    "flavour": "GHC-WASI",
+    "unlocked": false
+  },
+  "cabal": {
+    "version": "3.14.2.0",
+    "indexState": "2026-11-05T05:55:59Z",
+    "freeze": "build-support/legacy-math/cabal.project.freeze",
+    "dependencyPlan": "build-support/legacy-math/dependency-plan.json",
+    "unlocked": false
+  },
+  "wasmOpt": {
+    "binaryenVersion": "132",
+    "command": "wasm-opt -Oz --disable-compact-imports",
+    "path": "/Users/zhangyingchun/.ghc-wasm/binaryen/bin/wasm-opt",
+    "unlocked": false,
+    "note": "--all-features enables compact-imports which Wasmtime 48.0.1 rejects; disable that proposal"
+  },
+  "nativePatched": {
+    "ghc": "9.10.3",
+    "cabal": "3.14.2.0",
+    "pandocCommit": "b913622e1ff87c69ab8b1a606577122e220925cd",
+    "extension": "docx_style_data",
+    "built": true,
+    "acceptance": false,
+    "note": "Prior native debug artifact remains separate from current WASM acceptance."
+  },
+  "blockersForPatchedRelease": [],
+  "legacyMath": {
+    "mtefVersions": [
+      3,
+      5
+    ],
+    "texmath": "0.13.3.3",
+    "previewDependencies": {
+      "rtf.js": "3.0.9",
+      "jsdom": "26.1.0",
+      "emf-to-png": "0.2.1"
+    },
+    "npmLock": "package-lock.json",
+    "npmLockSha256": "ff6914993de0841663f4fc26940b9b177aa56aa466b40d44389669b316e39a38",
+    "previewSourceLock": "build-support/legacy-math/preview-dependencies.json",
+    "previewSourceLockSha256": "8e17c47e8f1d0c631b247792428e8457a1862f2f9a5c16b971705636c14261b3",
+    "texmathPatch": "build-support/legacy-math/texmath-0.13.3.3-legacy-math.patch",
+    "texmathPatchSha256": "fadfa48ca577049751d80a7cbeb30099ba35227a71de600ea425b38cc5d5475d",
+    "texmathOriginalSha256": "844015c5c6b5725fb2a39e4258923a40934c440692030d04b76f2a54fb8248dd",
+    "texmathSourceSha256": "88f2ed1a753bdf2f338be5daef21c4e6656e751bb04fa2f03121b6f34f88c7f9"
+  }
+}

@@ -1,0 +1,7004 @@
+{
+ "boundary-js": {
+  "counts": {
+   "views": 12,
+   "img": 19,
+   "AX:image": 19,
+   "a": 1,
+   "AX:link": 1,
+   "issues": 9
+  },
+  "issues": [
+   [
+    "EPUB/Text/ch001.xhtml",
+    "private-label"
+   ],
+   [
+    "extra-images",
+    1
+   ],
+   [
+    "AX02",
+    [
+     "wrong-alt",
+     "internal-name",
+     "AX-name"
+    ]
+   ],
+   [
+    "AX04",
+    [
+     "duplicate-label"
+    ]
+   ],
+   [
+    "AX05",
+    [
+     "internal-name"
+    ]
+   ],
+   [
+    "AX07",
+    [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ]
+   ],
+   [
+    "AX08",
+    [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ]
+   ],
+   [
+    "AX18",
+    [
+     "private-object"
+    ]
+   ],
+   [
+    "AX20",
+    [
+     "order",
+     "wrong-alt",
+     "internal-name",
+     "AX-name"
+    ]
+   ]
+  ],
+  "pairs": [
+   {
+    "anchor": "AX01",
+    "source": "/w:document/w:body/w:p[1]/w:r[2]/w:drawing",
+    "id": "1",
+    "expected": "左侧蓝色区域",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "左侧蓝色区域",
+    "title": null,
+    "ax": {
+     "id": "26",
+     "dom": 26,
+     "parent": "23",
+     "children": [],
+     "role": "image",
+     "name": "左侧蓝色区域",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX02",
+    "source": "/w:document/w:body/w:p[2]/w:r[2]/w:drawing",
+    "id": "2",
+    "expected": "路线总览",
+    "errors": [
+     "wrong-alt",
+     "internal-name",
+     "AX-name"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 2",
+    "title": "路线总览",
+    "ax": {
+     "id": "30",
+     "dom": 30,
+     "parent": "27",
+     "children": [],
+     "role": "image",
+     "name": "Picture 2",
+     "desc": "路线总览",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX03",
+    "source": "/w:document/w:body/w:p[3]/w:r[2]/w:drawing",
+    "id": "3",
+    "expected": "入口位于北侧",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "入口位于北侧",
+    "title": "入口图",
+    "ax": {
+     "id": "34",
+     "dom": 34,
+     "parent": "31",
+     "children": [],
+     "role": "image",
+     "name": "入口位于北侧",
+     "desc": "入口图",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX04",
+    "source": "/w:document/w:body/w:p[4]/w:r[2]/w:drawing",
+    "id": "4",
+    "expected": "出口",
+    "errors": [
+     "duplicate-label"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "出口",
+    "title": "出口",
+    "ax": {
+     "id": "38",
+     "dom": 38,
+     "parent": "35",
+     "children": [],
+     "role": "image",
+     "name": "出口",
+     "desc": "出口",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX05",
+    "source": "/w:document/w:body/w:p[5]/w:r[2]/w:drawing",
+    "id": "5",
+    "expected": "",
+    "errors": [
+     "internal-name"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 5",
+    "title": null,
+    "ax": {
+     "id": "42",
+     "dom": 42,
+     "parent": "39",
+     "children": [],
+     "role": "image",
+     "name": "Picture 5",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "missing-source"
+   },
+   {
+    "anchor": "AX06",
+    "source": "/w:document/w:body/w:p[6]/w:r[2]/w:drawing",
+    "id": "6",
+    "expected": "",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "左侧蓝色区域",
+    "title": null,
+    "ax": {
+     "id": "46",
+     "dom": 46,
+     "parent": "43",
+     "children": [],
+     "role": "image",
+     "name": "左侧蓝色区域",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "missing-source"
+   },
+   {
+    "anchor": "AX07",
+    "source": "/w:document/w:body/w:p[7]/w:r[2]/w:drawing",
+    "id": "7",
+    "expected": "",
+    "errors": [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 7",
+    "title": null,
+    "ax": {
+     "id": "50",
+     "dom": 50,
+     "parent": "47",
+     "children": [],
+     "role": "image",
+     "name": "Picture 7",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "decoration"
+   },
+   {
+    "anchor": "AX08",
+    "source": "/w:document/w:body/w:p[8]/w:r[2]/w:drawing",
+    "id": "8",
+    "expected": "冲突装饰",
+    "errors": [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "冲突装饰",
+    "title": null,
+    "ax": {
+     "id": "54",
+     "dom": 54,
+     "parent": "51",
+     "children": [],
+     "role": "image",
+     "name": "冲突装饰",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "conflict"
+   },
+   {
+    "anchor": "AX09",
+    "source": "/w:document/w:body/w:p[9]/w:r[2]/w:drawing",
+    "id": "9",
+    "expected": "双语 \"A&B\" <通道> 日本語\n长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+    "title": null,
+    "ax": {
+     "id": "58",
+     "dom": 58,
+     "parent": "55",
+     "children": [],
+     "role": "image",
+     "name": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX10",
+    "source": "/w:document/w:body/w:p[10]/w:r[2]/w:drawing",
+    "id": "10",
+    "expected": "图例甲",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "图例甲",
+    "title": null,
+    "ax": {
+     "id": "62",
+     "dom": 62,
+     "parent": "59",
+     "children": [],
+     "role": "image",
+     "name": "图例甲",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX11",
+    "source": "/w:document/w:body/w:p[11]/w:r[2]/w:drawing",
+    "id": "11",
+    "expected": "图例乙",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "图例乙",
+    "title": null,
+    "ax": {
+     "id": "66",
+     "dom": 66,
+     "parent": "63",
+     "children": [],
+     "role": "image",
+     "name": "图例乙",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX12",
+    "source": "/w:document/w:body/w:p[12]/w:r[2]/w:drawing",
+    "id": "12",
+    "expected": "图例甲",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "图例甲",
+    "title": null,
+    "ax": {
+     "id": "70",
+     "dom": 70,
+     "parent": "67",
+     "children": [],
+     "role": "image",
+     "name": "图例甲",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_2.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX13",
+    "source": "/w:document/w:body/w:p[13]/w:hyperlink/w:r/w:drawing",
+    "id": "13",
+    "expected": "访问说明",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "访问说明",
+    "title": null,
+    "ax": {
+     "id": "75",
+     "dom": 75,
+     "parent": "74",
+     "children": [],
+     "role": "image",
+     "name": "访问说明",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX14",
+    "source": "/w:document/w:body/w:p[14]/w:r[2]/w:drawing",
+    "id": "14",
+    "expected": "图 1 北门",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "图 1 北门",
+    "title": null,
+    "ax": {
+     "id": "79",
+     "dom": 79,
+     "parent": "76",
+     "children": [],
+     "role": "image",
+     "name": "图 1 北门",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label",
+    "manual": "adjacent-echo"
+   },
+   {
+    "anchor": "AX15",
+    "source": "/w:document/w:body/w:p[16]/w:r[2]/w:drawing",
+    "id": "15",
+    "expected": "北侧入口处有台阶",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "北侧入口处有台阶",
+    "title": null,
+    "ax": {
+     "id": "92",
+     "dom": 92,
+     "parent": "87",
+     "children": [],
+     "role": "image",
+     "name": "北侧入口处有台阶",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label",
+    "manual": "adjacent-echo"
+   },
+   {
+    "anchor": "AX16",
+    "source": "/w:document/w:body/w:p[17]/w:r[2]/w:drawing",
+    "id": "16",
+    "expected": "旋转标记",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "旋转标记",
+    "title": null,
+    "ax": {
+     "id": "97",
+     "dom": 97,
+     "parent": "96",
+     "children": [],
+     "role": "image",
+     "name": "旋转标记",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX17",
+    "source": "/w:document/w:body/w:tbl/w:tr/w:tc/w:p/w:r[2]/w:drawing",
+    "id": "17",
+    "expected": "单元格图",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "单元格图",
+    "title": null,
+    "ax": {
+     "id": "106",
+     "dom": 106,
+     "parent": "105",
+     "children": [],
+     "role": "image",
+     "name": "单元格图",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX18",
+    "source": "/w:document/w:body/w:p[18]/w:r[2]/w:drawing",
+    "id": "18",
+    "expected": "隐藏测试词",
+    "errors": [
+     "private-object"
+    ],
+    "status": "excluded"
+   },
+   {
+    "anchor": "AX19",
+    "source": "/w:document/w:body/w:p[19]/w:del/w:r/w:drawing",
+    "id": "19",
+    "expected": "删除测试词",
+    "errors": [],
+    "status": "excluded"
+   },
+   {
+    "anchor": "AX20",
+    "source": "/w:document/w:body/w:p[20]/w:r[2]/w:drawing",
+    "id": "20",
+    "expected": "子级描述",
+    "errors": [
+     "order",
+     "wrong-alt",
+     "internal-name",
+     "AX-name"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 20",
+    "title": null,
+    "ax": {
+     "id": "117",
+     "dom": 117,
+     "parent": "114",
+     "children": [],
+     "role": "image",
+     "name": "Picture 20",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   }
+  ],
+  "keyboard": [
+   {
+    "start": [
+     true,
+     0,
+     0
+    ],
+    "end": [
+     true,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "boundary-go": {
+  "counts": {
+   "views": 12,
+   "img": 19,
+   "AX:image": 15,
+   "AX:none": 4,
+   "a": 1,
+   "AX:link": 1,
+   "issues": 12
+  },
+  "issues": [
+   [
+    "EPUB/text/ch001.xhtml",
+    "private-label"
+   ],
+   [
+    "extra-images",
+    1
+   ],
+   [
+    "AX02",
+    [
+     "lost-alt",
+     "AX-name"
+    ]
+   ],
+   [
+    "AX04",
+    [
+     "duplicate-label"
+    ]
+   ],
+   [
+    "AX05",
+    [
+     "unknown-treated-decorative",
+     "unknown-invisible"
+    ]
+   ],
+   [
+    "AX06",
+    [
+     "unknown-treated-decorative",
+     "unknown-invisible"
+    ]
+   ],
+   [
+    "AX08",
+    [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ]
+   ],
+   [
+    "AX18",
+    [
+     "private-object"
+    ]
+   ],
+   [
+    "AX20",
+    [
+     "order",
+     "lost-alt",
+     "AX-name"
+    ]
+   ],
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [
+   {
+    "anchor": "AX01",
+    "source": "/w:document/w:body/w:p[1]/w:r[2]/w:drawing",
+    "id": "1",
+    "expected": "左侧蓝色区域",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "左侧蓝色区域",
+    "title": null,
+    "ax": {
+     "id": "145",
+     "dom": 145,
+     "parent": "141",
+     "children": [],
+     "role": "image",
+     "name": "左侧蓝色区域",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX02",
+    "source": "/w:document/w:body/w:p[2]/w:r[2]/w:drawing",
+    "id": "2",
+    "expected": "路线总览",
+    "errors": [
+     "lost-alt",
+     "AX-name"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": "路线总览",
+    "ax": {
+     "id": "151",
+     "dom": 151,
+     "parent": "147",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "desc": "路线总览",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX03",
+    "source": "/w:document/w:body/w:p[3]/w:r[2]/w:drawing",
+    "id": "3",
+    "expected": "入口位于北侧",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "入口位于北侧",
+    "title": "入口图",
+    "ax": {
+     "id": "157",
+     "dom": 157,
+     "parent": "153",
+     "children": [],
+     "role": "image",
+     "name": "入口位于北侧",
+     "desc": "入口图",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX04",
+    "source": "/w:document/w:body/w:p[4]/w:r[2]/w:drawing",
+    "id": "4",
+    "expected": "出口",
+    "errors": [
+     "duplicate-label"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "出口",
+    "title": "出口",
+    "ax": {
+     "id": "163",
+     "dom": 163,
+     "parent": "159",
+     "children": [],
+     "role": "image",
+     "name": "出口",
+     "desc": "出口",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX05",
+    "source": "/w:document/w:body/w:p[5]/w:r[2]/w:drawing",
+    "id": "5",
+    "expected": "",
+    "errors": [
+     "unknown-treated-decorative",
+     "unknown-invisible"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": null,
+    "ax": {
+     "dom": 169,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "missing-source"
+   },
+   {
+    "anchor": "AX06",
+    "source": "/w:document/w:body/w:p[6]/w:r[2]/w:drawing",
+    "id": "6",
+    "expected": "",
+    "errors": [
+     "unknown-treated-decorative",
+     "unknown-invisible"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": null,
+    "ax": {
+     "dom": 175,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "missing-source"
+   },
+   {
+    "anchor": "AX07",
+    "source": "/w:document/w:body/w:p[7]/w:r[2]/w:drawing",
+    "id": "7",
+    "expected": "",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": null,
+    "ax": {
+     "dom": 181,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "decoration"
+   },
+   {
+    "anchor": "AX08",
+    "source": "/w:document/w:body/w:p[8]/w:r[2]/w:drawing",
+    "id": "8",
+    "expected": "冲突装饰",
+    "errors": [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "冲突装饰",
+    "title": null,
+    "ax": {
+     "id": "187",
+     "dom": 187,
+     "parent": "183",
+     "children": [],
+     "role": "image",
+     "name": "冲突装饰",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "conflict"
+   },
+   {
+    "anchor": "AX09",
+    "source": "/w:document/w:body/w:p[9]/w:r[2]/w:drawing",
+    "id": "9",
+    "expected": "双语 \"A&B\" <通道> 日本語\n长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+    "title": null,
+    "ax": {
+     "id": "193",
+     "dom": 193,
+     "parent": "189",
+     "children": [],
+     "role": "image",
+     "name": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX10",
+    "source": "/w:document/w:body/w:p[10]/w:r[2]/w:drawing",
+    "id": "10",
+    "expected": "图例甲",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "图例甲",
+    "title": null,
+    "ax": {
+     "id": "199",
+     "dom": 199,
+     "parent": "195",
+     "children": [],
+     "role": "image",
+     "name": "图例甲",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX11",
+    "source": "/w:document/w:body/w:p[11]/w:r[2]/w:drawing",
+    "id": "11",
+    "expected": "图例乙",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "图例乙",
+    "title": null,
+    "ax": {
+     "id": "205",
+     "dom": 205,
+     "parent": "201",
+     "children": [],
+     "role": "image",
+     "name": "图例乙",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX12",
+    "source": "/w:document/w:body/w:p[12]/w:r[2]/w:drawing",
+    "id": "12",
+    "expected": "图例甲",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "图例甲",
+    "title": null,
+    "ax": {
+     "id": "211",
+     "dom": 211,
+     "parent": "207",
+     "children": [],
+     "role": "image",
+     "name": "图例甲",
+     "ignored": false
+    },
+    "media": "EPUB/media/file1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX13",
+    "source": "/w:document/w:body/w:p[13]/w:hyperlink/w:r/w:drawing",
+    "id": "13",
+    "expected": "访问说明",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "访问说明",
+    "title": null,
+    "ax": {
+     "id": "218",
+     "dom": 218,
+     "parent": "217",
+     "children": [],
+     "role": "image",
+     "name": "访问说明",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX14",
+    "source": "/w:document/w:body/w:p[14]/w:r[2]/w:drawing",
+    "id": "14",
+    "expected": "图 1 北门",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "图 1 北门",
+    "title": null,
+    "ax": {
+     "id": "224",
+     "dom": 224,
+     "parent": "220",
+     "children": [],
+     "role": "image",
+     "name": "图 1 北门",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label",
+    "manual": "adjacent-echo"
+   },
+   {
+    "anchor": "AX15",
+    "source": "/w:document/w:body/w:p[16]/w:r[2]/w:drawing",
+    "id": "15",
+    "expected": "北侧入口处有台阶",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "北侧入口处有台阶",
+    "title": null,
+    "ax": {
+     "id": "239",
+     "dom": 239,
+     "parent": "234",
+     "children": [],
+     "role": "image",
+     "name": "北侧入口处有台阶",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label",
+    "manual": "adjacent-echo"
+   },
+   {
+    "anchor": "AX16",
+    "source": "/w:document/w:body/w:p[17]/w:r[2]/w:drawing",
+    "id": "16",
+    "expected": "旋转标记",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "旋转标记",
+    "title": null,
+    "ax": {
+     "id": "245",
+     "dom": 245,
+     "parent": "244",
+     "children": [],
+     "role": "image",
+     "name": "旋转标记",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX17",
+    "source": "/w:document/w:body/w:tbl/w:tr/w:tc/w:p/w:r[2]/w:drawing",
+    "id": "17",
+    "expected": "单元格图",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "单元格图",
+    "title": null,
+    "ax": {
+     "id": "254",
+     "dom": 254,
+     "parent": "250",
+     "children": [],
+     "role": "image",
+     "name": "单元格图",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX18",
+    "source": "/w:document/w:body/w:p[18]/w:r[2]/w:drawing",
+    "id": "18",
+    "expected": "隐藏测试词",
+    "errors": [
+     "private-object"
+    ],
+    "status": "excluded"
+   },
+   {
+    "anchor": "AX19",
+    "source": "/w:document/w:body/w:p[19]/w:del/w:r/w:drawing",
+    "id": "19",
+    "expected": "删除测试词",
+    "errors": [],
+    "status": "excluded"
+   },
+   {
+    "anchor": "AX20",
+    "source": "/w:document/w:body/w:p[20]/w:r[2]/w:drawing",
+    "id": "20",
+    "expected": "子级描述",
+    "errors": [
+     "order",
+     "lost-alt",
+     "AX-name"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": null,
+    "ax": {
+     "dom": 270,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   }
+  ],
+  "keyboard": [
+   {
+    "start": [
+     true,
+     0,
+     0
+    ],
+    "end": [
+     true,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "word-js": {
+  "counts": {
+   "views": 12,
+   "img": 19,
+   "AX:image": 19,
+   "a": 1,
+   "AX:link": 1,
+   "issues": 10
+  },
+  "issues": [
+   [
+    "EPUB/Text/ch001.xhtml",
+    "private-label"
+   ],
+   [
+    "extra-images",
+    1
+   ],
+   [
+    "AX02",
+    [
+     "wrong-alt",
+     "internal-name",
+     "AX-name"
+    ]
+   ],
+   [
+    "AX04",
+    [
+     "duplicate-label"
+    ]
+   ],
+   [
+    "AX05",
+    [
+     "internal-name"
+    ]
+   ],
+   [
+    "AX06",
+    [
+     "internal-name"
+    ]
+   ],
+   [
+    "AX07",
+    [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ]
+   ],
+   [
+    "AX08",
+    [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ]
+   ],
+   [
+    "AX18",
+    [
+     "private-object"
+    ]
+   ],
+   [
+    "AX20",
+    [
+     "order",
+     "wrong-alt",
+     "internal-name",
+     "AX-name"
+    ]
+   ]
+  ],
+  "pairs": [
+   {
+    "anchor": "AX01",
+    "source": "/w:document/w:body/w:p[1]/w:r[2]/w:drawing",
+    "id": "1",
+    "expected": "左侧蓝色区域",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "左侧蓝色区域",
+    "title": null,
+    "ax": {
+     "id": "306",
+     "dom": 306,
+     "parent": "303",
+     "children": [],
+     "role": "image",
+     "name": "左侧蓝色区域",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX02",
+    "source": "/w:document/w:body/w:p[2]/w:r[2]/w:drawing",
+    "id": "2",
+    "expected": "路线总览",
+    "errors": [
+     "wrong-alt",
+     "internal-name",
+     "AX-name"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 2",
+    "title": "路线总览",
+    "ax": {
+     "id": "310",
+     "dom": 310,
+     "parent": "307",
+     "children": [],
+     "role": "image",
+     "name": "Picture 2",
+     "desc": "路线总览",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX03",
+    "source": "/w:document/w:body/w:p[3]/w:r[2]/w:drawing",
+    "id": "3",
+    "expected": "入口位于北侧",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "入口位于北侧",
+    "title": "入口图",
+    "ax": {
+     "id": "314",
+     "dom": 314,
+     "parent": "311",
+     "children": [],
+     "role": "image",
+     "name": "入口位于北侧",
+     "desc": "入口图",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX04",
+    "source": "/w:document/w:body/w:p[4]/w:r[2]/w:drawing",
+    "id": "4",
+    "expected": "出口",
+    "errors": [
+     "duplicate-label"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "出口",
+    "title": "出口",
+    "ax": {
+     "id": "318",
+     "dom": 318,
+     "parent": "315",
+     "children": [],
+     "role": "image",
+     "name": "出口",
+     "desc": "出口",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX05",
+    "source": "/w:document/w:body/w:p[5]/w:r[2]/w:drawing",
+    "id": "5",
+    "expected": "",
+    "errors": [
+     "internal-name"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 5",
+    "title": null,
+    "ax": {
+     "id": "322",
+     "dom": 322,
+     "parent": "319",
+     "children": [],
+     "role": "image",
+     "name": "Picture 5",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "missing-source"
+   },
+   {
+    "anchor": "AX06",
+    "source": "/w:document/w:body/w:p[6]/w:r[2]/w:drawing",
+    "id": "6",
+    "expected": "",
+    "errors": [
+     "internal-name"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 6",
+    "title": null,
+    "ax": {
+     "id": "326",
+     "dom": 326,
+     "parent": "323",
+     "children": [],
+     "role": "image",
+     "name": "Picture 6",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "missing-source"
+   },
+   {
+    "anchor": "AX07",
+    "source": "/w:document/w:body/w:p[7]/w:r[2]/w:drawing",
+    "id": "7",
+    "expected": "",
+    "errors": [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 7",
+    "title": null,
+    "ax": {
+     "id": "330",
+     "dom": 330,
+     "parent": "327",
+     "children": [],
+     "role": "image",
+     "name": "Picture 7",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "decoration"
+   },
+   {
+    "anchor": "AX08",
+    "source": "/w:document/w:body/w:p[8]/w:r[2]/w:drawing",
+    "id": "8",
+    "expected": "冲突装饰",
+    "errors": [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "冲突装饰",
+    "title": null,
+    "ax": {
+     "id": "334",
+     "dom": 334,
+     "parent": "331",
+     "children": [],
+     "role": "image",
+     "name": "冲突装饰",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "conflict"
+   },
+   {
+    "anchor": "AX09",
+    "source": "/w:document/w:body/w:p[9]/w:r[2]/w:drawing",
+    "id": "9",
+    "expected": "双语 \"A&B\" <通道> 日本語\n长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+    "title": null,
+    "ax": {
+     "id": "338",
+     "dom": 338,
+     "parent": "335",
+     "children": [],
+     "role": "image",
+     "name": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX10",
+    "source": "/w:document/w:body/w:p[10]/w:r[2]/w:drawing",
+    "id": "10",
+    "expected": "图例甲",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "图例甲",
+    "title": null,
+    "ax": {
+     "id": "342",
+     "dom": 342,
+     "parent": "339",
+     "children": [],
+     "role": "image",
+     "name": "图例甲",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX11",
+    "source": "/w:document/w:body/w:p[11]/w:r[2]/w:drawing",
+    "id": "11",
+    "expected": "图例乙",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "图例乙",
+    "title": null,
+    "ax": {
+     "id": "346",
+     "dom": 346,
+     "parent": "343",
+     "children": [],
+     "role": "image",
+     "name": "图例乙",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX12",
+    "source": "/w:document/w:body/w:p[12]/w:r[2]/w:drawing",
+    "id": "12",
+    "expected": "图例甲",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "图例甲",
+    "title": null,
+    "ax": {
+     "id": "350",
+     "dom": 350,
+     "parent": "347",
+     "children": [],
+     "role": "image",
+     "name": "图例甲",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_2.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX13",
+    "source": "/w:document/w:body/w:p[13]/w:hyperlink/w:r/w:drawing",
+    "id": "13",
+    "expected": "访问说明",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "访问说明",
+    "title": null,
+    "ax": {
+     "id": "355",
+     "dom": 355,
+     "parent": "354",
+     "children": [],
+     "role": "image",
+     "name": "访问说明",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX14",
+    "source": "/w:document/w:body/w:p[14]/w:r[2]/w:drawing",
+    "id": "14",
+    "expected": "图 1 北门",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "图 1 北门",
+    "title": null,
+    "ax": {
+     "id": "359",
+     "dom": 359,
+     "parent": "356",
+     "children": [],
+     "role": "image",
+     "name": "图 1 北门",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label",
+    "manual": "adjacent-echo"
+   },
+   {
+    "anchor": "AX15",
+    "source": "/w:document/w:body/w:p[16]/w:r[3]/w:drawing",
+    "id": "15",
+    "expected": "北侧入口处有台阶",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "北侧入口处有台阶",
+    "title": null,
+    "ax": {
+     "id": "372",
+     "dom": 372,
+     "parent": "367",
+     "children": [],
+     "role": "image",
+     "name": "北侧入口处有台阶",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label",
+    "manual": "adjacent-echo"
+   },
+   {
+    "anchor": "AX16",
+    "source": "/w:document/w:body/w:p[17]/w:r[2]/w:drawing",
+    "id": "16",
+    "expected": "旋转标记",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "旋转标记",
+    "title": null,
+    "ax": {
+     "id": "377",
+     "dom": 377,
+     "parent": "376",
+     "children": [],
+     "role": "image",
+     "name": "旋转标记",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX17",
+    "source": "/w:document/w:body/w:tbl/w:tr/w:tc/w:p/w:r[2]/w:drawing",
+    "id": "17",
+    "expected": "单元格图",
+    "errors": [],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "单元格图",
+    "title": null,
+    "ax": {
+     "id": "386",
+     "dom": 386,
+     "parent": "385",
+     "children": [],
+     "role": "image",
+     "name": "单元格图",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX18",
+    "source": "/w:document/w:body/w:p[18]/w:r[2]/w:drawing",
+    "id": "18",
+    "expected": "隐藏测试词",
+    "errors": [
+     "private-object"
+    ],
+    "status": "excluded"
+   },
+   {
+    "anchor": "AX19",
+    "source": "/w:document/w:body/w:p[19]/w:del/w:r/w:drawing",
+    "id": "19",
+    "expected": "删除测试词",
+    "errors": [],
+    "status": "excluded"
+   },
+   {
+    "anchor": "AX20",
+    "source": "/w:document/w:body/w:p[20]/w:r[2]/w:drawing",
+    "id": "20",
+    "expected": "子级描述",
+    "errors": [
+     "order",
+     "wrong-alt",
+     "internal-name",
+     "AX-name"
+    ],
+    "file": "EPUB/Text/ch001.xhtml",
+    "actual": "Picture 20",
+    "title": null,
+    "ax": {
+     "id": "397",
+     "dom": 397,
+     "parent": "394",
+     "children": [],
+     "role": "image",
+     "name": "Picture 20",
+     "ignored": false
+    },
+    "media": "EPUB/Media/media_1.png",
+    "status": "label"
+   }
+  ],
+  "keyboard": [
+   {
+    "start": [
+     true,
+     0,
+     0
+    ],
+    "end": [
+     true,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "word-go": {
+  "counts": {
+   "views": 12,
+   "img": 19,
+   "AX:image": 15,
+   "AX:none": 4,
+   "a": 1,
+   "AX:link": 1,
+   "issues": 12
+  },
+  "issues": [
+   [
+    "EPUB/text/ch001.xhtml",
+    "private-label"
+   ],
+   [
+    "extra-images",
+    1
+   ],
+   [
+    "AX02",
+    [
+     "lost-alt",
+     "AX-name"
+    ]
+   ],
+   [
+    "AX04",
+    [
+     "duplicate-label"
+    ]
+   ],
+   [
+    "AX05",
+    [
+     "unknown-treated-decorative",
+     "unknown-invisible"
+    ]
+   ],
+   [
+    "AX06",
+    [
+     "unknown-treated-decorative",
+     "unknown-invisible"
+    ]
+   ],
+   [
+    "AX08",
+    [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ]
+   ],
+   [
+    "AX18",
+    [
+     "private-object"
+    ]
+   ],
+   [
+    "AX20",
+    [
+     "order",
+     "lost-alt",
+     "AX-name"
+    ]
+   ],
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [
+   {
+    "anchor": "AX01",
+    "source": "/w:document/w:body/w:p[1]/w:r[2]/w:drawing",
+    "id": "1",
+    "expected": "左侧蓝色区域",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "左侧蓝色区域",
+    "title": null,
+    "ax": {
+     "id": "433",
+     "dom": 433,
+     "parent": "430",
+     "children": [],
+     "role": "image",
+     "name": "左侧蓝色区域",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX02",
+    "source": "/w:document/w:body/w:p[2]/w:r[2]/w:drawing",
+    "id": "2",
+    "expected": "路线总览",
+    "errors": [
+     "lost-alt",
+     "AX-name"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": "路线总览",
+    "ax": {
+     "id": "438",
+     "dom": 438,
+     "parent": "435",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "desc": "路线总览",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX03",
+    "source": "/w:document/w:body/w:p[3]/w:r[2]/w:drawing",
+    "id": "3",
+    "expected": "入口位于北侧",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "入口位于北侧",
+    "title": "入口图",
+    "ax": {
+     "id": "443",
+     "dom": 443,
+     "parent": "440",
+     "children": [],
+     "role": "image",
+     "name": "入口位于北侧",
+     "desc": "入口图",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX04",
+    "source": "/w:document/w:body/w:p[4]/w:r[2]/w:drawing",
+    "id": "4",
+    "expected": "出口",
+    "errors": [
+     "duplicate-label"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "出口",
+    "title": "出口",
+    "ax": {
+     "id": "448",
+     "dom": 448,
+     "parent": "445",
+     "children": [],
+     "role": "image",
+     "name": "出口",
+     "desc": "出口",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX05",
+    "source": "/w:document/w:body/w:p[5]/w:r[2]/w:drawing",
+    "id": "5",
+    "expected": "",
+    "errors": [
+     "unknown-treated-decorative",
+     "unknown-invisible"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": null,
+    "ax": {
+     "dom": 453,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "missing-source"
+   },
+   {
+    "anchor": "AX06",
+    "source": "/w:document/w:body/w:p[6]/w:r[2]/w:drawing",
+    "id": "6",
+    "expected": "",
+    "errors": [
+     "unknown-treated-decorative",
+     "unknown-invisible"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": null,
+    "ax": {
+     "dom": 458,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "missing-source"
+   },
+   {
+    "anchor": "AX07",
+    "source": "/w:document/w:body/w:p[7]/w:r[2]/w:drawing",
+    "id": "7",
+    "expected": "",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": null,
+    "ax": {
+     "dom": 463,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "decoration"
+   },
+   {
+    "anchor": "AX08",
+    "source": "/w:document/w:body/w:p[8]/w:r[2]/w:drawing",
+    "id": "8",
+    "expected": "冲突装饰",
+    "errors": [
+     "decorative-exposed",
+     "decorative-AX-or-visual"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "冲突装饰",
+    "title": null,
+    "ax": {
+     "id": "468",
+     "dom": 468,
+     "parent": "465",
+     "children": [],
+     "role": "image",
+     "name": "冲突装饰",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "conflict"
+   },
+   {
+    "anchor": "AX09",
+    "source": "/w:document/w:body/w:p[9]/w:r[2]/w:drawing",
+    "id": "9",
+    "expected": "双语 \"A&B\" <通道> 日本語\n长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+    "title": null,
+    "ax": {
+     "id": "473",
+     "dom": 473,
+     "parent": "470",
+     "children": [],
+     "role": "image",
+     "name": "双语 \"A&B\" <通道> 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café ",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX10",
+    "source": "/w:document/w:body/w:p[10]/w:r[2]/w:drawing",
+    "id": "10",
+    "expected": "图例甲",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "图例甲",
+    "title": null,
+    "ax": {
+     "id": "478",
+     "dom": 478,
+     "parent": "475",
+     "children": [],
+     "role": "image",
+     "name": "图例甲",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX11",
+    "source": "/w:document/w:body/w:p[11]/w:r[2]/w:drawing",
+    "id": "11",
+    "expected": "图例乙",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "图例乙",
+    "title": null,
+    "ax": {
+     "id": "483",
+     "dom": 483,
+     "parent": "480",
+     "children": [],
+     "role": "image",
+     "name": "图例乙",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX12",
+    "source": "/w:document/w:body/w:p[12]/w:r[2]/w:drawing",
+    "id": "12",
+    "expected": "图例甲",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "图例甲",
+    "title": null,
+    "ax": {
+     "id": "488",
+     "dom": 488,
+     "parent": "485",
+     "children": [],
+     "role": "image",
+     "name": "图例甲",
+     "ignored": false
+    },
+    "media": "EPUB/media/file1.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX13",
+    "source": "/w:document/w:body/w:p[13]/w:hyperlink/w:r/w:drawing",
+    "id": "13",
+    "expected": "访问说明",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "访问说明",
+    "title": null,
+    "ax": {
+     "id": "494",
+     "dom": 494,
+     "parent": "493",
+     "children": [],
+     "role": "image",
+     "name": "访问说明",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX14",
+    "source": "/w:document/w:body/w:p[14]/w:r[2]/w:drawing",
+    "id": "14",
+    "expected": "图 1 北门",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "图 1 北门",
+    "title": null,
+    "ax": {
+     "id": "499",
+     "dom": 499,
+     "parent": "496",
+     "children": [],
+     "role": "image",
+     "name": "图 1 北门",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label",
+    "manual": "adjacent-echo"
+   },
+   {
+    "anchor": "AX15",
+    "source": "/w:document/w:body/w:p[16]/w:r[3]/w:drawing",
+    "id": "15",
+    "expected": "北侧入口处有台阶",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "北侧入口处有台阶",
+    "title": null,
+    "ax": {
+     "id": "514",
+     "dom": 514,
+     "parent": "509",
+     "children": [],
+     "role": "image",
+     "name": "北侧入口处有台阶",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label",
+    "manual": "adjacent-echo"
+   },
+   {
+    "anchor": "AX16",
+    "source": "/w:document/w:body/w:p[17]/w:r[2]/w:drawing",
+    "id": "16",
+    "expected": "旋转标记",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "旋转标记",
+    "title": null,
+    "ax": {
+     "id": "520",
+     "dom": 520,
+     "parent": "519",
+     "children": [],
+     "role": "image",
+     "name": "旋转标记",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX17",
+    "source": "/w:document/w:body/w:tbl/w:tr/w:tc/w:p/w:r[2]/w:drawing",
+    "id": "17",
+    "expected": "单元格图",
+    "errors": [],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "单元格图",
+    "title": null,
+    "ax": {
+     "id": "528",
+     "dom": 528,
+     "parent": "525",
+     "children": [],
+     "role": "image",
+     "name": "单元格图",
+     "ignored": false
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   },
+   {
+    "anchor": "AX18",
+    "source": "/w:document/w:body/w:p[18]/w:r[2]/w:drawing",
+    "id": "18",
+    "expected": "隐藏测试词",
+    "errors": [
+     "private-object"
+    ],
+    "status": "excluded"
+   },
+   {
+    "anchor": "AX19",
+    "source": "/w:document/w:body/w:p[19]/w:del/w:r/w:drawing",
+    "id": "19",
+    "expected": "删除测试词",
+    "errors": [],
+    "status": "excluded"
+   },
+   {
+    "anchor": "AX20",
+    "source": "/w:document/w:body/w:p[20]/w:r[2]/w:drawing",
+    "id": "20",
+    "expected": "子级描述",
+    "errors": [
+     "order",
+     "lost-alt",
+     "AX-name"
+    ],
+    "file": "EPUB/text/ch001.xhtml",
+    "actual": "",
+    "title": null,
+    "ax": {
+     "dom": 543,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "media": "EPUB/media/file0.png",
+    "status": "label"
+   }
+  ],
+  "keyboard": [
+   {
+    "start": [
+     true,
+     0,
+     0
+    ],
+    "end": [
+     true,
+     0,
+     0
+    ]
+   }
+  ]
+ },
+ "svg-js": {
+  "counts": {
+   "views": 24,
+   "img": 6,
+   "AX:image": 6,
+   "a": 4,
+   "AX:doc-noteref": 2,
+   "AX:doc-backlink": 2,
+   "issues": 2
+  },
+  "issues": [
+   [
+    1,
+    [
+     "external-name"
+    ]
+   ],
+   [
+    2,
+    [
+     "external-name"
+    ]
+   ]
+  ],
+  "pairs": [
+   {
+    "index": 0,
+    "expected": "作者标注的蓝色矩形",
+    "part": "word/document.xml",
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "579",
+     "dom": 579,
+     "parent": "574",
+     "children": [],
+     "role": "image",
+     "name": "作者标注的蓝色矩形",
+     "ignored": false
+    },
+    "errors": [],
+    "status": "label"
+   },
+   {
+    "index": 1,
+    "expected": "色卡 — 蓝色矩形",
+    "part": "word/document.xml",
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "585",
+     "dom": 585,
+     "parent": "580",
+     "children": [],
+     "role": "image",
+     "name": "Shape 2",
+     "ignored": false
+    },
+    "errors": [
+     "external-name"
+    ],
+    "status": "label"
+   },
+   {
+    "index": 2,
+    "expected": "蓝色方块",
+    "part": "word/document.xml",
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "591",
+     "dom": 591,
+     "parent": "586",
+     "children": [],
+     "role": "image",
+     "name": "Shape 3",
+     "ignored": false
+    },
+    "errors": [
+     "external-name"
+    ],
+    "status": "label"
+   },
+   {
+    "index": 3,
+    "expected": "",
+    "part": "word/document.xml",
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "597",
+     "dom": 597,
+     "parent": "592",
+     "children": [],
+     "role": "image",
+     "name": "Shape 4",
+     "ignored": false
+    },
+    "errors": [],
+    "status": "missing-source"
+   },
+   {
+    "index": 4,
+    "expected": "脚注色块",
+    "part": "word/footnotes.xml",
+    "file": "EPUB/Text/notes.xhtml",
+    "ax": {
+     "id": "621",
+     "dom": 621,
+     "parent": "616",
+     "children": [],
+     "role": "image",
+     "name": "脚注色块",
+     "ignored": false
+    },
+    "errors": [],
+    "status": "label"
+   },
+   {
+    "index": 5,
+    "expected": "尾注色块",
+    "part": "word/endnotes.xml",
+    "file": "EPUB/Text/notes.xhtml",
+    "ax": {
+     "id": "634",
+     "dom": 634,
+     "parent": "626",
+     "children": [],
+     "role": "image",
+     "name": "尾注色块",
+     "ignored": false
+    },
+    "errors": [],
+    "status": "label"
+   }
+  ],
+  "keyboard": []
+ },
+ "svg-go": {
+  "counts": {
+   "views": 12,
+   "img": 6,
+   "AX:image": 3,
+   "AX:none": 3,
+   "a": 4,
+   "AX:doc-noteref": 2,
+   "AX:doc-backlink": 2,
+   "issues": 5
+  },
+  "issues": [
+   [
+    1,
+    [
+     "external-name"
+    ]
+   ],
+   [
+    2,
+    [
+     "external-name"
+    ]
+   ],
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [
+   {
+    "index": 0,
+    "expected": "作者标注的蓝色矩形",
+    "part": "word/document.xml",
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "687",
+     "dom": 687,
+     "parent": "682",
+     "children": [],
+     "role": "image",
+     "name": "作者标注的蓝色矩形",
+     "ignored": false
+    },
+    "errors": [],
+    "status": "label"
+   },
+   {
+    "index": 1,
+    "expected": "色卡 — 蓝色矩形",
+    "part": "word/document.xml",
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "dom": 694,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "errors": [
+     "external-name"
+    ],
+    "status": "label"
+   },
+   {
+    "index": 2,
+    "expected": "蓝色方块",
+    "part": "word/document.xml",
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "dom": 701,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "errors": [
+     "external-name"
+    ],
+    "status": "label"
+   },
+   {
+    "index": 3,
+    "expected": "",
+    "part": "word/document.xml",
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "dom": 708,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "errors": [],
+    "status": "missing-source"
+   },
+   {
+    "index": 4,
+    "expected": "脚注色块",
+    "part": "word/footnotes.xml",
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "729",
+     "dom": 729,
+     "parent": "722",
+     "children": [],
+     "role": "image",
+     "name": "脚注色块",
+     "ignored": false
+    },
+    "errors": [],
+    "status": "label"
+   },
+   {
+    "index": 5,
+    "expected": "尾注色块",
+    "part": "word/endnotes.xml",
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "745",
+     "dom": 745,
+     "parent": "738",
+     "children": [],
+     "role": "image",
+     "name": "尾注色块",
+     "ignored": false
+    },
+    "errors": [],
+    "status": "label"
+   }
+  ],
+  "keyboard": []
+ },
+ "graph-js": {
+  "counts": {
+   "views": 12,
+   "svg": 2,
+   "AX:SvgRoot": 2,
+   "issues": 2
+  },
+  "issues": [
+   [
+    0,
+    [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   ],
+   [
+    1,
+    [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   ]
+  ],
+  "pairs": [
+   {
+    "index": 0,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "781",
+     "dom": 781,
+     "parent": "780",
+     "children": [
+      "792",
+      "796",
+      "800",
+      "804",
+      "808"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 1,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "813",
+     "dom": 813,
+     "parent": "812",
+     "children": [
+      "826",
+      "830",
+      "834",
+      "838"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   }
+  ],
+  "keyboard": []
+ },
+ "graph-go": {
+  "counts": {
+   "views": 12,
+   "svg": 2,
+   "AX:SvgRoot": 2,
+   "issues": 5
+  },
+  "issues": [
+   [
+    0,
+    [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   ],
+   [
+    1,
+    [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   ],
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [
+   {
+    "index": 0,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "877",
+     "dom": 877,
+     "parent": "875",
+     "children": [
+      "888",
+      "892",
+      "896",
+      "900",
+      "904"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 1,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "909",
+     "dom": 909,
+     "parent": "907",
+     "children": [
+      "918",
+      "922",
+      "926",
+      "930"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   }
+  ],
+  "keyboard": []
+ },
+ "loop-js": {
+  "counts": {
+   "views": 12,
+   "svg": 2,
+   "AX:SvgRoot": 2,
+   "issues": 2
+  },
+  "issues": [
+   [
+    0,
+    [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   ],
+   [
+    1,
+    [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   ]
+  ],
+  "pairs": [
+   {
+    "index": 0,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "976",
+     "dom": 976,
+     "parent": "975",
+     "children": [
+      "987",
+      "991",
+      "995",
+      "999",
+      "1003"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 1,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "1008",
+     "dom": 1008,
+     "parent": "1007",
+     "children": [
+      "1021",
+      "1025",
+      "1029",
+      "1033",
+      "1037",
+      "1041",
+      "1045"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   }
+  ],
+  "keyboard": []
+ },
+ "loop-go": {
+  "counts": {
+   "views": 12,
+   "svg": 2,
+   "AX:SvgRoot": 2,
+   "issues": 5
+  },
+  "issues": [
+   [
+    0,
+    [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   ],
+   [
+    1,
+    [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   ],
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [
+   {
+    "index": 0,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "1103",
+     "dom": 1103,
+     "parent": "1101",
+     "children": [
+      "1114",
+      "1118",
+      "1122",
+      "1126",
+      "1130"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 1,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "1135",
+     "dom": 1135,
+     "parent": "1133",
+     "children": [
+      "1156",
+      "1160",
+      "1164",
+      "1168",
+      "1172",
+      "1176",
+      "1180"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "svg-title",
+     "svg-desc",
+     "graph-role",
+     "edge",
+     "connection-order",
+     "AX-graphic"
+    ]
+   }
+  ],
+  "keyboard": []
+ },
+ "C08-图片与绘图-js": {
+  "counts": {
+   "views": 12,
+   "img": 18,
+   "AX:image": 27,
+   "AX:none": 3,
+   "svg": 25,
+   "AX:SvgRoot": 13,
+   "drawings-positioned": 51,
+   "textboxes": 11,
+   "issues": 0
+  },
+  "issues": [],
+  "pairs": [
+   {
+    "object": 1,
+    "id": "1",
+    "paragraph": 3,
+    "name": "行内小图",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 0,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "Word一致行内小图",
+    "right": "与文字处在同一行，图",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "1245",
+     "dom": 1245,
+     "parent": "1242",
+     "children": [],
+     "role": "image",
+     "name": "行内小图",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 2,
+    "id": "2",
+    "paragraph": 5,
+    "name": "居中大图",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 1,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "蓝色块，中央数字1：",
+    "right": "带1磅深灰边框的嵌入",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "1260",
+     "dom": 1260,
+     "parent": "1259",
+     "children": [],
+     "role": "image",
+     "name": "居中大图",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 3,
+    "id": "3",
+    "paragraph": 6,
+    "name": "带边框图片",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 2,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "深灰边框的嵌入图片：",
+    "right": "C08-02环绕方式",
+    "media": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb",
+    "ax": {
+     "id": "1268",
+     "dom": 1268,
+     "parent": "1261",
+     "children": [],
+     "role": "image",
+     "name": "带边框图片",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 4,
+    "id": "4",
+    "paragraph": 9,
+    "name": "四周型",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 3,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "字下方、浮于文字上方",
+    "right": "【四周型】排版引擎需",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "1278",
+     "dom": 1278,
+     "parent": "1277",
+     "children": [],
+     "role": "image",
+     "name": "四周型",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 5,
+    "id": "5",
+    "paragraph": 10,
+    "name": "紧密型",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 4,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【紧密型】排版引擎需",
+    "media": "8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb",
+    "ax": {
+     "id": "1284",
+     "dom": 1284,
+     "parent": "1283",
+     "children": [],
+     "role": "image",
+     "name": "紧密型",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 6,
+    "id": "6",
+    "paragraph": 11,
+    "name": "穿越型",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 5,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【穿越型】排版引擎需",
+    "media": "8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb",
+    "ax": {
+     "id": "1290",
+     "dom": 1290,
+     "parent": "1289",
+     "children": [],
+     "role": "image",
+     "name": "穿越型",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 7,
+    "id": "7",
+    "paragraph": 12,
+    "name": "上下型",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 6,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【上下型】排版引擎需",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "1296",
+     "dom": 1296,
+     "parent": "1295",
+     "children": [],
+     "role": "image",
+     "name": "上下型",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 8,
+    "id": "8",
+    "paragraph": 13,
+    "name": "衬于文字下方",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 7,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【衬于文字下方】排版",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "1302",
+     "dom": 1302,
+     "parent": "1301",
+     "children": [],
+     "role": "image",
+     "name": "衬于文字下方",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 9,
+    "id": "9",
+    "paragraph": 14,
+    "name": "浮于文字上方",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 8,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【浮于文字上方】排版",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "1309",
+     "dom": 1309,
+     "parent": "1308",
+     "children": [],
+     "role": "image",
+     "name": "浮于文字上方",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 10,
+    "id": "10",
+    "paragraph": 17,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 9,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对页面1厘米，垂直相对页面24.5厘米",
+    "left": "本段，位于页面底部。",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "1326",
+     "dom": 1326,
+     "parent": "1323",
+     "children": [
+      "1327"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 11,
+    "id": "11",
+    "paragraph": 17,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 10,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对页边距右对齐，垂直相对页边距底对齐",
+    "left": "本段，位于页面底部。",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "1338",
+     "dom": 1338,
+     "parent": "1323",
+     "children": [
+      "1339"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 12,
+    "id": "12",
+    "paragraph": 22,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 11,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对栏居中，垂直相对段落0.2厘米",
+    "left": "一行文字，行的起止位",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "1352",
+     "dom": 1352,
+     "parent": "1351",
+     "children": [
+      "1353"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 13,
+    "id": "13",
+    "paragraph": 24,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 12,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对页边距左对齐，垂直相对段落0.3厘米",
+    "left": "一行文字，行的起止位",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "1364",
+     "dom": 1364,
+     "parent": "1363",
+     "children": [
+      "1365"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 14,
+    "id": "14",
+    "paragraph": 26,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 13,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对字符0，垂直相对行0",
+    "left": "置锚定了一个文本框：",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "1377",
+     "dom": 1377,
+     "parent": "1374",
+     "children": [
+      "1378"
+     ],
+     "role": "generic",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 15,
+    "id": "15",
+    "paragraph": 30,
+    "name": "原图",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 14,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "与翻转与Word一致",
+    "right": "原图裁剪：左10%、",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "1406",
+     "dom": 1406,
+     "parent": "1405",
+     "children": [],
+     "role": "image",
+     "name": "原图",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 16,
+    "id": "16",
+    "paragraph": 32,
+    "name": "裁剪",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 15,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "转与Word一致原图",
+    "right": "裁剪：左10%、上1",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "1413",
+     "dom": 1413,
+     "parent": "1411",
+     "children": [],
+     "role": "image",
+     "name": "裁剪",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 17,
+    "id": "17",
+    "paragraph": 34,
+    "name": "旋转",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 16,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "%、右25%、下5%",
+    "right": "顺时针旋转30°水平",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "1434",
+     "dom": 1434,
+     "parent": "1432",
+     "children": [],
+     "role": "image",
+     "name": "旋转",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 18,
+    "id": "18",
+    "paragraph": 36,
+    "name": "水平翻转",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 17,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "5%顺时针旋转30°",
+    "right": "水平翻转：红块在右上",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "1444",
+     "dom": 1444,
+     "parent": "1442",
+     "children": [],
+     "role": "image",
+     "name": "水平翻转",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 19,
+    "id": "19",
+    "paragraph": 38,
+    "name": "垂直翻转",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 18,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "水平翻转：红块在右上",
+    "right": "垂直翻转：红块在左下",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "1451",
+     "dom": 1451,
+     "parent": "1449",
+     "children": [],
+     "role": "image",
+     "name": "垂直翻转",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 20,
+    "id": "20",
+    "paragraph": 40,
+    "name": "旋转并翻转",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 19,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "垂直翻转：红块在左下",
+    "right": "旋转90°并水平翻转",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "1458",
+     "dom": 1458,
+     "parent": "1456",
+     "children": [],
+     "role": "image",
+     "name": "旋转并翻转",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 21,
+    "id": "21",
+    "paragraph": 46,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 20,
+    "tag": "svg",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "纯色填充",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "1486",
+     "dom": 1486,
+     "parent": "1485",
+     "children": [
+      "1488"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 22,
+    "id": "22",
+    "paragraph": 46,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 21,
+    "tag": "svg",
+    "geometry": "roundRect",
+    "arrows": "[]",
+    "text": "渐变填充",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "1492",
+     "dom": 1492,
+     "parent": "1491",
+     "children": [
+      "1497"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 23,
+    "id": "23",
+    "paragraph": 46,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 22,
+    "tag": "svg",
+    "geometry": "ellipse",
+    "arrows": "[]",
+    "text": "图案填充",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "1501",
+     "dom": 1501,
+     "parent": "1500",
+     "children": [
+      "1506"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 24,
+    "id": "24",
+    "paragraph": 46,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 23,
+    "tag": "svg",
+    "geometry": "triangle",
+    "arrows": "[]",
+    "text": "无填充",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "1510",
+     "dom": 1510,
+     "parent": "1509",
+     "children": [
+      "1512"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 25,
+    "id": "25",
+    "paragraph": 51,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 24,
+    "tag": "svg",
+    "geometry": "star5",
+    "arrows": "[]",
+    "text": "",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "1516",
+     "dom": 1516,
+     "parent": "1515",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 26,
+    "id": "26",
+    "paragraph": 51,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 25,
+    "tag": "svg",
+    "geometry": "rightArrow",
+    "arrows": "[]",
+    "text": "阴影",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "1522",
+     "dom": 1522,
+     "parent": "1521",
+     "children": [
+      "1524"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 27,
+    "id": "27",
+    "paragraph": 51,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 26,
+    "tag": "svg",
+    "geometry": "heart",
+    "arrows": "[]",
+    "text": "",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "1528",
+     "dom": 1528,
+     "parent": "1527",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 28,
+    "id": "28",
+    "paragraph": 51,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 27,
+    "tag": "svg",
+    "geometry": "cloud",
+    "arrows": "[]",
+    "text": "点线",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "1532",
+     "dom": 1532,
+     "parent": "1531",
+     "children": [
+      "1534"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 29,
+    "id": "29",
+    "paragraph": 58,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 28,
+    "tag": "svg",
+    "geometry": "custom",
+    "arrows": "[]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "1560",
+     "dom": 1560,
+     "parent": "1559",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 30,
+    "id": "30",
+    "paragraph": 58,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 29,
+    "tag": "svg",
+    "geometry": "custom",
+    "arrows": "[('tailEnd', 'triangle')]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "1564",
+     "dom": 1564,
+     "parent": "1563",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 31,
+    "id": "31",
+    "paragraph": 58,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 30,
+    "tag": "svg",
+    "geometry": "straightConnector1",
+    "arrows": "[('headEnd', 'oval'), ('tailEnd', 'triangle')]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "1570",
+     "dom": 1570,
+     "parent": "1569",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 32,
+    "id": "32",
+    "paragraph": 59,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 31,
+    "tag": "svg",
+    "geometry": "bentConnector3",
+    "arrows": "[('tailEnd', 'triangle')]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "1577",
+     "dom": 1577,
+     "parent": "1576",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 33,
+    "id": "33",
+    "paragraph": 59,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 32,
+    "tag": "svg",
+    "geometry": "curvedConnector3",
+    "arrows": "[('headEnd', 'stealth'), ('tailEnd', 'stealth')]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "1583",
+     "dom": 1583,
+     "parent": "1582",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 34,
+    "id": "34",
+    "paragraph": 59,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 33,
+    "tag": "svg",
+    "geometry": "leftRightArrow",
+    "arrows": "[]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "1590",
+     "dom": 1590,
+     "parent": "1589",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 35,
+    "id": "35",
+    "paragraph": 59,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 34,
+    "tag": "svg",
+    "geometry": "curvedRightArrow",
+    "arrows": "[]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "1594",
+     "dom": 1594,
+     "parent": "1593",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 36,
+    "id": "41",
+    "paragraph": 64,
+    "name": "组合",
+    "placement": "inline",
+    "kind": "wgp",
+    "dom": 35,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "组内矩形组内椭圆嵌套组合",
+    "left": "角星）组成一个整体：",
+    "right": "本段锚定同一组合的浮",
+    "media": "",
+    "ax": {
+     "id": "1621",
+     "dom": 1621,
+     "parent": "1620",
+     "children": [
+      "1623",
+      "1627",
+      "1631"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": [],
+    "pictureLayer": {
+     "id": "1635",
+     "dom": 1635,
+     "parent": "1618",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    }
+   },
+   {
+    "object": 37,
+    "id": "47",
+    "paragraph": 68,
+    "name": "浮动组合",
+    "placement": "anchor",
+    "kind": "wgp",
+    "dom": 37,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "组内矩形组内椭圆嵌套组合",
+    "left": "角星）组成一个整体：",
+    "right": "本段锚定同一组合的浮",
+    "media": "",
+    "ax": {
+     "id": "1639",
+     "dom": 1639,
+     "parent": "1638",
+     "children": [
+      "1641",
+      "1645",
+      "1649"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": [],
+    "pictureLayer": {
+     "id": "1653",
+     "dom": 1653,
+     "parent": "1637",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    }
+   },
+   {
+    "object": 38,
+    "id": "48",
+    "paragraph": 75,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 39,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "浮动文本框四周型环绕，水平相对栏右对齐。框内两段文字，第一段加粗。",
+    "left": "文本框与Word一致",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "1672",
+     "dom": 1672,
+     "parent": "1671",
+     "children": [
+      "1673",
+      "1676"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 39,
+    "id": "49",
+    "paragraph": 79,
+    "name": "文本框 1",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 40,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "链接文本框的文字从这里开始。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置",
+    "left": "框本身不含独立文字。",
+    "right": "无边框无填充的文本框",
+    "media": "",
+    "ax": {
+     "id": "1686",
+     "dom": 1686,
+     "parent": "1685",
+     "children": [
+      "1687"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 40,
+    "id": "50",
+    "paragraph": 79,
+    "name": "文本框 2",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 41,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与这里已经流到了第二个文本框。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文",
+    "left": "框本身不含独立文字。",
+    "right": "无边框无填充的文本框",
+    "media": "",
+    "ax": {
+     "id": "1689",
+     "dom": 1689,
+     "parent": "1685",
+     "children": [
+      "1690"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 41,
+    "id": "51",
+    "paragraph": 81,
+    "name": "文本框 3",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 42,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "没有边框也没有底色",
+    "left": "边框无填充的文本框：",
+    "right": "C08-09Smar",
+    "media": "",
+    "ax": {
+     "id": "1696",
+     "dom": 1696,
+     "parent": "1693",
+     "children": [
+      "1697"
+     ],
+     "role": "generic",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 42,
+    "id": "52",
+    "paragraph": 86,
+    "name": "图示",
+    "placement": "inline",
+    "kind": "relIds",
+    "dom": 43,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "需求设计实现",
+    "left": "等距，文字白色居中。",
+    "right": "编辑要点：在Smar",
+    "media": "",
+    "ax": {
+     "id": "1731",
+     "dom": 1731,
+     "parent": "1730",
+     "children": [
+      "1734",
+      "1738",
+      "1742"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 43,
+    "id": "53",
+    "paragraph": 91,
+    "name": "艺术字",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 44,
+    "tag": "svg",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "渐变艺术字",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向",
+    "media": "",
+    "ax": {
+     "id": "1772",
+     "dom": 1772,
+     "parent": "1771",
+     "children": [
+      "1776"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 44,
+    "id": "54",
+    "paragraph": 93,
+    "name": "艺术字",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 45,
+    "tag": "svg",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "拱形艺术字",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向",
+    "media": "",
+    "ax": {
+     "id": "1780",
+     "dom": 1780,
+     "parent": "1779",
+     "children": [
+      "1782"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 45,
+    "id": "55",
+    "paragraph": 95,
+    "name": "艺术字",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 46,
+    "tag": "svg",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "波形艺术字",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向",
+    "media": "",
+    "ax": {
+     "id": "1787",
+     "dom": 1787,
+     "parent": "1786",
+     "children": [
+      "1789"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 46,
+    "id": "62",
+    "paragraph": 101,
+    "name": "绘图画布",
+    "placement": "inline",
+    "kind": "wpc",
+    "dom": 47,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[('tailEnd', 'triangle'), ('tailEnd', 'triangle')]",
+    "text": "开始处理结束",
+    "left": "浅灰底色、灰色边框：",
+    "right": "编辑要点：移动画布时",
+    "media": "",
+    "ax": {
+     "id": "1813",
+     "dom": 1813,
+     "parent": "1812",
+     "children": [
+      "1820",
+      "1824",
+      "1828"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": [],
+    "pictureLayer": {
+     "id": "1834",
+     "dom": 1834,
+     "parent": "1810",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    }
+   },
+   {
+    "object": 47,
+    "id": "_x0000_s1030",
+    "paragraph": 109,
+    "name": "rect",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 49,
+    "tag": "span",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "VML矩形文本框",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝",
+    "media": "",
+    "ax": {
+     "id": "1870",
+     "dom": 1870,
+     "parent": "1869",
+     "children": [
+      "1871"
+     ],
+     "role": "generic",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 48,
+    "id": "_x0000_s1029",
+    "paragraph": 109,
+    "name": "oval",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 50,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝",
+    "media": "",
+    "ax": {
+     "id": "1877",
+     "dom": 1877,
+     "parent": "1869",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 49,
+    "id": "_x0000_s1028",
+    "paragraph": 109,
+    "name": "shape",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 51,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝",
+    "media": "",
+    "ax": {
+     "id": "1883",
+     "dom": 1883,
+     "parent": "1869",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 50,
+    "id": "_x0000_s1027",
+    "paragraph": 112,
+    "name": "roundrect",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 52,
+    "tag": "span",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "浮动圆角矩形（四周型）",
+    "left": "渐变；三角形为绿色。",
+    "right": "右侧是一个浮动的圆角",
+    "media": "",
+    "ax": {
+     "id": "1889",
+     "dom": 1889,
+     "parent": "1888",
+     "children": [
+      "1890"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 51,
+    "id": "_x0000_s1026",
+    "paragraph": 114,
+    "name": "line",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 53,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[('tailEnd', 'triangle')]",
+    "text": "",
+    "left": "方式与对象的外框。这",
+    "right": "本段起点处有一条紫色",
+    "media": "",
+    "ax": {
+     "id": "1896",
+     "dom": 1896,
+     "parent": "1895",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   }
+  ],
+  "keyboard": []
+ },
+ "C08-图片与绘图-go": {
+  "counts": {
+   "views": 12,
+   "img": 18,
+   "AX:none": 18,
+   "svg": 25,
+   "AX:SvgRoot": 13,
+   "AX:image": 12,
+   "drawings-positioned": 51,
+   "textboxes": 11,
+   "issues": 3
+  },
+  "issues": [
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [
+   {
+    "object": 1,
+    "id": "1",
+    "paragraph": 3,
+    "name": "行内小图",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 0,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "Word一致行内小图",
+    "right": "与文字处在同一行，图",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "dom": 1989,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 2,
+    "id": "2",
+    "paragraph": 5,
+    "name": "居中大图",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 1,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "蓝色块，中央数字1：",
+    "right": "带1磅深灰边框的嵌入",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "dom": 2012,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 3,
+    "id": "3",
+    "paragraph": 6,
+    "name": "带边框图片",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 2,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "深灰边框的嵌入图片：",
+    "right": "C08-02环绕方式",
+    "media": "6767b6b8d4fd5b5dc9344cb9436eda73ba9faa625cbc26bd2a92239e17c022bb",
+    "ax": {
+     "dom": 2023,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 4,
+    "id": "4",
+    "paragraph": 9,
+    "name": "四周型",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 3,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "字下方、浮于文字上方",
+    "right": "【四周型】排版引擎需",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "2037",
+     "dom": 2037,
+     "parent": "2036",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 5,
+    "id": "5",
+    "paragraph": 10,
+    "name": "紧密型",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 4,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【紧密型】排版引擎需",
+    "media": "8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb",
+    "ax": {
+     "id": "2045",
+     "dom": 2045,
+     "parent": "2044",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 6,
+    "id": "6",
+    "paragraph": 11,
+    "name": "穿越型",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 5,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【穿越型】排版引擎需",
+    "media": "8f399ff4fed0bd1a7e18a4b930aec64dd7f2817d808164b85a6ad92d5ccfb8cb",
+    "ax": {
+     "id": "2053",
+     "dom": 2053,
+     "parent": "2052",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 7,
+    "id": "7",
+    "paragraph": 12,
+    "name": "上下型",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 6,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【上下型】排版引擎需",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "2061",
+     "dom": 2061,
+     "parent": "2060",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 8,
+    "id": "8",
+    "paragraph": 13,
+    "name": "衬于文字下方",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 7,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【衬于文字下方】排版",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "2069",
+     "dom": 2069,
+     "parent": "2068",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 9,
+    "id": "9",
+    "paragraph": 14,
+    "name": "浮于文字上方",
+    "placement": "anchor",
+    "kind": "pic",
+    "dom": 8,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "图片之间的距离是否与",
+    "right": "【浮于文字上方】排版",
+    "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b",
+    "ax": {
+     "id": "2078",
+     "dom": 2078,
+     "parent": "2077",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 10,
+    "id": "10",
+    "paragraph": 17,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 9,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对页面1厘米，垂直相对页面24.5厘米",
+    "left": "本段，位于页面底部。",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "2100",
+     "dom": 2100,
+     "parent": "2097",
+     "children": [
+      "2101"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 11,
+    "id": "11",
+    "paragraph": 17,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 10,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对页边距右对齐，垂直相对页边距底对齐",
+    "left": "本段，位于页面底部。",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "2112",
+     "dom": 2112,
+     "parent": "2097",
+     "children": [
+      "2113"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 12,
+    "id": "12",
+    "paragraph": 22,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 11,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对栏居中，垂直相对段落0.2厘米",
+    "left": "一行文字，行的起止位",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "2129",
+     "dom": 2129,
+     "parent": "2128",
+     "children": [
+      "2130"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 13,
+    "id": "13",
+    "paragraph": 24,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 12,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对页边距左对齐，垂直相对段落0.3厘米",
+    "left": "一行文字，行的起止位",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "2141",
+     "dom": 2141,
+     "parent": "2140",
+     "children": [
+      "2142"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 14,
+    "id": "14",
+    "paragraph": 26,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 13,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "水平相对字符0，垂直相对行0",
+    "left": "置锚定了一个文本框：",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "2155",
+     "dom": 2155,
+     "parent": "2152",
+     "children": [
+      "2156"
+     ],
+     "role": "generic",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 15,
+    "id": "15",
+    "paragraph": 30,
+    "name": "原图",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 14,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "与翻转与Word一致",
+    "right": "原图裁剪：左10%、",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "dom": 2190,
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      {
+       "name": "emptyAlt",
+       "value": {
+        "type": "boolean",
+        "value": true
+       }
+      }
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 16,
+    "id": "16",
+    "paragraph": 32,
+    "name": "裁剪",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 15,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "转与Word一致原图",
+    "right": "裁剪：左10%、上1",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "2199",
+     "dom": 2199,
+     "parent": "2197",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 17,
+    "id": "17",
+    "paragraph": 34,
+    "name": "旋转",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 16,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "%、右25%、下5%",
+    "right": "顺时针旋转30°水平",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "2222",
+     "dom": 2222,
+     "parent": "2220",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 18,
+    "id": "18",
+    "paragraph": 36,
+    "name": "水平翻转",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 17,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "5%顺时针旋转30°",
+    "right": "水平翻转：红块在右上",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "2237",
+     "dom": 2237,
+     "parent": "2235",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 19,
+    "id": "19",
+    "paragraph": 38,
+    "name": "垂直翻转",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 18,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "水平翻转：红块在右上",
+    "right": "垂直翻转：红块在左下",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "2246",
+     "dom": 2246,
+     "parent": "2244",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 20,
+    "id": "20",
+    "paragraph": 40,
+    "name": "旋转并翻转",
+    "placement": "inline",
+    "kind": "pic",
+    "dom": 19,
+    "tag": "img",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "垂直翻转：红块在左下",
+    "right": "旋转90°并水平翻转",
+    "media": "219a8762e97d88eaeac3f43f2a36add026ca8b926e32a28fd8fa48a8bf6417d0",
+    "ax": {
+     "id": "2255",
+     "dom": 2255,
+     "parent": "2253",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 21,
+    "id": "21",
+    "paragraph": 46,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 20,
+    "tag": "svg",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "纯色填充",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "2294",
+     "dom": 2294,
+     "parent": "2292",
+     "children": [
+      "2296"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 22,
+    "id": "22",
+    "paragraph": 46,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 21,
+    "tag": "svg",
+    "geometry": "roundRect",
+    "arrows": "[]",
+    "text": "渐变填充",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "2299",
+     "dom": 2299,
+     "parent": "2292",
+     "children": [
+      "2304"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 23,
+    "id": "23",
+    "paragraph": 46,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 22,
+    "tag": "svg",
+    "geometry": "ellipse",
+    "arrows": "[]",
+    "text": "图案填充",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "2307",
+     "dom": 2307,
+     "parent": "2292",
+     "children": [
+      "2312"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 24,
+    "id": "24",
+    "paragraph": 46,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 23,
+    "tag": "svg",
+    "geometry": "triangle",
+    "arrows": "[]",
+    "text": "无填充",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "2315",
+     "dom": 2315,
+     "parent": "2292",
+     "children": [
+      "2317"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 25,
+    "id": "25",
+    "paragraph": 51,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 24,
+    "tag": "svg",
+    "geometry": "star5",
+    "arrows": "[]",
+    "text": "",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "2322",
+     "dom": 2322,
+     "parent": "2320",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 26,
+    "id": "26",
+    "paragraph": 51,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 25,
+    "tag": "svg",
+    "geometry": "rightArrow",
+    "arrows": "[]",
+    "text": "阴影",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "2327",
+     "dom": 2327,
+     "parent": "2320",
+     "children": [
+      "2330"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 27,
+    "id": "27",
+    "paragraph": 51,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 26,
+    "tag": "svg",
+    "geometry": "heart",
+    "arrows": "[]",
+    "text": "",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "2333",
+     "dom": 2333,
+     "parent": "2320",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 28,
+    "id": "28",
+    "paragraph": 51,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 27,
+    "tag": "svg",
+    "geometry": "cloud",
+    "arrows": "[]",
+    "text": "点线",
+    "left": "（形状均为嵌入型）：",
+    "right": "第一行：矩形纯色、圆",
+    "media": "",
+    "ax": {
+     "id": "2336",
+     "dom": 2336,
+     "parent": "2320",
+     "children": [
+      "2338"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 29,
+    "id": "29",
+    "paragraph": 58,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 28,
+    "tag": "svg",
+    "geometry": "custom",
+    "arrows": "[]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "2374",
+     "dom": 2374,
+     "parent": "2372",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 30,
+    "id": "30",
+    "paragraph": 58,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 29,
+    "tag": "svg",
+    "geometry": "custom",
+    "arrows": "[('tailEnd', 'triangle')]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "2377",
+     "dom": 2377,
+     "parent": "2372",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 31,
+    "id": "31",
+    "paragraph": 58,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 30,
+    "tag": "svg",
+    "geometry": "straightConnector1",
+    "arrows": "[('headEnd', 'oval'), ('tailEnd', 'triangle')]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "2382",
+     "dom": 2382,
+     "parent": "2372",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 32,
+    "id": "32",
+    "paragraph": 59,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 31,
+    "tag": "svg",
+    "geometry": "bentConnector3",
+    "arrows": "[('tailEnd', 'triangle')]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "2390",
+     "dom": 2390,
+     "parent": "2388",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 33,
+    "id": "33",
+    "paragraph": 59,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 32,
+    "tag": "svg",
+    "geometry": "curvedConnector3",
+    "arrows": "[('headEnd', 'stealth'), ('tailEnd', 'stealth')]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "2395",
+     "dom": 2395,
+     "parent": "2388",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 34,
+    "id": "34",
+    "paragraph": 59,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 33,
+    "tag": "svg",
+    "geometry": "leftRightArrow",
+    "arrows": "[]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "2401",
+     "dom": 2401,
+     "parent": "2388",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 35,
+    "id": "35",
+    "paragraph": 59,
+    "name": "形状",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 34,
+    "tag": "svg",
+    "geometry": "curvedRightArrow",
+    "arrows": "[]",
+    "text": "",
+    "left": "线与箭头（嵌入型）：",
+    "right": "第一行：蓝色闭合折线",
+    "media": "",
+    "ax": {
+     "id": "2404",
+     "dom": 2404,
+     "parent": "2388",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 36,
+    "id": "41",
+    "paragraph": 64,
+    "name": "组合",
+    "placement": "inline",
+    "kind": "wgp",
+    "dom": 35,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "组内矩形组内椭圆嵌套组合",
+    "left": "角星）组成一个整体：",
+    "right": "本段锚定同一组合的浮",
+    "media": "",
+    "ax": {
+     "id": "2440",
+     "dom": 2440,
+     "parent": "2438",
+     "children": [
+      "2442",
+      "2446",
+      "2450"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": [],
+    "pictureLayer": {
+     "id": "2454",
+     "dom": 2454,
+     "parent": "2438",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    }
+   },
+   {
+    "object": 37,
+    "id": "47",
+    "paragraph": 68,
+    "name": "浮动组合",
+    "placement": "anchor",
+    "kind": "wgp",
+    "dom": 37,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "组内矩形组内椭圆嵌套组合",
+    "left": "角星）组成一个整体：",
+    "right": "本段锚定同一组合的浮",
+    "media": "",
+    "ax": {
+     "id": "2458",
+     "dom": 2458,
+     "parent": "2457",
+     "children": [
+      "2460",
+      "2464",
+      "2468"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": [],
+    "pictureLayer": {
+     "id": "2472",
+     "dom": 2472,
+     "parent": "2457",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    }
+   },
+   {
+    "object": 38,
+    "id": "48",
+    "paragraph": 75,
+    "name": "文本框",
+    "placement": "anchor",
+    "kind": "wsp",
+    "dom": 39,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "浮动文本框四周型环绕，水平相对栏右对齐。框内两段文字，第一段加粗。",
+    "left": "文本框与Word一致",
+    "right": "排版引擎需要在图片周",
+    "media": "",
+    "ax": {
+     "id": "2498",
+     "dom": 2498,
+     "parent": "2497",
+     "children": [
+      "2499",
+      "2503"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 39,
+    "id": "49",
+    "paragraph": 79,
+    "name": "文本框 1",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 40,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "链接文本框的文字从这里开始。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置",
+    "left": "框本身不含独立文字。",
+    "right": "无边框无填充的文本框",
+    "media": "",
+    "ax": {
+     "id": "2515",
+     "dom": 2515,
+     "parent": "2514",
+     "children": [
+      "2516"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 40,
+    "id": "50",
+    "paragraph": 79,
+    "name": "文本框 2",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 41,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与这里已经流到了第二个文本框。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文",
+    "left": "框本身不含独立文字。",
+    "right": "无边框无填充的文本框",
+    "media": "",
+    "ax": {
+     "id": "2518",
+     "dom": 2518,
+     "parent": "2514",
+     "children": [
+      "2519"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 41,
+    "id": "51",
+    "paragraph": 81,
+    "name": "文本框 3",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 42,
+    "tag": "span",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "没有边框也没有底色",
+    "left": "边框无填充的文本框：",
+    "right": "C08-09Smar",
+    "media": "",
+    "ax": {
+     "id": "2525",
+     "dom": 2525,
+     "parent": "2522",
+     "children": [
+      "2526"
+     ],
+     "role": "generic",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 42,
+    "id": "52",
+    "paragraph": 86,
+    "name": "图示",
+    "placement": "inline",
+    "kind": "relIds",
+    "dom": 43,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "需求设计实现",
+    "left": "等距，文字白色居中。",
+    "right": "编辑要点：在Smar",
+    "media": "",
+    "ax": {
+     "id": "2567",
+     "dom": 2567,
+     "parent": "2565",
+     "children": [
+      "2570",
+      "2574",
+      "2578"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 43,
+    "id": "53",
+    "paragraph": 91,
+    "name": "艺术字",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 44,
+    "tag": "svg",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "渐变艺术字",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向",
+    "media": "",
+    "ax": {
+     "id": "2619",
+     "dom": 2619,
+     "parent": "2617",
+     "children": [
+      "1953"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 44,
+    "id": "54",
+    "paragraph": 93,
+    "name": "艺术字",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 45,
+    "tag": "svg",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "拱形艺术字",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向",
+    "media": "",
+    "ax": {
+     "id": "2628",
+     "dom": 2628,
+     "parent": "2626",
+     "children": [
+      "1956"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 45,
+    "id": "55",
+    "paragraph": 95,
+    "name": "艺术字",
+    "placement": "inline",
+    "kind": "wsp",
+    "dom": 46,
+    "tag": "svg",
+    "geometry": "rect",
+    "arrows": "[]",
+    "text": "波形艺术字",
+    "left": "起的文本效果写法）：",
+    "right": "第一行为橙到红的纵向",
+    "media": "",
+    "ax": {
+     "id": "2636",
+     "dom": 2636,
+     "parent": "2634",
+     "children": [
+      "1959"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 46,
+    "id": "62",
+    "paragraph": 101,
+    "name": "绘图画布",
+    "placement": "inline",
+    "kind": "wpc",
+    "dom": 47,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[('tailEnd', 'triangle'), ('tailEnd', 'triangle')]",
+    "text": "开始处理结束",
+    "left": "浅灰底色、灰色边框：",
+    "right": "编辑要点：移动画布时",
+    "media": "",
+    "ax": {
+     "id": "2669",
+     "dom": 2669,
+     "parent": "2667",
+     "children": [
+      "2676",
+      "2680",
+      "2684"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": [],
+    "pictureLayer": {
+     "id": "2690",
+     "dom": 2690,
+     "parent": "2667",
+     "children": [],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "emptyAlt"
+     ]
+    }
+   },
+   {
+    "object": 47,
+    "id": "_x0000_s1030",
+    "paragraph": 109,
+    "name": "rect",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 49,
+    "tag": "span",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "VML矩形文本框",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝",
+    "media": "",
+    "ax": {
+     "id": "2738",
+     "dom": 2738,
+     "parent": "2737",
+     "children": [
+      "2739"
+     ],
+     "role": "generic",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 48,
+    "id": "_x0000_s1029",
+    "paragraph": 109,
+    "name": "oval",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 50,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝",
+    "media": "",
+    "ax": {
+     "id": "2746",
+     "dom": 2746,
+     "parent": "2737",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 49,
+    "id": "_x0000_s1028",
+    "paragraph": 109,
+    "name": "shape",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 51,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "",
+    "left": "Word生成的文档：",
+    "right": "矩形应为浅蓝填充深蓝",
+    "media": "",
+    "ax": {
+     "id": "2752",
+     "dom": 2752,
+     "parent": "2737",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 50,
+    "id": "_x0000_s1027",
+    "paragraph": 112,
+    "name": "roundrect",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 52,
+    "tag": "span",
+    "geometry": "",
+    "arrows": "[]",
+    "text": "浮动圆角矩形（四周型）",
+    "left": "渐变；三角形为绿色。",
+    "right": "右侧是一个浮动的圆角",
+    "media": "",
+    "ax": {
+     "id": "2760",
+     "dom": 2760,
+     "parent": "2759",
+     "children": [
+      "2761"
+     ],
+     "role": "none",
+     "ignored": true,
+     "reasons": [
+      "uninteresting"
+     ]
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   },
+   {
+    "object": 51,
+    "id": "_x0000_s1026",
+    "paragraph": 114,
+    "name": "line",
+    "placement": "vml",
+    "kind": "vml",
+    "dom": 53,
+    "tag": "svg",
+    "geometry": "",
+    "arrows": "[('tailEnd', 'triangle')]",
+    "text": "",
+    "left": "方式与对象的外框。这",
+    "right": "本段起点处有一条紫色",
+    "media": "",
+    "ax": {
+     "id": "2769",
+     "dom": 2769,
+     "parent": "2767",
+     "children": [],
+     "role": "image",
+     "name": "",
+     "ignored": false
+    },
+    "status": "geometry-and-anchor-only",
+    "errors": []
+   }
+  ],
+  "keyboard": []
+ },
+ "C09-图表-js": {
+  "counts": {
+   "views": 12,
+   "svg": 7,
+   "AX:SvgRoot": 7,
+   "issues": 7
+  },
+  "issues": [
+   [
+    0,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "b",
+       "l",
+       "华东",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    1,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "l",
+       "b",
+       "华东",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    2,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "lineChart",
+       "b",
+       "l",
+       "访问量",
+       "1月 = 320",
+       "2月 = 410",
+       "3月 = 380",
+       "4月 = 520",
+       "5月 = 610",
+       "6月 = 580"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    3,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "b",
+       "l 销售额（万元）",
+       "销售额（万元）",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    4,
+    [
+     "chart-title",
+     [
+      [
+       "pieChart",
+       "占比",
+       "产品甲 = 42",
+       "产品乙 = 26",
+       "产品丙 = 18",
+       "产品丁 = 14"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    5,
+    [
+     "chart-title",
+     [
+      [
+       "doughnutChart",
+       "占比",
+       "产品甲 = 42",
+       "产品乙 = 26",
+       "产品丙 = 18",
+       "产品丁 = 14"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    6,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "scatterChart",
+       "b",
+       "l",
+       "观测值",
+       "1 = 2.1",
+       "1.8 = 3",
+       "2.5 = 3.4",
+       "3.1 = 4.8",
+       "3.9 = 5.0999999999999996",
+       "4.5999999999999996 = 6.3",
+       "5.2 = 6.6",
+       "6 = 7.9",
+       "6.8 = 8.1999999999999993",
+       "7.5 = 9.6"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ]
+  ],
+  "pairs": [
+   {
+    "index": 0,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "2835",
+     "dom": 2835,
+     "parent": "2834",
+     "children": [
+      "2837",
+      "2862",
+      "2864",
+      "2866",
+      "2868",
+      "2870",
+      "2872",
+      "2874",
+      "2876",
+      "2878",
+      "2880",
+      "2882",
+      "2884",
+      "2886",
+      "2888",
+      "2891",
+      "2894",
+      "2897"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "b",
+       "l",
+       "华东",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 1,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "2904",
+     "dom": 2904,
+     "parent": "2903",
+     "children": [
+      "2906",
+      "2931",
+      "2933",
+      "2935",
+      "2937",
+      "2939",
+      "2941",
+      "2943",
+      "2945",
+      "2947",
+      "2949",
+      "2951",
+      "2953",
+      "2955",
+      "2957",
+      "2960",
+      "2963",
+      "2966"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "l",
+       "b",
+       "华东",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 2,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "2985",
+     "dom": 2985,
+     "parent": "2984",
+     "children": [
+      "2987",
+      "3012",
+      "3014",
+      "3016",
+      "3018",
+      "3020",
+      "3022",
+      "3024",
+      "3026",
+      "3028",
+      "3030",
+      "3032",
+      "3034",
+      "3036",
+      "3038",
+      "3042",
+      "3046"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "lineChart",
+       "b",
+       "l",
+       "访问量",
+       "1月 = 320",
+       "2月 = 410",
+       "3月 = 380",
+       "4月 = 520",
+       "5月 = 610",
+       "6月 = 580"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 3,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "3053",
+     "dom": 3053,
+     "parent": "3052",
+     "children": [
+      "3055",
+      "3077",
+      "3079",
+      "3081",
+      "3083",
+      "3085",
+      "3087",
+      "3089",
+      "3091",
+      "3093",
+      "3095",
+      "3097",
+      "3099",
+      "3101",
+      "3103",
+      "3105",
+      "3107",
+      "3109",
+      "3111",
+      "3113",
+      "3115",
+      "3117",
+      "3119",
+      "3121",
+      "3123",
+      "3125",
+      "3128",
+      "3132"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "b",
+       "l 销售额（万元）",
+       "销售额（万元）",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 4,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "3163",
+     "dom": 3163,
+     "parent": "3162",
+     "children": [
+      "3165",
+      "3171",
+      "3173",
+      "3175",
+      "3177",
+      "3183",
+      "3186",
+      "3189",
+      "3192"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     [
+      [
+       "pieChart",
+       "占比",
+       "产品甲 = 42",
+       "产品乙 = 26",
+       "产品丙 = 18",
+       "产品丁 = 14"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 5,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "3203",
+     "dom": 3203,
+     "parent": "3202",
+     "children": [
+      "3205",
+      "3212",
+      "3215",
+      "3218",
+      "3221",
+      "3224",
+      "3227",
+      "3230",
+      "3233"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     [
+      [
+       "doughnutChart",
+       "占比",
+       "产品甲 = 42",
+       "产品乙 = 26",
+       "产品丙 = 18",
+       "产品丁 = 14"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 6,
+    "file": "EPUB/Text/ch001.xhtml",
+    "ax": {
+     "id": "3252",
+     "dom": 3252,
+     "parent": "3251",
+     "children": [
+      "3254",
+      "3274",
+      "3276",
+      "3278",
+      "3280",
+      "3282",
+      "3284",
+      "3286",
+      "3288",
+      "3290",
+      "3292",
+      "3294",
+      "3296",
+      "3298",
+      "3300",
+      "3302",
+      "3304",
+      "3307",
+      "3310"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "scatterChart",
+       "b",
+       "l",
+       "观测值",
+       "1 = 2.1",
+       "1.8 = 3",
+       "2.5 = 3.4",
+       "3.1 = 4.8",
+       "3.9 = 5.0999999999999996",
+       "4.5999999999999996 = 6.3",
+       "5.2 = 6.6",
+       "6 = 7.9",
+       "6.8 = 8.1999999999999993",
+       "7.5 = 9.6"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   }
+  ],
+  "keyboard": []
+ },
+ "C09-图表-go": {
+  "counts": {
+   "views": 12,
+   "svg": 7,
+   "AX:SvgRoot": 7,
+   "issues": 10
+  },
+  "issues": [
+   [
+    0,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "b",
+       "l",
+       "华东",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    1,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "l",
+       "b",
+       "华东",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    2,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "lineChart",
+       "b",
+       "l",
+       "访问量",
+       "1月 = 320",
+       "2月 = 410",
+       "3月 = 380",
+       "4月 = 520",
+       "5月 = 610",
+       "6月 = 580"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    3,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "b",
+       "l 销售额（万元）",
+       "销售额（万元）",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    4,
+    [
+     "chart-title",
+     [
+      [
+       "pieChart",
+       "占比",
+       "产品甲 = 42",
+       "产品乙 = 26",
+       "产品丙 = 18",
+       "产品丁 = 14"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    5,
+    [
+     "chart-title",
+     [
+      [
+       "doughnutChart",
+       "占比",
+       "产品甲 = 42",
+       "产品乙 = 26",
+       "产品丙 = 18",
+       "产品丁 = 14"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    6,
+    [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "scatterChart",
+       "b",
+       "l",
+       "观测值",
+       "1 = 2.1",
+       "1.8 = 3",
+       "2.5 = 3.4",
+       "3.1 = 4.8",
+       "3.9 = 5.0999999999999996",
+       "4.5999999999999996 = 6.3",
+       "5.2 = 6.6",
+       "6 = 7.9",
+       "6.8 = 8.1999999999999993",
+       "7.5 = 9.6"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   ],
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [
+   {
+    "index": 0,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "3375",
+     "dom": 3375,
+     "parent": "3373",
+     "children": [
+      "3377",
+      "3402",
+      "3404",
+      "3406",
+      "3408",
+      "3410",
+      "3412",
+      "3414",
+      "3416",
+      "3418",
+      "3420",
+      "3422",
+      "3424",
+      "3426",
+      "3428",
+      "3431",
+      "3434",
+      "3437"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "b",
+       "l",
+       "华东",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 1,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "3446",
+     "dom": 3446,
+     "parent": "3444",
+     "children": [
+      "3448",
+      "3473",
+      "3475",
+      "3477",
+      "3479",
+      "3481",
+      "3483",
+      "3485",
+      "3487",
+      "3489",
+      "3491",
+      "3493",
+      "3495",
+      "3497",
+      "3499",
+      "3502",
+      "3505",
+      "3508"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "l",
+       "b",
+       "华东",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 2,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "3531",
+     "dom": 3531,
+     "parent": "3529",
+     "children": [
+      "3533",
+      "3558",
+      "3560",
+      "3562",
+      "3564",
+      "3566",
+      "3568",
+      "3570",
+      "3572",
+      "3574",
+      "3576",
+      "3578",
+      "3580",
+      "3582",
+      "3584",
+      "3588",
+      "3592"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "lineChart",
+       "b",
+       "l",
+       "访问量",
+       "1月 = 320",
+       "2月 = 410",
+       "3月 = 380",
+       "4月 = 520",
+       "5月 = 610",
+       "6月 = 580"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 3,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "3601",
+     "dom": 3601,
+     "parent": "3599",
+     "children": [
+      "3603",
+      "3625",
+      "3627",
+      "3629",
+      "3631",
+      "3633",
+      "3635",
+      "3637",
+      "3639",
+      "3641",
+      "3643",
+      "3645",
+      "3647",
+      "3649",
+      "3651",
+      "3653",
+      "3655",
+      "3657",
+      "3659",
+      "3661",
+      "3663",
+      "3665",
+      "3667",
+      "3669",
+      "3671",
+      "3673",
+      "3676",
+      "3680"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "barChart",
+       "b",
+       "l 销售额（万元）",
+       "销售额（万元）",
+       "第一季度 = 120",
+       "第二季度 = 135",
+       "第三季度 = 150",
+       "第四季度 = 170"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 4,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "3715",
+     "dom": 3715,
+     "parent": "3713",
+     "children": [
+      "3717",
+      "3723",
+      "3725",
+      "3727",
+      "3729",
+      "3735",
+      "3738",
+      "3741",
+      "3744"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     [
+      [
+       "pieChart",
+       "占比",
+       "产品甲 = 42",
+       "产品乙 = 26",
+       "产品丙 = 18",
+       "产品丁 = 14"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 5,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "3757",
+     "dom": 3757,
+     "parent": "3755",
+     "children": [
+      "3759",
+      "3766",
+      "3769",
+      "3772",
+      "3775",
+      "3778",
+      "3781",
+      "3784",
+      "3787"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     [
+      [
+       "doughnutChart",
+       "占比",
+       "产品甲 = 42",
+       "产品乙 = 26",
+       "产品丙 = 18",
+       "产品丁 = 14"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   },
+   {
+    "index": 6,
+    "file": "EPUB/text/ch001.xhtml",
+    "ax": {
+     "id": "3810",
+     "dom": 3810,
+     "parent": "3808",
+     "children": [
+      "3812",
+      "3832",
+      "3834",
+      "3836",
+      "3838",
+      "3840",
+      "3842",
+      "3844",
+      "3846",
+      "3848",
+      "3850",
+      "3852",
+      "3854",
+      "3856",
+      "3858",
+      "3860",
+      "3862",
+      "3865",
+      "3868"
+     ],
+     "role": "SvgRoot",
+     "name": "",
+     "ignored": false
+    },
+    "errors": [
+     "chart-title",
+     "series-count",
+     [
+      [
+       "scatterChart",
+       "b",
+       "l",
+       "观测值",
+       "1 = 2.1",
+       "1.8 = 3",
+       "2.5 = 3.4",
+       "3.1 = 4.8",
+       "3.9 = 5.0999999999999996",
+       "4.5999999999999996 = 6.3",
+       "5.2 = 6.6",
+       "6 = 7.9",
+       "6.8 = 8.1999999999999993",
+       "7.5 = 9.6"
+      ],
+      ""
+     ],
+     "AX-graphic"
+    ]
+   }
+  ],
+  "keyboard": []
+ },
+ "C13-公式-js": {
+  "counts": {
+   "views": 12,
+   "img": 1,
+   "AX:none": 1,
+   "math": 18,
+   "AX:MathMLMath": 18,
+   "issues": 0
+  },
+  "issues": [],
+  "pairs": [],
+  "keyboard": []
+ },
+ "C13-公式-go": {
+  "counts": {
+   "views": 12,
+   "img": 1,
+   "AX:none": 1,
+   "math": 18,
+   "AX:MathMLMath": 18,
+   "issues": 3
+  },
+  "issues": [
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [],
+  "keyboard": []
+ },
+ "public-samples-js": {
+  "counts": {
+   "views": 12,
+   "view:local-scroll": 12,
+   "math": 37,
+   "AX:MathMLMath": 37,
+   "issues": 0
+  },
+  "issues": [],
+  "pairs": [],
+  "keyboard": []
+ },
+ "public-samples-go": {
+  "counts": {
+   "views": 12,
+   "math": 37,
+   "AX:MathMLMath": 37,
+   "issues": 3
+  },
+  "issues": [
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [],
+  "keyboard": []
+ },
+ "fallbacks-js": {
+  "counts": {
+   "views": 12,
+   "svg": 9,
+   "AX:image": 9,
+   "issues": 1
+  },
+  "issues": [
+   [
+    "preview-name"
+   ]
+  ],
+  "pairs": [],
+  "keyboard": []
+ },
+ "fallbacks-go": {
+  "counts": {
+   "views": 12,
+   "img": 9,
+   "AX:image": 9,
+   "issues": 3
+  },
+  "issues": [
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [],
+  "keyboard": []
+ },
+ "structures-js": {
+  "counts": {
+   "views": 24,
+   "math": 27,
+   "AX:MathMLMath": 27,
+   "a": 4,
+   "AX:doc-noteref": 2,
+   "AX:doc-backlink": 2,
+   "issues": 0
+  },
+  "issues": [],
+  "pairs": [],
+  "keyboard": []
+ },
+ "structures-go": {
+  "counts": {
+   "views": 12,
+   "math": 27,
+   "AX:MathMLMath": 27,
+   "a": 4,
+   "AX:doc-noteref": 2,
+   "AX:doc-backlink": 2,
+   "issues": 3
+  },
+  "issues": [
+   [
+    "unverified",
+    "schema:accessModeSufficient=textual"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityFeature=alternativeText"
+   ],
+   [
+    "unverified",
+    "schema:accessibilityHazard=none"
+   ]
+  ],
+  "pairs": [],
+  "keyboard": []
+ }
+}

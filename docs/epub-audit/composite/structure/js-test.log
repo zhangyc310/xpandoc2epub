@@ -1,0 +1,16 @@
+✔ DJ-18: DrawingML color, preset geometry, VML path, and sanitizer-clean SVG generation (5.214167ms)
+✔ DJ-18: synthetic IR handles cropped/rotated/wrapped pictures & linked textbox pairs (9.593917ms)
+✔ DJ-18: probe/C08-图片与绘图.docx passes image crop/wrap, shapes, connectors, groups, canvas, SmartArt, WordArt, textboxes, VML, 0-BLOCKER Oracle parity, and EPUB3 validation (123.304583ms)
+✔ SmartArt links with omitted viewports retain their local EMU path (0.25425ms)
+✔ Word organization labels fit short nodes in SVG coordinates (0.119041ms)
+✔ a hyperlink keeps its cropped and mirrored picture inside the click target (0.654917ms)
+✔ textbox child uses its own crop and vertical flip (0.189625ms)
+✔ a self-closing composite SVG cannot swallow a following paragraph (0.216458ms)
+ℹ tests 8
+ℹ suites 0
+ℹ pass 8
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 218.1375

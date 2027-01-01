@@ -1,0 +1,28 @@
+{
+  "id": "FONT-03",
+  "file": "cs-hint-arabic.docx",
+  "variable": "Arabic + Latin with cs flag, hint=cs, lang bidi, szCs",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "cs-run": {
+      "sourceObjectId": "cs-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "مرحبا Hello",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.cs": "Traditional Arabic",
+        "rFonts.hint": "cs",
+        "sz.val": "24",
+        "szCs.val": "28",
+        "cs": true,
+        "lang.val": "en-US",
+        "lang.bidi": "ar-SA"
+      }
+    }
+  }
+}

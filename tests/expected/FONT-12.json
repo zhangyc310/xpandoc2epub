@@ -1,0 +1,27 @@
+{
+  "id": "FONT-12",
+  "input": "tests/fixtures/FONT-12/adjacent-same-font-different-links.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "adjacent same-font runs with different hyperlink/bookmark ranges must not merge",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "link-one"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "AlphaLinkAlphaLinkAlphaLink",
+    "characterSequenceUnchanged": true,
+    "sourceFontAscii": "Times New Roman",
+    "linkTargets": [
+      "https://example.com/one",
+      "https://example.com/two",
+      "hereTarget"
+    ],
+    "mustNotMergeSemanticBoundaries": true
+  }
+}

@@ -1,0 +1,3543 @@
+[
+  [
+    {
+      "header": true,
+      "cells": [
+        {
+          "span": 2,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 0,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 2,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 2,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 2,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 4,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 2,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 6,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 2,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 8,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 2,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 10,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  0,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 0,
+      "gridAfter": 0
+    },
+    {
+      "header": true,
+      "cells": [
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 0,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 1,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 2,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 3,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 4,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 5,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 6,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 7,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 8,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 9,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 10,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 11,
+          "row": 1,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  1,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  1,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  1,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  1,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 0,
+      "gridAfter": 0
+    },
+    {
+      "header": false,
+      "cells": [
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 0,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 2,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": "restart",
+          "direction": null,
+          "column": 1,
+          "row": 2,
+          "rowspan": 2,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  2,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  3,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  3,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              },
+              {
+                "at": [
+                  3,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 3,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 4,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 5,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 6,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 7,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 8,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 9,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 10,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 11,
+          "row": 2,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  2,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  2,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  2,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  2,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 0,
+      "gridAfter": 0
+    },
+    {
+      "header": false,
+      "cells": [
+        {
+          "span": 2,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": "continue",
+          "direction": null,
+          "column": 1,
+          "row": 3,
+          "rowspan": 0,
+          "edges": {},
+          "owner": [
+            2,
+            1
+          ]
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 3,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 4,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 5,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 6,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 7,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 8,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 9,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 10,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band2Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 11,
+          "row": 3,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  3,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  3,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  3,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  3,
+                  11
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 1,
+      "gridAfter": 0
+    },
+    {
+      "header": false,
+      "cells": [
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 0,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 1,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 2,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  2
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 3,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  3
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 4,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  4
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 5,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  5
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 6,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  6
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 7,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  7
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 8,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  8
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 9,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  9
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 10,
+          "row": 4,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  4,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  4,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  4,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  4,
+                  10
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 0,
+      "gridAfter": 1
+    }
+  ],
+  [
+    {
+      "header": false,
+      "cells": [
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band1Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 0,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  0
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        },
+        {
+          "span": 1,
+          "conditions": [
+            "wholeTable",
+            "band2Vert",
+            "band1Horz"
+          ],
+          "effective": {},
+          "trace": {},
+          "merge": null,
+          "direction": null,
+          "column": 1,
+          "row": 0,
+          "rowspan": 1,
+          "edges": {
+            "top": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "bottom": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "left": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ],
+            "right": [
+              {
+                "at": [
+                  0,
+                  1
+                ],
+                "local": null,
+                "neighbor": null,
+                "winner": null,
+                "reason": "unopposed"
+              }
+            ]
+          }
+        }
+      ],
+      "gridBefore": 0,
+      "gridAfter": 0
+    }
+  ]
+]

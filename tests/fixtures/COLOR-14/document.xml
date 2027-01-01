@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:sz w:val="24"/><w:color w:val="FF0000;background:url(javascript:alert(1))"/></w:rPr><w:t>InjectColor</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="24"/><w:color w:val="GGHHII"/></w:rPr><w:t>BadHex</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="24"/><w:shd w:val="horzStripe" w:fill="FFFF00" w:color="FF0000"/></w:rPr><w:t>PatternShd</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

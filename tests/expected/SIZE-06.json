@@ -1,0 +1,61 @@
+{
+  "id": "SIZE-06",
+  "input": "tests/fixtures/SIZE-06/root-px-four-stops.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "18pt (1.5) and 10.5pt (0.875) runs for html root 12/16/20/24px numerical model",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "r15"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "reportMustNotClaimBrowserRendering": true,
+    "numericalModelName": "字号规则与继承数值验证",
+    "htmlRootPx": [
+      12,
+      16,
+      20,
+      24
+    ],
+    "model": {
+      "1.5rem": {
+        "px": [
+          18,
+          24,
+          30,
+          36
+        ]
+      },
+      "0.875rem": {
+        "px": [
+          10.5,
+          14,
+          17.5,
+          21
+        ]
+      }
+    }
+  },
+  "expectByObjectId": {
+    "r15": {
+      "sourceSizeHalfPoints": "36",
+      "effectiveSizePt": 18,
+      "relativeRatio": 1.5,
+      "cssFontSize": "1.5rem"
+    },
+    "r0875": {
+      "sourceSizeHalfPoints": "21",
+      "effectiveSizePt": 10.5,
+      "relativeRatio": 0.875,
+      "cssFontSize": "0.875rem"
+    }
+  },
+  "tolerance": {
+    "ratio": 0.0001
+  }
+}

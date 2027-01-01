@@ -1,0 +1,38 @@
+{
+  "id": "REG-09",
+  "file": "merged-table-header.docx",
+  "variable": "rowspan/colspan header table with nested paragraph",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "span": {
+      "sourceObjectId": "span",
+      "part": "word/document.xml",
+      "text": "SpanHeader",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 0,
+        "gridSpan": 2
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "vmerge": {
+      "sourceObjectId": "vmerge",
+      "part": "word/document.xml",
+      "text": "VMergeStart",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 0,
+        "vMerge": "restart"
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

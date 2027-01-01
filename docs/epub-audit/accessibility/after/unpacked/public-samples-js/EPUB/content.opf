@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="pub-id" xml:lang="zh-CN">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="pub-id">urn:uuid:cf2e4bdc-5e47-5a88-a355-290418a3138d</dc:identifier>
+    <dc:title>public-samples</dc:title>
+    <dc:language>zh-CN</dc:language>
+    <meta property="schema:accessMode">textual</meta>
+    <meta property="schema:accessibilityFeature">MathML</meta>
+    <meta property="schema:accessibilityFeature">tableOfContents</meta>
+    <meta property="schema:accessibilityHazard">unknown</meta>
+    <meta property="dcterms:modified">2026-01-01T00:00:00Z</meta>
+  </metadata>
+  <manifest>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav" />
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml" />
+    <item id="styles-css" href="Styles/styles.css" media-type="text/css" />
+    <item id="title-page" href="Text/title_page.xhtml" media-type="application/xhtml+xml" />
+    <item id="ch001" href="Text/ch001.xhtml" media-type="application/xhtml+xml" properties="mathml" />
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="title-page" />
+    <itemref idref="ch001" />
+  </spine>
+</package>

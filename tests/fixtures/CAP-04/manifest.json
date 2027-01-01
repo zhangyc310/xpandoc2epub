@@ -1,0 +1,24 @@
+{
+  "id": "CAP-04",
+  "file": "source-without-filter.docx",
+  "variable": "docx_style_data on, JSON out, Lua filter not executed",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "source-run": {
+      "sourceObjectId": "source-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "SourceOnlyNoFilter",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    }
+  }
+}

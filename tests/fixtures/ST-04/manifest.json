@@ -1,0 +1,21 @@
+{
+  "id": "ST-04",
+  "file": "character-style-overrides-color.docx",
+  "variable": "paragraph red 12pt; character style blue with no size",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "char-blue-run": {
+      "sourceObjectId": "char-blue-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "CharBlueKeepSize",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rStyle": "CharBlue"
+      }
+    }
+  }
+}

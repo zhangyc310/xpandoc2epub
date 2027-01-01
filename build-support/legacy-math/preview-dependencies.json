@@ -1,0 +1,61 @@
+{
+  "schema": "xpandoc-preview-dependencies/1",
+  "packages": [
+    {
+      "package": "rtf.js",
+      "version": "3.0.9",
+      "gitHead": "53d57df61e97f7645bed064ae4be959ed1b8f09a",
+      "source": "https://registry.npmjs.org/rtf.js/-/rtf.js-3.0.9.tgz",
+      "sha256": "2949673708187bd3c04e6833ca6f34b1e329a7a698acf01aa3c4ccce7f5360cc",
+      "integrity": "sha512-I1GpDat4i548WzmeZXv27f/743984fvEeeBS8BC01/Sop17pMlUl3M7DYcdcB3PUvOZTrFIMxGZx8qw7cSMAKQ=="
+    },
+    {
+      "package": "jsdom",
+      "version": "26.1.0",
+      "gitHead": "1911c806c0d5a1b7e27686e09369f36c58dd3cc5",
+      "source": "https://registry.npmjs.org/jsdom/-/jsdom-26.1.0.tgz",
+      "sha256": "5619b4779f68dec3ae076a97ccc5b8e4aeceaef7d4821ebcfcc1eb124b192000",
+      "integrity": "sha512-Cvc9WUhxSMEo4McES3P7oK3QaXldCfNWp7pl2NNeiIFlCoLr3kfq9kb1fxftiwk1FLV7CvpvDfonxtzUDeSOPg=="
+    },
+    {
+      "package": "emf-to-png",
+      "version": "0.2.1",
+      "gitHead": "dcdf48909807531b438f3ac2967e21c45dea5411",
+      "source": "https://registry.npmjs.org/emf-to-png/-/emf-to-png-0.2.1.tgz",
+      "sha256": "957de7d0d3f07c7284792413d16a3556fb8a90c66b65a6c5595cb690f711937a",
+      "integrity": "sha512-likfvh3fPf/kxylHuGHKFV+7iEryfx17HFjAVslsqcGUkiNxOu1w2U+YWscyXHKj0s0aUBe1bi1aWldMaKuS3w=="
+    }
+  ],
+  "runtimeFiles": [
+    {
+      "file": "node_modules/rtf.js/dist/WMFJS.bundle.js",
+      "sha256": "cbd48013970b474e82fc7515b6977ca79d620ea65688d4c4f996d87973ba6ed3"
+    },
+    {
+      "file": "node_modules/emf-to-png/dist/index.js",
+      "sha256": "c881c00f32743557c017ae72e7437341a4e4881e79dcb6566323d7837af73684"
+    },
+    {
+      "file": "node_modules/emf-to-png/dist/wasm/emf2svg.js",
+      "sha256": "c3ac94a7134aaa334f60a6e55c2ee74400afeb90b4d4e453aa87287f1f1bd8a4"
+    },
+    {
+      "file": "node_modules/emf-to-png/dist/wasm/emf2svg.wasm",
+      "sha256": "9f40aaa7908378e8c666243296d73092e7cc273d516d44a261c25cc4af301b6d"
+    },
+    {
+      "file": "node_modules/jsdom/lib/api.js",
+      "sha256": "0653e655065e93d44d885b04a975c0bac3221513bfc7be0be0afd2a4cc99ff2e"
+    },
+    {
+      "file": "packages/legacy-math/symbol-map.json",
+      "sha256": "385758892afa87edc1a8b0ff2b093fb3335d45e92e1b0dcea967b72780c01c55"
+    }
+  ],
+  "libemf2svg": {
+    "source": "https://github.com/kakwa/libemf2svg",
+    "licenseSnapshotCommit": "658a718de180666d342a78fd4046ec1f41e65e17",
+    "binary": "node_modules/emf-to-png/dist/wasm/emf2svg.wasm",
+    "provenance": "Packaged WASM byte hash is pinned. emf-to-png build script clones libemf2svg without a commit pin; the packaged binary does not identify its exact libemf2svg source revision. License snapshot commit is not asserted as binary source."
+  }
+}

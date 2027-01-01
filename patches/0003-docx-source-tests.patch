@@ -1,0 +1,348 @@
+From 7d73321883c2dc621db1cc8c928f2d8f3a02f25a Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Mon, 7 Sep 2026 15:34:52 +0800
+Subject: [PATCH] Add tests for docx_style_data capture
+
+In-memory DOCX fixtures cover extension registration, default-off
+AST (no source spans/meta), direct rPr literals, inherited-only
+runs, stable rids, auto vs missing colour, highlight none vs
+missing, theme discovery via relationships, and CAP-14 (Title
+metadata cannot replace the capture protocol).
+---
+ pandoc.cabal                        |   1 +
+ test/Tests/Readers/DocxStyleData.hs | 290 ++++++++++++++++++++++++++++
+ test/test-pandoc.hs                 |   2 +
+ 3 files changed, 293 insertions(+)
+ create mode 100644 test/Tests/Readers/DocxStyleData.hs
+
+diff --git a/pandoc.cabal b/pandoc.cabal
+index 07ed386a3..13934f5e7 100644
+--- a/pandoc.cabal
++++ b/pandoc.cabal
+@@ -908,6 +908,7 @@ test-suite test-pandoc
+                   Tests.Readers.RST
+                   Tests.Readers.RTF
+                   Tests.Readers.Docx
++                  Tests.Readers.DocxStyleData
+                   Tests.Readers.Pptx
+                   Tests.Readers.Xlsx
+                   Tests.Readers.ODT
+diff --git a/test/Tests/Readers/DocxStyleData.hs b/test/Tests/Readers/DocxStyleData.hs
+new file mode 100644
+index 000000000..f70916792
+--- /dev/null
++++ b/test/Tests/Readers/DocxStyleData.hs
+@@ -0,0 +1,290 @@
++{-# LANGUAGE OverloadedStrings #-}
++{- |
++   Module      : Tests.Readers.DocxStyleData
++   License     : GNU GPL, version 2 or above
++
++Tests for @docx_style_data@ capture. Fixtures are built in memory so
++this suite does not depend on binary files under tests/fixtures.
++-}
++module Tests.Readers.DocxStyleData (tests) where
++
++import Codec.Archive.Zip
++import qualified Data.ByteString.Lazy as B
++import qualified Data.Map as M
++import Data.Maybe (fromMaybe, isJust, isNothing)
++import qualified Data.Text as T
++import qualified Data.Text.Lazy as TL
++import Test.Tasty
++import Test.Tasty.HUnit
++import Text.Pandoc
++import Text.Pandoc.Shared (stringify)
++import qualified Text.Pandoc.UTF8 as UTF8
++import Text.Pandoc.Walk (query)
++
++styleOn :: ReaderOptions
++styleOn = def { readerExtensions =
++                  enableExtension Ext_docx_style_data (getDefaultExtensions "docx") }
++
++styleOff :: ReaderOptions
++styleOff = def { readerExtensions = getDefaultExtensions "docx" }
++
++packDocx :: [(FilePath, T.Text)] -> B.ByteString
++packDocx files =
++  fromArchive $ foldr addEntryToArchive emptyArchive
++    [ toEntry fp 0 (UTF8.fromTextLazy (TL.fromStrict xml)) | (fp, xml) <- files ]
++
++contentTypes :: T.Text
++contentTypes =
++  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\
++  \<Types xmlns=\"http://schemas.openxmlformats.org/package/2006/content-types\">\
++  \<Default Extension=\"rels\" ContentType=\"application/vnd.openxmlformats-package.relationships+xml\"/>\
++  \<Default Extension=\"xml\" ContentType=\"application/xml\"/>\
++  \<Override PartName=\"/word/document.xml\" \
++    \ContentType=\"application/vnd.openxmlformats-officedocument.wordprocessingml.document.main+xml\"/>\
++  \<Override PartName=\"/word/styles.xml\" \
++    \ContentType=\"application/vnd.openxmlformats-officedocument.wordprocessingml.styles+xml\"/>\
++  \<Override PartName=\"/word/theme/office-custom.xml\" \
++    \ContentType=\"application/vnd.openxmlformats-officedocument.theme+xml\"/>\
++  \</Types>"
++
++pkgRels :: T.Text
++pkgRels =
++  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\
++  \<Relationships xmlns=\"http://schemas.openxmlformats.org/package/2006/relationships\">\
++  \<Relationship Id=\"rId1\" \
++    \Type=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships/officeDocument\" \
++    \Target=\"word/document.xml\"/>\
++  \</Relationships>"
++
++docRels :: T.Text
++docRels =
++  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\
++  \<Relationships xmlns=\"http://schemas.openxmlformats.org/package/2006/relationships\">\
++  \<Relationship Id=\"rId1\" \
++    \Type=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships/styles\" \
++    \Target=\"styles.xml\"/>\
++  \<Relationship Id=\"rId2\" \
++    \Type=\"http://schemas.openxmlformats.org/officeDocument/2006/relationships/theme\" \
++    \Target=\"theme/office-custom.xml\"/>\
++  \</Relationships>"
++
++stylesXml :: T.Text
++stylesXml =
++  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\
++  \<w:styles xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\">\
++  \<w:docDefaults><w:rPrDefault><w:rPr>\
++    \<w:rFonts w:ascii=\"Calibri\" w:hAnsi=\"Calibri\"/>\
++    \<w:sz w:val=\"22\"/>\
++    \<w:color w:val=\"333333\"/>\
++  \</w:rPr></w:rPrDefault></w:docDefaults>\
++  \<w:style w:type=\"paragraph\" w:styleId=\"Normal\">\
++    \<w:name w:val=\"Normal\"/>\
++  \</w:style>\
++  \<w:style w:type=\"paragraph\" w:styleId=\"Body\">\
++    \<w:name w:val=\"Body Text\"/>\
++    \<w:basedOn w:val=\"Normal\"/>\
++    \<w:link w:val=\"BodyChar\"/>\
++    \<w:rPr><w:sz w:val=\"28\"/><w:color w:val=\"00AA00\"/></w:rPr>\
++  \</w:style>\
++  \<w:style w:type=\"character\" w:styleId=\"BodyChar\">\
++    \<w:name w:val=\"Body Text Char\"/>\
++    \<w:link w:val=\"Body\"/>\
++  \</w:style>\
++  \<w:style w:type=\"paragraph\" w:styleId=\"Title\">\
++    \<w:name w:val=\"Title\"/>\
++  \</w:style>\
++  \</w:styles>"
++
++themeXml :: T.Text
++themeXml =
++  "<?xml version=\"1.0\" encoding=\"UTF-8\"?>\
++  \<a:theme xmlns:a=\"http://schemas.openxmlformats.org/drawingml/2006/main\" name=\"Custom Theme\">\
++  \<a:themeElements>\
++    \<a:clrScheme name=\"Office\">\
++      \<a:dk1><a:sysClr val=\"windowText\" lastClr=\"000000\"/></a:dk1>\
++      \<a:lt1><a:sysClr val=\"window\" lastClr=\"FFFFFF\"/></a:lt1>\
++      \<a:dk2><a:srgbClr val=\"0E2841\"/></a:dk2>\
++      \<a:lt2><a:srgbClr val=\"E8E8E8\"/></a:lt2>\
++      \<a:accent1><a:srgbClr val=\"156082\"/></a:accent1>\
++      \<a:accent2><a:srgbClr val=\"E97132\"/></a:accent2>\
++      \<a:accent3><a:srgbClr val=\"196B24\"/></a:accent3>\
++      \<a:accent4><a:srgbClr val=\"0F9ED5\"/></a:accent4>\
++      \<a:accent5><a:srgbClr val=\"A02B93\"/></a:accent5>\
++      \<a:accent6><a:srgbClr val=\"4EA72E\"/></a:accent6>\
++      \<a:hlink><a:srgbClr val=\"467886\"/></a:hlink>\
++      \<a:folHlink><a:srgbClr val=\"96607D\"/></a:folHlink>\
++    \</a:clrScheme>\
++    \<a:fontScheme name=\"Office\">\
++      \<a:majorFont><a:latin typeface=\"Aptos Display\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:majorFont>\
++      \<a:minorFont><a:latin typeface=\"Aptos\"/><a:ea typeface=\"\"/><a:cs typeface=\"\"/></a:minorFont>\
++    \</a:fontScheme>\
++  \</a:themeElements>\
++  \</a:theme>"
++
++documentXml :: T.Text -> T.Text
++documentXml body =
++  "<?xml version=\"1.0\" encoding=\"UTF-8\" standalone=\"yes\"?>\
++  \<w:document xmlns:w=\"http://schemas.openxmlformats.org/wordprocessingml/2006/main\">\
++  \<w:body>" <> body <> "</w:body></w:document>"
++
++sampleDocxClean :: B.ByteString
++sampleDocxClean = packDocx
++  [ ("[Content_Types].xml", contentTypes)
++  , ("_rels/.rels", pkgRels)
++  , ("word/_rels/document.xml.rels", docRels)
++  , ("word/styles.xml", stylesXml)
++  , ("word/theme/office-custom.xml", themeXml)
++  , ("word/document.xml", documentXml $
++      "<w:p><w:pPr><w:pStyle w:val=\"Title\"/></w:pPr>\
++      \<w:r><w:t>docx-style-source</w:t></w:r></w:p>\
++      \<w:p><w:r>\
++        \<w:rPr>\
++          \<w:rFonts w:ascii=\"Times New Roman\" w:hAnsi=\"Times New Roman\"\
++                    \ w:eastAsia=\"SimSun\" w:cs=\"Arial\" w:hint=\"eastAsia\"/>\
++          \<w:sz w:val=\"24\"/>\
++          \<w:szCs w:val=\"28\"/>\
++          \<w:color w:val=\"FF0000\"/>\
++        \</w:rPr>\
++        \<w:t>Hello</w:t>\
++      \</w:r></w:p>\
++      \<w:p><w:pPr><w:pStyle w:val=\"Body\"/></w:pPr>\
++        \<w:r><w:t>Inherit</w:t></w:r></w:p>\
++      \<w:p><w:r><w:rPr><w:color w:val=\"auto\"/></w:rPr><w:t>Auto</w:t></w:r></w:p>\
++      \<w:p><w:r><w:rPr><w:highlight w:val=\"none\"/></w:rPr><w:t>NoneHL</w:t></w:r>\
++           \<w:r><w:t>MissingHL</w:t></w:r></w:p>"
++    )
++  ]
++
++readSample :: ReaderOptions -> IO Pandoc
++readSample opts = runIOorExplode $ readDocx opts sampleDocxClean
++
++sourceAttrs :: Pandoc -> [Attr]
++sourceAttrs = query go
++  where
++    go (Span attr@(_, cls, _) _)
++      | "docx-source-run" `elem` cls = [attr]
++    go (Image attr@(_, cls, _) _ _)
++      | "docx-source-run" `elem` cls = [attr]
++    go _ = []
++
++kv :: Attr -> T.Text -> Maybe T.Text
++kv (_, _, kvs) k = lookup k kvs
++
++hasClass :: Attr -> T.Text -> Bool
++hasClass (_, cls, _) c = c `elem` cls
++
++lookupPath :: [T.Text] -> Meta -> Maybe MetaValue
++lookupPath [] _ = Nothing
++lookupPath (k:ks) meta = go (lookupMeta k meta) ks
++  where
++    go mv [] = mv
++    go (Just (MetaMap m)) (x:xs) = go (M.lookup x m) xs
++    go _ _ = Nothing
++
++findAttrBy :: (Attr -> Bool) -> [Attr] -> Maybe Attr
++findAttrBy p = go
++  where
++    go [] = Nothing
++    go (x:xs) | p x = Just x
++              | otherwise = go xs
++
++tests :: [TestTree]
++tests =
++  [ testGroup "extension registration"
++      [ testCase "readExtension is Ext_docx_style_data, not CustomExtension" $
++          readExtension "docx_style_data" @?= Ext_docx_style_data
++      , testCase "showExtension" $
++          showExtension Ext_docx_style_data @?= "docx_style_data"
++      , testCase "default OFF for docx" $
++          assertBool "must not be a default extension"
++            (not $ extensionEnabled Ext_docx_style_data (getDefaultExtensions "docx"))
++      , testCase "allow-listed for docx next to styles" $ do
++          let allExts = getAllExtensions "docx"
++          assertBool "+docx_style_data allowed"
++            (extensionEnabled Ext_docx_style_data allExts)
++          assertBool "+styles still allowed"
++            (extensionEnabled Ext_styles allExts)
++      ]
++  , testGroup "capture off"
++      [ testCase "no source spans or protocol Meta" $ do
++          Pandoc meta _ <- readSample styleOff
++          attrs <- sourceAttrs <$> readSample styleOff
++          assertBool "no docx-source-run" (null attrs)
++          assertBool "no docx-style-source Meta"
++            (isNothing (lookupMeta "docx-style-source" meta))
++      ]
++  , testGroup "capture on"
++      [ testCase "direct rPr literals (no CSS/em/rem)" $ do
++          docx <- readSample styleOn
++          let attrs = sourceAttrs docx
++              hello = fromMaybe (error "missing Hello run") $
++                        findAttrBy (\a -> kv a "data-docx-font-ascii"
++                                          == Just "Times New Roman") attrs
++          kv hello "data-docx-rid" @?= Just "r000002"
++          kv hello "data-docx-font-ascii" @?= Just "Times New Roman"
++          kv hello "data-docx-font-eastAsia" @?= Just "SimSun"
++          kv hello "data-docx-font-cs" @?= Just "Arial"
++          kv hello "data-docx-font-hint" @?= Just "eastAsia"
++          kv hello "data-docx-size-hp" @?= Just "24"
++          kv hello "data-docx-size-cs-hp" @?= Just "28"
++          kv hello "data-docx-color" @?= Just "FF0000"
++          let (_,_,kvs) = hello
++          assertBool "no em/rem/css on attr"
++            (not $ any (\(k,v) -> "em" `T.isInfixOf` v
++                               || "rem" `T.isInfixOf` v
++                               || k == "style") kvs)
++      , testCase "inherited-only run still has rid+context, no direct rPr" $ do
++          attrs <- sourceAttrs <$> readSample styleOn
++          let inherit = fromMaybe (error "missing Inherit run") $
++                findAttrBy (\a -> kv a "data-docx-rid" == Just "r000003") attrs
++          assertBool "class" (hasClass inherit "docx-source-run")
++          assertBool "has context" (isJust (kv inherit "data-docx-context"))
++          kv inherit "data-docx-size-hp" @?= Nothing
++          kv inherit "data-docx-color" @?= Nothing
++      , testCase "stable rids in XML order" $ do
++          attrs <- sourceAttrs <$> readSample styleOn
++          let rids = [ r | a <- attrs, Just r <- [kv a "data-docx-rid"] ]
++          assertBool "at least 4 runs" (length rids >= 4)
++          head rids @?= "r000001"
++          rids !! 1 @?= "r000002"
++      , testCase "explicit auto vs missing colour; highlight none vs missing" $ do
++          attrs <- sourceAttrs <$> readSample styleOn
++          let autoA = fromMaybe (error "auto") $
++                findAttrBy (\a -> kv a "data-docx-color-auto" == Just "true") attrs
++              noneHL = fromMaybe (error "none hl") $
++                findAttrBy (\a -> kv a "data-docx-highlight" == Just "none") attrs
++              missHL = fromMaybe (error "missing hl") $
++                findAttrBy (\a -> kv a "data-docx-rid" == Just "r000006") attrs
++          kv autoA "data-docx-color" @?= Just "auto"
++          kv noneHL "data-docx-highlight" @?= Just "none"
++          kv missHL "data-docx-highlight" @?= Nothing
++      , testCase "protocol Meta, theme via relationship, style graph" $ do
++          Pandoc meta _ <- readSample styleOn
++          lookupPath ["docx-style-source","protocol"] meta
++            @?= Just (MetaString "docx-style-source")
++          lookupPath ["docx-style-source","version"] meta
++            @?= Just (MetaString "1.0")
++          lookupPath ["docx-style-source","engine","extension"] meta
++            @?= Just (MetaString "docx_style_data")
++          case lookupPath ["docx-style-source","theme","part"] meta of
++            Just (MetaString p) ->
++              assertBool "non-theme1 path"
++                ("office-custom.xml" `T.isSuffixOf` p)
++            other -> assertFailure ("expected theme part, got " ++ show other)
++          case lookupPath ["docx-style-source","doc-defaults","rPr","sz"] meta of
++            Just (MetaString "22") -> return ()
++            other -> assertFailure ("docDefaults sz, got " ++ show other)
++      , testCase "user Title metadata does not overwrite capture (CAP-14)" $ do
++          Pandoc meta _ <- readSample styleOn
++          assertBool "title still recorded"
++            (isJust (lookupMeta "title" meta))
++          case lookupMeta "docx-style-source" meta of
++            Just (MetaMap m) ->
++              M.lookup "protocol" m @?= Just (MetaString "docx-style-source")
++            other -> assertFailure ("forged or missing capture: " ++ show other)
++      , testCase "stringify matches extension-off (annotations are extra)" $ do
++          onP <- readSample styleOn
++          offP <- readSample styleOff
++          stringify onP @?= stringify offP
++      ]
++  ]
+diff --git a/test/test-pandoc.hs b/test/test-pandoc.hs
+index d46700286..a5d710854 100644
+--- a/test/test-pandoc.hs
++++ b/test/test-pandoc.hs
+@@ -13,6 +13,7 @@ import qualified Tests.ImageSize
+ import qualified Tests.Old
+ import qualified Tests.Readers.Creole
+ import qualified Tests.Readers.Docx
++import qualified Tests.Readers.DocxStyleData
+ import qualified Tests.Readers.Pptx
+ import qualified Tests.Readers.Xlsx
+ import qualified Tests.Readers.DokuWiki
+@@ -103,6 +104,7 @@ tests pandocPath = testGroup "pandoc tests"
+           , testGroup "RST" Tests.Readers.RST.tests
+           , testGroup "RTF" Tests.Readers.RTF.tests
+           , testGroup "Docx" Tests.Readers.Docx.tests
++          , testGroup "Docx style data" Tests.Readers.DocxStyleData.tests
+           , testGroup "Pptx" Tests.Readers.Pptx.tests
+           , testGroup "Xlsx" Tests.Readers.Xlsx.tests
+           , testGroup "ODT" Tests.Readers.ODT.tests
+-- 
+2.39.5 (Apple Git-154)
+

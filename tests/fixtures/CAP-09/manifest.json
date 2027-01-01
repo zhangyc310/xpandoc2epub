@@ -1,0 +1,52 @@
+{
+  "id": "CAP-09",
+  "file": "same-text-three-positions.docx",
+  "variable": "three paragraphs all text Hello, distinct font/color/size",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "hello-times-red": {
+      "sourceObjectId": "hello-times-red",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "Hello",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    },
+    "hello-arial-green": {
+      "sourceObjectId": "hello-arial-green",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "Hello",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Arial",
+        "rFonts.hAnsi": "Arial",
+        "sz.val": "28",
+        "color.val": "00FF00"
+      }
+    },
+    "hello-courier-blue": {
+      "sourceObjectId": "hello-courier-blue",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "runIndex": 0,
+      "text": "Hello",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Courier New",
+        "rFonts.hAnsi": "Courier New",
+        "sz.val": "32",
+        "color.val": "0000FF"
+      }
+    }
+  }
+}

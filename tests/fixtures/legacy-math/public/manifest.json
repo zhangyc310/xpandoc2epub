@@ -1,0 +1,266 @@
+{
+  "source": "https://github.com/jure/mathtype",
+  "commit": "80413caa2b57d957a3c4ec20c2a681606a937c92",
+  "license": "MIT",
+  "files": [
+    {
+      "file": "mathtype3/ceil.bin",
+      "mtefVersion": 3,
+      "sha256": "745cd7a88a2483106466b318642ac5cbea2c4710905ee232807c8df89645d8bb",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype3/ceil.bin"
+    },
+    {
+      "file": "mathtype3/fence.bin",
+      "mtefVersion": 3,
+      "sha256": "c638e369280f4f343b4747188dab3c051349b6eae6e95c9920933b36492a7c05",
+      "bytes": 4096,
+      "upstreamPath": "spec/fixtures/input/mathtype3/fence.bin"
+    },
+    {
+      "file": "mathtype3/floor.bin",
+      "mtefVersion": 3,
+      "sha256": "3cbf54e4576eb6bc6e676a16cc66bc1f68ba3ad5c206a84f15515eb8e40a93d7",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype3/floor.bin"
+    },
+    {
+      "file": "mathtype3/frac.bin",
+      "mtefVersion": 3,
+      "sha256": "c15e06667cf07e368da3ae0155d4f9d31220fb383f44e4e38d605a9a39b96a1d",
+      "bytes": 4096,
+      "upstreamPath": "spec/fixtures/input/mathtype3/frac.bin"
+    },
+    {
+      "file": "mathtype3/large_nudge.bin",
+      "mtefVersion": 3,
+      "sha256": "7cc4f194432a6816ebd194e78a62a94adde34929038826061589441b7cb5af11",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype3/large_nudge.bin"
+    },
+    {
+      "file": "mathtype3/lim_embell.bin",
+      "mtefVersion": 3,
+      "sha256": "06f4d5e347b51e8272051c3a628705b513483cd6a02148f850708abbf8488196",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype3/lim_embell.bin"
+    },
+    {
+      "file": "mathtype3/matrix_2x1.bin",
+      "mtefVersion": 3,
+      "sha256": "e0dfd32ea9af0e864b23d9d17d08a0320daa9bc71e1a7f5e9863027477aa8648",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype3/matrix_2x1.bin"
+    },
+    {
+      "file": "mathtype3/pile.bin",
+      "mtefVersion": 3,
+      "sha256": "6725c861b6fd5fe6d80ac21b606ebea3d905a9301119aa6fbb7c8ccca1499257",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype3/pile.bin"
+    },
+    {
+      "file": "mathtype3/sigma_subsup.bin",
+      "mtefVersion": 3,
+      "sha256": "31b20f86eca982d351da0094a4d29cae928de6d47057d90053fa40a098e10fa8",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype3/sigma_subsup.bin"
+    },
+    {
+      "file": "mathtype3/small_nudge.bin",
+      "mtefVersion": 3,
+      "sha256": "1f2f2044869f49efc1bb52bced9e87d97ae04113ce462dd534ac7c80d6ff62a4",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype3/small_nudge.bin"
+    },
+    {
+      "file": "mathtype3/sqrt.bin",
+      "mtefVersion": 3,
+      "sha256": "49ac7350caca43320da61e29c7ce7ad2e9f62740d6c91bd2f51287ff106773f2",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype3/sqrt.bin"
+    },
+    {
+      "file": "mathtype5/299.bin",
+      "mtefVersion": 5,
+      "sha256": "73fe77b4a71311eaad571e18751fe8b0a2ef592a4d12392d9410085443494f13",
+      "bytes": 4096,
+      "upstreamPath": "spec/fixtures/input/mathtype5/299.bin"
+    },
+    {
+      "file": "mathtype5/arrows.bin",
+      "mtefVersion": 5,
+      "sha256": "7e53550c9c02175f02b48b3b8270636808cc7123cac112160e3669d745a4c4c7",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/arrows.bin"
+    },
+    {
+      "file": "mathtype5/embedded.bin",
+      "mtefVersion": 5,
+      "sha256": "673e37800373404829251b0d060d6dfa33b556ab316cc67ce4e840b4d999b2aa",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/embedded.bin"
+    },
+    {
+      "file": "mathtype5/embellishments.bin",
+      "mtefVersion": 5,
+      "sha256": "252d0659d45754ed7ab1e4895e1a355421aeb07cb06b8864fdaeb767b9148d71",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype5/embellishments.bin"
+    },
+    {
+      "file": "mathtype5/equation1.bin",
+      "mtefVersion": 5,
+      "sha256": "193225931a7436859bc3d39ec0220e74ee003dccb428e798356b36ee89446aaf",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation1.bin"
+    },
+    {
+      "file": "mathtype5/equation10.bin",
+      "mtefVersion": 5,
+      "sha256": "7f7c802f070adf522a5f113173bcb2a0244e33e009476d37f12b08ddd1457c0c",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation10.bin"
+    },
+    {
+      "file": "mathtype5/equation11.bin",
+      "mtefVersion": 5,
+      "sha256": "e012a80dfc5dae50e7e46dac15716f1b5722cecaa27355561a4d86519ad3cbe6",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation11.bin"
+    },
+    {
+      "file": "mathtype5/equation12.bin",
+      "mtefVersion": 5,
+      "sha256": "56a10481acccc909c061b45dfad74d875c4a8c82f08166d9f79364df092e4326",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation12.bin"
+    },
+    {
+      "file": "mathtype5/equation13.bin",
+      "mtefVersion": 5,
+      "sha256": "a792cbf8a1eb5e1e0d42028bd12d7d5fda65b7b9c1c05c210c216f754b40d203",
+      "bytes": 3072,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation13.bin"
+    },
+    {
+      "file": "mathtype5/equation2.bin",
+      "mtefVersion": 5,
+      "sha256": "3bebe92160369002fdd1eb7303d5956f8ec3ce2a3757dc03d044be5073256cb8",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation2.bin"
+    },
+    {
+      "file": "mathtype5/equation3.bin",
+      "mtefVersion": 5,
+      "sha256": "9f5ab42fe1335877851afd88822dd2076313201f45bb8a905d8a7b45e73f0b34",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation3.bin"
+    },
+    {
+      "file": "mathtype5/equation4.bin",
+      "mtefVersion": 5,
+      "sha256": "423f26630aa033c25e3c27618d31a8a3c6dd6122dfb9627e64c039a8639c7d61",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation4.bin"
+    },
+    {
+      "file": "mathtype5/equation5.bin",
+      "mtefVersion": 5,
+      "sha256": "3644ab89dc2a04d8a3fa646f99173d40c18395022632a4c46da57f976736cb63",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation5.bin"
+    },
+    {
+      "file": "mathtype5/equation6.bin",
+      "mtefVersion": 5,
+      "sha256": "2176f6ed6a8a654be448b547848693c27412cd175497f120b050b4050b713e53",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation6.bin"
+    },
+    {
+      "file": "mathtype5/equation7.bin",
+      "mtefVersion": 5,
+      "sha256": "0581fcd6162b3917e34c3bc070a4fc58b0e1d70786cd2b3cc5011202d14716fc",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation7.bin"
+    },
+    {
+      "file": "mathtype5/equation8.bin",
+      "mtefVersion": 5,
+      "sha256": "65ee417b0da4a09ee02ebb97528c35ad5b651da2978a1d411a0ed283166311e1",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation8.bin"
+    },
+    {
+      "file": "mathtype5/equation9.bin",
+      "mtefVersion": 5,
+      "sha256": "cf61a5e141eef5ed36169b2a2f8396960ffb664e9b58f16838e918dfacfd47a0",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/equation9.bin"
+    },
+    {
+      "file": "mathtype5/fences.bin",
+      "mtefVersion": 5,
+      "sha256": "7197de474df33cc57837656968fcf9b2682857e9a304f5febd2eb47a4cf6b42e",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/fences.bin"
+    },
+    {
+      "file": "mathtype5/integrals.bin",
+      "mtefVersion": 5,
+      "sha256": "863ef4c0d4df1541efdc0b0755d36a391037ea5b950417709a9c91b44de7a9f6",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/integrals.bin"
+    },
+    {
+      "file": "mathtype5/long_uint_comment.bin",
+      "mtefVersion": 5,
+      "sha256": "a5a6e119393950d1d97993986f84b201cf07dd1fbda79604d0d9c3b00a12bc4d",
+      "bytes": 4096,
+      "upstreamPath": "spec/fixtures/input/mathtype5/long_uint_comment.bin"
+    },
+    {
+      "file": "mathtype5/mathtype5_frac_sub.bin",
+      "mtefVersion": 5,
+      "sha256": "df7aa22993aab94f9b3a8ee009476cfd72d4d354d14c7b8aaef0e66c81806596",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/mathtype5_frac_sub.bin"
+    },
+    {
+      "file": "mathtype5/matrix-border.bin",
+      "mtefVersion": 5,
+      "sha256": "cc0f60804eb336d0bf00fbdbc476eae81c1ea0bebcc4e55c77e322dbcd47b2a8",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/matrix-border.bin"
+    },
+    {
+      "file": "mathtype5/matrix-border2.bin",
+      "mtefVersion": 5,
+      "sha256": "e197c844c2910515108ab5081259d59410dce6e9520abd1ffaf3104858cbf580",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/matrix-border2.bin"
+    },
+    {
+      "file": "mathtype5/matrix.bin",
+      "mtefVersion": 5,
+      "sha256": "e9c7825a3a990257dd6057a73d726ed1b6589742558a0934cc857928a8f65513",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/matrix.bin"
+    },
+    {
+      "file": "mathtype5/mtcomment.bin",
+      "mtefVersion": 5,
+      "sha256": "c91ece226813be7f4ff0cea70e6798f972feb1e6486d4943e54d971444440ffe",
+      "bytes": 3584,
+      "upstreamPath": "spec/fixtures/input/mathtype5/mtcomment.bin"
+    },
+    {
+      "file": "mathtype5/sizes.bin",
+      "mtefVersion": 5,
+      "sha256": "05de15a3bb679c60c931bd61684a40323c7fb64fec8f9984d31ea07ebb4df681",
+      "bytes": 2560,
+      "upstreamPath": "spec/fixtures/input/mathtype5/sizes.bin"
+    }
+  ]
+}

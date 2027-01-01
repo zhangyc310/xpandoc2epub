@@ -1,0 +1,26 @@
+{
+  "id": "FONT-10",
+  "input": "tests/fixtures/FONT-10/missing-font-file.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "declared typeface with no font file in the package or on disk",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "missing-file-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "MissingFileFont",
+    "sourceFontAscii": "DoesNotExistFont-xpandoc-missing",
+    "diagnosticsCode": "FONT_FILE_UNVERIFIED",
+    "cssMustNotContain": [
+      "@font-face",
+      "url("
+    ],
+    "renderingNotVerified": true
+  }
+}

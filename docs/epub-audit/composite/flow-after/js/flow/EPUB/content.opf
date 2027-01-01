@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<package xmlns="http://www.idpf.org/2007/opf" version="3.0" unique-identifier="pub-id" xml:lang="zh-CN">
+  <metadata xmlns:dc="http://purl.org/dc/elements/1.1/">
+    <dc:identifier id="pub-id">urn:uuid:696bab74-4b73-53df-9077-97cf9851701a</dc:identifier>
+    <dc:title>flow</dc:title>
+    <dc:language>zh-CN</dc:language>
+    <meta property="schema:accessMode">textual</meta>
+    <meta property="schema:accessMode">visual</meta>
+    <meta property="schema:accessibilityFeature">tableOfContents</meta>
+    <meta property="schema:accessibilityHazard">unknown</meta>
+    <meta property="dcterms:modified">2026-12-28T07:56:00Z</meta>
+  </metadata>
+  <manifest>
+    <item id="nav" href="nav.xhtml" media-type="application/xhtml+xml" properties="nav" />
+    <item id="ncx" href="toc.ncx" media-type="application/x-dtbncx+xml" />
+    <item id="styles-css" href="Styles/styles.css" media-type="text/css" />
+    <item id="title-page" href="Text/title_page.xhtml" media-type="application/xhtml+xml" />
+    <item id="ch001" href="Text/ch001.xhtml" media-type="application/xhtml+xml" />
+    <item id="media-1" href="Media/media_1.png" media-type="image/png" />
+  </manifest>
+  <spine toc="ncx">
+    <itemref idref="title-page" />
+    <itemref idref="ch001" />
+  </spine>
+</package>

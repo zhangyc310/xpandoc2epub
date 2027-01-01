@@ -1,0 +1,133 @@
+npm warn Unknown user config "python". This will stop working in the next major version of npm.
+
+> wenye-docx@0.1.0 test
+> node tests/check-core.mjs && node tests/check-enhancements.mjs && node tests/check-legacy-math.mjs && node tests/check-metafile-worker.mjs && node tests/check-webmcp.mjs
+
+PASS 结构转换 COLOR-01.docx
+PASS 结构转换 COLOR-04.docx
+PASS 结构转换 COLOR-12.docx
+PASS 结构转换 FONT-01.docx
+PASS 结构转换 REG-01.docx
+PASS 结构转换 REG-02.docx
+PASS 结构转换 REG-03.docx
+PASS 结构转换 REG-04.docx
+PASS 结构转换 REG-05.docx
+PASS 结构转换 REG-06.docx
+PASS 结构转换 REG-09.docx
+PASS 结构转换 REG-10.docx
+PASS 结构转换 REG-11.docx
+PASS 结构转换 REG-12.docx
+PASS 结构转换 SIZE-01.docx
+PASS 结构转换 ST-02.docx
+PASS 结构转换 ST-12-first-row.docx
+PASS 结构转换 mendeley_citations.docx
+PASS 结构转换 zotero_citations.docx
+PASS 文字颜色开关
+PASS 字体开关与阅读字体策略
+PASS 高亮开关
+PASS 主题 tint 独立预期
+PASS 字号三模式与显式基准
+PASS 修订在读取阶段生效
+PASS 公式与注释结构
+PASS 书籍信息、封面与分章
+PASS 保留现有引文不重排
+PASS CSL 内嵌文献和重复引用
+PASS CSL 切换样式
+PASS CSL 外部 JSON 文献
+PASS CSL 外部 BibTeX 文献
+PASS 真实 Zotero 文档重排
+PASS 真实 Mendeley 文档重排
+PASS 缺失文献拒绝
+PASS 重复文献标识拒绝
+PASS 无引文字段拒绝重排
+PASS 无效与依赖 CSL 拒绝
+PASS 损坏文档与路径越界拒绝
+PASS SVG 主动内容清理
+PASS 输入配置无效不执行引擎
+PASS 失败后下一次转换成功
+PASS 长表格合成文档转换
+PASS EPUBCheck 所有代表性产物
+44 checks; 0 failures
+PASS font detection without Pandoc
+PASS embedded font option and EPUB font payload
+PASS font option off excludes payload
+PASS restricted font skipped
+PASS custom Lua modifies preview and EPUB
+PASS Lua failure and subsequent recovery
+PASS DOCX over 32 MiB accepted
+PASS EPUBCheck fonts and custom Lua
+8 enhancement checks passed
+PASS 26 binary formulas and one OMML survive the real website pipeline
+PASS 15 complex formulas keep scripts, arrow lengths, strike and cell borders
+PASS all 37 public samples are structural conversion, not image fallbacks
+PASS 78 legacy formulas and one native OMML retain nonempty TeX in HTML and EPUB
+PASS 9 displayable previews and 2 explicit failures for malformed formulas
+PASS unsupported extension variants remain controlled failures
+PASS style settings and identity Lua preserve complete formulas
+PASS unsafe MathML is rejected whole, including after custom Lua
+PASS strict fallback stops output and the next conversion still works
+PASS EPUBCheck all four formula publications
+PASS slow renderer loading can finish before the drawing deadline starts
+PASS renderer loading remains bounded and late readiness is ignored
+PASS drawing retains its 15-second limit without readiness resets
+PASS capabilities expose the exact verified engine and no upload endpoint
+PASS read-only calls do not modify state
+PASS configuration validates before changes and returns effective settings
+PASS missing selection, invalid arguments and busy conversion make no calls
+PASS conversion, paginated diagnostics and explicit download use shared actions
+PASS AbortSignal cancels the running tool and pre-aborted calls do not start
+PASS registrations are removed and can be mounted again
+PASS unsupported browsers retain normal UI without fake WebMCP
+npm warn Unknown user config "python". This will stop working in the next major version of npm.
+
+> wenye-docx@0.1.0 typecheck
+> tsc --noEmit
+
+npm warn Unknown user config "python". This will stop working in the next major version of npm.
+
+> wenye-docx@0.1.0 build
+> node scripts/verify-assets.mjs && vinext build
+
+Engine, filters, translations, metafile renderers and licenses verified
+
+  vinext build  (Vite 8.0.13)
+
+[1/5] analyze client references...
+[2Ktransforming...✓ 218 modules transformed.
+rendering chunks...
+✓ built in 459ms
+[2/5] analyze server references...
+[2Ktransforming...✓ 343 modules transformed.
+rendering chunks...
+✓ built in 261ms
+[3/5] build rsc environment...
+[2Ktransforming...✓ 215 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 327ms
+[4/5] build client environment...
+[2Ktransforming...✓ 2151 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 1.06s
+[5/5] build ssr environment...
+[2Ktransforming...✓ 346 modules transformed.
+rendering chunks...
+computing gzip size...
+✓ built in 246ms
+[0m  Pre-rendering all routes (output: 'export')...
+[vinext] Production server for prerendering running at http://127.0.0.1:60226
+  Prerendered 3 routes (0 skipped).
+  Discovered 2 CDN warmup path(s).
+[0m
+  Route (app)
+  ┌ ○ /    
+  └ ○ /help
+
+  ○ Static
+
+  ○ Routes marked static were confirmed by speculative prerender (attempted render
+    succeeded without dynamic API usage).
+
+  Build complete. Run `vinext start` to start the production server.
+

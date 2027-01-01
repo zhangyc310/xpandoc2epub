@@ -1,0 +1,66 @@
+{
+  "schema": "pandoc-plus-perf-baseline/1",
+  "approved": true,
+  "approvedAt": "2026-09-07",
+  "approvedBy": "locked-host-in-build-lock.json",
+  "noise": {
+    "wallMsFactor": 2.5,
+    "wallMsFloor": 2000,
+    "rssBytesFactor": 2.5,
+    "runs": 5,
+    "note": "median of 5 WASM-only runs; pass if median <= max(baseline*factor, baseline+floor); never compare native"
+  },
+  "engine": {
+    "kind": "wasm",
+    "sha256": "a1cbeb707d737ac17f10015d7f437ca94ce185eacfb25ce10a3f76ac987fa3cf",
+    "wasmtime": "wasmtime 48.0.1 (7bac2c277 2026-08-24)"
+  },
+  "host": {
+    "os": "darwin",
+    "arch": "arm64"
+  },
+  "sizes": {
+    "S": {
+      "id": "S-hello",
+      "input": "tests/fixtures/minimal/hello.docx",
+      "n": 5,
+      "medianWallMs": 609,
+      "peakRssBytes": 1115176960,
+      "walls": [
+        609,
+        606,
+        609,
+        622,
+        617
+      ]
+    },
+    "M": {
+      "id": "M-REG-01",
+      "input": "tests/fixtures/REG-01/heading1-heading2-body-custom.docx",
+      "n": 5,
+      "medianWallMs": 1663,
+      "peakRssBytes": 1127497728,
+      "walls": [
+        1663,
+        1646,
+        1683,
+        1641,
+        1663
+      ]
+    },
+    "L": {
+      "id": "L-SIZE-09-100",
+      "input": "tests/fixtures/SIZE-09-100/body-12pt-100-runs.docx",
+      "n": 5,
+      "medianWallMs": 1164,
+      "peakRssBytes": 1119109120,
+      "walls": [
+        1164,
+        1164,
+        1161,
+        1188,
+        1215
+      ]
+    }
+  }
+}

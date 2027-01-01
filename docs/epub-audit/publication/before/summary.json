@@ -1,0 +1,39 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "1e3732444e58c950424841244f2442460460376f12f5a54755a9e35bbcaeac2c",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "海岸",
+      "engine": "js",
+      "inputSha256": "fbbc935ae7991aa735313c284d3b737aad6e84dd6efd112c6f4216f1002fc6de",
+      "epubSha256": "347b101a8c05831124ad7622b3dc87ed5d24a7437f5c1a0c04fec22d28a60a11",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "海岸",
+      "engine": "go",
+      "inputSha256": "fbbc935ae7991aa735313c284d3b737aad6e84dd6efd112c6f4216f1002fc6de",
+      "epubSha256": "50d38352e12349fc8e7f05e28a1d213e0f4a9697ddb58941aa2f12d8711abeec",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "empty",
+      "engine": "js",
+      "inputSha256": "b975a00a1f8fc3089477a87164470e184e33b051cc58f6c099342a6e3c3c4148",
+      "epubSha256": "d6c087071448ef5a7b8aa288f3317c3594d0a17bcaecd696ace46e3fb340db00",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "empty",
+      "engine": "go",
+      "inputSha256": "b975a00a1f8fc3089477a87164470e184e33b051cc58f6c099342a6e3c3c4148",
+      "epubSha256": "a903e06a2f93396900fdcb99d495d61ed0776f61340e948fb669fbd4f892eb99",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

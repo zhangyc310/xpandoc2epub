@@ -1,0 +1,33 @@
+{
+  "id": "REG-09",
+  "input": "tests/fixtures/REG-09/merged-table-header.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "rowspan/colspan header table with nested paragraph",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "span"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "SpanHeader",
+      "H3",
+      "VMergeStart",
+      "MidCell",
+      "RightCell",
+      "NestedParaA",
+      "NestedParaB",
+      "LastCell"
+    ],
+    "astTypesInclude": [
+      "Table",
+      "Header"
+    ],
+    "mustNotDegradeHeadingsToPlainDiv": true
+  }
+}

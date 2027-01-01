@@ -1,0 +1,180 @@
+{
+  "generator": "scripts/make-legacy-math-fixtures.mjs",
+  "license": "project license; constructed fixtures",
+  "files": [
+    {
+      "file": "v3-fraction.mtef",
+      "sha256": "8db6ffef76cc5b6c53cccda94e7a885a0541e1bc08cca8d3f9225cc4d79b3e29",
+      "bytes": 25,
+      "expect": "mfrac"
+    },
+    {
+      "file": "v3-scripts.mtef",
+      "sha256": "4e0a018c0d33eaf1f2a87e409b0a757c92be82995015a8bb1ed25764a28d0bb5",
+      "bytes": 29,
+      "expect": "msubsup"
+    },
+    {
+      "file": "v3-number-script.mtef",
+      "sha256": "e6a5f6fcaefcff6e81cc49648c424011aa6e4d3f25aee3ca112cea6fd51a0c73",
+      "bytes": 29,
+      "expect": "12²"
+    },
+    {
+      "file": "v3-root.mtef",
+      "sha256": "82dea8165fab27333feecf9449dc523a30c6a34672218dffae8362433810e865",
+      "bytes": 25,
+      "expect": "mroot"
+    },
+    {
+      "file": "v3-sum.mtef",
+      "sha256": "15f8c6ba35c32f8dbcc40105072000e62f52e9f02536b3a82f7e3599e7df7ead",
+      "bytes": 31,
+      "expect": "∑"
+    },
+    {
+      "file": "v3-integral.mtef",
+      "sha256": "4705084b5936840d5b8bd6f95ce8e86588d38b6a3f56ca13ed1f201eb0755c81",
+      "bytes": 31,
+      "expect": "∫"
+    },
+    {
+      "file": "v3-matrix.mtef",
+      "sha256": "0b404b7847e4b2d99a07058ba8c368b1d41615454b7ba00e7aad8d103826c3a0",
+      "bytes": 41,
+      "expect": "mtable"
+    },
+    {
+      "file": "v3-fences.mtef",
+      "sha256": "b0a7bd329b8c9def5746cdf042515d04fb09b7c305951f139b837e4f2a34914d",
+      "bytes": 19,
+      "expect": "(x)"
+    },
+    {
+      "file": "v3-accent.mtef",
+      "sha256": "36f183ca12c4f11ec65f7dfa7c3da8163366bb7359c46f0ce14d3203438d6708",
+      "bytes": 19,
+      "expect": "mover"
+    },
+    {
+      "file": "v3-function.mtef",
+      "sha256": "9cbe1772d5c1970caba4044e53510b636af406bc76b7e02642fa58bb94fba9d4",
+      "bytes": 31,
+      "expect": "sin"
+    },
+    {
+      "file": "v3-multiline.mtef",
+      "sha256": "706f84be0db303b380d6673054391db1c1a009e04e1d8ae47c7da807da5bb411",
+      "bytes": 40,
+      "expect": "mtable"
+    },
+    {
+      "file": "v5-fraction.mtef",
+      "sha256": "7c33c32a90c37449434541e90b90e716cdc34ed36a16e669a1984ad3adf9ad43",
+      "bytes": 38,
+      "expect": "mfrac"
+    },
+    {
+      "file": "v5-scripts.mtef",
+      "sha256": "033d18849d63c82bba0bfb7d28d57e89e57bb45a1740b06745a3c349beb1a11f",
+      "bytes": 43,
+      "expect": "msubsup"
+    },
+    {
+      "file": "v5-number-script.mtef",
+      "sha256": "000fd58d76cc09c062547249b1524e1875cadf3cba6dbd0d376497fd07c88892",
+      "bytes": 43,
+      "expect": "12²"
+    },
+    {
+      "file": "v5-root.mtef",
+      "sha256": "dc93715b96cf0aaf813dd8e02524e2352f2d5c86740c1e913d9d249295606d77",
+      "bytes": 38,
+      "expect": "mroot"
+    },
+    {
+      "file": "v5-sum.mtef",
+      "sha256": "4a20e3374d5d3c20e25d117fd4f8507b1fff05a17d44f164d21f97ebfb968de8",
+      "bytes": 46,
+      "expect": "∑"
+    },
+    {
+      "file": "v5-integral.mtef",
+      "sha256": "3a3c790be367c827168c516c31d56a2ad9d08d4195eff292bea2ee6ed333ad03",
+      "bytes": 46,
+      "expect": "∫"
+    },
+    {
+      "file": "v5-matrix.mtef",
+      "sha256": "bd41a25e06906b2685f81d1f66a93412df108c93924c6860f8c70d8c3160c2a8",
+      "bytes": 58,
+      "expect": "mtable"
+    },
+    {
+      "file": "v5-fences.mtef",
+      "sha256": "595328db11f26ef22506beffb62909ec80bcaa9f2d8e987ed773bd03f102f4a7",
+      "bytes": 30,
+      "expect": "(x)"
+    },
+    {
+      "file": "v5-accent.mtef",
+      "sha256": "e51e995f634e69758ae96803f770a525a1c996f5837223601c2867fadcbb40d4",
+      "bytes": 30,
+      "expect": "mover"
+    },
+    {
+      "file": "v5-function.mtef",
+      "sha256": "f8f1acd77d2e0d64a59bd23d4cf75d2b0dafe0322506871ce4a743413857d383",
+      "bytes": 45,
+      "expect": "sin"
+    },
+    {
+      "file": "v5-multiline.mtef",
+      "sha256": "6a62628bc6927663a3b4b07987d9b1a5ad9470312bf996fc001619998e4005a9",
+      "bytes": 57,
+      "expect": "mtable"
+    },
+    {
+      "file": "preview.wmf",
+      "sha256": "01264090abafe824007ed78780836595efb7cdd523a309ab0f3f1838d50d9af7",
+      "bytes": 346,
+      "expect": "α + x²"
+    },
+    {
+      "file": "preview.emf",
+      "sha256": "cd66a47cf26a36a380ec2844f2582bbb6f4124d3a8bd6dc4009dd3e0dbce6610",
+      "bytes": 1020,
+      "expect": "α + x²"
+    },
+    {
+      "file": "structures.docx",
+      "sha256": "7abdce626fc2047b064a31d21df7a338cae5fb9741eb046568088f54d63f6ff4",
+      "bytes": 11056,
+      "expect": "all supported structures + native OMML"
+    },
+    {
+      "file": "fallbacks.docx",
+      "sha256": "f417a31f40f8fc8d756f13715c90cb1a6457a75fe7a55a8976ab2d8dff3cc63c",
+      "bytes": 8247,
+      "expect": "9 displayed previews and 2 explicit failures"
+    },
+    {
+      "file": "extensions.docx",
+      "sha256": "53576f24cf293d9b79821ca8acbfd9f4bf29bab3a58561821f29ddde9717a3c2",
+      "bytes": 7352,
+      "expect": "15 exact structures: pre/post scripts, empty bases, pairs, embellishments, borders, legacy space"
+    },
+    {
+      "file": "extensions-invalid.docx",
+      "sha256": "cfd13c4a3ce6448bd77f9f6070a9fbfa41531a1d7b44e1cac9c3b5c3731d576c",
+      "bytes": 3858,
+      "expect": "all invalid objects must retain explicit errors"
+    },
+    {
+      "file": "public-samples.docx",
+      "sha256": "5b23d7efb328f89dd7d5e4f277c8e455f2b01c31fcb1bb89fd8c588194dbce7d",
+      "bytes": 26217,
+      "expect": "source-version sample corpus, see public results"
+    }
+  ]
+}

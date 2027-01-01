@@ -1,0 +1,20 @@
+{
+  "id": "ST-10",
+  "file": "missing-basedon-parent.docx",
+  "variable": "style basedOn points at a missing styleId; own sz still usable",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "orphan-run": {
+      "sourceObjectId": "orphan-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "OrphanHasOwnSize",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

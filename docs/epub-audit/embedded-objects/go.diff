@@ -1,0 +1,21 @@
+--- docs/epub-audit/embedded-objects/before/go/EPUB/text/ch001.xhtml	1980-01-01 00:00:00
++++ docs/epub-audit/embedded-objects/after/go/EPUB/text/ch001.xhtml	1980-01-01 00:00:00
+@@ -12,11 +12,13 @@
+ <body epub:type="bodymatter">
+ <section id="objects" class="level1 unnumbered">
+ <h1 class="unnumbered">Objects</h1>
+-<p><img src="../media/file0.png" alt="" /></p>
+-<p><img src="../media/file1.png" alt="" /></p>
+-<p><img src="../media/file0.png" alt="" /></p>
+-<p><img src="../media/file0.png" alt="" /></p>
+-<p><img src="../media/file0.png" alt="" /></p>
++<p><span class="docx-normalized-run">O0A</span><img src="../media/file0.png" alt="" /><span class="docx-normalized-run">O0Z</span></p>
++<p><span class="docx-normalized-run">O1A</span><img src="../media/file1.png" alt="" /><span class="docx-normalized-run">O1Z</span></p>
++<p><span class="docx-normalized-run">O2A</span><img src="../media/file0.png" alt="" /><span class="docx-normalized-run">O2Z</span></p>
++<p><span class="docx-normalized-run">O3A</span><img src="../media/file0.png" alt="" /><span class="docx-normalized-run">O3Z</span></p>
++<p><span class="docx-normalized-run">O4A[Embedded object preview unavailable]O4Z</span></p>
++<p><span class="docx-normalized-run">O5A[Linked object preview unavailable]O5Z</span></p>
++<p><span class="docx-normalized-run">O6A</span><img src="../media/file0.png" alt="" /><span class="docx-normalized-run">O6Z</span></p>
+ </section>
+ </body>
+ </html>

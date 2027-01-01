@@ -1,0 +1,92 @@
+{
+  "pictures": [
+    {
+      "id": "1",
+      "label": "River",
+      "href": "https://example.org/",
+      "crop": [
+        0.25,
+        0.1,
+        0.12,
+        0.15
+      ],
+      "angle": 35.0,
+      "side": "left",
+      "nested": false,
+      "vertical": true,
+      "flip": true,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "2",
+      "label": "Mountain",
+      "href": "https://example.org/",
+      "crop": [
+        0.25,
+        0.1,
+        0.12,
+        0.15
+      ],
+      "angle": 325.0,
+      "side": "right",
+      "nested": false,
+      "vertical": true,
+      "flip": false,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "3",
+      "label": "Forest",
+      "href": null,
+      "crop": [
+        0.25,
+        0.1,
+        0.12,
+        0.15
+      ],
+      "angle": 90.0,
+      "side": null,
+      "nested": false,
+      "vertical": true,
+      "flip": true,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "4",
+      "label": "Garden",
+      "href": "https://example.org/",
+      "crop": [
+        0.25,
+        0.1,
+        0.12,
+        0.15
+      ],
+      "angle": 15.0,
+      "side": null,
+      "nested": true,
+      "vertical": true,
+      "flip": false,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    }
+  ],
+  "pages": {
+    "js": "js/EPUB/Text/ch001.xhtml",
+    "go": "go/EPUB/text/ch001.xhtml"
+  }
+}

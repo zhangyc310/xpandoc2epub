@@ -1,0 +1,5789 @@
+{
+ "chrome": "159.0.8154.113",
+ "rows": [
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 100,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.75,
+    240.921875,
+    12.796875,
+    126.171875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 100,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    69.328125,
+    220.328125,
+    138.96875,
+    252.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 100,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    97.75550079345703,
+    285.35388946533203,
+    271.4100341796875,
+    445.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 100,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    77.3125,
+    228.3125,
+    457.96875,
+    571.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 100,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    89.77112579345703,
+    277.36951446533203,
+    590.4100341796875,
+    764.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 100,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    69.34375,
+    220.34375,
+    776.96875,
+    890.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 100,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    93.3125,
+    244.484375,
+    909.40625,
+    1022.78125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 100,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    72.890625,
+    223.890625,
+    1041.96875,
+    1155.21875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 125,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    110.1875,
+    261.359375,
+    16,
+    129.375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 125,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    84.65625,
+    235.65625,
+    145.375,
+    258.625
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 125,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    120.19300079345703,
+    307.79138946533203,
+    281.6287841796875,
+    455.3868408203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 125,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    94.640625,
+    245.640625,
+    471.390625,
+    584.640625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 125,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    110.22425079345703,
+    297.82263946533203,
+    607.6444091796875,
+    781.4024658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 125,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    84.671875,
+    235.671875,
+    797.40625,
+    910.65625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 125,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    114.640625,
+    265.8125,
+    933.65625,
+    1047.03125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 125,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    89.109375,
+    240.109375,
+    1070.03125,
+    1183.28125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 150,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.625,
+    281.796875,
+    19.1875,
+    132.5625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 150,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    99.984375,
+    250.984375,
+    151.75,
+    265
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 150,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    8.005501747131348,
+    195.60385990142822,
+    328.3787841796875,
+    502.1368408203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 150,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    111.96875,
+    262.96875,
+    521.328125,
+    634.578125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 150,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    8.005501747131348,
+    195.60385990142822,
+    697.9569091796875,
+    871.7149658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 150,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    100.015625,
+    251.015625,
+    890.90625,
+    1004.15625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 150,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    135.96875,
+    287.140625,
+    1032.9375,
+    1146.3125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 150,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    105.328125,
+    256.328125,
+    1175.09375,
+    1288.34375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 200,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    8,
+    159.171875,
+    70.390625,
+    183.765625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 200,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    130.640625,
+    281.640625,
+    209.359375,
+    322.609375
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 200,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    8.005501747131348,
+    195.60385990142822,
+    404.8006591796875,
+    578.5587158203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 200,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    146.625,
+    297.625,
+    604.15625,
+    717.40625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 200,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    8.005501747131348,
+    195.60385990142822,
+    799.5975341796875,
+    973.3555908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 200,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    130.671875,
+    281.671875,
+    998.953125,
+    1112.203125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 200,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    8,
+    159.171875,
+    1194.390625,
+    1307.765625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 320,
+   "zoom": 200,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    137.765625,
+    288.765625,
+    1345.15625,
+    1458.40625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 100,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.75,
+    240.921875,
+    12.796875,
+    126.171875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 100,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    69.328125,
+    220.328125,
+    138.96875,
+    252.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 100,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    97.75550079345703,
+    285.35388946533203,
+    271.4100341796875,
+    445.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 100,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    77.3125,
+    228.3125,
+    457.96875,
+    571.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 100,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    89.77112579345703,
+    277.36951446533203,
+    590.4100341796875,
+    764.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 100,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    69.34375,
+    220.34375,
+    776.96875,
+    890.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 100,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    93.3125,
+    244.484375,
+    909.40625,
+    1022.78125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 100,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    72.890625,
+    223.890625,
+    1041.96875,
+    1155.21875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 125,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    110.1875,
+    261.359375,
+    16,
+    129.375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 125,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    84.65625,
+    235.65625,
+    145.375,
+    258.625
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 125,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    120.19300079345703,
+    307.79138946533203,
+    281.6287841796875,
+    455.3868408203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 125,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    94.640625,
+    245.640625,
+    471.390625,
+    584.640625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 125,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    110.22425079345703,
+    297.82263946533203,
+    607.6444091796875,
+    781.4024658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 125,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    84.671875,
+    235.671875,
+    797.40625,
+    910.65625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 125,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    114.640625,
+    265.8125,
+    933.65625,
+    1047.03125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 125,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    89.109375,
+    240.109375,
+    1070.03125,
+    1183.28125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 150,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.625,
+    281.796875,
+    19.1875,
+    132.5625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 150,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    99.984375,
+    250.984375,
+    151.75,
+    265
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 150,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    142.63050842285156,
+    330.2288818359375,
+    293.7850341796875,
+    467.5430908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 150,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    111.96875,
+    262.96875,
+    486.734375,
+    599.984375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 150,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    130.66175842285156,
+    318.2601318359375,
+    628.7694091796875,
+    802.5274658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 150,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    100.015625,
+    251.015625,
+    821.71875,
+    934.96875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 150,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    135.96875,
+    287.140625,
+    963.75,
+    1077.125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 150,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    105.328125,
+    256.328125,
+    1105.90625,
+    1219.15625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 200,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    171.5,
+    322.671875,
+    25.59375,
+    138.96875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 200,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    130.640625,
+    281.640625,
+    164.5625,
+    277.8125
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 200,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    187.48988342285156,
+    375.0882568359375,
+    315.2069091796875,
+    488.9649658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 200,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    146.625,
+    297.625,
+    514.5625,
+    627.8125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 200,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    171.53675842285156,
+    359.1351318359375,
+    665.2069091796875,
+    838.9649658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 200,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    130.671875,
+    281.671875,
+    864.5625,
+    977.8125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 200,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    178.625,
+    329.796875,
+    1015.203125,
+    1128.578125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 390,
+   "zoom": 200,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    137.765625,
+    288.765625,
+    1165.96875,
+    1279.21875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 100,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.75,
+    240.921875,
+    12.796875,
+    126.171875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 100,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    69.328125,
+    220.328125,
+    138.96875,
+    252.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 100,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    97.75550079345703,
+    285.35388946533203,
+    271.4100341796875,
+    445.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 100,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    77.3125,
+    228.3125,
+    457.96875,
+    571.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 100,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    89.77112579345703,
+    277.36951446533203,
+    590.4100341796875,
+    764.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 100,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    69.34375,
+    220.34375,
+    776.96875,
+    890.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 100,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    93.3125,
+    244.484375,
+    909.40625,
+    1022.78125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 100,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    72.890625,
+    223.890625,
+    1041.96875,
+    1155.21875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 125,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    110.1875,
+    261.359375,
+    16,
+    129.375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 125,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    84.65625,
+    235.65625,
+    145.375,
+    258.625
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 125,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    120.19300079345703,
+    307.79138946533203,
+    281.6287841796875,
+    455.3868408203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 125,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    94.640625,
+    245.640625,
+    471.390625,
+    584.640625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 125,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    110.22425079345703,
+    297.82263946533203,
+    607.6444091796875,
+    781.4024658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 125,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    84.671875,
+    235.671875,
+    797.40625,
+    910.65625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 125,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    114.640625,
+    265.8125,
+    933.65625,
+    1047.03125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 125,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    89.109375,
+    240.109375,
+    1070.03125,
+    1183.28125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 150,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.625,
+    281.796875,
+    19.1875,
+    132.5625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 150,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    99.984375,
+    250.984375,
+    151.75,
+    265
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 150,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    142.63050842285156,
+    330.2288818359375,
+    293.7850341796875,
+    467.5430908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 150,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    111.96875,
+    262.96875,
+    486.734375,
+    599.984375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 150,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    130.66175842285156,
+    318.2601318359375,
+    628.7694091796875,
+    802.5274658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 150,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    100.015625,
+    251.015625,
+    821.71875,
+    934.96875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 150,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    135.96875,
+    287.140625,
+    963.75,
+    1077.125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 150,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    105.328125,
+    256.328125,
+    1105.90625,
+    1219.15625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 200,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    171.5,
+    322.671875,
+    25.59375,
+    138.96875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 200,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    130.640625,
+    281.640625,
+    164.5625,
+    277.8125
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 200,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    187.48988342285156,
+    375.0882568359375,
+    315.2069091796875,
+    488.9649658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 200,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    146.625,
+    297.625,
+    514.5625,
+    627.8125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 200,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    171.53675842285156,
+    359.1351318359375,
+    665.2069091796875,
+    838.9649658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 200,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    130.671875,
+    281.671875,
+    864.5625,
+    977.8125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 200,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    178.625,
+    329.796875,
+    1015.203125,
+    1128.578125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "js",
+   "width": 768,
+   "zoom": 200,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151,
+    113.25
+   ],
+   "bounds": [
+    137.765625,
+    288.765625,
+    1165.96875,
+    1279.21875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 100,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.75,
+    240.921875,
+    87.671875,
+    201.046875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 100,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    69.328125,
+    220.5,
+    213.84375,
+    327.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 100,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    97.75550079345703,
+    285.35388946533203,
+    346.4100341796875,
+    520.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 100,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    77.3125,
+    228.484375,
+    532.96875,
+    646.34375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 100,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    89.77112579345703,
+    277.36951446533203,
+    665.5350341796875,
+    839.2930908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 100,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    69.34375,
+    220.515625,
+    852.09375,
+    965.46875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 100,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    93.3125,
+    244.484375,
+    984.65625,
+    1098.03125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 100,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    72.890625,
+    224.0625,
+    1117.21875,
+    1230.59375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 125,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    110.1875,
+    261.359375,
+    109.59375,
+    222.96875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 125,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    84.65625,
+    235.828125,
+    238.96875,
+    352.34375
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 125,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    120.19300079345703,
+    307.79138946533203,
+    376.3475341796875,
+    550.1055908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 125,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    94.640625,
+    245.8125,
+    566.109375,
+    679.484375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 125,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    110.22425079345703,
+    297.82263946533203,
+    703.4881591796875,
+    877.2462158203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 125,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    84.671875,
+    235.84375,
+    893.25,
+    1006.625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 125,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    114.640625,
+    265.8125,
+    1030.625,
+    1144
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 125,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.109375,
+    240.28125,
+    1168,
+    1281.375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 150,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.625,
+    281.796875,
+    131.5,
+    244.875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 150,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    99.984375,
+    251.15625,
+    264.0625,
+    377.4375
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 150,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    8.005501747131348,
+    195.60385990142822,
+    439.8162841796875,
+    613.5743408203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 150,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    111.96875,
+    263.140625,
+    632.765625,
+    746.140625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 150,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    8.005501747131348,
+    195.60385990142822,
+    808.5194091796875,
+    982.2774658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 150,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    100.015625,
+    251.1875,
+    1001.46875,
+    1114.84375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 150,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    135.96875,
+    287.140625,
+    1143.625,
+    1257
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 150,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    105.328125,
+    256.5,
+    1285.78125,
+    1399.15625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 200,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    8,
+    159.171875,
+    221.140625,
+    334.515625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 200,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.640625,
+    281.8125,
+    360.109375,
+    473.484375
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 200,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    8.005501747131348,
+    195.60385990142822,
+    557.6756591796875,
+    731.4337158203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 200,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    146.625,
+    297.796875,
+    757.03125,
+    870.40625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 200,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    8.005501747131348,
+    195.60385990142822,
+    954.5975341796875,
+    1128.3555908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 200,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.671875,
+    281.84375,
+    1153.953125,
+    1267.328125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 200,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    8,
+    159.171875,
+    1351.515625,
+    1464.890625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 320,
+   "zoom": 200,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    137.765625,
+    288.9375,
+    1503.28125,
+    1616.65625
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 100,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.75,
+    240.921875,
+    87.671875,
+    201.046875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 100,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    69.328125,
+    220.5,
+    213.84375,
+    327.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 100,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    97.75550079345703,
+    285.35388946533203,
+    346.4100341796875,
+    520.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 100,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    77.3125,
+    228.484375,
+    532.96875,
+    646.34375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 100,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    89.77112579345703,
+    277.36951446533203,
+    665.5350341796875,
+    839.2930908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 100,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    69.34375,
+    220.515625,
+    852.09375,
+    965.46875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 100,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    93.3125,
+    244.484375,
+    984.65625,
+    1098.03125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 100,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    72.890625,
+    224.0625,
+    1117.21875,
+    1230.59375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 125,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    110.1875,
+    261.359375,
+    109.59375,
+    222.96875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 125,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    84.65625,
+    235.828125,
+    238.96875,
+    352.34375
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 125,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    120.19300079345703,
+    307.79138946533203,
+    376.3475341796875,
+    550.1055908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 125,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    94.640625,
+    245.8125,
+    566.109375,
+    679.484375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 125,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    110.22425079345703,
+    297.82263946533203,
+    703.4881591796875,
+    877.2462158203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 125,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    84.671875,
+    235.84375,
+    893.25,
+    1006.625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 125,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    114.640625,
+    265.8125,
+    1030.625,
+    1144
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 125,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.109375,
+    240.28125,
+    1168,
+    1281.375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 150,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.625,
+    281.796875,
+    131.5,
+    244.875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 150,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    99.984375,
+    251.15625,
+    264.0625,
+    377.4375
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 150,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    142.63050842285156,
+    330.2288818359375,
+    406.2225341796875,
+    579.9805908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 150,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    111.96875,
+    263.140625,
+    599.171875,
+    712.546875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 150,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    130.66175842285156,
+    318.2601318359375,
+    741.3319091796875,
+    915.0899658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 150,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    100.015625,
+    251.1875,
+    934.28125,
+    1047.65625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 150,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    135.96875,
+    287.140625,
+    1076.4375,
+    1189.8125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 150,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    105.328125,
+    256.5,
+    1218.59375,
+    1331.96875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 200,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    171.5,
+    322.671875,
+    175.34375,
+    288.71875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 200,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.640625,
+    281.8125,
+    314.3125,
+    427.6875
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 200,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    187.48988342285156,
+    375.0882568359375,
+    466.0819091796875,
+    639.8399658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 200,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    146.625,
+    297.796875,
+    665.4375,
+    778.8125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 200,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    171.53675842285156,
+    359.1351318359375,
+    817.2069091796875,
+    990.9649658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 200,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.671875,
+    281.84375,
+    1016.5625,
+    1129.9375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 200,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    178.625,
+    329.796875,
+    1168.328125,
+    1281.703125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 390,
+   "zoom": 200,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    137.765625,
+    288.9375,
+    1320.09375,
+    1433.46875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 100,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.75,
+    240.921875,
+    87.671875,
+    201.046875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 100,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    69.328125,
+    220.5,
+    213.84375,
+    327.21875
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 100,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    97.75550079345703,
+    285.35388946533203,
+    346.4100341796875,
+    520.1680908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 100,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    77.3125,
+    228.484375,
+    532.96875,
+    646.34375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 100,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    89.77112579345703,
+    277.36951446533203,
+    665.5350341796875,
+    839.2930908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 100,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    69.34375,
+    220.515625,
+    852.09375,
+    965.46875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 100,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    93.3125,
+    244.484375,
+    984.65625,
+    1098.03125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 100,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    72.890625,
+    224.0625,
+    1117.21875,
+    1230.59375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 125,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    110.1875,
+    261.359375,
+    109.59375,
+    222.96875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 125,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    84.65625,
+    235.828125,
+    238.96875,
+    352.34375
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 125,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    120.19300079345703,
+    307.79138946533203,
+    376.3475341796875,
+    550.1055908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 125,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    94.640625,
+    245.8125,
+    566.109375,
+    679.484375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 125,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    110.22425079345703,
+    297.82263946533203,
+    703.4881591796875,
+    877.2462158203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 125,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    84.671875,
+    235.84375,
+    893.25,
+    1006.625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 125,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    114.640625,
+    265.8125,
+    1030.625,
+    1144
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 125,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    89.109375,
+    240.28125,
+    1168,
+    1281.375
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 150,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.625,
+    281.796875,
+    131.5,
+    244.875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 150,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    99.984375,
+    251.15625,
+    264.0625,
+    377.4375
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 150,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    142.63050842285156,
+    330.2288818359375,
+    406.2225341796875,
+    579.9805908203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 150,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    111.96875,
+    263.140625,
+    599.171875,
+    712.546875
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 150,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    130.66175842285156,
+    318.2601318359375,
+    741.3319091796875,
+    915.0899658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 150,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    100.015625,
+    251.1875,
+    934.28125,
+    1047.65625
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 150,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    135.96875,
+    287.140625,
+    1076.4375,
+    1189.8125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 150,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    105.328125,
+    256.5,
+    1218.59375,
+    1331.96875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 200,
+   "id": "1",
+   "label": "crop control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09995898277276456,
+    0,
+    0.14998809177273809
+   ],
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    171.5,
+    322.671875,
+    175.34375,
+    288.71875
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 200,
+   "id": "2",
+   "label": "crop link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.640625,
+    281.8125,
+    314.3125,
+    427.6875
+   ],
+   "loaded": true,
+   "errors": [
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 200,
+   "id": "3",
+   "label": "rotate control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    187.48988342285156,
+    375.0882568359375,
+    466.0819091796875,
+    639.8399658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 200,
+   "id": "4",
+   "label": "rotate link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    146.625,
+    297.796875,
+    665.4375,
+    778.8125
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 200,
+   "id": "5",
+   "label": "both control",
+   "href": null,
+   "hit": null,
+   "crop": [
+    0.2499417009432043,
+    0.09996890320958576,
+    0,
+    0.1500095936906597
+   ],
+   "matrix": [
+    -0.866025,
+    -0.5,
+    -0.5,
+    0.866025
+   ],
+   "size": [
+    151.172,
+    113.359
+   ],
+   "bounds": [
+    171.53675842285156,
+    359.1351318359375,
+    817.2069091796875,
+    990.9649658203125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 200,
+   "id": "6",
+   "label": "both link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    130.671875,
+    281.84375,
+    1016.5625,
+    1129.9375
+   ],
+   "loaded": true,
+   "errors": [
+    "matrix",
+    "crop"
+   ]
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 200,
+   "id": "7",
+   "label": "plain control",
+   "href": null,
+   "hit": null,
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    178.625,
+    329.796875,
+    1168.328125,
+    1281.703125
+   ],
+   "loaded": true,
+   "errors": []
+  },
+  {
+   "engine": "go",
+   "width": 768,
+   "zoom": 200,
+   "id": "8",
+   "label": "plain link",
+   "href": "https://example.org/",
+   "hit": "https://example.org/",
+   "crop": null,
+   "matrix": [
+    1,
+    0,
+    0,
+    1
+   ],
+   "size": [
+    151.172,
+    113.375
+   ],
+   "bounds": [
+    137.765625,
+    288.9375,
+    1320.09375,
+    1433.46875
+   ],
+   "loaded": true,
+   "errors": []
+  }
+ ]
+}

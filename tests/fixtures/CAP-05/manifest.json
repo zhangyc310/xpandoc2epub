@@ -1,0 +1,24 @@
+{
+  "id": "CAP-05",
+  "file": "wrong-engine-handshake.docx",
+  "variable": "input used when unpatched official WASM is paired with preserve request",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "handshake-run": {
+      "sourceObjectId": "handshake-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "WrongEngineHandshake",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    }
+  }
+}

@@ -1,0 +1,306 @@
+--- reader/before-preview-C11-js/EPUB/Text/ch001.xhtml
++++ reader/final-preview-C11-js/EPUB/Text/ch001.xhtml
+@@ -129 +129 @@
+-    info.textContent = '第 ' + ref.dataset.xpSection + ' 节';
++    info.textContent = ref.dataset.xpSection ? '第 ' + ref.dataset.xpSection + ' 节' : '';
+@@ -149 +149 @@
+-      if (e.pointerType === 'mouse' && !pinned) show(ref, note, false);
++      if (e.pointerType === 'mouse' && !small.matches && !pinned) show(ref, note, false);
+--- reader/before-preview-C11-js/EPUB/Text/notes.xhtml
++++ reader/final-preview-C11-js/EPUB/Text/notes.xhtml
+@@ -12,6 +12,6 @@
+-<li epub:type="footnote" id="fn-2"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第一页脚注一，编号应为</span><span class="docx-fmt-2865c26c" lang="en-US">①</span><span class="docx-fmt-a723b8c4">。</span> <a class="footnote-back" href="ch001.xhtml#fnref-2-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-3"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第一页脚注二，编号应为</span><span class="docx-fmt-2865c26c" lang="en-US">②</span><span class="docx-fmt-a723b8c4">。</span> <a class="footnote-back" href="ch001.xhtml#fnref-3-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-4"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第一页脚注三，编号应为</span><span class="docx-fmt-2865c26c" lang="en-US">③</span><span class="docx-fmt-a723b8c4">。</span> <a class="footnote-back" href="ch001.xhtml#fnref-4-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-5"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第二页脚注一，编号应重新从</span><span class="docx-fmt-2865c26c" lang="en-US">①</span><span class="docx-fmt-a723b8c4">开始。</span> <a class="footnote-back" href="ch001.xhtml#fnref-5-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-6"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第二页脚注二，编号应为</span><span class="docx-fmt-2865c26c" lang="en-US">②</span><span class="docx-fmt-a723b8c4">。</span> <a class="footnote-back" href="ch001.xhtml#fnref-6-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-7"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">这是一条很长的脚注，用来验证脚注在本页放不下时会续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；</span></p>
++<li epub:type="footnote" id="fn-2" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">①</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第一页脚注一，编号应为</span><span class="docx-fmt-2865c26c" lang="en-US">①</span><span class="docx-fmt-a723b8c4">。</span> <a class="footnote-back" href="ch001.xhtml#fnref-2-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-3" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">②</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第一页脚注二，编号应为</span><span class="docx-fmt-2865c26c" lang="en-US">②</span><span class="docx-fmt-a723b8c4">。</span> <a class="footnote-back" href="ch001.xhtml#fnref-3-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-4" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">③</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第一页脚注三，编号应为</span><span class="docx-fmt-2865c26c" lang="en-US">③</span><span class="docx-fmt-a723b8c4">。</span> <a class="footnote-back" href="ch001.xhtml#fnref-4-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-5" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">④</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第二页脚注一，编号应重新从</span><span class="docx-fmt-2865c26c" lang="en-US">①</span><span class="docx-fmt-a723b8c4">开始。</span> <a class="footnote-back" href="ch001.xhtml#fnref-5-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-6" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">⑤</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第二页脚注二，编号应为</span><span class="docx-fmt-2865c26c" lang="en-US">②</span><span class="docx-fmt-a723b8c4">。</span> <a class="footnote-back" href="ch001.xhtml#fnref-6-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-7" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">1</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">这是一条很长的脚注，用来验证脚注在本页放不下时会续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；</span></p>
+@@ -20,5 +20,5 @@
+-<li epub:type="footnote" id="fn-8"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第二页自己的脚注，编号为</span><span class="docx-fmt-2865c26c" lang="en-US"> 2</span><span class="docx-fmt-a723b8c4">，排在续排内容之后。</span> <a class="footnote-back" href="ch001.xhtml#fnref-8-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-9"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">分隔线以上为正文，以下为脚注。</span> <a class="footnote-back" href="ch001.xhtml#fnref-9-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-10"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">分隔线长度约为版心宽度的三分之一。</span> <a class="footnote-back" href="ch001.xhtml#fnref-10-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-11"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">续接分隔线与版心同宽。</span> <a class="footnote-back" href="ch001.xhtml#fnref-11-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-12"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">这条脚注较长，在本页放不下时续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注</span></p>
++<li epub:type="footnote" id="fn-8" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">2</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">第二页自己的脚注，编号为</span><span class="docx-fmt-2865c26c" lang="en-US"> 2</span><span class="docx-fmt-a723b8c4">，排在续排内容之后。</span> <a class="footnote-back" href="ch001.xhtml#fnref-8-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-9" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">1</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">分隔线以上为正文，以下为脚注。</span> <a class="footnote-back" href="ch001.xhtml#fnref-9-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-10" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">2</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">分隔线长度约为版心宽度的三分之一。</span> <a class="footnote-back" href="ch001.xhtml#fnref-10-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-11" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">3</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">续接分隔线与版心同宽。</span> <a class="footnote-back" href="ch001.xhtml#fnref-11-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-12" style="list-style-type:none"><p class="docx-sized docx-paragraph-sized docx-fmt-883a34ac"><span class="footnote-label">4</span> <span class="docx-fmt-2865c26c" lang="en-US"> </span><span class="docx-fmt-a723b8c4">这条脚注较长，在本页放不下时续排到下一页。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注</span></p>
+--- reader/before-preview-C11-go/EPUB/text/ch001.xhtml
++++ reader/final-preview-C11-go/EPUB/text/ch001.xhtml
+@@ -28 +28 @@
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">第一页的第一处引用</span><a href="ch001.xhtml#xp-footnote-1" id="xp-ref-1" class="xp-note-ref" role="doc-noteref" aria-label="脚注①" data-xp-section="1" epub:type="noteref" data-xp-kind="footnote">①</a><span class="docx-normalized-run docx-s-3ba2af0a">，第二处引用</span><a href="ch001.xhtml#xp-footnote-2" id="xp-ref-2" class="xp-note-ref" role="doc-noteref" aria-label="脚注②" data-xp-section="1" epub:type="noteref" data-xp-kind="footnote">②</a><span class="docx-normalized-run docx-s-3ba2af0a">，第三处引用</span><a href="ch001.xhtml#xp-footnote-3" id="xp-ref-3" class="xp-note-ref" role="doc-noteref" aria-label="脚注③" data-xp-section="1" epub:type="noteref" data-xp-kind="footnote">③</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面</span></p>
++<p><span class="docx-normalized-run docx-s-3ba2af0a">第一页的第一处引用</span><a href="ch001.xhtml#xp-footnote-1" id="xp-ref-1" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="1" data-xp-kind="footnote" aria-label="脚注①">①</a><span class="docx-normalized-run docx-s-3ba2af0a">，第二处引用</span><a href="ch001.xhtml#xp-footnote-2" id="xp-ref-2" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="1" data-xp-kind="footnote" aria-label="脚注②">②</a><span class="docx-normalized-run docx-s-3ba2af0a">，第三处引用</span><a href="ch001.xhtml#xp-footnote-3" id="xp-ref-3" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="1" data-xp-kind="footnote" aria-label="脚注③">③</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面</span></p>
+@@ -37,3 +37,3 @@
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">第二页的引用</span><a href="ch001.xhtml#xp-footnote-4" id="xp-ref-4" class="xp-note-ref" role="doc-noteref" aria-label="脚注④" data-xp-section="1" epub:type="noteref" data-xp-kind="footnote">④</a><span class="docx-normalized-run docx-s-3ba2af0a">与另一处引用</span><a href="ch001.xhtml#xp-footnote-5" id="xp-ref-5" class="xp-note-ref" role="doc-noteref" aria-label="脚注⑤" data-xp-section="1" epub:type="noteref" data-xp-kind="footnote">⑤</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段</span></p>
+-</div>
+-<div class="xp-notes" aria-label="脚注" role="group" epub:type="footnotes">
++<p><span class="docx-normalized-run docx-s-3ba2af0a">第二页的引用</span><a href="ch001.xhtml#xp-footnote-4" id="xp-ref-4" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="1" data-xp-kind="footnote" aria-label="脚注④">④</a><span class="docx-normalized-run docx-s-3ba2af0a">与另一处引用</span><a href="ch001.xhtml#xp-footnote-5" id="xp-ref-5" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="1" data-xp-kind="footnote" aria-label="脚注⑤">⑤</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段</span></p>
++</div>
++<div class="xp-notes" epub:type="footnotes" role="group" aria-label="脚注">
+@@ -41,14 +41,14 @@
+-<div id="xp-footnote-1" class="xp-note xp-footnote" aria-label="脚注①" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">①</span> <span class="docx-normalized-run docx-s-dc115b51">第一页脚注一，编号应为</span><span class="docx-normalized-run docx-s-1be0c87e">①</span><span class="docx-normalized-run docx-s-dc115b51">。</span> <a href="ch001.xhtml#xp-ref-1" class="xp-note-back" aria-label="返回正文 脚注①" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-footnote-2" class="xp-note xp-footnote" aria-label="脚注②" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">②</span> <span class="docx-normalized-run docx-s-dc115b51">第一页脚注二，编号应为</span><span class="docx-normalized-run docx-s-1be0c87e">②</span><span class="docx-normalized-run docx-s-dc115b51">。</span> <a href="ch001.xhtml#xp-ref-2" class="xp-note-back" aria-label="返回正文 脚注②" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-footnote-3" class="xp-note xp-footnote" aria-label="脚注③" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">③</span> <span class="docx-normalized-run docx-s-dc115b51">第一页脚注三，编号应为</span><span class="docx-normalized-run docx-s-1be0c87e">③</span><span class="docx-normalized-run docx-s-dc115b51">。</span> <a href="ch001.xhtml#xp-ref-3" class="xp-note-back" aria-label="返回正文 脚注③" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-footnote-4" class="xp-note xp-footnote" aria-label="脚注④" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">④</span> <span class="docx-normalized-run docx-s-dc115b51">第二页脚注一，编号应重新从</span><span class="docx-normalized-run docx-s-1be0c87e">①</span><span class="docx-normalized-run docx-s-dc115b51">开始。</span> <a href="ch001.xhtml#xp-ref-4" class="xp-note-back" aria-label="返回正文 脚注④" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-footnote-5" class="xp-note xp-footnote" aria-label="脚注⑤" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">⑤</span> <span class="docx-normalized-run docx-s-dc115b51">第二页脚注二，编号应为</span><span class="docx-normalized-run docx-s-1be0c87e">②</span><span class="docx-normalized-run docx-s-dc115b51">。</span> <a href="ch001.xhtml#xp-ref-5" class="xp-note-back" aria-label="返回正文 脚注⑤" role="doc-backlink">返回正文</a></p>
++<div id="xp-footnote-1" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注①">
++<p><span class="xp-note-label">①</span> <span class="docx-normalized-run docx-s-dc115b51">第一页脚注一，编号应为</span><span class="docx-normalized-run docx-s-1be0c87e">①</span><span class="docx-normalized-run docx-s-dc115b51">。</span> <a href="ch001.xhtml#xp-ref-1" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注①">返回正文</a></p>
++</div>
++<div id="xp-footnote-2" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注②">
++<p><span class="xp-note-label">②</span> <span class="docx-normalized-run docx-s-dc115b51">第一页脚注二，编号应为</span><span class="docx-normalized-run docx-s-1be0c87e">②</span><span class="docx-normalized-run docx-s-dc115b51">。</span> <a href="ch001.xhtml#xp-ref-2" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注②">返回正文</a></p>
++</div>
++<div id="xp-footnote-3" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注③">
++<p><span class="xp-note-label">③</span> <span class="docx-normalized-run docx-s-dc115b51">第一页脚注三，编号应为</span><span class="docx-normalized-run docx-s-1be0c87e">③</span><span class="docx-normalized-run docx-s-dc115b51">。</span> <a href="ch001.xhtml#xp-ref-3" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注③">返回正文</a></p>
++</div>
++<div id="xp-footnote-4" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注④">
++<p><span class="xp-note-label">④</span> <span class="docx-normalized-run docx-s-dc115b51">第二页脚注一，编号应重新从</span><span class="docx-normalized-run docx-s-1be0c87e">①</span><span class="docx-normalized-run docx-s-dc115b51">开始。</span> <a href="ch001.xhtml#xp-ref-4" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注④">返回正文</a></p>
++</div>
++<div id="xp-footnote-5" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注⑤">
++<p><span class="xp-note-label">⑤</span> <span class="docx-normalized-run docx-s-dc115b51">第二页脚注二，编号应为</span><span class="docx-normalized-run docx-s-1be0c87e">②</span><span class="docx-normalized-run docx-s-dc115b51">。</span> <a href="ch001.xhtml#xp-ref-5" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注⑤">返回正文</a></p>
+@@ -70,9 +70,9 @@
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">长脚注的引用位于本段</span><a href="ch001.xhtml#xp-footnote-6" id="xp-ref-6" class="xp-note-ref" role="doc-noteref" aria-label="脚注1" data-xp-section="2" epub:type="noteref" data-xp-kind="footnote">1</a><span class="docx-normalized-run docx-s-3ba2af0a">，其后强制分页。</span></p>
+-</div>
+-<div class="docx-alignment docx-s-37bd5b47">
+-
+-</div>
+-<div class="docx-alignment docx-s-37bd5b47">
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">第二页正文。页面底部应先出现续接分隔线，再接上一页未排完的脚注内容，最后是本页自己的脚注</span><a href="ch001.xhtml#xp-footnote-7" id="xp-ref-7" class="xp-note-ref" role="doc-noteref" aria-label="脚注2" data-xp-section="2" epub:type="noteref" data-xp-kind="footnote">2</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎</span></p>
+-</div>
+-<div class="xp-notes" aria-label="脚注" role="group" epub:type="footnotes">
++<p><span class="docx-normalized-run docx-s-3ba2af0a">长脚注的引用位于本段</span><a href="ch001.xhtml#xp-footnote-6" id="xp-ref-6" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="2" data-xp-kind="footnote" aria-label="脚注1">1</a><span class="docx-normalized-run docx-s-3ba2af0a">，其后强制分页。</span></p>
++</div>
++<div class="docx-alignment docx-s-37bd5b47">
++
++</div>
++<div class="docx-alignment docx-s-37bd5b47">
++<p><span class="docx-normalized-run docx-s-3ba2af0a">第二页正文。页面底部应先出现续接分隔线，再接上一页未排完的脚注内容，最后是本页自己的脚注</span><a href="ch001.xhtml#xp-footnote-7" id="xp-ref-7" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="2" data-xp-kind="footnote" aria-label="脚注2">2</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎</span></p>
++</div>
++<div class="xp-notes" epub:type="footnotes" role="group" aria-label="脚注">
+@@ -80 +80 @@
+-<div id="xp-footnote-6" class="xp-note xp-footnote" aria-label="脚注1" role="doc-footnote" epub:type="footnote">
++<div id="xp-footnote-6" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注1">
+@@ -83,4 +83,4 @@
+-<p><span class="docx-normalized-run docx-s-dc115b51">长脚注到此结束。</span> <a href="ch001.xhtml#xp-ref-6" class="xp-note-back" aria-label="返回正文 脚注1" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-footnote-7" class="xp-note xp-footnote" aria-label="脚注2" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">2</span> <span class="docx-normalized-run docx-s-dc115b51">第二页自己的脚注，编号为</span> <span class="docx-normalized-run docx-s-1be0c87e">2</span><span class="docx-normalized-run docx-s-dc115b51">，排在续排内容之后。</span> <a href="ch001.xhtml#xp-ref-7" class="xp-note-back" aria-label="返回正文 脚注2" role="doc-backlink">返回正文</a></p>
++<p><span class="docx-normalized-run docx-s-dc115b51">长脚注到此结束。</span> <a href="ch001.xhtml#xp-ref-6" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注1">返回正文</a></p>
++</div>
++<div id="xp-footnote-7" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注2">
++<p><span class="xp-note-label">2</span> <span class="docx-normalized-run docx-s-dc115b51">第二页自己的脚注，编号为</span> <span class="docx-normalized-run docx-s-1be0c87e">2</span><span class="docx-normalized-run docx-s-dc115b51">，排在续排内容之后。</span> <a href="ch001.xhtml#xp-ref-7" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注2">返回正文</a></p>
+@@ -99 +99 @@
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">第一处尾注引用</span><a href="ch001.xhtml#xp-endnote-8" id="xp-ref-8" class="xp-note-ref xp-roman" role="doc-noteref" aria-label="尾注i" data-xp-section="3" epub:type="noteref" data-xp-kind="endnote">i</a><span class="docx-normalized-run docx-s-3ba2af0a">，第二处尾注引用</span><a href="ch001.xhtml#xp-endnote-9" id="xp-ref-9" class="xp-note-ref xp-roman" role="doc-noteref" aria-label="尾注ii" data-xp-section="3" epub:type="noteref" data-xp-kind="endnote">ii</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面</span></p>
++<p><span class="docx-normalized-run docx-s-3ba2af0a">第一处尾注引用</span><a href="ch001.xhtml#xp-endnote-8" id="xp-ref-8" class="xp-note-ref xp-roman" epub:type="noteref" role="doc-noteref" data-xp-section="3" data-xp-kind="endnote" aria-label="尾注i">i</a><span class="docx-normalized-run docx-s-3ba2af0a">，第二处尾注引用</span><a href="ch001.xhtml#xp-endnote-9" id="xp-ref-9" class="xp-note-ref xp-roman" epub:type="noteref" role="doc-noteref" data-xp-section="3" data-xp-kind="endnote" aria-label="尾注ii">ii</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面</span></p>
+@@ -104 +104 @@
+-<div class="xp-notes" aria-label="尾注" role="doc-endnotes" epub:type="endnotes">
++<div class="xp-notes" epub:type="endnotes" role="doc-endnotes" aria-label="尾注">
+@@ -107,5 +107,5 @@
+-<div id="xp-endnote-8" class="xp-note xp-endnote" aria-label="尾注i" role="listitem">
+-<p><span class="xp-note-label">i</span> <span class="docx-normalized-run docx-s-3ba2af0a">本节尾注一，编号为小写罗马数字</span> <span class="docx-normalized-run docx-s-505d1db4" lang="en-US">i</span><span class="docx-normalized-run docx-s-3ba2af0a">。</span> <a href="ch001.xhtml#xp-ref-8" class="xp-note-back" aria-label="返回正文 尾注i" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-endnote-9" class="xp-note xp-endnote" aria-label="尾注ii" role="listitem">
+-<p><span class="xp-note-label">ii</span> <span class="docx-normalized-run docx-s-3ba2af0a">本节尾注二，编号为</span> <span class="docx-normalized-run docx-s-505d1db4" lang="en-US">ii</span><span class="docx-normalized-run docx-s-3ba2af0a">。</span> <a href="ch001.xhtml#xp-ref-9" class="xp-note-back" aria-label="返回正文 尾注ii" role="doc-backlink">返回正文</a></p>
++<div id="xp-endnote-8" class="xp-note xp-endnote" role="listitem" aria-label="尾注i">
++<p><span class="xp-note-label">i</span> <span class="docx-normalized-run docx-s-3ba2af0a">本节尾注一，编号为小写罗马数字</span> <span class="docx-normalized-run docx-s-505d1db4" lang="en-US">i</span><span class="docx-normalized-run docx-s-3ba2af0a">。</span> <a href="ch001.xhtml#xp-ref-8" class="xp-note-back" role="doc-backlink" aria-label="返回正文 尾注i">返回正文</a></p>
++</div>
++<div id="xp-endnote-9" class="xp-note xp-endnote" role="listitem" aria-label="尾注ii">
++<p><span class="xp-note-label">ii</span> <span class="docx-normalized-run docx-s-3ba2af0a">本节尾注二，编号为</span> <span class="docx-normalized-run docx-s-505d1db4" lang="en-US">ii</span><span class="docx-normalized-run docx-s-3ba2af0a">。</span> <a href="ch001.xhtml#xp-ref-9" class="xp-note-back" role="doc-backlink" aria-label="返回正文 尾注ii">返回正文</a></p>
+@@ -125,12 +125,12 @@
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">短脚注一</span><a href="ch001.xhtml#xp-footnote-10" id="xp-ref-10" class="xp-note-ref" role="doc-noteref" aria-label="脚注1" data-xp-section="4" epub:type="noteref" data-xp-kind="footnote">1</a><span class="docx-normalized-run docx-s-3ba2af0a">，短脚注二</span><a href="ch001.xhtml#xp-footnote-11" id="xp-ref-11" class="xp-note-ref" role="doc-noteref" aria-label="脚注2" data-xp-section="4" epub:type="noteref" data-xp-kind="footnote">2</a><span class="docx-normalized-run docx-s-3ba2af0a">，短脚注三</span><a href="ch001.xhtml#xp-footnote-12" id="xp-ref-12" class="xp-note-ref" role="doc-noteref" aria-label="脚注3" data-xp-section="4" epub:type="noteref" data-xp-kind="footnote">3</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，</span><span class="docx-normalized-run docx-s-3ba2af0a">正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎</span><span class="docx-normalized-run docx-s-3ba2af0a">需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时</span></p>
+-</div>
+-<div class="docx-alignment docx-s-37bd5b47">
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">较长脚注的引用</span><a href="ch001.xhtml#xp-footnote-13" id="xp-ref-13" class="xp-note-ref" role="doc-noteref" aria-label="脚注4" data-xp-section="4" epub:type="noteref" data-xp-kind="footnote">4</a><span class="docx-normalized-run docx-s-3ba2af0a">，其后强制分页。</span></p>
+-</div>
+-<div class="docx-alignment docx-s-37bd5b47">
+-
+-</div>
+-<div class="docx-alignment docx-s-37bd5b47">
+-<p><span class="docx-normalized-run docx-s-3ba2af0a">第二页正文。本节还有一条尾注</span><a href="ch001.xhtml#xp-endnote-14" id="xp-ref-14" class="xp-note-ref xp-roman" role="doc-noteref" aria-label="尾注iii" data-xp-section="4" epub:type="noteref" data-xp-kind="endnote">iii</a><span class="docx-normalized-run docx-s-3ba2af0a">，它出现在全文末尾。</span></p>
+-</div>
+-<div class="xp-notes" aria-label="脚注" role="group" epub:type="footnotes">
++<p><span class="docx-normalized-run docx-s-3ba2af0a">短脚注一</span><a href="ch001.xhtml#xp-footnote-10" id="xp-ref-10" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="4" data-xp-kind="footnote" aria-label="脚注1">1</a><span class="docx-normalized-run docx-s-3ba2af0a">，短脚注二</span><a href="ch001.xhtml#xp-footnote-11" id="xp-ref-11" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="4" data-xp-kind="footnote" aria-label="脚注2">2</a><span class="docx-normalized-run docx-s-3ba2af0a">，短脚注三</span><a href="ch001.xhtml#xp-footnote-12" id="xp-ref-12" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="4" data-xp-kind="footnote" aria-label="脚注3">3</a><span class="docx-normalized-run docx-s-3ba2af0a">。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，</span><span class="docx-normalized-run docx-s-3ba2af0a">正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎</span><span class="docx-normalized-run docx-s-3ba2af0a">需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时</span></p>
++</div>
++<div class="docx-alignment docx-s-37bd5b47">
++<p><span class="docx-normalized-run docx-s-3ba2af0a">较长脚注的引用</span><a href="ch001.xhtml#xp-footnote-13" id="xp-ref-13" class="xp-note-ref" epub:type="noteref" role="doc-noteref" data-xp-section="4" data-xp-kind="footnote" aria-label="脚注4">4</a><span class="docx-normalized-run docx-s-3ba2af0a">，其后强制分页。</span></p>
++</div>
++<div class="docx-alignment docx-s-37bd5b47">
++
++</div>
++<div class="docx-alignment docx-s-37bd5b47">
++<p><span class="docx-normalized-run docx-s-3ba2af0a">第二页正文。本节还有一条尾注</span><a href="ch001.xhtml#xp-endnote-14" id="xp-ref-14" class="xp-note-ref xp-roman" epub:type="noteref" role="doc-noteref" data-xp-section="4" data-xp-kind="endnote" aria-label="尾注iii">iii</a><span class="docx-normalized-run docx-s-3ba2af0a">，它出现在全文末尾。</span></p>
++</div>
++<div class="xp-notes" epub:type="footnotes" role="group" aria-label="脚注">
+@@ -138,10 +138,10 @@
+-<div id="xp-footnote-10" class="xp-note xp-footnote" aria-label="脚注1" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">1</span> <span class="docx-normalized-run docx-s-dc115b51">分隔线以上为正文，以下为脚注。</span> <a href="ch001.xhtml#xp-ref-10" class="xp-note-back" aria-label="返回正文 脚注1" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-footnote-11" class="xp-note xp-footnote" aria-label="脚注2" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">2</span> <span class="docx-normalized-run docx-s-dc115b51">分隔线长度约为版心宽度的三分之一。</span> <a href="ch001.xhtml#xp-ref-11" class="xp-note-back" aria-label="返回正文 脚注2" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-footnote-12" class="xp-note xp-footnote" aria-label="脚注3" role="doc-footnote" epub:type="footnote">
+-<p><span class="xp-note-label">3</span> <span class="docx-normalized-run docx-s-dc115b51">续接分隔线与版心同宽。</span> <a href="ch001.xhtml#xp-ref-12" class="xp-note-back" aria-label="返回正文 脚注3" role="doc-backlink">返回正文</a></p>
+-</div>
+-<div id="xp-footnote-13" class="xp-note xp-footnote" aria-label="脚注4" role="doc-footnote" epub:type="footnote">
++<div id="xp-footnote-10" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注1">
++<p><span class="xp-note-label">1</span> <span class="docx-normalized-run docx-s-dc115b51">分隔线以上为正文，以下为脚注。</span> <a href="ch001.xhtml#xp-ref-10" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注1">返回正文</a></p>
++</div>
++<div id="xp-footnote-11" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注2">
++<p><span class="xp-note-label">2</span> <span class="docx-normalized-run docx-s-dc115b51">分隔线长度约为版心宽度的三分之一。</span> <a href="ch001.xhtml#xp-ref-11" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注2">返回正文</a></p>
++</div>
++<div id="xp-footnote-12" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注3">
++<p><span class="xp-note-label">3</span> <span class="docx-normalized-run docx-s-dc115b51">续接分隔线与版心同宽。</span> <a href="ch001.xhtml#xp-ref-12" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注3">返回正文</a></p>
++</div>
++<div id="xp-footnote-13" class="xp-note xp-footnote" role="doc-footnote" epub:type="footnote" aria-label="脚注4">
+@@ -149,4 +149,4 @@
+-<p><span class="docx-normalized-run docx-s-dc115b51">续排段落：位于下一页脚注区，上方是续接分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用</span> <a href="ch001.xhtml#xp-ref-13" class="xp-note-back" aria-label="返回正文 脚注4" role="doc-backlink">返回正文</a></p>
+-</div>
+-</div>
+-<div class="xp-notes" aria-label="尾注" role="doc-endnotes" epub:type="endnotes">
++<p><span class="docx-normalized-run docx-s-dc115b51">续排段落：位于下一页脚注区，上方是续接分隔线。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用</span> <a href="ch001.xhtml#xp-ref-13" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注4">返回正文</a></p>
++</div>
++</div>
++<div class="xp-notes" epub:type="endnotes" role="doc-endnotes" aria-label="尾注">
+@@ -155,2 +155,2 @@
+-<div id="xp-endnote-14" class="xp-note xp-endnote" aria-label="尾注iii" role="listitem">
+-<p><span class="xp-note-label">iii</span> <span class="docx-normalized-run docx-s-3ba2af0a">全文最后一节的尾注，位于文档末尾，编号为</span> <span class="docx-normalized-run docx-s-505d1db4" lang="en-US">iii</span><span class="docx-normalized-run docx-s-3ba2af0a">。</span> <a href="ch001.xhtml#xp-ref-14" class="xp-note-back" aria-label="返回正文 尾注iii" role="doc-backlink">返回正文</a></p>
++<div id="xp-endnote-14" class="xp-note xp-endnote" role="listitem" aria-label="尾注iii">
++<p><span class="xp-note-label">iii</span> <span class="docx-normalized-run docx-s-3ba2af0a">全文最后一节的尾注，位于文档末尾，编号为</span> <span class="docx-normalized-run docx-s-505d1db4" lang="en-US">iii</span><span class="docx-normalized-run docx-s-3ba2af0a">。</span> <a href="ch001.xhtml#xp-ref-14" class="xp-note-back" role="doc-backlink" aria-label="返回正文 尾注iii">返回正文</a></p>
+@@ -249 +249,5 @@
+-    const note = document.getElementById(decodeURIComponent(ref.hash.slice(1)));
++    let note = document.getElementById(decodeURIComponent(ref.hash.slice(1)));
++    if (!note && ref.dataset.xpPreview) {
++      note = element('div','xp-note');
++      note.append(element('p','',ref.dataset.xpPreview));
++    }
+--- reader/before-preview-Notes-js/EPUB/Text/ch001.xhtml
++++ reader/final-preview-Notes-js/EPUB/Text/ch001.xhtml
+@@ -13,2 +13,2 @@
+-<p><span class="docx-fmt-1ee4d916">符号</span><sup><a class="footnote-ref xp-note-ref" data-xp-kind="footnote" data-xp-preview="※footnote8注体" epub:type="noteref" href="notes.xhtml#fn-8" id="fnref-8-1" role="doc-noteref">二</a></sup><span class="docx-fmt-bf33e18a">※</span></p>
+-<p><span class="docx-fmt-1ee4d916">再引</span><sup><a class="footnote-ref xp-note-ref" data-xp-kind="footnote" data-xp-preview="footnote7注体" epub:type="noteref" href="notes.xhtml#fn-7" id="fnref-7-2" role="doc-noteref">三</a></sup></p>
++<p><span class="docx-fmt-1ee4d916">符号</span><sup><a class="footnote-ref xp-note-ref" data-xp-kind="footnote" data-xp-preview="footnote8注体" epub:type="noteref" href="notes.xhtml#fn-8" id="fnref-8-1" role="doc-noteref">※</a></sup></p>
++<p><span class="docx-fmt-1ee4d916">再引</span><sup><a class="footnote-ref xp-note-ref" data-xp-kind="footnote" data-xp-preview="footnote7注体" epub:type="noteref" href="notes.xhtml#fn-7-ref-3" id="fnref-7-ref-3-1" role="doc-noteref">二</a></sup></p>
+@@ -94 +94 @@
+-    info.textContent = '第 ' + ref.dataset.xpSection + ' 节';
++    info.textContent = ref.dataset.xpSection ? '第 ' + ref.dataset.xpSection + ' 节' : '';
+@@ -114 +114 @@
+-      if (e.pointerType === 'mouse' && !pinned) show(ref, note, false);
++      if (e.pointerType === 'mouse' && !small.matches && !pinned) show(ref, note, false);
+--- reader/before-preview-Notes-js/EPUB/Text/ch002.xhtml
++++ reader/final-preview-Notes-js/EPUB/Text/ch002.xhtml
+@@ -13 +13 @@
+-<p><svg class="docx-drawing-svg docx-drw-s-68e298d8" height="46pt" viewBox="-3 -3 146 46" width="146pt" xmlns="http://www.w3.org/2000/svg"><path d="M 0,0 L 140,0 L 140,40 L 0,40 Z" fill="#FFFFFF" stroke="none" stroke-linejoin="round" stroke-width="1" /></svg></p>
++<p><span class="docx-fmt-1ee4d916">框内</span><sup><a class="footnote-ref xp-note-ref" data-xp-kind="footnote" data-xp-preview="footnote10注体" epub:type="noteref" href="notes.xhtml#fn-10" id="fnref-10-1" role="doc-noteref">B</a></sup></p>
+@@ -92 +92 @@
+-    info.textContent = '第 ' + ref.dataset.xpSection + ' 节';
++    info.textContent = ref.dataset.xpSection ? '第 ' + ref.dataset.xpSection + ' 节' : '';
+@@ -112 +112 @@
+-      if (e.pointerType === 'mouse' && !pinned) show(ref, note, false);
++      if (e.pointerType === 'mouse' && !small.matches && !pinned) show(ref, note, false);
+--- reader/before-preview-Notes-js/EPUB/Text/notes.xhtml
++++ reader/final-preview-Notes-js/EPUB/Text/notes.xhtml
+@@ -12,3 +12,4 @@
+-<li epub:type="footnote" id="fn-7"><p><span class="docx-fmt-bf33e18a">footnote7</span><span class="docx-fmt-1ee4d916">注体</span> <a class="footnote-back" href="ch001.xhtml#fnref-7-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-8"><p><span class="docx-fmt-bf33e18a">※</span><span class="docx-fmt-bf33e18a">footnote8</span><span class="docx-fmt-1ee4d916">注体</span> <a class="footnote-back" href="ch001.xhtml#fnref-8-1" role="doc-backlink">↩</a></p></li>
+-<li epub:type="footnote" id="fn-9"><p><span class="docx-fmt-bf33e18a">footnote9</span><span class="docx-fmt-1ee4d916">注体</span><a href="https://example.org/"><span class="docx-fmt-1ee4d916">链接</span></a><span class="docx-math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></span><img alt="图例" class="docx-drw-s-a227ae58" height="32" src="../Media/media_1.png" width="32" /></p>
++<li epub:type="footnote" id="fn-7" style="list-style-type:none"><p><span class="footnote-label">一</span> <span class="docx-fmt-bf33e18a">footnote7</span><span class="docx-fmt-1ee4d916">注体</span> <a class="footnote-back" href="ch001.xhtml#fnref-7-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-8" style="list-style-type:none"><p><span class="footnote-label">※</span> <span class="docx-fmt-bf33e18a">footnote8</span><span class="docx-fmt-1ee4d916">注体</span> <a class="footnote-back" href="ch001.xhtml#fnref-8-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-7-ref-3" style="list-style-type:none"><p><span class="footnote-label">二</span> <span class="docx-fmt-bf33e18a">footnote7</span><span class="docx-fmt-1ee4d916">注体</span> <a class="footnote-back" href="ch001.xhtml#fnref-7-ref-3-1" role="doc-backlink">↩</a></p></li>
++<li epub:type="footnote" id="fn-9" style="list-style-type:none"><p><span class="footnote-label">A</span> <span class="docx-fmt-bf33e18a">footnote9</span><span class="docx-fmt-1ee4d916">注体</span><a href="https://example.org/"><span class="docx-fmt-1ee4d916">链接</span></a><span class="docx-math-inline"><math xmlns="http://www.w3.org/1998/Math/MathML" display="inline"><semantics><mi>x</mi><annotation encoding="application/x-tex">x</annotation></semantics></math></span><img alt="图例" class="docx-drw-s-a227ae58" height="32" src="../Media/media_1.png" width="32" /></p>
+@@ -17 +18 @@
+-<li epub:type="footnote" id="fn-10"><p><span class="docx-fmt-bf33e18a">footnote10</span><span class="docx-fmt-1ee4d916">注体</span></p></li>
++<li epub:type="footnote" id="fn-10" style="list-style-type:none"><p><span class="footnote-label">B</span> <span class="docx-fmt-bf33e18a">footnote10</span><span class="docx-fmt-1ee4d916">注体</span> <a class="footnote-back" href="ch002.xhtml#fnref-10-1" role="doc-backlink">↩</a></p></li>
+--- reader/before-preview-Notes-go/EPUB/text/ch001.xhtml
++++ reader/final-preview-Notes-go/EPUB/text/ch001.xhtml
+@@ -18,5 +18,5 @@
+-<p><span class="docx-normalized-run docx-s-6e277ef0">初引</span><a href="ch001.xhtml#xp-footnote-1" id="xp-ref-1" class="xp-note-ref" epub:type="noteref" aria-label="脚注一" role="doc-noteref" data-xp-kind="footnote" data-xp-section="1">一</a></p>
+-<p><span class="docx-normalized-run docx-s-6e277ef0">符号</span><a href="ch001.xhtml#xp-footnote-2" id="xp-ref-2" class="xp-note-ref" epub:type="noteref" aria-label="脚注二" role="doc-noteref" data-xp-kind="footnote" data-xp-section="1">二</a></p>
+-<p><span class="docx-normalized-run docx-s-6e277ef0">再引</span><a href="ch001.xhtml#xp-footnote-3" id="xp-ref-3" class="xp-note-ref" epub:type="noteref" aria-label="脚注三" role="doc-noteref" data-xp-kind="footnote" data-xp-section="1">三</a></p>
+-<p><span class="docx-normalized-run docx-s-6e277ef0">尾甲</span><a href="ch002.xhtml#xp-endnote-4" id="xp-ref-4" class="xp-note-ref xp-roman" epub:type="noteref" aria-label="尾注I" role="doc-noteref" data-xp-kind="endnote" data-xp-section="1">I</a></p>
+-<div class="xp-notes" aria-label="脚注" role="group" epub:type="footnotes">
++<p><span class="docx-normalized-run docx-s-6e277ef0">初引</span><a href="ch001.xhtml#xp-footnote-1" id="xp-ref-1" class="xp-note-ref" data-xp-section="1" role="doc-noteref" data-xp-kind="footnote" epub:type="noteref" aria-label="脚注一">一</a></p>
++<p><span class="docx-normalized-run docx-s-6e277ef0">符号</span><a href="ch001.xhtml#xp-footnote-2" id="xp-ref-2" class="xp-note-ref" data-xp-section="1" role="doc-noteref" data-xp-kind="footnote" epub:type="noteref" aria-label="脚注※">※</a></p>
++<p><span class="docx-normalized-run docx-s-6e277ef0">再引</span><a href="ch001.xhtml#xp-footnote-3" id="xp-ref-3" class="xp-note-ref" data-xp-section="1" role="doc-noteref" data-xp-kind="footnote" epub:type="noteref" aria-label="脚注二">二</a></p>
++<p><span class="docx-normalized-run docx-s-6e277ef0">尾甲</span><a href="ch002.xhtml#xp-endnote-4" id="xp-ref-4" class="xp-note-ref xp-roman" data-xp-preview="endnote7注体" data-xp-section="1" role="doc-noteref" data-xp-kind="endnote" epub:type="noteref" aria-label="尾注I">I</a></p>
++<div class="xp-notes" role="group" epub:type="footnotes" aria-label="脚注">
+@@ -24,2 +24,2 @@
+-<div id="xp-footnote-1" class="xp-note xp-footnote" aria-label="脚注一" epub:type="footnote" role="doc-footnote">
+-<p><span class="xp-note-label">一</span><span class="docx-normalized-run docx-s-4d2f0a2f">footnote7</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch001.xhtml#xp-ref-1" class="xp-note-back" aria-label="返回正文 脚注一" role="doc-backlink">返回正文</a></p>
++<div id="xp-footnote-1" class="xp-note xp-footnote" epub:type="footnote" role="doc-footnote" aria-label="脚注一">
++<p><span class="xp-note-label">一</span><span class="docx-normalized-run docx-s-4d2f0a2f">footnote7</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch001.xhtml#xp-ref-1" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注一">返回正文</a></p>
+@@ -27,2 +27,2 @@
+-<div id="xp-footnote-2" class="xp-note xp-footnote" aria-label="脚注二" epub:type="footnote" role="doc-footnote">
+-<p><span class="xp-note-label">二</span><span class="docx-normalized-run docx-s-4d2f0a2f">※</span><span class="docx-normalized-run docx-s-4d2f0a2f">footnote8</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch001.xhtml#xp-ref-2" class="xp-note-back" aria-label="返回正文 脚注二" role="doc-backlink">返回正文</a></p>
++<div id="xp-footnote-2" class="xp-note xp-footnote" epub:type="footnote" role="doc-footnote" aria-label="脚注※">
++<p><span class="xp-note-label">※</span><span class="docx-normalized-run docx-s-4d2f0a2f">footnote8</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch001.xhtml#xp-ref-2" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注※">返回正文</a></p>
+@@ -30,2 +30,2 @@
+-<div id="xp-footnote-3" class="xp-note xp-footnote" aria-label="脚注三" epub:type="footnote" role="doc-footnote">
+-<p><span class="xp-note-label">三</span><span class="docx-normalized-run docx-s-4d2f0a2f">footnote7</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch001.xhtml#xp-ref-3" class="xp-note-back" aria-label="返回正文 脚注三" role="doc-backlink">返回正文</a></p>
++<div id="xp-footnote-3" class="xp-note xp-footnote" epub:type="footnote" role="doc-footnote" aria-label="脚注二">
++<p><span class="xp-note-label">二</span><span class="docx-normalized-run docx-s-4d2f0a2f">footnote7</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch001.xhtml#xp-ref-3" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注二">返回正文</a></p>
+@@ -123 +123,5 @@
+-    const note = document.getElementById(decodeURIComponent(ref.hash.slice(1)));
++    let note = document.getElementById(decodeURIComponent(ref.hash.slice(1)));
++    if (!note && ref.dataset.xpPreview) {
++      note = element('div','xp-note');
++      note.append(element('p','',ref.dataset.xpPreview));
++    }
+--- reader/before-preview-Notes-go/EPUB/text/ch002.xhtml
++++ reader/final-preview-Notes-go/EPUB/text/ch002.xhtml
+@@ -21 +21 @@
+-<td class="docx-s-96ba15dd"><p><span class="docx-normalized-run docx-s-6e277ef0">表内</span><a href="ch002.xhtml#xp-footnote-5" id="xp-ref-5" class="xp-note-ref" epub:type="noteref" aria-label="脚注A" role="doc-noteref" data-xp-kind="footnote" data-xp-section="2">A</a></p></td>
++<td class="docx-s-96ba15dd"><p><span class="docx-normalized-run docx-s-6e277ef0">表内</span><a href="ch002.xhtml#xp-footnote-5" id="xp-ref-5" class="xp-note-ref" data-xp-section="2" role="doc-noteref" data-xp-kind="footnote" epub:type="noteref" aria-label="脚注A">A</a></p></td>
+@@ -25,3 +25,3 @@
+-<p><span class="docx-drawing-wrap"><svg xmlns="http://www.w3.org/2000/svg" class="docx-drawing-svg" viewBox="-3 -3 146 46" style="width:146pt;height:auto;max-width:100%;display:inline-block;vertical-align:middle;margin:2pt 4pt;"><path d="M 0,0 L 140,0 L 140,40 L 0,40 Z" fill="#FFFFFF" stroke="none" stroke-width="1" stroke-linejoin="round" /></svg></span></p>
+-<p><span class="docx-normalized-run docx-s-6e277ef0">尾乙</span><a href="ch002.xhtml#xp-endnote-6" id="xp-ref-6" class="xp-note-ref xp-roman" epub:type="noteref" aria-label="尾注II" role="doc-noteref" data-xp-kind="endnote" data-xp-section="2">II</a></p>
+-<div class="xp-notes" aria-label="脚注" role="group" epub:type="footnotes">
++<p><span class="docx-normalized-run docx-s-6e277ef0">框内</span><a href="ch002.xhtml#xp-footnote-6" id="xp-ref-6" class="xp-note-ref" data-xp-section="2" role="doc-noteref" data-xp-kind="footnote" epub:type="noteref" aria-label="脚注B">B</a></p>
++<p><span class="docx-normalized-run docx-s-6e277ef0">尾乙</span><a href="ch002.xhtml#xp-endnote-7" id="xp-ref-7" class="xp-note-ref xp-roman" data-xp-preview="endnote8注体" data-xp-section="2" role="doc-noteref" data-xp-kind="endnote" epub:type="noteref" aria-label="尾注II">II</a></p>
++<div class="xp-notes" role="group" epub:type="footnotes" aria-label="脚注">
+@@ -29 +29 @@
+-<div id="xp-footnote-5" class="xp-note xp-footnote" aria-label="脚注A" epub:type="footnote" role="doc-footnote">
++<div id="xp-footnote-5" class="xp-note xp-footnote" epub:type="footnote" role="doc-footnote" aria-label="脚注A">
+@@ -31 +31,7 @@
+-<p><span class="docx-normalized-run docx-s-6e277ef0">列表项</span> <a href="ch002.xhtml#xp-ref-5" class="xp-note-back" aria-label="返回正文 脚注A" role="doc-backlink">返回正文</a></p>
++<ol type="1">
++<li><p><span class="docx-normalized-run docx-s-6e277ef0">列表项</span></p></li>
++</ol>
++<a href="ch002.xhtml#xp-ref-5" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注A">返回正文</a>
++</div>
++<div id="xp-footnote-6" class="xp-note xp-footnote" epub:type="footnote" role="doc-footnote" aria-label="脚注B">
++<p><span class="xp-note-label">B</span><span class="docx-normalized-run docx-s-4d2f0a2f">footnote10</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch002.xhtml#xp-ref-6" class="xp-note-back" role="doc-backlink" aria-label="返回正文 脚注B">返回正文</a></p>
+@@ -34 +40 @@
+-<div class="xp-notes" aria-label="尾注" role="doc-endnotes" epub:type="endnotes">
++<div class="xp-notes" role="doc-endnotes" epub:type="endnotes" aria-label="尾注">
+@@ -37,2 +43,2 @@
+-<div id="xp-endnote-4" class="xp-note xp-endnote" aria-label="尾注I" role="listitem">
+-<p><span class="xp-note-label">I</span><span class="docx-normalized-run docx-s-4d2f0a2f">endnote7</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch001.xhtml#xp-ref-4" class="xp-note-back" aria-label="返回正文 尾注I" role="doc-backlink">返回正文</a></p>
++<div id="xp-endnote-4" class="xp-note xp-endnote" role="listitem" aria-label="尾注I">
++<p><span class="xp-note-label">I</span><span class="docx-normalized-run docx-s-4d2f0a2f">endnote7</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch001.xhtml#xp-ref-4" class="xp-note-back" role="doc-backlink" aria-label="返回正文 尾注I">返回正文</a></p>
+@@ -40,2 +46,2 @@
+-<div id="xp-endnote-6" class="xp-note xp-endnote" aria-label="尾注II" role="listitem">
+-<p><span class="xp-note-label">II</span><span class="docx-normalized-run docx-s-4d2f0a2f">endnote8</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch002.xhtml#xp-ref-6" class="xp-note-back" aria-label="返回正文 尾注II" role="doc-backlink">返回正文</a></p>
++<div id="xp-endnote-7" class="xp-note xp-endnote" role="listitem" aria-label="尾注II">
++<p><span class="xp-note-label">II</span><span class="docx-normalized-run docx-s-4d2f0a2f">endnote8</span><span class="docx-normalized-run docx-s-6e277ef0">注体</span> <a href="ch002.xhtml#xp-ref-7" class="xp-note-back" role="doc-backlink" aria-label="返回正文 尾注II">返回正文</a></p>
+@@ -134 +140,5 @@
+-    const note = document.getElementById(decodeURIComponent(ref.hash.slice(1)));
++    let note = document.getElementById(decodeURIComponent(ref.hash.slice(1)));
++    if (!note && ref.dataset.xpPreview) {
++      note = element('div','xp-note');
++      note.append(element('p','',ref.dataset.xpPreview));
++    }

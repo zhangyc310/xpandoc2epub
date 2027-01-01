@@ -1,0 +1,22 @@
+{
+  "id": "REG-08",
+  "file": "legacy-ole-equation.docx",
+  "variable": "OLE equation embedding with no OMML; must not be claimed as OMML success",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "ole-caption": {
+      "sourceObjectId": "ole-caption",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "SeeLegacyEquation",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    }
+  }
+}

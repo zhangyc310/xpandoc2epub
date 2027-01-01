@@ -1,0 +1,37 @@
+.xp-preview {
+  --xp-paper: #fff;
+  --xp-ink: #262d30;
+  --xp-muted: #596e67;
+  --xp-accent: #006962;
+  --xp-line: #c4d7d0;
+  --xp-tint: #e1f1eb;
+  box-sizing: border-box; position: fixed; z-index: 2147483646;
+  width: min(25.6rem, calc(100vw - 24px)); padding: .9rem 1.25rem 0;
+  text-align: left; text-indent: 0; color: var(--xp-ink); background: var(--xp-paper);
+  border: 1px solid var(--xp-line); border-radius: 14px;
+  box-shadow: 0 10px 30px #1c30292b, 0 2px 6px #1c302909;
+  font: 500 1rem/1.5 sans-serif;
+}
+.xp-preview::before {
+  content: ""; position: absolute; left: var(--xp-tip); top: -9px;
+  width: 15px; height: 15px; transform: rotate(45deg);
+  border: solid var(--xp-line); border-width: 1px 0 0 1px; background: var(--xp-paper);
+}
+.xp-preview.xp-up::before { top: auto; bottom: -9px; transform: rotate(225deg); }
+.xp-cap, .xp-actions { display: flex; align-items: center; gap: .6em; color: var(--xp-accent); font-weight: 600; }
+.xp-badge { text-align: center; min-width: 1.8em; line-height: 1.8; border-radius: 8px; background: var(--xp-tint); }
+.xp-close { background: none; border: none; color: var(--xp-muted); cursor: pointer; margin-left: auto; font: 1.5rem/1.3 sans-serif; }
+.xp-copy { overflow: auto; overscroll-behavior: contain; overflow-wrap: anywhere; max-height: 32vh;
+  scrollbar-width: thin; scrollbar-color: var(--xp-line) transparent; margin: .7em 0 .9em; }
+.xp-copy p.xp-text { font: 1.15rem/1.8 'Songti SC', serif; text-align: justify; text-indent: 0; margin: 0; }
+.xp-copy p.xp-text + p.xp-text { margin-top: .6em; }
+.xp-actions { justify-content: space-between; border-top: 1px solid var(--xp-line); min-height: 3.1rem; font-size: .9rem; }
+.xp-info { color: var(--xp-muted); font-weight: normal; }
+a.xp-original { color: var(--xp-accent); text-decoration: none; white-space: nowrap; }
+@media (max-width: 600px) {
+  .xp-preview { left: 0; bottom: 0; width: 100%; border-radius: 22px 22px 0 0; padding: 1rem 1.3rem calc(.5rem + env(safe-area-inset-bottom, 0px)); }
+  .xp-preview::before { display: none; }
+}
+@media (prefers-color-scheme: dark) {
+  .xp-preview { --xp-paper:#182422; --xp-ink:#f3f6f5; --xp-muted:#bed1cb; --xp-accent:#91e4d4; --xp-line:#465d57; --xp-tint:#263e39; }
+}

@@ -1,0 +1,234 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "assets": {
+    "filters/docx-style.lua": "d0d1f8e6fbfda17ebb8ba703a0808713eb7ce57f5bc0d0aa742f3076cd154c2d",
+    "filters/east-asian.css": "d1ab3af6319714ca51c5d51070425c9c718875848e2e40cd22be219dec6e0f32",
+    "filters/lib/chart.lua": "2b23afe9dab0ee34c313b830f9576a2a4697f04bff49e5d0cfe50ccbc12698db",
+    "filters/lib/color.lua": "0ec2cdd4d550b23747ee96850f8911e0fd9de5dc016485088bf14c16de1de945",
+    "filters/lib/css.lua": "dac962bd42535c3a17b1d3b608b7ea3393dbfe110b98acdc52121ed8fff33794",
+    "filters/lib/diagnostics.lua": "6c4b4b468cbda607624ca2d51507f6e29d840ef0987f69430e34ad26bd730f7e",
+    "filters/lib/drawing.lua": "d96fb329796c98d2c057cb4da3e01ce181a1a952e269ecd036ae31d5fa275168",
+    "filters/lib/east-asian-width.lua": "621bf3770912bc29edc479a8aa8db9181f8c7720bcf25bcddc7de071c364075d",
+    "filters/lib/east-asian.lua": "43e8c8494dfb67fd670e9171edcc61c9396806a4ac79e1f5ac34bc2017ecb93e",
+    "filters/lib/fields.lua": "0098d25f40ca94d226e6813f78b29d5846290d6f2d3c8c54aa179e0e80184cd4",
+    "filters/lib/font.lua": "156f753887a047a42e94f7c514a5405dfe3d28808d45b3f936e2850f30f9c88a",
+    "filters/lib/notes.lua": "a079365a5a8faa4254efe1ed80243c6eecf66738a2a9eb6deff543bc634da368",
+    "filters/lib/numbering.lua": "e1d36dfb1fba1ad65153ba671cfc98f0380d2b2e5d94764b7cd8c3b8267aac13",
+    "filters/lib/para.lua": "8d74b72d46cb49e3a0c1325b74886d7920668ed32a1466f174be40b3aea7c49e",
+    "filters/lib/resolve.lua": "ee07941fe024bd4efe66f483770cbe9899201e8c434268c7409e5350ad83a4c4",
+    "filters/lib/schema.lua": "fa57f41d70c5d2a7cb7e0d6cf091a464a487c03236a4751d17476d1fd27eaa18",
+    "filters/lib/section.lua": "e3b5b87783eee31ed27b269784224fc03bff188f2db1905a98c1377ee54a4bcd",
+    "filters/lib/size.lua": "93b948c3d60131bcb091d08ee5b80649921a5b2da7ab22abd64420266c683d28",
+    "filters/lib/table.lua": "6e06e9dad0827fbbb3d44238d8fe31b70e9f4c6414b343c6ac70480ace43372d",
+    "filters/lib/theme.lua": "edf4735afdb9278c9e8350ba1ea6c9be7d07a8aeb6e869fff7798f4747558929",
+    "filters/notes-preview.css": "a67eaf0de32cf2d618ef773e2af0beade846fab8daaeaaf7fc5f55f568acd468",
+    "filters/notes.css": "b8573948c937365cee2f3208a9635227a12f1bf308a0860ff297c47aad6ad16f",
+    "filters/notes.js": "d49ab35d3a3b49f7e0e7dfc1006a4abf185086d50e2077f2e1f7ee9059803c13"
+  },
+  "baseCSS": "f29832c52c1b9e9139499ef1b9f9bb51fa45d4680eef114b9bea1ea37a0db315",
+  "cases": {
+    "direct-font-color-size": {
+      "input": "tests/fixtures/CAP-02/direct-font-color-size.docx",
+      "sha256": "31f1bad04c3e9c6be9eb4f5f7e664bec208e8fc2c809f28104c9a86aa34ea5e5",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "267d872e142896982846c509b4ecf7e8701f00b17428b073f1faa9ca2883b5be",
+      "entries": 10,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "6fd53786ad65ca0a7bd10f0921ec85d327252b7ece95b7550d2096aa42d150d8",
+        "cli": "3bf6ad252a1b9fc7aa22a880f8353fc7f25d635be575df70a8c1973d97de180d"
+      }
+    },
+    "footnotes-endnotes-styled": {
+      "input": "tests/fixtures/REG-03/footnotes-endnotes-styled.docx",
+      "sha256": "c6cb5061c9b843f90bbdfc30f1a9bcf52d35220a0ae0d2787adc8926e934d424",
+      "source.json": "equal",
+      "normalized.json": "DIFF",
+      "styles.css": "0ffca86faaa0931efa8e6733f5d9283d528c297b0ebe184a6dbdbd08ee2ca083",
+      "entries": 11,
+      "cssFiles": 3,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx",
+        "EPUB/text/ch001.xhtml"
+      ],
+      "remainingDiff": [
+        "EPUB/text/ch001.xhtml"
+      ],
+      "epubSHA256": {
+        "go": "50172393b0245634372dc1b2a86855550214f898210f43ea824b744c73410b09",
+        "cli": "87dccf05d5b3944115d4f99d38d5c7e92eaaf66324ec784a2bce0f85a54be226"
+      }
+    },
+    "merged-table-header": {
+      "input": "tests/fixtures/REG-09/merged-table-header.docx",
+      "sha256": "dba1cfee5c8d485beb1fb266fbbea5c89376b84d5fd91d0f5e259d2237e947e5",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "3ff314b5e4fe9a0ddde2466bfc9b63ed1e2dae78abc8489ae09e0f45f7ee90a1",
+      "entries": 10,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "f907d4faefc8c16d49d9efc6bbb77d5fbd784da094903fe6c78c1f5d02f84694",
+        "cli": "c889b923be62182e0b86c58a9ad49a4fda8cb3dddb4f73837db2a0ab3560a96e"
+      }
+    },
+    "C01-字符格式": {
+      "input": "probe/C01-字符格式.docx",
+      "sha256": "6d13231a7b22b01710cbcc51d643496746aa75e8ae043c7fe1a64e5c0ebfb352",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "beaa61c64d34e0dd683375a3cc714da51301a4ae1d3c85f9943d273a665433fa",
+      "entries": 10,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "de4bc27f42ae40288921a13e63dd9df4d18ef6e8fdf9b96650a6a89078babb57",
+        "cli": "5391c6e6105d1e5981a2060a93c4c76e5b791e6a563e26d667a0c732f29c7500"
+      }
+    },
+    "C04-编号与列表": {
+      "input": "probe/C04-编号与列表.docx",
+      "sha256": "d958e9808d77c44ba43ee78b05942158525d0f1e3c5aa9f50cf6c60a210b0e5d",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "02c0abcf76feffe1be21a9c5dac0ba13263a10118f043209128dae8e84b95e9e",
+      "entries": 14,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "eee13e3248acccd841781e36a1b32a59f0b545e8f467d8fc5a8ee2b43c61783b",
+        "cli": "117702a93299bf01d6ed558d751409fd2f8d797065ead3eb7d93c898213ec851"
+      }
+    },
+    "C07-表格": {
+      "input": "probe/C07-表格.docx",
+      "sha256": "016a9fd8192f05e9349a46aea42ba24ca9480e167f9e1446c48fb563131b20fd",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "24ba01862920734cd68d25bb6978ef268f3abae4adca438cb9837b71ad1f1b4b",
+      "entries": 10,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "c83f7960df515d59a2751c1c25ce386bf016e954af763b9a909ca32bf8214c13",
+        "cli": "1373e267798703231d224dcf419905e03a4a130a1c6e7b5b252629a333a60d92"
+      }
+    },
+    "C08-图片与绘图": {
+      "input": "probe/C08-图片与绘图.docx",
+      "sha256": "14442b8c0cd43758c2fe736c96d22f47a0d788c581d1b26059a84744bc4834f2",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "5334204b8a0e27b8e57840ff64dfb831d0f8983644e7d758391c48c19e817008",
+      "entries": 14,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "53be5759f7207474daa1ef7e78a61cc729f00039b1ea17adde960f687b41e3f8",
+        "cli": "cafb737bf1e1851a26131e4dac2122aa087a0ba722561490c427917c0a7be09e"
+      }
+    },
+    "C09-图表": {
+      "input": "probe/C09-图表.docx",
+      "sha256": "efdb5c06b7036c2673bfbeaefa020710fb8fa6e4d0e7319c23a7c9d0b847b2be",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "033dc060614d6b6b47866980764e7ca912569ad675e18253453014a6f68f83e7",
+      "entries": 10,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "3b1b9f33fb6b09b3d90c9f4d28db345bcd4dc64089ed2204de588656a798b839",
+        "cli": "872808abb5a89e80014890d7aa2c2a8d2b423bfff54e0e4163cf55e6a8cb4404"
+      }
+    },
+    "C10-域与引用": {
+      "input": "probe/C10-域与引用.docx",
+      "sha256": "be1322d6b00b417f469e458ee20f2b1909ff076f15b17148a2225f810ce258de",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "af21b2c519a9b853392aed7efd13bae60bb233dbfb67d3b9a1cdcbe75dcc26d1",
+      "entries": 13,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "722538cbfd3cf4578adfbbe9539f3fc6e44afd960551a95e02ca9d7ea349cbe3",
+        "cli": "a84efeb498e71a02ee9dd55b425c75cbdf05b0b18a36467a736ee99639a5503e"
+      }
+    },
+    "C11-脚注与尾注": {
+      "input": "probe/C11-脚注与尾注.docx",
+      "sha256": "461e66af4882e942446d8cad2ad73bd0252d10c6ae9d470f6041ea5b95270c1b",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "d43b6e6638e707bf313c09b44481aa62420ff777e8990ef64c6a3cc7eec055de",
+      "entries": 12,
+      "cssFiles": 4,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx",
+        "EPUB/text/ch001.xhtml"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "0b02f0930ed942c3f7af78bb5c68e73557b07ddc730d45cda9a81b2663b65d45",
+        "cli": "88d209dacc7849bb9e296ef53cecb61977650fa798903ef9596babd5c0715c6f"
+      }
+    },
+    "C14-中文特殊排版": {
+      "input": "probe/C14-中文特殊排版.docx",
+      "sha256": "43da30cb62e357acfe2366310bde67de8a32d73fff3705d12b6882a93bc12f0b",
+      "source.json": "equal",
+      "normalized.json": "Attr order only",
+      "styles.css": "b04bcc3348842da5535c2e354a00618315e64e22461102b0cc51b95864e9680c",
+      "entries": 10,
+      "cssFiles": 2,
+      "rawDiff": [
+        "EPUB/content.opf",
+        "EPUB/toc.ncx"
+      ],
+      "remainingDiff": [],
+      "epubSHA256": {
+        "go": "7998ddc21a307394c7f9f7137b995a20931b849225c2aa89bb4e1c0512229c60",
+        "cli": "237bbbb5dc90902217852220df4f05c9b3e0a839c2fcb05af397b4778017a1f5"
+      }
+    }
+  },
+  "standaloneSHA256": "4ab8344dd64196c289d8f88acf0ecee70f154cf8cab933739fb449ad742a4f1d"
+}

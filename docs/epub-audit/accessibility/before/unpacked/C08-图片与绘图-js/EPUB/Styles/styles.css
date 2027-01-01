@@ -1,0 +1,1201 @@
+html {
+  font-family: Georgia, "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  line-height: 1.75;
+}
+body {
+  margin: 0;
+  padding: 1.4em;
+  color: #202630;
+  background: #ffffff;
+  overflow-wrap: break-word;
+}
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.4;
+  margin: 1.6em 0 0.7em;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+h1 { font-size: 2em; }
+h2 { font-size: 1.5em; }
+h3 { font-size: 1.2em; }
+p {
+  margin: 0.8em 0;
+  orphans: 3;
+  widows: 3;
+}
+a { color: #2457b5; }
+img, svg { max-width: 100%; height: auto; }
+figure { margin: 1.2em 0; break-inside: avoid; }
+figcaption, caption { font-size: inherit; color: #505764; }
+table {
+  border-collapse: collapse;
+  max-width: 100%;
+  margin: 1em 0;
+  font-size: inherit;
+}
+th, td {
+  border: 1px solid #ccd1d8;
+  padding: 0.4em 0.6em;
+  vertical-align: top;
+}
+thead { display: table-header-group; }
+.docx-cell-upright, .docx-cell-clockwise, .docx-cell-counterclockwise {
+  -webkit-writing-mode: vertical-rl;
+  writing-mode: vertical-rl;
+  max-inline-size: 24em;
+  overflow-wrap: anywhere;
+}
+.docx-cell-upright { text-orientation: upright; }
+.docx-cell-clockwise { text-orientation: sideways; writing-mode: sideways-rl; }
+.docx-cell-counterclockwise { text-orientation: sideways; writing-mode: sideways-lr; }
+.docx-cell-upright > p, .docx-cell-clockwise > p, .docx-cell-counterclockwise > p {
+  margin-block: 0;
+}
+tfoot { display: table-footer-group; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f5f6f8;
+  padding: 1em;
+}
+blockquote {
+  border-left: 2px solid #b1bdd0;
+  margin: 1em 0;
+  padding-left: 1em;
+}
+math { font-family: "STIX Two Math", "Cambria Math", math; }
+/* Keep long inline expressions local. The matrix wrapper already scrolls.
+   Reserve ink outside the math box for accents and raised fractions. */
+.docx-math-inline:not([style]) > math {
+  max-width: 100%;
+  overflow-x: auto;
+  padding-block: 0.35em;
+  margin-block: -0.35em;
+}
+math[display="block"] {
+  margin: 1em 0;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.docx-math-block {
+  margin: 1em 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.docx-math-failed, .docx-image-missing, .docx-chart-fallback, .docx-eq-fallback {
+  display: inline-block;
+  padding: 0.1em 0.35em;
+  border: 1px dashed #b45309;
+  color: #92400e;
+  background: #fef3c7;
+  font-size: 0.9em;
+}
+ol.docx-list, ul.docx-list {
+  list-style: none;
+  margin: 0.4em 0;
+  padding-inline-start: 0;
+}
+ol.docx-list ol.docx-list, ol.docx-list ul.docx-list,
+ul.docx-list ol.docx-list, ul.docx-list ul.docx-list {
+  margin: 0;
+}
+.docx-list > li {
+  margin: 0;
+}
+.docx-list-marker {
+  text-indent: 0;
+  display: inline-block;
+  margin-inline-end: 0.4em;
+}
+.docx-list-pic-bullet {
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-end: 0.4em;
+}
+.docx-tab {
+  display: inline-block;
+  min-width: 2em;
+}
+.docx-tab-eq-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto) minmax(max-content, 1fr);
+  align-items: center;
+  column-gap: 0.75em;
+}
+.docx-tab-eq-row.docx-tab-has-left {
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr);
+}
+.docx-tab-eq-row > .docx-tab-left {
+  grid-column: 1;
+  justify-self: start;
+  min-width: 0;
+}
+.docx-tab-eq-row > .docx-tab-center {
+  grid-column: 2;
+  justify-self: center;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.docx-tab-eq-row > .docx-tab-right {
+  grid-column: 3;
+  justify-self: end;
+  white-space: nowrap;
+}
+.docx-tab-flex-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 0.5em;
+}
+.docx-tab-leader-row {
+  display: flex;
+  align-items: baseline;
+  column-gap: 0.25em;
+}
+.docx-tab-leader-row > .docx-tab-left,
+.docx-tab-leader-row > .docx-tab-right {
+  flex: 0 0 auto;
+}
+.docx-tab-leader {
+  flex: 1 1 auto;
+  min-width: 1em;
+  overflow: hidden;
+}
+.docx-tab-leader-dot {
+  border-bottom: 1.5pt dotted currentColor;
+  height: 0.7em;
+}
+.docx-tab-leader-hyphen {
+  border-bottom: 1pt dashed currentColor;
+  height: 0.7em;
+}
+.docx-tab-leader-underscore {
+  border-bottom: 1pt solid currentColor;
+  height: 0.85em;
+}
+.docx-tab-leader-middledot {
+  border-bottom: 1.5pt dotted currentColor;
+  height: 0.55em;
+}
+.docx-tab-stop-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.75em;
+}
+.docx-tab-stop-cell {
+  min-width: 0;
+}
+.docx-tab-stop-center {
+  text-align: center;
+  flex: 1 1 auto;
+}
+.docx-tab-stop-right {
+  text-align: right;
+  margin-inline-start: auto;
+}
+.docx-page-break {
+  display: block;
+  height: 0;
+  break-before: page;
+  page-break-before: always;
+}
+.docx-column-break {
+  display: block;
+  height: 0;
+  break-before: column;
+}
+.docx-textbox {
+  border: 1px solid #d1d5db;
+  padding: 0.75em 1em;
+  margin: 0.8em 0;
+}
+.docx-tcy {
+  text-combine-upright: all;
+}
+.docx-combine-chars {
+  display: inline-block;
+  font-size: 0.5em;
+  line-height: 1.1;
+  vertical-align: middle;
+}
+.docx-section-watermark {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 18em;
+  margin: 0.5em 0;
+  padding: 0.5em 0 1em;
+}
+.docx-watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+  overflow: hidden;
+  color: rgba(128, 128, 128, 0.25);
+  text-align: center;
+}
+.docx-watermark-label {
+  display: inline-block;
+  font-size: 4em;
+  line-height: 1.1;
+  white-space: nowrap;
+  opacity: 0.45;
+}
+.docx-watermark-img {
+  max-width: 65%;
+  max-height: 80%;
+  width: 220pt;
+  height: auto;
+  object-fit: contain;
+}
+.docx-watermark-washout {
+  opacity: 0.42;
+  filter: brightness(1.35) contrast(0.72);
+}
+.docx-watermark-body {
+  position: relative;
+  z-index: 1;
+}
+.footnotes, .endnotes {
+  font-size: inherit;
+  margin-top: 2em;
+  border-top: 1px solid #d1d5db;
+  padding-top: 1em;
+}
+.footnotes p, .endnotes p { margin: 0.4em 0; }
+.footnote-ref, .endnote-ref { text-decoration: none; }
+.footnote-back, .endnote-back { text-decoration: none; margin-inline-start: 0.35em; }
+.insertion { text-decoration: underline; background: #e3f3e6; }
+.deletion { text-decoration: line-through; background: #fbe5e5; }
+.comment-start { background: #fff0b3; }
+.comment-end { border-right: 2px solid #d2a63c; }
+.csl-entry { margin-bottom: 0.6em; }
+.hanging-indent .csl-entry { margin-left: 1.5em; text-indent: -1.5em; }
+.csl-left-margin { float: left; padding-right: 0.5em; }
+.csl-right-inline { margin-left: 2em; }
+@supports (width: calc-size(max-content, size * 2)) and (transform: scaleX(2)) {
+  .docx-scaled-run {
+    display: inline-block;
+    width: var(--docx-advance);
+  }
+  .docx-scaled-run > span {
+    display: block;
+    width: var(--docx-inverse);
+    transform: var(--docx-stretch);
+    transform-origin: left center;
+  }
+}
+
+html { line-height: 1.4; } body { margin: 8px; padding: 0; color: inherit; background: transparent; }
+
+.docx-fmt-00cc2ce3 {
+    font-size: 0.8571em;
+    margin-bottom: 12pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-01329bb0 {
+    margin-bottom: 10pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-0197ec62 {
+    color: #000000;
+    font-family: "宋体", "Times New Roman";
+    font-size: 0.8571em;
+}
+
+.docx-fmt-0e15e554 {
+    margin-bottom: 12pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-221024c9 {
+    font-size: 0.8571em;
+    margin-bottom: 12pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-2865c26c {
+    font-family: "Times New Roman", "宋体";
+}
+
+.docx-fmt-2d05b392 {
+    color: #000000;
+    font-family: "Times New Roman", "宋体";
+    font-size: 0.8571em;
+}
+
+.docx-fmt-304c350c {
+    margin-bottom: 45pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-382a807a {
+    margin-bottom: 45pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-3968af9b {
+    margin-bottom: 8pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-438ccee0 {
+    border-bottom: 0.75pt solid #808080;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-464af09a {
+    border-bottom: 0.5pt solid currentColor;
+    border-left: 0.5pt solid currentColor;
+    border-right: 0.5pt solid currentColor;
+    border-top: 0.5pt solid currentColor;
+    padding-bottom: 0pt;
+    padding-left: 0.5pt;
+    padding-right: 0.5pt;
+    padding-top: 0pt;
+    width: 33.33%;
+}
+
+.docx-fmt-56765591 {
+    margin-bottom: 8pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-57edcc9a {
+    color: #000000;
+    font-family: "宋体", "Times New Roman";
+    font-size: 0.8571em;
+    font-weight: bold;
+}
+
+.docx-fmt-5a105e8a {
+    border-collapse: collapse;
+    margin-left: 0pt;
+    table-layout: fixed;
+    width: 451.2pt;
+}
+
+.docx-fmt-66e98ca8 {
+    margin-top: 12pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-68320375 {
+    color: #2e75b6;
+    font-family: "黑体", "Arial Black", "Times New Roman";
+    font-size: 2.6667em;
+    font-weight: bold;
+}
+
+.docx-fmt-6aa038ad {
+    color: #7030a0;
+    font-family: "宋体", "Times New Roman";
+    font-size: 0.8571em;
+}
+
+.docx-fmt-71503387 {
+    color: #000000;
+    font-family: "宋体", "Times New Roman";
+    font-size: 0.8095em;
+}
+
+.docx-fmt-72d8161f {
+    border-bottom: 0.75pt solid #808080;
+    break-before: page;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-755ed604 {
+    font-family: "宋体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-7fd63f10 {
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-86701144 {
+    border-bottom: 0.75pt solid #808080;
+    break-before: page;
+    font-size: 1.1429em;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-869e7237 {
+    color: #000000;
+    font-family: "Times New Roman", "宋体";
+    font-size: 0.8095em;
+}
+
+.docx-fmt-8e4e1cd2 {
+    color: #ffffff;
+    font-family: "宋体", "Times New Roman";
+    font-size: 0.8571em;
+}
+
+.docx-fmt-97fe099b {
+    orphans: 1;
+    text-align: center;
+    widows: 1;
+}
+
+.docx-fmt-9a43d1cb {
+    column-count: 2;
+    column-gap: 21.25pt;
+}
+
+.docx-fmt-9c971899 {
+    color: #2e75b6;
+    font-family: "黑体", "Arial Black", "Times New Roman";
+    font-size: 2.8571em;
+    font-weight: bold;
+}
+
+.docx-fmt-a52bf05f {
+    border-bottom: 0.75pt solid #808080;
+    font-size: 1.1429em;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-a723b8c4 {
+    font-family: "宋体", "Times New Roman";
+}
+
+.docx-fmt-ac12a6b2 {
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-ac57099e {
+    color: #7f7f7f;
+    font-family: "宋体", "Times New Roman";
+}
+
+.docx-fmt-b64da48a {
+    color: #404040;
+    font-family: "黑体", "Arial", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-c09cd26e {
+    margin-top: 12pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-c4567a35 {
+    orphans: 1;
+    text-align: center;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-ca77e2fd {
+    border-bottom: 0.75pt solid #808080;
+    font-size: 1.1429em;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-cabc3c1a {
+    color: #404040;
+    font-family: "Arial", "黑体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-d2c03a21 {
+    color: #c00000;
+    font-family: "黑体", "Arial Black", "Times New Roman";
+    font-size: 3.4286em;
+    font-weight: bold;
+}
+
+.docx-fmt-d73e6f83 {
+    color: #000000;
+    font-family: "宋体", "Times New Roman";
+}
+
+.docx-fmt-dc15e56e {
+    color: #7f7f7f;
+    font-family: "Times New Roman", "宋体";
+}
+
+.docx-fmt-dc6d8342 {
+    border-bottom: 0.75pt solid #808080;
+    break-before: page;
+    font-size: 1.1429em;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-dd43d452 {
+    margin-bottom: 10pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-eb3741c2 {
+    color: #467886;
+    text-decoration-line: underline;
+}
+
+.docx-fmt-febc5b13 {
+    color: #000000;
+    font-family: "Times New Roman", "宋体";
+}
+
+
+.docx-toc-entry { margin-top: 0.15em; margin-bottom: 0.15em; }
+.docx-toc-entry a { text-decoration: none; }
+.docx-index-entry { display: flex; align-items: baseline; gap: 0.4em; }
+.docx-index-entry .docx-tab { flex: 1 1 auto; border-bottom: 1px dotted currentColor; opacity: 0.45; min-width: 1.5em; height: 0.8em; overflow: hidden; color: transparent; }
+.docx-index-ref { text-decoration: underline; }
+.docx-field-ref, .docx-field-pageref { text-decoration: underline; }
+.docx-field-mergefield { background: rgba(70, 120, 134, 0.08); border: 1px dashed rgba(70, 120, 134, 0.45); border-radius: 3px; padding: 0 0.25em; }
+.docx-field-print-snapshot { background: rgba(128, 128, 128, 0.1); border-bottom: 1px dotted rgba(128, 128, 128, 0.6); padding: 0 0.15em; border-radius: 2px; }
+
+/* EPUB3 note references, section notes and script-optional preview. */
+a.xp-note-ref, .xp-note-back, .xp-note-label, .xp-note-heading {
+  color: #006962;
+  font-family: sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+}
+a.xp-note-ref {
+  vertical-align: super;
+  font-size: .83em;
+  line-height: 0;
+  padding: .08em .22em;
+  border-radius: .25em;
+  white-space: nowrap;
+}
+a.xp-note-ref.xp-roman { font-family: Georgia, serif; font-size: .9em; }
+a.xp-note-ref:hover, a.xp-note-ref:focus, a.xp-note-ref.xp-open {
+  background: #006962;
+  color: white;
+}
+.xp-notes { margin: 1.5em 0 2em; text-align: left; text-indent: 0; }
+.xp-notes::before { content: ""; display: block; width: 32%; border-top: 1px solid currentColor; margin-bottom: .6em; }
+.xp-note-heading { font-size: .88em; }
+.xp-note { margin: .5em 0; line-height: 1.6; scroll-margin-top: 2em; overflow-wrap: anywhere; }
+.xp-note p { margin: .3em 0; }
+.xp-note-label { vertical-align: super; font-size: .86em; line-height: 0; margin-right: .35em; }
+a.xp-note-back { font-size: .8em; white-space: nowrap; margin-left: .4em; }
+.xp-note:target, a.xp-note-ref:target { outline: 1px dotted currentColor; outline-offset: .15em; }
+
+/* docx-js drawings & shapes (0014) */
+.docx-drawing-svg {
+  max-width: 100%;
+  height: auto;
+  overflow: visible;
+}
+.docx-drawing-composite {
+  position: relative;
+  max-width: 100%;
+  display: inline-block;
+  vertical-align: middle;
+}
+.docx-drawing-composite.docx-wrap-block {
+  display: block;
+}
+.docx-composite-svg {
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+.docx-composite-pic {
+  position: absolute;
+  max-width: none;
+  margin: 0;
+  display: block;
+}
+.docx-img-crop {
+  position: relative;
+  display: inline-block;
+  overflow: hidden;
+  max-width: 100%;
+  vertical-align: bottom;
+}
+.docx-img-xfrm {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  max-width: 100%;
+  overflow: visible;
+  vertical-align: middle;
+}
+.docx-textbox {
+  box-sizing: border-box;
+  max-width: 100%;
+}
+.docx-txbx-p {
+  display: block;
+  margin: 0;
+}
+.docx-txbx-p + .docx-txbx-p {
+  margin-top: 2pt;
+}
+.docx-txbx-linked {
+  display: flex;
+  gap: 10pt;
+  align-items: stretch;
+  width: 100%;
+  margin: 4pt 0;
+}
+.docx-txbx-linked-cell {
+  min-width: 0;
+  box-sizing: border-box;
+  font-size: 9pt;
+  line-height: 1.35;
+}
+.docx-wrap-host::after {
+  content: "";
+  display: block;
+  clear: both;
+}
+.docx-wrap-none-host {
+  position: relative;
+}
+.docx-wrap-none-text {
+  position: relative;
+  z-index: 1;
+}
+.docx-vml-line {
+  position: absolute;
+  left: 0;
+  top: 2pt;
+  pointer-events: none;
+  z-index: 2;
+}
+
+.docx-drw-s-040d884a {
+  display: inline-block;
+  height: auto;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  vertical-align: middle;
+  width: 51.685pt;
+}
+
+.docx-drw-s-12dc1055 {
+  aspect-ratio: 76.535 / 76.535;
+  float: left;
+  height: auto;
+  margin: 0pt 9pt 0pt 0;
+  max-width: 100%;
+  shape-margin: 6pt;
+  shape-outside: polygon(29.167% 0%,70.833% 0%,100% 29.167%,100% 70.833%,70.833% 100%,29.167% 100%,0% 70.833%,0% 29.167%,29.167% 0%);
+  width: 76.535pt;
+}
+
+.docx-drw-s-16735673 {
+  min-height: 73.701pt;
+}
+
+.docx-drw-s-16e0eaac {
+  aspect-ratio: 340.157 / 255.118;
+  height: auto;
+  max-width: 100%;
+  width: 340.157pt;
+}
+
+.docx-drw-s-1fc91df4 {
+  background-color: transparent;
+  border: none;
+  box-sizing: border-box;
+  display: inline-block;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  min-height: 34.016pt;
+  padding: 3.6pt 7.2pt 3.6pt 7.2pt;
+  vertical-align: top;
+  width: 170.079pt;
+}
+
+.docx-drw-s-21201dc8 {
+  aspect-ratio: 113.386 / 85.039;
+  width: 113.386pt;
+}
+
+.docx-drw-s-2b738b3c {
+  background-color: #FFF2CC;
+  border: 1pt solid #BF9000;
+  border-radius: 12pt;
+  box-shadow: 3pt 3pt 0 #7F7F7F;
+  box-sizing: border-box;
+  float: right;
+  margin: 4pt 0 6pt 12pt;
+  max-width: 100%;
+  min-height: 60pt;
+  padding: 4pt 6pt;
+  width: 126pt;
+}
+
+.docx-drw-s-2b93996d {
+  display: block;
+  height: 58.333%;
+  left: 70.833%;
+  margin: 0;
+  max-width: none;
+  position: absolute;
+  top: 0%;
+  width: 29.167%;
+}
+
+.docx-drw-s-3162af49 {
+  aspect-ratio: 113.386 / 85.039;
+  flex-shrink: 0;
+  height: 100%;
+  max-width: none;
+  transform: scale(1,-1);
+  transform-origin: center center;
+  width: 100%;
+}
+
+.docx-drw-s-31e7c0bb {
+  background-color: #DEEBF7;
+  border: 1.5pt solid #1F4E79;
+  box-sizing: border-box;
+  display: inline-block;
+  margin: 2pt 4pt 2pt 0;
+  max-width: 100%;
+  min-height: 54pt;
+  padding: 4pt 6pt;
+  vertical-align: middle;
+  width: 150pt;
+}
+
+.docx-drw-s-3316013c {
+  display: block;
+  height: auto;
+  margin: 6pt auto;
+  max-width: 100%;
+  width: 425.197pt;
+}
+
+.docx-drw-s-41042002 {
+  aspect-ratio: 90.709 / 68.031;
+  display: block;
+  height: auto;
+  margin: 0pt auto 0pt;
+  max-width: 100%;
+  width: 90.709pt;
+}
+
+.docx-drw-s-43a54658 {
+  display: inline-block;
+  filter: drop-shadow(2.121pt 2.121pt 2pt rgba(0, 0, 0, 0.4));
+  height: auto;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  vertical-align: middle;
+  width: 107.039pt;
+}
+
+.docx-drw-s-49f50af3 {
+  display: inline-block;
+  height: auto;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  vertical-align: middle;
+  width: 66pt;
+}
+
+.docx-drw-s-4eba7751 {
+  display: inline-block;
+  height: auto;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  vertical-align: middle;
+  width: 97.039pt;
+}
+
+.docx-drw-s-51d18215 {
+  aspect-ratio: 73.701 / 72.283;
+  width: 73.701pt;
+}
+
+.docx-drw-s-5684d416 {
+  aspect-ratio: 140.715 / 130.339;
+  width: 140.715pt;
+}
+
+.docx-drw-s-60a410d8 {
+  aspect-ratio: 113.386 / 85.039;
+  flex-shrink: 0;
+  height: 75%;
+  max-width: none;
+  transform: rotate(90deg) scale(-1,1);
+  transform-origin: center center;
+  width: 133.333%;
+}
+
+.docx-drw-s-630b1360 {
+  height: 42pt;
+  left: 0;
+  pointer-events: none;
+  position: absolute;
+  top: 2pt;
+  width: 112pt;
+  z-index: 2;
+}
+
+.docx-drw-s-6bff3fe6 {
+  aspect-ratio: 90.709 / 68.031;
+  height: auto;
+  left: 56.53%;
+  margin: 0;
+  max-width: 100%;
+  pointer-events: none;
+  position: absolute;
+  top: 5.669pt;
+  width: 90.709pt;
+  z-index: 2;
+}
+
+.docx-drw-s-7209b9b7 {
+  background-color: #DEEBF7;
+  border: 0.75pt solid #404040;
+  box-sizing: border-box;
+  float: left;
+  margin: 4pt 12pt 6pt 0;
+  max-width: 100%;
+  min-height: 36.85pt;
+  padding: 3.6pt 7.2pt 3.6pt 7.2pt;
+  width: 130.394pt;
+}
+
+.docx-drw-s-730f7023 {
+  display: block;
+  height: 31.034%;
+  left: 41.429%;
+  margin: 0;
+  max-width: none;
+  position: absolute;
+  top: 62.069%;
+  width: 17.143%;
+}
+
+.docx-drw-s-75cd7398 {
+  display: block;
+  filter: drop-shadow(1.061pt 1.061pt 1.5pt rgba(0, 0, 0, 0.6));
+  height: auto;
+  margin: 4pt auto;
+  max-width: 100%;
+  width: 307.465pt;
+}
+
+.docx-drw-s-7abedf20 {
+  display: inline-block;
+  height: auto;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  vertical-align: middle;
+  width: 96pt;
+}
+
+.docx-drw-s-843ed7a0 {
+  display: block;
+  filter: drop-shadow(1.061pt 1.061pt 1.5pt rgba(0, 0, 0, 0.6));
+  height: auto;
+  margin: 4pt auto;
+  max-width: 100%;
+  width: 270.772pt;
+}
+
+.docx-drw-s-8a3e718c {
+  display: inline-block;
+  height: auto;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  vertical-align: middle;
+  width: 113.839pt;
+}
+
+.docx-drw-s-8b54f808 {
+  height: 117.647%;
+  left: -15.385%;
+  margin: 0;
+  max-width: none;
+  position: absolute;
+  top: -11.765%;
+  width: 153.846%;
+}
+
+.docx-drw-s-903e9db9 {
+  background-color: #E2F0D9;
+  border: 0.75pt solid #404040;
+  box-sizing: border-box;
+  float: right;
+  margin: 4pt 0 6pt 12pt;
+  max-width: 100%;
+  min-height: 36.85pt;
+  padding: 3.6pt 7.2pt 3.6pt 7.2pt;
+  width: 130.394pt;
+}
+
+.docx-drw-s-904c1c96 {
+  display: inline-block;
+  height: auto;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  vertical-align: middle;
+  width: 125.386pt;
+}
+
+.docx-drw-s-9809a547 {
+  aspect-ratio: 113.386 / 85.039;
+  flex-shrink: 0;
+  height: 100%;
+  max-width: none;
+  transform: scale(-1,1);
+  transform-origin: center center;
+  width: 100%;
+}
+
+.docx-drw-s-98ffa53c {
+  aspect-ratio: 340.157 / 127.559;
+  display: inline-block;
+  max-width: 100%;
+  position: relative;
+  vertical-align: middle;
+  width: 340.157pt;
+}
+
+.docx-drw-s-9e9b4812 {
+  background-color: #FCE4D6;
+  border: 0.75pt solid #404040;
+  box-sizing: border-box;
+  float: left;
+  margin: 4pt 12pt 6pt 0;
+  max-width: 100%;
+  min-height: 36.85pt;
+  padding: 3.6pt 7.2pt 3.6pt 7.2pt;
+  width: 130.394pt;
+}
+
+.docx-drw-s-a7038757 {
+  aspect-ratio: 90.709 / 68.031;
+  height: auto;
+  left: 37.686%;
+  margin: 0;
+  max-width: 100%;
+  pointer-events: none;
+  position: absolute;
+  top: 5.669pt;
+  width: 90.709pt;
+  z-index: 0;
+}
+
+.docx-drw-s-b9229f21 {
+  aspect-ratio: 396.85 / 164.409;
+  display: inline-block;
+  max-width: 100%;
+  position: relative;
+  vertical-align: middle;
+  width: 396.85pt;
+}
+
+.docx-drw-s-ba8f62aa {
+  aspect-ratio: 45.354 / 34.016;
+  height: auto;
+  max-width: 100%;
+  width: 45.354pt;
+}
+
+.docx-drw-s-bf590d95 {
+  aspect-ratio: 85.039 / 113.386;
+  width: 85.039pt;
+}
+
+.docx-drw-s-c4473357 {
+  aspect-ratio: 113.386 / 85.039;
+  height: auto;
+  max-width: 100%;
+  width: 113.386pt;
+}
+
+.docx-drw-s-c4906eba {
+  background-color: #EDEDED;
+  border: 0.75pt solid #404040;
+  box-sizing: border-box;
+  display: inline-block;
+  margin: 2pt 6pt;
+  max-width: 100%;
+  min-height: 36.85pt;
+  padding: 3.6pt 7.2pt 3.6pt 7.2pt;
+  vertical-align: middle;
+  width: 130.394pt;
+}
+
+.docx-drw-s-c85a7bac {
+  display: inline-block;
+  height: auto;
+  margin: 2pt 4pt;
+  max-width: 100%;
+  vertical-align: middle;
+  width: 127.786pt;
+}
+
+.docx-drw-s-d3276594 {
+  aspect-ratio: 90.709 / 68.031;
+  float: left;
+  height: auto;
+  margin: 0pt 9pt 0pt 0;
+  max-width: 100%;
+  width: 90.709pt;
+}
+
+.docx-drw-s-dd849fd6 {
+  aspect-ratio: 113.386 / 85.039;
+  border: 1pt solid #404040;
+  box-sizing: border-box;
+  height: auto;
+  max-width: 100%;
+  width: 113.386pt;
+}
+
+.docx-drw-s-e45c697c {
+  background-color: #FFF2CC;
+  border: 1pt solid #BF9000;
+  box-sizing: border-box;
+  float: right;
+  margin: 4pt 0 6pt 12pt;
+  max-width: 100%;
+  min-height: 90.709pt;
+  padding: 3.6pt 7.2pt 3.6pt 7.2pt;
+  width: 155.906pt;
+}
+
+.docx-drw-s-e9307418 {
+  aspect-ratio: 76.535 / 76.535;
+  float: right;
+  height: auto;
+  margin: 0pt 0 0pt 9pt;
+  max-width: 100%;
+  shape-margin: 6pt;
+  shape-outside: polygon(29.167% 0%,70.833% 0%,100% 29.167%,100% 70.833%,70.833% 100%,29.167% 100%,0% 70.833%,0% 29.167%,29.167% 0%);
+  width: 76.535pt;
+}
+
+.docx-drw-s-f5338118 {
+  aspect-ratio: 340.157 / 127.559;
+  display: block;
+  margin: 6pt auto;
+  max-width: 100%;
+  position: relative;
+  width: 340.157pt;
+}
+
+.docx-drw-s-f84a8b99 {
+  background-color: #FFFFFF;
+  border: 1pt solid #2E75B6;
+  box-sizing: border-box;
+  flex: 1 1 198.425pt;
+  font-size: 9pt;
+  line-height: 1.35;
+  min-height: 85.039pt;
+  min-width: 0;
+  padding: 4pt 7pt;
+}
+
+.docx-drw-s-fc1c0c52 {
+  background-color: #FFF2CC;
+  border: 0.75pt solid #404040;
+  box-sizing: border-box;
+  display: block;
+  margin: 6pt auto;
+  max-width: 100%;
+  min-height: 36.85pt;
+  padding: 3.6pt 7.2pt 3.6pt 7.2pt;
+  width: 130.394pt;
+}
+
+.docx-drw-s-ffe2e823 {
+  aspect-ratio: 113.386 / 85.039;
+  flex-shrink: 0;
+  height: 65.245%;
+  max-width: none;
+  transform: rotate(30deg);
+  transform-origin: center center;
+  width: 80.579%;
+}
+.docx-wrap-host > span:not(.docx-textbox) + .docx-textbox:is(.docx-wrap-left, .docx-wrap-right) {
+  float: none;
+  display: block;
+  margin-inline: auto;
+}
+
+.docx-wrap-none-host > .docx-vml-line,
+.docx-wrap-none-host > .docx-wrap-behind,
+.docx-wrap-none-host > .docx-wrap-front {
+  position: static;
+  display: block;
+  margin: 0.5em auto;
+  max-width: 100%;
+  break-after: avoid;
+}

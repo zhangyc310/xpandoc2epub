@@ -1,0 +1,19 @@
+{
+  "id": "REG-06",
+  "file": "matrix-and-integral.docx",
+  "variable": "controlled n-ary integral plus 2x2 matrix in one display math",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "int": {
+      "sourceObjectId": "int",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "x",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

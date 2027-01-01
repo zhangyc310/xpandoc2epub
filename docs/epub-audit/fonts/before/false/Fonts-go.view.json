@@ -1,0 +1,3879 @@
+{
+ "chrome": "159.0.8154.113",
+ "cases": {
+  "320-100": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      12.796875,
+      24,
+      34.796875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      48.984375,
+      24,
+      70.984375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      87.171875,
+      16.90625,
+      104.171875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      122.359375,
+      17.640625,
+      139.359375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      157.546875,
+      39.59375,
+      174.546875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "16px",
+     "box": [
+      8,
+      192.734375,
+      43.546875,
+      209.734375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      227.921875,
+      59.578125,
+      245.921875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      263.109375,
+      52.421875,
+      281.109375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      298.296875,
+      31.515625,
+      315.296875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      332.484375,
+      15.734375,
+      351.484375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      368.671875,
+      19.5625,
+      386.671875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      403.859375,
+      21.546875,
+      420.859375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      438.046875,
+      24,
+      457.046875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      474.234375,
+      21.546875,
+      491.234375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      509.421875,
+      16.390625,
+      526.421875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "320-125": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      16,
+      28,
+      44
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      61,
+      28,
+      89
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      109,
+      19.125,
+      131
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      154,
+      20.046875,
+      176
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      199,
+      47.5,
+      221
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "20px",
+     "box": [
+      8,
+      244,
+      52.4375,
+      266
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      288,
+      72.46875,
+      311
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      332,
+      63.53125,
+      355
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      377,
+      37.390625,
+      399
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      422,
+      17.671875,
+      444
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      466,
+      22.453125,
+      489
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      511,
+      24.9375,
+      533
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      556,
+      28,
+      578
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      601,
+      24.9375,
+      623
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      646,
+      18.484375,
+      668
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "320-150": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      19.1875,
+      32,
+      52.1875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      72.96875,
+      32,
+      105.96875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      129.75,
+      21.359375,
+      156.75
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      183.53125,
+      22.453125,
+      210.53125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      237.3125,
+      55.390625,
+      264.3125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "24px",
+     "box": [
+      8,
+      291.09375,
+      61.328125,
+      318.09375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      343.875,
+      85.359375,
+      371.875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      396.65625,
+      74.640625,
+      424.65625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      450.4375,
+      43.265625,
+      477.4375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      504.21875,
+      19.609375,
+      531.21875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      557,
+      25.34375,
+      585
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      610.78125,
+      28.3125,
+      637.78125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      664.5625,
+      32,
+      691.5625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      718.34375,
+      28.3125,
+      744.34375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      771.125,
+      20.578125,
+      797.125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "320-200": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      24.59375,
+      40,
+      69.59375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      95.984375,
+      40,
+      140.984375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      172.375,
+      25.796875,
+      208.375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      243.765625,
+      27.265625,
+      279.765625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      315.15625,
+      71.1875,
+      351.15625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "32px",
+     "box": [
+      8,
+      386.546875,
+      79.09375,
+      422.546875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      456.9375,
+      111.140625,
+      493.9375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      527.328125,
+      96.84375,
+      564.328125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      598.71875,
+      55.015625,
+      634.71875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      670.109375,
+      23.46875,
+      706.109375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      740.5,
+      31.109375,
+      777.5
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      811.890625,
+      35.078125,
+      847.890625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      883.28125,
+      40,
+      919.28125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      954.671875,
+      35.078125,
+      990.671875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      1026.0625,
+      24.765625,
+      1062.0625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "390-100": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      12.796875,
+      24,
+      34.796875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      48.984375,
+      24,
+      70.984375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      87.171875,
+      16.90625,
+      104.171875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      122.359375,
+      17.640625,
+      139.359375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      157.546875,
+      39.59375,
+      174.546875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "16px",
+     "box": [
+      8,
+      192.734375,
+      43.546875,
+      209.734375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      227.921875,
+      59.578125,
+      245.921875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      263.109375,
+      52.421875,
+      281.109375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      298.296875,
+      31.515625,
+      315.296875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      332.484375,
+      15.734375,
+      351.484375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      368.671875,
+      19.5625,
+      386.671875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      403.859375,
+      21.546875,
+      420.859375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      438.046875,
+      24,
+      457.046875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      474.234375,
+      21.546875,
+      491.234375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      509.421875,
+      16.390625,
+      526.421875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "390-125": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      16,
+      28,
+      44
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      61,
+      28,
+      89
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      109,
+      19.125,
+      131
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      154,
+      20.046875,
+      176
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      199,
+      47.5,
+      221
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "20px",
+     "box": [
+      8,
+      244,
+      52.4375,
+      266
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      288,
+      72.46875,
+      311
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      332,
+      63.53125,
+      355
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      377,
+      37.390625,
+      399
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      422,
+      17.671875,
+      444
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      466,
+      22.453125,
+      489
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      511,
+      24.9375,
+      533
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      556,
+      28,
+      578
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      601,
+      24.9375,
+      623
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      646,
+      18.484375,
+      668
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "390-150": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      19.1875,
+      32,
+      52.1875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      72.96875,
+      32,
+      105.96875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      129.75,
+      21.359375,
+      156.75
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      183.53125,
+      22.453125,
+      210.53125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      237.3125,
+      55.390625,
+      264.3125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "24px",
+     "box": [
+      8,
+      291.09375,
+      61.328125,
+      318.09375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      343.875,
+      85.359375,
+      371.875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      396.65625,
+      74.640625,
+      424.65625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      450.4375,
+      43.265625,
+      477.4375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      504.21875,
+      19.609375,
+      531.21875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      557,
+      25.34375,
+      585
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      610.78125,
+      28.3125,
+      637.78125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      664.5625,
+      32,
+      691.5625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      718.34375,
+      28.3125,
+      744.34375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      771.125,
+      20.578125,
+      797.125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "390-200": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      24.59375,
+      40,
+      69.59375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      95.984375,
+      40,
+      140.984375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      172.375,
+      25.796875,
+      208.375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      243.765625,
+      27.265625,
+      279.765625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      315.15625,
+      71.1875,
+      351.15625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "32px",
+     "box": [
+      8,
+      386.546875,
+      79.09375,
+      422.546875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      456.9375,
+      111.140625,
+      493.9375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      527.328125,
+      96.84375,
+      564.328125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      598.71875,
+      55.015625,
+      634.71875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      670.109375,
+      23.46875,
+      706.109375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      740.5,
+      31.109375,
+      777.5
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      811.890625,
+      35.078125,
+      847.890625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      883.28125,
+      40,
+      919.28125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      954.671875,
+      35.078125,
+      990.671875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      1026.0625,
+      24.765625,
+      1062.0625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "768-100": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      12.796875,
+      24,
+      34.796875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      48.984375,
+      24,
+      70.984375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      87.171875,
+      16.90625,
+      104.171875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      122.359375,
+      17.640625,
+      139.359375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      157.546875,
+      39.59375,
+      174.546875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "16px",
+     "box": [
+      8,
+      192.734375,
+      43.546875,
+      209.734375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      227.921875,
+      59.578125,
+      245.921875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      263.109375,
+      52.421875,
+      281.109375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      298.296875,
+      31.515625,
+      315.296875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      332.484375,
+      15.734375,
+      351.484375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      368.671875,
+      19.5625,
+      386.671875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      403.859375,
+      21.546875,
+      420.859375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      438.046875,
+      24,
+      457.046875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      474.234375,
+      21.546875,
+      491.234375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "16px",
+     "box": [
+      8,
+      509.421875,
+      16.390625,
+      526.421875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "768-125": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      16,
+      28,
+      44
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      61,
+      28,
+      89
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      109,
+      19.125,
+      131
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      154,
+      20.046875,
+      176
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      199,
+      47.5,
+      221
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "20px",
+     "box": [
+      8,
+      244,
+      52.4375,
+      266
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      288,
+      72.46875,
+      311
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      332,
+      63.53125,
+      355
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      377,
+      37.390625,
+      399
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      422,
+      17.671875,
+      444
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      466,
+      22.453125,
+      489
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      511,
+      24.9375,
+      533
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      556,
+      28,
+      578
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      601,
+      24.9375,
+      623
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "20px",
+     "box": [
+      8,
+      646,
+      18.484375,
+      668
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "768-150": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      19.1875,
+      32,
+      52.1875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      72.96875,
+      32,
+      105.96875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      129.75,
+      21.359375,
+      156.75
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      183.53125,
+      22.453125,
+      210.53125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      237.3125,
+      55.390625,
+      264.3125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "24px",
+     "box": [
+      8,
+      291.09375,
+      61.328125,
+      318.09375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      343.875,
+      85.359375,
+      371.875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      396.65625,
+      74.640625,
+      424.65625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      450.4375,
+      43.265625,
+      477.4375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      504.21875,
+      19.609375,
+      531.21875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      557,
+      25.34375,
+      585
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      610.78125,
+      28.3125,
+      637.78125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      664.5625,
+      32,
+      691.5625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      718.34375,
+      28.3125,
+      744.34375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "24px",
+     "box": [
+      8,
+      771.125,
+      20.578125,
+      797.125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  },
+  "768-200": {
+   "rows": [
+    {
+     "text": "龘",
+     "css": "\"PingFang SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      24.59375,
+      40,
+      69.59375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "PingFangSC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𠀀",
+     "css": "\"Songti SC\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      95.984375,
+      40,
+      140.984375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "STSongti-SC-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "q́",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      172.375,
+      25.796875,
+      208.375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       2,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✈︎",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      243.765625,
+      27.265625,
+      279.765625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Menlo-Regular",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "∑∞≠",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      315.15625,
+      71.1875,
+      351.15625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Bold",
+     "css": "Arial",
+     "style": "italic",
+     "weight": "700",
+     "size": "32px",
+     "box": [
+      8,
+      386.546875,
+      79.09375,
+      422.546875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Arial-BoldItalicMT",
+       4,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Missing",
+     "css": "AbsentAuditFace",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      456.9375,
+      111.140625,
+      493.9375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       7,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "Theme",
+     "css": "等线",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      527.328125,
+      96.84375,
+      564.328125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       5,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "سلام",
+     "css": "Arial",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      598.71875,
+      55.015625,
+      634.71875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ArialMT",
+       3,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "é",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      670.109375,
+      23.46875,
+      706.109375
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "",
+     "css": "AuditTriangle",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      740.5,
+      31.109375,
+      777.5
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Times-Roman",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "Wingdings",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      811.890625,
+      35.078125,
+      847.890625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "𮯰",
+     "css": "Georgia",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      883.28125,
+      40,
+      919.28125
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "Georgia",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "✔",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      954.671875,
+      35.078125,
+      990.671875
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "ZapfDingbatsITC",
+       1,
+       false
+      ]
+     ]
+    },
+    {
+     "text": "α",
+     "css": "\"Times New Roman\"",
+     "style": "normal",
+     "weight": "400",
+     "size": "32px",
+     "box": [
+      8,
+      1026.0625,
+      24.765625,
+      1062.0625
+     ],
+     "visible": true,
+     "fonts": [
+      [
+       "TimesNewRomanPSMT",
+       1,
+       false
+      ]
+     ]
+    }
+   ],
+   "errors": [
+    "slot13"
+   ]
+  }
+ },
+ "faults": {
+  "text14": [
+   "slot13",
+   "text14"
+  ],
+  "text3": [
+   "text3",
+   "slot13"
+  ]
+ }
+}

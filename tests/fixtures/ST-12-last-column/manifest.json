@@ -1,0 +1,145 @@
+{
+  "id": "ST-12-last-column",
+  "file": "table-last-column.docx",
+  "variable": "tblLook lastColumn on; last-col cells 10pt purple",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "st-12-last-column-r1c1": {
+      "sourceObjectId": "st-12-last-column-r1c1",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "R1C1",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "st-12-last-column-r1c2": {
+      "sourceObjectId": "st-12-last-column-r1c2",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "R1C2",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 1
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "st-12-last-column-r1c3": {
+      "sourceObjectId": "st-12-last-column-r1c3",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "runIndex": 0,
+      "text": "R1C3",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 2
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "st-12-last-column-r2c1": {
+      "sourceObjectId": "st-12-last-column-r2c1",
+      "part": "word/document.xml",
+      "paraIndex": 3,
+      "runIndex": 0,
+      "text": "R2C1",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "st-12-last-column-r2c2": {
+      "sourceObjectId": "st-12-last-column-r2c2",
+      "part": "word/document.xml",
+      "paraIndex": 4,
+      "runIndex": 0,
+      "text": "R2C2",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 1
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "st-12-last-column-r2c3": {
+      "sourceObjectId": "st-12-last-column-r2c3",
+      "part": "word/document.xml",
+      "paraIndex": 5,
+      "runIndex": 0,
+      "text": "R2C3",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 2
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "st-12-last-column-r3c1": {
+      "sourceObjectId": "st-12-last-column-r3c1",
+      "part": "word/document.xml",
+      "paraIndex": 6,
+      "runIndex": 0,
+      "text": "R3C1",
+      "tableIndex": 0,
+      "cell": {
+        "row": 2,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "st-12-last-column-r3c2": {
+      "sourceObjectId": "st-12-last-column-r3c2",
+      "part": "word/document.xml",
+      "paraIndex": 7,
+      "runIndex": 0,
+      "text": "R3C2",
+      "tableIndex": 0,
+      "cell": {
+        "row": 2,
+        "col": 1
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "st-12-last-column-r3c3": {
+      "sourceObjectId": "st-12-last-column-r3c3",
+      "part": "word/document.xml",
+      "paraIndex": 8,
+      "runIndex": 0,
+      "text": "R3C3",
+      "tableIndex": 0,
+      "cell": {
+        "row": 2,
+        "col": 2
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

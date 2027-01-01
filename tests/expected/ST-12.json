@@ -1,0 +1,98 @@
+{
+  "id": "ST-12",
+  "input": "tests/fixtures/ST-12/table-all-conditionals.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "3x3 with first/last row/col enabled; intersection cells do not invent a winner",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "st-12-r1c1"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "parameterizedAs": [
+      "ST-12-whole-table",
+      "ST-12-first-row",
+      "ST-12-last-row",
+      "ST-12-first-column",
+      "ST-12-last-column",
+      "ST-12-direct-override"
+    ],
+    "isoConditionalOrder": [
+      "whole",
+      "bandCols",
+      "bandRows",
+      "firstLastRow",
+      "firstLastCol",
+      "corners"
+    ],
+    "intersectionCellsDoNotInventWinner": true,
+    "uniqueCells": {
+      "r1c2": {
+        "regions": [
+          "firstRow"
+        ],
+        "effectiveSizePt": 14,
+        "effectiveColorRgb": "0000FF"
+      },
+      "r2c1": {
+        "regions": [
+          "firstCol"
+        ],
+        "effectiveSizePt": 18,
+        "effectiveColorRgb": "FF0000"
+      },
+      "r2c2": {
+        "regions": [
+          "whole"
+        ],
+        "effectiveSizePt": 12,
+        "effectiveColorRgb": "000000"
+      },
+      "r2c3": {
+        "regions": [
+          "lastCol"
+        ],
+        "effectiveSizePt": 10,
+        "effectiveColorRgb": "800080"
+      },
+      "r3c2": {
+        "regions": [
+          "lastRow"
+        ],
+        "effectiveSizePt": 16,
+        "effectiveColorRgb": "00AA00"
+      }
+    },
+    "unverifiedIntersection": {
+      "r1c1": {
+        "regions": [
+          "firstRow",
+          "firstCol"
+        ]
+      },
+      "r1c3": {
+        "regions": [
+          "firstRow",
+          "lastCol"
+        ]
+      },
+      "r3c1": {
+        "regions": [
+          "lastRow",
+          "firstCol"
+        ]
+      },
+      "r3c3": {
+        "regions": [
+          "lastRow",
+          "lastCol"
+        ]
+      }
+    }
+  }
+}

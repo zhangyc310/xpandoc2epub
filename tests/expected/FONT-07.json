@@ -1,0 +1,42 @@
+{
+  "id": "FONT-07",
+  "input": "tests/fixtures/FONT-07/grapheme-clusters.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L3",
+  "variable": "combining accent, ZWJ emoji, variation selector, CJK ext (U+20000)",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "grapheme-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "é 👨‍👩‍👧 ☺︎ 𠀀",
+    "codePoints": [
+      101,
+      769,
+      32,
+      128104,
+      8205,
+      128105,
+      8205,
+      128103,
+      32,
+      9786,
+      65038,
+      32,
+      131072
+    ],
+    "graphemesMustNotSplit": [
+      "é",
+      "👨‍👩‍👧",
+      "☺︎",
+      "𠀀"
+    ],
+    "surrogatePairsMustStayIntact": true,
+    "codePointSequenceMatchesSource": true
+  }
+}

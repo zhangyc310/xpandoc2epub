@@ -1,0 +1,1506 @@
+{
+  "before-Complex-js": [
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mfrac bevelled=\"true\"><mn>1</mn><mn>4</mn></mfrac><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        34.21875,
+        12.796875,
+        38.671875
+      ],
+      "tokens": [
+        [
+          "1",
+          27.671875,
+          33.21875,
+          12.796875,
+          19.953125
+        ],
+        [
+          "4",
+          27.671875,
+          33.21875,
+          31.453125,
+          38.671875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mfrac bevelled=\"true\"><mn>1</mn><mn>4</mn></mfrac><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        34.21875,
+        51.46875,
+        77.34375
+      ],
+      "tokens": [
+        [
+          "1",
+          27.671875,
+          33.21875,
+          51.46875,
+          58.625
+        ],
+        [
+          "4",
+          27.671875,
+          33.21875,
+          70.125,
+          77.34375
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mprescripts/><mi>a</mi><mi>b</mi></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{a}^{b}{x_{i}^{2}}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        48.640625,
+        90.140625,
+        114.125
+      ],
+      "tokens": [
+        [
+          "x",
+          33.515625,
+          42.46875,
+          100.09375,
+          107.65625
+        ],
+        [
+          "i",
+          42.46875,
+          45.546875,
+          103.96875,
+          111.5
+        ],
+        [
+          "2",
+          42.46875,
+          48.015625,
+          94.375,
+          101.578125
+        ],
+        [
+          "a",
+          27.296875,
+          33.515625,
+          108.625,
+          114.125
+        ],
+        [
+          "b",
+          27.703125,
+          33.515625,
+          90.140625,
+          98.15625
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><mi>x</mi><mprescripts/><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{i+1}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        57.828125,
+        131.421875,
+        147.203125
+      ],
+      "tokens": [
+        [
+          "x",
+          48.875,
+          57.828125,
+          135.359375,
+          142.921875
+        ],
+        [
+          "i",
+          27.296875,
+          30.375,
+          139.234375,
+          146.765625
+        ],
+        [
+          "+",
+          32.8125,
+          40.890625,
+          140.53125,
+          147.203125
+        ],
+        [
+          "1",
+          43.328125,
+          48.875,
+          139.609375,
+          146.765625
+        ],
+        [
+          "n",
+          42.546875,
+          48.875,
+          131.421875,
+          136.84375
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><mi>x</mi><mprescripts/><msubsup><mi>k</mi><mi>i</mi><mn>2</mn></msubsup><mi>n</mi></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{k_{i}^{2}}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        47.140625,
+        166.609375,
+        187.921875
+      ],
+      "tokens": [
+        [
+          "x",
+          38.1875,
+          47.140625,
+          170.546875,
+          178.109375
+        ],
+        [
+          "k",
+          27.296875,
+          33.28125,
+          177.640625,
+          185.546875
+        ],
+        [
+          "i",
+          33.28125,
+          35.75,
+          181.875,
+          187.921875
+        ],
+        [
+          "2",
+          33.28125,
+          37.75,
+          174.421875,
+          180.203125
+        ],
+        [
+          "n",
+          31.859375,
+          38.1875,
+          166.609375,
+          172.03125
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><mi>x</mi><mprescripts/><mi>i</mi><mrow/></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{i}^{}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        39.328125,
+        209.15625,
+        220.5625
+      ],
+      "tokens": [
+        [
+          "x",
+          30.375,
+          39.328125,
+          209.15625,
+          216.71875
+        ],
+        [
+          "i",
+          27.296875,
+          30.375,
+          213.03125,
+          220.5625
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><mi>x</mi><mprescripts/><mrow/><mi>n</mi></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        42.578125,
+        240.734375,
+        255.265625
+      ],
+      "tokens": [
+        [
+          "x",
+          33.625,
+          42.578125,
+          244.34375,
+          251.90625
+        ],
+        [
+          "n",
+          27.296875,
+          33.625,
+          240.734375,
+          246.15625
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><mmultiscripts><mi>A</mi><mprescripts/><mi>a</mi><mi>b</mi></mmultiscripts><mo>+</mo><mmultiscripts><mi>B</mi><mprescripts/><mi>c</mi><mi>d</mi></mmultiscripts></mrow><annotation encoding=\"application/x-tex\">{}_{a}^{b}A+{}_{c}^{d}B</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        79.40625,
+        272.28125,
+        290.5625
+      ],
+      "tokens": [
+        [
+          "A",
+          33.515625,
+          44.421875,
+          276.515625,
+          287.09375
+        ],
+        [
+          "a",
+          27.296875,
+          33.515625,
+          285.03125,
+          290.53125
+        ],
+        [
+          "b",
+          27.703125,
+          33.515625,
+          272.28125,
+          280.296875
+        ],
+        [
+          "+",
+          47.96875,
+          59.5,
+          278.171875,
+          287.71875
+        ],
+        [
+          "B",
+          69.90625,
+          79.40625,
+          276.59375,
+          287.09375
+        ],
+        [
+          "c",
+          65.265625,
+          69.90625,
+          285.03125,
+          290.5625
+        ],
+        [
+          "d",
+          63.671875,
+          69.90625,
+          272.359375,
+          280.34375
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "before-Complex-go": [
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mfrac bevelled=\"true\"><mn>1</mn><mn>4</mn></mfrac><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        34.21875,
+        87.671875,
+        113.546875
+      ],
+      "tokens": [
+        [
+          "1",
+          27.671875,
+          33.21875,
+          87.671875,
+          94.828125
+        ],
+        [
+          "4",
+          27.671875,
+          33.21875,
+          106.328125,
+          113.546875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mfrac bevelled=\"true\"><mn>1</mn><mn>4</mn></mfrac><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        34.21875,
+        126.34375,
+        152.21875
+      ],
+      "tokens": [
+        [
+          "1",
+          27.671875,
+          33.21875,
+          126.34375,
+          133.5
+        ],
+        [
+          "4",
+          27.671875,
+          33.21875,
+          145,
+          152.21875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><msubsup><mi/><mi>a</mi><mi>b</mi></msubsup><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup></mrow><annotation encoding=\"application/x-tex\">_{a}^{b}x_{i}^{2}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        48.640625,
+        167.359375,
+        184.859375
+      ],
+      "tokens": [
+        [
+          "a",
+          26.671875,
+          32.890625,
+          178.953125,
+          184.453125
+        ],
+        [
+          "b",
+          26.671875,
+          32.484375,
+          167.359375,
+          175.375
+        ],
+        [
+          "x",
+          33.515625,
+          42.46875,
+          173.453125,
+          181.015625
+        ],
+        [
+          "i",
+          42.46875,
+          45.546875,
+          177.328125,
+          184.859375
+        ],
+        [
+          "2",
+          42.46875,
+          48.015625,
+          167.734375,
+          174.9375
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><msubsup><mi/><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></msubsup><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">_{i + 1}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        57.828125,
+        204.703125,
+        220.484375
+      ],
+      "tokens": [
+        [
+          "i",
+          26.671875,
+          29.75,
+          212.515625,
+          220.046875
+        ],
+        [
+          "+",
+          32.1875,
+          40.265625,
+          213.8125,
+          220.484375
+        ],
+        [
+          "1",
+          42.703125,
+          48.25,
+          212.890625,
+          220.046875
+        ],
+        [
+          "n",
+          26.671875,
+          33,
+          204.703125,
+          210.125
+        ],
+        [
+          "x",
+          48.875,
+          57.828125,
+          208.640625,
+          216.203125
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><msubsup><mi/><msubsup><mi>k</mi><mi>i</mi><mn>2</mn></msubsup><mi>n</mi></msubsup><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">_{k_{i}^{2}}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        47.140625,
+        239.890625,
+        261.203125
+      ],
+      "tokens": [
+        [
+          "k",
+          26.671875,
+          32.65625,
+          250.921875,
+          258.828125
+        ],
+        [
+          "i",
+          32.65625,
+          35.125,
+          255.15625,
+          261.203125
+        ],
+        [
+          "2",
+          32.65625,
+          37.125,
+          247.703125,
+          253.484375
+        ],
+        [
+          "n",
+          26.671875,
+          33,
+          239.890625,
+          245.3125
+        ],
+        [
+          "x",
+          38.1875,
+          47.140625,
+          243.828125,
+          251.390625
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><msubsup><mi/><mi>i</mi><mrow/></msubsup><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">_{i}^{}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        39.328125,
+        282.4375,
+        293.84375
+      ],
+      "tokens": [
+        [
+          "i",
+          26.671875,
+          29.75,
+          286.3125,
+          293.84375
+        ],
+        [
+          "x",
+          30.375,
+          39.328125,
+          282.4375,
+          290
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><msubsup><mi/><mrow/><mi>n</mi></msubsup><mi>x</mi></mrow><annotation encoding=\"application/x-tex\">_{}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        42.578125,
+        314.015625,
+        328.546875
+      ],
+      "tokens": [
+        [
+          "n",
+          26.671875,
+          33,
+          314.015625,
+          319.4375
+        ],
+        [
+          "x",
+          33.625,
+          42.578125,
+          317.625,
+          325.1875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><msubsup><mi/><mi>a</mi><mi>b</mi></msubsup><mi>A</mi><msubsup><mo>+</mo><mi>c</mi><mi>d</mi></msubsup><mi>B</mi></mrow><annotation encoding=\"application/x-tex\">_{a}^{b}A +_{c}^{d}B</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        72.3125,
+        346.71875,
+        363.84375
+      ],
+      "tokens": [
+        [
+          "a",
+          26.671875,
+          32.890625,
+          358.3125,
+          363.8125
+        ],
+        [
+          "b",
+          26.671875,
+          32.484375,
+          346.71875,
+          354.734375
+        ],
+        [
+          "A",
+          33.515625,
+          44.421875,
+          349.796875,
+          360.375
+        ],
+        [
+          "+",
+          44.421875,
+          55.953125,
+          351.453125,
+          361
+        ],
+        [
+          "c",
+          55.953125,
+          60.59375,
+          358.3125,
+          363.84375
+        ],
+        [
+          "d",
+          55.953125,
+          62.1875,
+          346.71875,
+          354.703125
+        ],
+        [
+          "B",
+          62.8125,
+          72.3125,
+          349.875,
+          360.375
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "after-Complex-js": [
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow class=\"omml-lin\"><mn>1</mn><mo stretchy=\"false\">/</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        55.796875,
+        17.453125,
+        30.21875
+      ],
+      "tokens": [
+        [
+          "1",
+          26.671875,
+          34.59375,
+          18.578125,
+          28.796875
+        ],
+        [
+          "/",
+          38.140625,
+          44.328125,
+          17.453125,
+          30.21875
+        ],
+        [
+          "4",
+          47.875,
+          55.796875,
+          18.484375,
+          28.796875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow class=\"omml-skw\"><mpadded voffset=\"0.3em\" height=\"+0.3em\"><mn>1</mn></mpadded><mo stretchy=\"false\">⁄</mo><mpadded voffset=\"-0.2em\" depth=\"+0.2em\"><mn>4</mn></mpadded></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        52.890625,
+        52.921875,
+        67.171875
+      ],
+      "tokens": [
+        [
+          "1",
+          26.671875,
+          34.59375,
+          48.96875,
+          59.1875
+        ],
+        [
+          "⁄",
+          38.140625,
+          41.421875,
+          52.921875,
+          64.296875
+        ],
+        [
+          "4",
+          44.96875,
+          52.890625,
+          56.859375,
+          67.171875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mprescripts/><mi>a</mi><mi>b</mi></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{a}^{b}{x_{i}^{2}}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        48.640625,
+        83.171875,
+        107.15625
+      ],
+      "tokens": [
+        [
+          "x",
+          33.515625,
+          42.46875,
+          93.125,
+          100.6875
+        ],
+        [
+          "i",
+          42.46875,
+          45.546875,
+          97,
+          104.53125
+        ],
+        [
+          "2",
+          42.46875,
+          48.015625,
+          87.40625,
+          94.609375
+        ],
+        [
+          "a",
+          27.296875,
+          33.515625,
+          101.65625,
+          107.15625
+        ],
+        [
+          "b",
+          27.703125,
+          33.515625,
+          83.171875,
+          91.1875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><mi>x</mi><mprescripts/><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{i+1}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        57.828125,
+        124.453125,
+        140.234375
+      ],
+      "tokens": [
+        [
+          "x",
+          48.875,
+          57.828125,
+          128.390625,
+          135.953125
+        ],
+        [
+          "i",
+          27.296875,
+          30.375,
+          132.265625,
+          139.796875
+        ],
+        [
+          "+",
+          32.8125,
+          40.890625,
+          133.5625,
+          140.234375
+        ],
+        [
+          "1",
+          43.328125,
+          48.875,
+          132.640625,
+          139.796875
+        ],
+        [
+          "n",
+          42.546875,
+          48.875,
+          124.453125,
+          129.875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><mi>x</mi><mprescripts/><msubsup><mi>k</mi><mi>i</mi><mn>2</mn></msubsup><mi>n</mi></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{k_{i}^{2}}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        47.140625,
+        159.640625,
+        180.953125
+      ],
+      "tokens": [
+        [
+          "x",
+          38.1875,
+          47.140625,
+          163.578125,
+          171.140625
+        ],
+        [
+          "k",
+          27.296875,
+          33.28125,
+          170.671875,
+          178.578125
+        ],
+        [
+          "i",
+          33.28125,
+          35.75,
+          174.90625,
+          180.953125
+        ],
+        [
+          "2",
+          33.28125,
+          37.75,
+          167.453125,
+          173.234375
+        ],
+        [
+          "n",
+          31.859375,
+          38.1875,
+          159.640625,
+          165.0625
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><mi>x</mi><mprescripts/><mi>i</mi><mrow/></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{i}^{}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        39.328125,
+        202.1875,
+        213.59375
+      ],
+      "tokens": [
+        [
+          "x",
+          30.375,
+          39.328125,
+          202.1875,
+          209.75
+        ],
+        [
+          "i",
+          27.296875,
+          30.375,
+          206.0625,
+          213.59375
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mmultiscripts><mi>x</mi><mprescripts/><mrow/><mi>n</mi></mmultiscripts><annotation encoding=\"application/x-tex\">{}_{}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        42.578125,
+        233.765625,
+        248.296875
+      ],
+      "tokens": [
+        [
+          "x",
+          33.625,
+          42.578125,
+          237.375,
+          244.9375
+        ],
+        [
+          "n",
+          27.296875,
+          33.625,
+          233.765625,
+          239.1875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><mmultiscripts><mi>A</mi><mprescripts/><mi>a</mi><mi>b</mi></mmultiscripts><mo>+</mo><mmultiscripts><mi>B</mi><mprescripts/><mi>c</mi><mi>d</mi></mmultiscripts></mrow><annotation encoding=\"application/x-tex\">{}_{a}^{b}A+{}_{c}^{d}B</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        79.40625,
+        265.3125,
+        283.59375
+      ],
+      "tokens": [
+        [
+          "A",
+          33.515625,
+          44.421875,
+          269.546875,
+          280.125
+        ],
+        [
+          "a",
+          27.296875,
+          33.515625,
+          278.0625,
+          283.5625
+        ],
+        [
+          "b",
+          27.703125,
+          33.515625,
+          265.3125,
+          273.328125
+        ],
+        [
+          "+",
+          47.96875,
+          59.5,
+          271.203125,
+          280.75
+        ],
+        [
+          "B",
+          69.90625,
+          79.40625,
+          269.625,
+          280.125
+        ],
+        [
+          "c",
+          65.265625,
+          69.90625,
+          278.0625,
+          283.59375
+        ],
+        [
+          "d",
+          63.671875,
+          69.90625,
+          265.390625,
+          273.375
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "after-Complex-go": [
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow class=\"omml-lin\"><mn>1</mn><mo stretchy=\"false\">/</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        55.796875,
+        92.328125,
+        105.09375
+      ],
+      "tokens": [
+        [
+          "1",
+          26.671875,
+          34.59375,
+          93.453125,
+          103.671875
+        ],
+        [
+          "/",
+          38.140625,
+          44.328125,
+          92.328125,
+          105.09375
+        ],
+        [
+          "4",
+          47.875,
+          55.796875,
+          93.359375,
+          103.671875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow class=\"omml-skw\"><mpadded voffset=\"0.3em\" height=\"+0.3em\"><mn>1</mn></mpadded><mo stretchy=\"false\">⁄</mo><mpadded voffset=\"-0.2em\" depth=\"+0.2em\"><mn>4</mn></mpadded></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        52.890625,
+        127.796875,
+        142.046875
+      ],
+      "tokens": [
+        [
+          "1",
+          26.671875,
+          34.59375,
+          123.84375,
+          134.0625
+        ],
+        [
+          "⁄",
+          38.140625,
+          41.421875,
+          127.796875,
+          139.171875
+        ],
+        [
+          "4",
+          44.96875,
+          52.890625,
+          131.734375,
+          142.046875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><mmultiscripts><msubsup><mi>x</mi><mi>i</mi><mn>2</mn></msubsup><mprescripts/><mi>a</mi><mi>b</mi></mmultiscripts></mrow><annotation encoding=\"application/x-tex\">_{a}^{b}x_{i}^{2}</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        48.640625,
+        158.046875,
+        182.03125
+      ],
+      "tokens": [
+        [
+          "x",
+          33.515625,
+          42.46875,
+          168,
+          175.5625
+        ],
+        [
+          "i",
+          42.46875,
+          45.546875,
+          171.875,
+          179.40625
+        ],
+        [
+          "2",
+          42.46875,
+          48.015625,
+          162.28125,
+          169.484375
+        ],
+        [
+          "a",
+          27.296875,
+          33.515625,
+          176.53125,
+          182.03125
+        ],
+        [
+          "b",
+          27.703125,
+          33.515625,
+          158.046875,
+          166.0625
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><mmultiscripts><mi>x</mi><mprescripts/><mrow><mi>i</mi><mo>+</mo><mn>1</mn></mrow><mi>n</mi></mmultiscripts></mrow><annotation encoding=\"application/x-tex\">_{i + 1}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        57.828125,
+        199.328125,
+        215.109375
+      ],
+      "tokens": [
+        [
+          "x",
+          48.875,
+          57.828125,
+          203.265625,
+          210.828125
+        ],
+        [
+          "i",
+          27.296875,
+          30.375,
+          207.140625,
+          214.671875
+        ],
+        [
+          "+",
+          32.8125,
+          40.890625,
+          208.4375,
+          215.109375
+        ],
+        [
+          "1",
+          43.328125,
+          48.875,
+          207.515625,
+          214.671875
+        ],
+        [
+          "n",
+          42.546875,
+          48.875,
+          199.328125,
+          204.75
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><mmultiscripts><mi>x</mi><mprescripts/><msubsup><mi>k</mi><mi>i</mi><mn>2</mn></msubsup><mi>n</mi></mmultiscripts></mrow><annotation encoding=\"application/x-tex\">_{k_{i}^{2}}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        47.140625,
+        234.515625,
+        255.828125
+      ],
+      "tokens": [
+        [
+          "x",
+          38.1875,
+          47.140625,
+          238.453125,
+          246.015625
+        ],
+        [
+          "k",
+          27.296875,
+          33.28125,
+          245.546875,
+          253.453125
+        ],
+        [
+          "i",
+          33.28125,
+          35.75,
+          249.78125,
+          255.828125
+        ],
+        [
+          "2",
+          33.28125,
+          37.75,
+          242.328125,
+          248.109375
+        ],
+        [
+          "n",
+          31.859375,
+          38.1875,
+          234.515625,
+          239.9375
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><mmultiscripts><mi>x</mi><mprescripts/><mi>i</mi><none/></mmultiscripts></mrow><annotation encoding=\"application/x-tex\">_{i}^{}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        39.328125,
+        277.0625,
+        288.46875
+      ],
+      "tokens": [
+        [
+          "x",
+          30.375,
+          39.328125,
+          277.0625,
+          284.625
+        ],
+        [
+          "i",
+          27.296875,
+          30.375,
+          280.9375,
+          288.46875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><mmultiscripts><mi>x</mi><mprescripts/><none/><mi>n</mi></mmultiscripts></mrow><annotation encoding=\"application/x-tex\">_{}^{n}x</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        42.578125,
+        308.640625,
+        323.171875
+      ],
+      "tokens": [
+        [
+          "x",
+          33.625,
+          42.578125,
+          312.25,
+          319.8125
+        ],
+        [
+          "n",
+          27.296875,
+          33.625,
+          308.640625,
+          314.0625
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow><mmultiscripts><mi>A</mi><mprescripts/><mi>a</mi><mi>b</mi></mmultiscripts><mo>+</mo><mmultiscripts><mi>B</mi><mprescripts/><mi>c</mi><mi>d</mi></mmultiscripts></mrow><annotation encoding=\"application/x-tex\">_{a}^{b}A +_{c}^{d}B</annotation></semantics></math>",
+      "box": [
+        26.671875,
+        79.40625,
+        340.1875,
+        358.46875
+      ],
+      "tokens": [
+        [
+          "A",
+          33.515625,
+          44.421875,
+          344.421875,
+          355
+        ],
+        [
+          "a",
+          27.296875,
+          33.515625,
+          352.9375,
+          358.4375
+        ],
+        [
+          "b",
+          27.703125,
+          33.515625,
+          340.1875,
+          348.203125
+        ],
+        [
+          "+",
+          47.96875,
+          59.5,
+          346.078125,
+          355.625
+        ],
+        [
+          "B",
+          69.90625,
+          79.40625,
+          344.5,
+          355
+        ],
+        [
+          "c",
+          65.265625,
+          69.90625,
+          352.9375,
+          358.46875
+        ],
+        [
+          "d",
+          63.671875,
+          69.90625,
+          340.265625,
+          348.25
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "before-C13-公式-js": [
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mfrac bevelled=\"true\"><mn>1</mn><mn>4</mn></mfrac><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        76,
+        83.546875,
+        189.125,
+        215
+      ],
+      "tokens": [
+        [
+          "1",
+          77,
+          82.546875,
+          189.125,
+          196.28125
+        ],
+        [
+          "4",
+          77,
+          82.546875,
+          207.78125,
+          215
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mfrac bevelled=\"true\"><mn>3</mn><mn>8</mn></mfrac><annotation encoding=\"application/x-tex\">\\frac{3}{8}</annotation></semantics></math>",
+      "box": [
+        155.546875,
+        163.09375,
+        189.078125,
+        215.125
+      ],
+      "tokens": [
+        [
+          "3",
+          156.546875,
+          162.09375,
+          189.078125,
+          196.421875
+        ],
+        [
+          "8",
+          156.546875,
+          162.09375,
+          207.765625,
+          215.125
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "before-C13-公式-go": [
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mfrac bevelled=\"true\"><mn>1</mn><mn>4</mn></mfrac><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        77.328125,
+        84.875,
+        256.84375,
+        282.71875
+      ],
+      "tokens": [
+        [
+          "1",
+          78.328125,
+          83.875,
+          256.84375,
+          264
+        ],
+        [
+          "4",
+          78.328125,
+          83.875,
+          275.5,
+          282.71875
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mfrac bevelled=\"true\"><mn>3</mn><mn>8</mn></mfrac><annotation encoding=\"application/x-tex\">\\frac{3}{8}</annotation></semantics></math>",
+      "box": [
+        159.53125,
+        167.078125,
+        256.796875,
+        282.84375
+      ],
+      "tokens": [
+        [
+          "3",
+          160.53125,
+          166.078125,
+          256.796875,
+          264.140625
+        ],
+        [
+          "8",
+          160.53125,
+          166.078125,
+          275.484375,
+          282.84375
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "after-C13-公式-js": [
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow class=\"omml-lin\"><mn>1</mn><mo stretchy=\"false\">/</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        76,
+        105.125,
+        193.734375,
+        206.5
+      ],
+      "tokens": [
+        [
+          "1",
+          76,
+          83.921875,
+          194.859375,
+          205.078125
+        ],
+        [
+          "/",
+          87.46875,
+          93.65625,
+          193.734375,
+          206.5
+        ],
+        [
+          "4",
+          97.203125,
+          105.125,
+          194.765625,
+          205.078125
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow class=\"omml-skw\"><mpadded voffset=\"0.3em\" height=\"+0.3em\"><mn>3</mn></mpadded><mo stretchy=\"false\">⁄</mo><mpadded voffset=\"-0.2em\" depth=\"+0.2em\"><mn>8</mn></mpadded></mrow><annotation encoding=\"application/x-tex\">\\frac{3}{8}</annotation></semantics></math>",
+      "box": [
+        177.125,
+        203.34375,
+        194.015625,
+        208.265625
+      ],
+      "tokens": [
+        [
+          "3",
+          177.125,
+          185.046875,
+          189.984375,
+          200.484375
+        ],
+        [
+          "⁄",
+          188.59375,
+          191.875,
+          194.015625,
+          205.390625
+        ],
+        [
+          "8",
+          195.421875,
+          203.34375,
+          197.921875,
+          208.453125
+        ]
+      ],
+      "overflow": false
+    }
+  ],
+  "after-C13-公式-go": [
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow class=\"omml-lin\"><mn>1</mn><mo stretchy=\"false\">/</mo><mn>4</mn></mrow><annotation encoding=\"application/x-tex\">\\frac{1}{4}</annotation></semantics></math>",
+      "box": [
+        77.328125,
+        106.453125,
+        264.015625,
+        276.78125
+      ],
+      "tokens": [
+        [
+          "1",
+          77.328125,
+          85.25,
+          265.140625,
+          275.359375
+        ],
+        [
+          "/",
+          88.796875,
+          94.984375,
+          264.015625,
+          276.78125
+        ],
+        [
+          "4",
+          98.53125,
+          106.453125,
+          265.046875,
+          275.359375
+        ]
+      ],
+      "overflow": false
+    },
+    {
+      "xml": "<math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mrow class=\"omml-skw\"><mpadded voffset=\"0.3em\" height=\"+0.3em\"><mn>3</mn></mpadded><mo stretchy=\"false\">⁄</mo><mpadded voffset=\"-0.2em\" depth=\"+0.2em\"><mn>8</mn></mpadded></mrow><annotation encoding=\"application/x-tex\">\\frac{3}{8}</annotation></semantics></math>",
+      "box": [
+        181.109375,
+        207.328125,
+        264.296875,
+        278.546875
+      ],
+      "tokens": [
+        [
+          "3",
+          181.109375,
+          189.03125,
+          260.265625,
+          270.765625
+        ],
+        [
+          "⁄",
+          192.578125,
+          195.859375,
+          264.296875,
+          275.671875
+        ],
+        [
+          "8",
+          199.40625,
+          207.328125,
+          268.203125,
+          278.734375
+        ]
+      ],
+      "overflow": false
+    }
+  ]
+}

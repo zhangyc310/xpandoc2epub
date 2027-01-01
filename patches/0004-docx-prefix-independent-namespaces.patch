@@ -1,0 +1,198 @@
+From 8cef601a84cde8e19dbd399ed7e2923aeffc26f5 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Mon, 7 Sep 2026 17:56:50 +0800
+Subject: [PATCH] Match OOXML by namespace URI, not the on-the-wire prefix
+
+Documents may bind the WML/math URIs to prefixes other than w:/m:
+(CAP-07). Look up conventional URIs when the requested prefix is
+unbound, match children/attributes by URI, and accept a local-name
+w:body fallback so the reader still parses.
+---
+ src/Text/Pandoc/Readers/Docx/Parse.hs   | 19 +++++++---
+ src/Text/Pandoc/Readers/OOXML/Shared.hs | 47 +++++++++++++++++++++----
+ test/Tests/Readers/DocxStyleData.hs     | 38 ++++++++++++++++++++
+ 3 files changed, 94 insertions(+), 10 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index c108c2b43..2dfa65bf1 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -561,17 +561,28 @@ getDocumentXmlPath zf = do
+ archiveToDocument :: Archive -> D Document
+ archiveToDocument zf = do
+   docPath <- asks envDocXmlPath
+-  entry <- maybeToD $ findEntryByPath docPath zf
+-  docElem <- maybeToD $ parseXMLFromEntry entry
++  entry <- case findEntryByPath docPath zf of
++    Just e -> return e
++    Nothing -> throwError DocxError
++  docElem <- case parseXMLFromEntry entry of
++    Just e -> return e
++    Nothing -> throwError DocxError
+   let namespaces = elemToNameSpaces docElem
+-  bodyElem <- maybeToD $ findChildByName namespaces "w" "body" docElem
++  -- Match w:body by URI or by local name: producers may bind the WML URI
++  -- to a prefix other than w (CAP-07).
++  bodyElem <- case findChildByName namespaces "w" "body" docElem of
++    Just e -> return e
++    Nothing ->
++      case listToMaybe $ filter (\e -> qName (elName e) == "body") (elChildren docElem) of
++        Just e -> return e
++        Nothing -> throwError DocxError
+   let bodyElem' = walkDocument namespaces bodyElem
+   body <- elemToBody namespaces bodyElem'
+   return $ Document namespaces body
+ 
+ elemToBody :: NameSpaces -> Element -> D Body
+ elemToBody ns element
+-  | isElem ns "w" "body" element =
++  | isElem ns "w" "body" element || qName (elName element) == "body" =
+       Body . addCaptioned <$> concatMapM (elemToBodyParts ns) (elChildren element)
+   | otherwise = throwError WrongElem
+   where
+diff --git a/src/Text/Pandoc/Readers/OOXML/Shared.hs b/src/Text/Pandoc/Readers/OOXML/Shared.hs
+index 56d55eab6..e1f347b53 100644
+--- a/src/Text/Pandoc/Readers/OOXML/Shared.hs
++++ b/src/Text/Pandoc/Readers/OOXML/Shared.hs
+@@ -60,18 +60,53 @@ emuToInches n = fromIntegral n / fromIntegral emusPerInch
+ inchesToEmu :: Double -> Integer
+ inchesToEmu n = round (n * fromIntegral emusPerInch)
+ 
++xmlnsUri :: Text
++xmlnsUri = "http://www.w3.org/2000/xmlns/"
++
+ -- | Extract namespace declarations from element attributes
+ elemToNameSpaces :: Element -> NameSpaces
+ elemToNameSpaces = foldr (\(Attr qn val) ->
+                             case qn of
+                               QName s _ (Just "xmlns") -> M.insert s val
++                              QName s (Just uri) _
++                                | uri == xmlnsUri && s /= "xmlns" -> M.insert s val
++                              QName "xmlns" _ _ -> M.insert "" val
+                               _ -> id) mempty . elAttribs
+ 
++-- | Well-known OOXML URI for a conventional prefix. Documents may bind
++-- the same URI to another prefix (e.g. @xmlns:w2@ instead of @xmlns:w@);
++-- matching must follow the URI, not the on-the-wire prefix.
++conventionalUri :: Text -> Maybe Text
++conventionalUri "w"   = Just "http://schemas.openxmlformats.org/wordprocessingml/2006/main"
++conventionalUri "m"   = Just "http://schemas.openxmlformats.org/officeDocument/2006/math"
++conventionalUri "r"   = Just "http://schemas.openxmlformats.org/officeDocument/2006/relationships"
++conventionalUri "wp"  = Just "http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
++conventionalUri "a"   = Just "http://schemas.openxmlformats.org/drawingml/2006/main"
++conventionalUri "v"   = Just "urn:schemas-microsoft-com:vml"
++conventionalUri _     = Nothing
++
++lookupNs :: NameSpaces -> Text -> Maybe Text
++lookupNs ns prefix =
++  case M.lookup prefix ns of
++    Just uri -> Just uri
++    Nothing  -> conventionalUri prefix
++
++qNameInNs :: NameSpaces -> Text -> QName -> Bool
++qNameInNs ns prefix qn =
++  let expected = lookupNs ns prefix
++  in case qURI qn of
++       Just uri -> Just uri == expected
++       Nothing ->
++         case qPrefix qn of
++           Just p -> M.lookup p ns == expected
++           Nothing ->
++             M.lookup "" ns == expected || M.lookup prefix ns == expected
++
+ -- | Create a qualified name from namespace map, prefix, and local name
+ elemName :: NameSpaces -> Text -> Text -> QName
+ elemName ns prefix name =
+   QName name
+-        (M.lookup prefix ns)
++        (lookupNs ns prefix)
+         (if T.null prefix then Nothing else Just prefix)
+ 
+ -- | Check if element matches namespace prefix and local name
+@@ -79,31 +114,31 @@ isElem :: NameSpaces -> Text -> Text -> Element -> Bool
+ isElem ns prefix name element =
+   let ns' = ns <> elemToNameSpaces element
+   in  qName (elName element) == name &&
+-      qURI (elName element) == M.lookup prefix ns'
++      qNameInNs ns' prefix (elName element)
+ 
+ -- | Find first child element matching namespace and name
+ findChildByName :: NameSpaces -> Text -> Text -> Element -> Maybe Element
+ findChildByName ns pref name el =
+   let ns' = ns <> elemToNameSpaces el
+-  in  findChild (elemName ns' pref name) el
++  in  listToMaybe $ filterChildren (isElem ns' pref name) el
+ 
+ -- | Find all children matching namespace and name
+ findChildrenByName :: NameSpaces -> Text -> Text -> Element -> [Element]
+ findChildrenByName ns pref name el =
+   let ns' = ns <> elemToNameSpaces el
+-  in  findChildren (elemName ns' pref name) el
++  in  filterChildren (isElem ns' pref name) el
+ 
+ -- | Find element anywhere in descendants matching namespace and name
+ findElementByName :: NameSpaces -> Text -> Text -> Element -> Maybe Element
+ findElementByName ns pref name el =
+   let ns' = ns <> elemToNameSpaces el
+-  in  findElement (elemName ns' pref name) el
++  in  filterElement (isElem ns' pref name) el
+ 
+ -- | Find attribute value by namespace prefix and name
+ findAttrByName :: NameSpaces -> Text -> Text -> Element -> Maybe Text
+ findAttrByName ns pref name el =
+   let ns' = ns <> elemToNameSpaces el
+-  in  findAttr (elemName ns' pref name) el
++  in  findAttrBy (\qn -> qName qn == name && qNameInNs ns' pref qn) el
+ 
+ -- | Match an OOXML namespace URI (transitional or strict) without using
+ -- the on-the-wire prefix. @primary@/@secondary@ follow the transitional
+diff --git a/test/Tests/Readers/DocxStyleData.hs b/test/Tests/Readers/DocxStyleData.hs
+index f70916792..9c752f8dd 100644
+--- a/test/Tests/Readers/DocxStyleData.hs
++++ b/test/Tests/Readers/DocxStyleData.hs
+@@ -287,4 +287,42 @@ tests =
+           offP <- readSample styleOff
+           stringify onP @?= stringify offP
+       ]
++  , testGroup "namespace prefix independence (CAP-07)"
++      [ testCase "w2 prefixes in otherwise-known-good package still parse" $ do
++          -- Keep styles/theme/rels identical to sampleDocxClean; only the
++          -- document part uses xmlns:w2 for the WML URI.
++          let docXml =
++                T.replace "xmlns:w=\"" "xmlns:w2=\"" $
++                T.replace "<w:" "<w2:" $
++                T.replace "</w:" "</w2:" $
++                T.replace " w:" " w2:" $
++                documentXml
++                  "<w:p><w:r>\
++                    \<w:rPr>\
++                      \<w:rFonts w:ascii=\"Times New Roman\" w:hAnsi=\"Times New Roman\"/>\
++                      \<w:sz w:val=\"24\"/>\
++                      \<w:color w:val=\"FF0000\"/>\
++                    \</w:rPr>\
++                    \<w:t>Hello</w:t>\
++                  \</w:r></w:p>"
++          let docx = packDocx
++                [ ("[Content_Types].xml", contentTypes)
++                , ("_rels/.rels", pkgRels)
++                , ("word/_rels/document.xml.rels", docRels)
++                , ("word/styles.xml", stylesXml)
++                , ("word/theme/office-custom.xml", themeXml)
++                , ("word/document.xml", docXml)
++                ]
++          edoc <- runIO $ readDocx styleOn docx
++          case edoc of
++            Left e -> assertFailure ("readDocx failed: " ++ show e ++ " xml=" ++ T.unpack docXml)
++            Right doc -> do
++              let attrs = sourceAttrs doc
++                  hello = fromMaybe (error "missing Hello run") $
++                            findAttrBy (\a -> kv a "data-docx-font-ascii"
++                                              == Just "Times New Roman") attrs
++              kv hello "data-docx-size-hp" @?= Just "24"
++              kv hello "data-docx-color" @?= Just "FF0000"
++              assertBool "Hello text" ("Hello" `T.isInfixOf` stringify doc)
++      ]
+   ]
+-- 
+2.39.5 (Apple Git-154)
+

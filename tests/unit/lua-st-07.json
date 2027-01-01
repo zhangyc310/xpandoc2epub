@@ -1,0 +1,121 @@
+{
+  "pandoc-api-version": [
+    1,
+    23,
+    1,
+    2
+  ],
+  "meta": {
+    "docx-style-source": {
+      "t": "MetaMap",
+      "c": {
+        "protocol": {
+          "t": "MetaString",
+          "c": "docx-style-source"
+        },
+        "version": {
+          "t": "MetaString",
+          "c": "1.0"
+        },
+        "docDefaults": {
+          "t": "MetaMap",
+          "c": {
+            "rPr": {
+              "t": "MetaMap",
+              "c": {
+                "sz": {
+                  "t": "MetaString",
+                  "c": "24"
+                }
+              }
+            }
+          }
+        },
+        "styles": {
+          "t": "MetaMap",
+          "c": {
+            "Normal": {
+              "t": "MetaMap",
+              "c": {
+                "id": {
+                  "t": "MetaString",
+                  "c": "Normal"
+                },
+                "type": {
+                  "t": "MetaString",
+                  "c": "paragraph"
+                },
+                "rPr": {
+                  "t": "MetaMap",
+                  "c": {
+                    "sz": {
+                      "t": "MetaString",
+                      "c": "24"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        },
+        "contexts": {
+          "t": "MetaMap",
+          "c": {
+            "ctxMark": {
+              "t": "MetaMap",
+              "c": {
+                "paraStyle": {
+                  "t": "MetaString",
+                  "c": "Normal"
+                },
+                "markRpr": {
+                  "t": "MetaMap",
+                  "c": {
+                    "sz": {
+                      "t": "MetaString",
+                      "c": "60"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "blocks": [
+    {
+      "t": "Para",
+      "c": [
+        {
+          "t": "Span",
+          "c": [
+            [
+              "",
+              [
+                "docx-source-run"
+              ],
+              [
+                [
+                  "data-docx-rid",
+                  "r-st7"
+                ],
+                [
+                  "data-docx-context",
+                  "ctxMark"
+                ]
+              ]
+            ],
+            [
+              {
+                "t": "Str",
+                "c": "Body not mark"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

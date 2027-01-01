@@ -1,0 +1,42 @@
+{
+  "before-js": {
+    "text": "      ",
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "underlined": true,
+    "file": "ch001.xhtml",
+    "xml": "<p class=\"docx-fmt-01329bb0\"><span class=\"docx-fmt-a723b8c4\">下划线包括行尾空格（</span><span class=\"docx-fmt-2865c26c\" lang=\"en-US\">ulTrailSpace</span><span class=\"docx-fmt-a723b8c4\">）：</span><span class=\"docx-fmt-cd490c36\">带下划线的文字后有空格</span><span class=\"docx-fmt-56b0cb8e\" lang=\"en-US\">      </span></p>",
+    "characters": 6
+  },
+  "before-go": {
+    "text": " ",
+    "left": 0,
+    "right": 0,
+    "width": 0,
+    "underlined": true,
+    "file": "ch001.xhtml",
+    "xml": "<p><span class=\"docx-normalized-run docx-s-3ba2af0a\">下划线包括行尾空格（</span><span class=\"docx-normalized-run docx-s-505d1db4\" lang=\"en-US\">ulTrailSpace</span><span class=\"docx-normalized-run docx-s-3ba2af0a\">）：</span><u><span class=\"docx-normalized-run docx-s-3ba2af0a\">带下划线的文字后有空格</span> </u></p>",
+    "characters": 1
+  },
+  "after-js": {
+    "text": "      ",
+    "left": 88,
+    "right": 112,
+    "width": 24,
+    "underlined": true,
+    "file": "ch001.xhtml",
+    "xml": "<p class=\"docx-fmt-01329bb0\"><span class=\"docx-fmt-a723b8c4\">下划线包括行尾空格（</span><span class=\"docx-fmt-2865c26c\" lang=\"en-US\">ulTrailSpace</span><span class=\"docx-fmt-a723b8c4\">）：</span><span class=\"docx-fmt-cd490c36\">带下划线的文字后有空格</span><span class=\"docx-fmt-56b0cb8e\" lang=\"en-US\">      </span></p>",
+    "characters": 6
+  },
+  "after-go": {
+    "text": "      ",
+    "left": 88,
+    "right": 112,
+    "width": 24,
+    "underlined": true,
+    "file": "ch001.xhtml",
+    "xml": "<p><span class=\"docx-normalized-run docx-s-3ba2af0a\">下划线包括行尾空格（</span><span class=\"docx-normalized-run docx-s-505d1db4\" lang=\"en-US\">ulTrailSpace</span><span class=\"docx-normalized-run docx-s-3ba2af0a\">）：</span><u><span class=\"docx-normalized-run docx-s-3ba2af0a\">带下划线的文字后有空格</span><span class=\"docx-normalized-run docx-s-505d1db4\">      </span></u></p>",
+    "characters": 6
+  }
+}

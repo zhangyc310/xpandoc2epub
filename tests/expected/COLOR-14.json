@@ -1,0 +1,44 @@
+{
+  "id": "COLOR-14",
+  "input": "tests/fixtures/COLOR-14/illegal-color-and-pattern-shd.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "CSS injection in color val, illegal hex, patterned shading",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "inject"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "mustNotInjectCss": true,
+    "cssMustNotContain": [
+      "url(",
+      "javascript:",
+      "expression(",
+      "background:"
+    ],
+    "strictModeDoesNotCountAsSuccess": true
+  },
+  "expectByObjectId": {
+    "inject": {
+      "sourceColorVal": "FF0000;background:url(javascript:alert(1))",
+      "unresolved": true,
+      "unsupported": "illegal-color"
+    },
+    "badhex": {
+      "sourceColorVal": "GGHHII",
+      "unresolved": true,
+      "unsupported": "illegal-hex"
+    },
+    "pattern": {
+      "sourceShdVal": "horzStripe",
+      "sourceShdFill": "FFFF00",
+      "unsupported": "pattern-shading",
+      "unresolved": true
+    }
+  }
+}

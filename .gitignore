@@ -1,0 +1,21 @@
+node_modules/
+dist/*.wasm
+dist/*.wasm.gz
+dist/*.wasm.br
+test-results/private/**
+test-results/last-report.json
+.DS_Store
+upstream/
+*.tmp
+*.tmp.js
+*.tmp.mjs
+
+# Independent nested repositories and local generated outputs
+/sites-docx/
+/docx-js/
+/dist/pandoc-native
+/test-results/
+/tests/results/
+
+# Current Pandoc source worktree; retain the older upstream/ checkout.
+/upstream-3.13/

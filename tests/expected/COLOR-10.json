@@ -1,0 +1,31 @@
+{
+  "id": "COLOR-10",
+  "input": "tests/fixtures/COLOR-10/highlight-none-vs-missing.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "parent yellow highlight; child none vs child missing",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "hl-none"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "noneIsNotMissing": true
+  },
+  "expectByObjectId": {
+    "hl-none": {
+      "sourceHighlight": "none",
+      "effectiveHighlight": "none",
+      "highlightCleared": true
+    },
+    "hl-missing": {
+      "sourceHighlight": null,
+      "effectiveHighlight": "yellow",
+      "effectiveHighlightRgb": "FFFF00"
+    }
+  }
+}

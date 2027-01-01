@@ -1,0 +1,32 @@
+{
+  "id": "SIZE-03",
+  "file": "size-18pt-title.docx",
+  "variable": "Heading1 18pt vs specified 12pt base, root-rem",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "title-run": {
+      "sourceObjectId": "title-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "Eighteen Point Title",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    },
+    "body-run": {
+      "sourceObjectId": "body-run",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "Twelve point body.",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    }
+  }
+}

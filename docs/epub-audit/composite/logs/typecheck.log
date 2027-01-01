@@ -1,0 +1,6 @@
+npm warn Unknown user config "python". This will stop working in the next major version of npm.
+
+> @xpandoc/docx-js-workspace@0.1.0 typecheck
+> node scripts/build.mjs --typecheck-only
+
+Typecheck passed for 11 package(s).

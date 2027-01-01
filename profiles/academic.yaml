@@ -1,0 +1,30 @@
+# pandoc-plus profile: academic
+# 任务书附录 C。schema 映射尚未接线；本文件不能单独让转换成功。
+schema: pandoc-plus-profile/1
+name: academic
+capture:
+  enabled: true
+style:
+  font: source
+  color: source
+  size:
+    enabled: true
+    mode: relative
+    scaleProfile: root-rem
+    base: auto
+    fallbackPt: 12
+  theme: resolve
+  highlight: preserve
+  shading: solid-only
+output:
+  family: html-epub
+  math: mathml
+  css: classes
+  retainSourceDebugData: false
+conversion:
+  revisionMode: accept
+  strict: false
+security:
+  network: deny
+  embedFonts: false
+  sourceReadOnly: true

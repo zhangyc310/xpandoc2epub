@@ -1,0 +1,22 @@
+{
+  "id": "ST-08",
+  "file": "numbering-symbol-24pt-red-body-12pt-black.docx",
+  "variable": "numbering lvl rPr 24pt red; list body 12pt black",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "list-body": {
+      "sourceObjectId": "list-body",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ListBodyBlack",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "000000"
+      }
+    }
+  }
+}

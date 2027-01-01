@@ -1,0 +1,24 @@
+{
+  "id": "FONT-07",
+  "file": "grapheme-clusters.docx",
+  "variable": "combining accent, ZWJ emoji, variation selector, CJK ext (U+20000)",
+  "layer": "L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "grapheme-run": {
+      "sourceObjectId": "grapheme-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "é 👨‍👩‍👧 ☺︎ 𠀀",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "rFonts.eastAsia": "楷体",
+        "sz.val": "24"
+      }
+    }
+  }
+}

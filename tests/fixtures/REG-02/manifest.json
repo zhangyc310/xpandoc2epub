@@ -1,0 +1,70 @@
+{
+  "id": "REG-02",
+  "file": "complex-numbering.docx",
+  "variable": "start 3, continue, restart, nested, and lowerRoman samples",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "n1": {
+      "sourceObjectId": "n1",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "StartThree-A",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "n2": {
+      "sourceObjectId": "n2",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "StartThree-B",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "nested": {
+      "sourceObjectId": "nested",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "text": "NestedChild",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "restart": {
+      "sourceObjectId": "restart",
+      "part": "word/document.xml",
+      "paraIndex": 3,
+      "text": "RestartOne",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "roman": {
+      "sourceObjectId": "roman",
+      "part": "word/document.xml",
+      "paraIndex": 4,
+      "text": "RomanItem",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    }
+  }
+}

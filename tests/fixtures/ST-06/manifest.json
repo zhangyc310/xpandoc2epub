@@ -1,0 +1,31 @@
+{
+  "id": "ST-06",
+  "file": "highlight-none-clears.docx",
+  "variable": "paragraph style highlight yellow; run explicit highlight none",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "cleared-run": {
+      "sourceObjectId": "cleared-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ClearedHighlight",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "highlight.val": "none"
+      }
+    },
+    "inherited-hl-run": {
+      "sourceObjectId": "inherited-hl-run",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "StillYellow",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

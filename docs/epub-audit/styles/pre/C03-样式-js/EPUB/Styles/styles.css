@@ -1,0 +1,1078 @@
+html {
+  font-family: Georgia, "Songti SC", "Noto Serif CJK SC", "SimSun", serif;
+  line-height: 1.75;
+}
+body {
+  margin: 0;
+  padding: 1.4em;
+  color: #202630;
+  background: #ffffff;
+  overflow-wrap: break-word;
+}
+h1, h2, h3, h4, h5, h6 {
+  line-height: 1.4;
+  margin: 1.6em 0 0.7em;
+  break-after: avoid;
+  page-break-after: avoid;
+}
+h1 { font-size: 2em; }
+h2 { font-size: 1.5em; }
+h3 { font-size: 1.2em; }
+p {
+  margin: 0.8em 0;
+  orphans: 3;
+  widows: 3;
+}
+a { color: #2457b5; }
+img, svg { max-width: 100%; height: auto; }
+figure { margin: 1.2em 0; break-inside: avoid; }
+figcaption, caption { font-size: inherit; color: #505764; }
+table {
+  border-collapse: collapse;
+  max-width: 100%;
+  margin: 1em 0;
+  font-size: inherit;
+}
+th, td {
+  border: 1px solid #ccd1d8;
+  padding: 0.4em 0.6em;
+  vertical-align: top;
+}
+thead { display: table-header-group; }
+.docx-cell-upright, .docx-cell-clockwise, .docx-cell-counterclockwise {
+  -webkit-writing-mode: vertical-rl;
+  writing-mode: vertical-rl;
+  max-inline-size: 24em;
+  overflow-wrap: anywhere;
+}
+.docx-cell-upright { text-orientation: upright; }
+.docx-cell-clockwise { text-orientation: sideways; writing-mode: sideways-rl; }
+.docx-cell-counterclockwise { text-orientation: sideways; writing-mode: sideways-lr; }
+.docx-cell-upright > p, .docx-cell-clockwise > p, .docx-cell-counterclockwise > p {
+  margin-block: 0;
+}
+tfoot { display: table-footer-group; }
+tr { break-inside: avoid; page-break-inside: avoid; }
+pre {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+  background: #f5f6f8;
+  padding: 1em;
+}
+blockquote {
+  border-left: 2px solid #b1bdd0;
+  margin: 1em 0;
+  padding-left: 1em;
+}
+math { font-family: "STIX Two Math", "Cambria Math", math; }
+/* Keep long inline expressions local. The matrix wrapper already scrolls.
+   Reserve ink outside the math box for accents and raised fractions. */
+.docx-math-inline:not([style]) > math {
+  max-width: 100%;
+  overflow-x: auto;
+  padding-block: 0.35em;
+  margin-block: -0.35em;
+}
+math[display="block"] {
+  margin: 1em 0;
+  overflow-x: auto;
+  max-width: 100%;
+}
+.docx-math-block {
+  margin: 1em 0;
+  text-align: center;
+  overflow-x: auto;
+}
+.docx-math-failed, .docx-image-missing, .docx-chart-fallback, .docx-eq-fallback {
+  display: inline-block;
+  padding: 0.1em 0.35em;
+  border: 1px dashed #b45309;
+  color: #92400e;
+  background: #fef3c7;
+  font-size: 0.9em;
+}
+ol.docx-list, ul.docx-list {
+  list-style: none;
+  margin: 0.4em 0;
+  padding-inline-start: 0;
+}
+ol.docx-list ol.docx-list, ol.docx-list ul.docx-list,
+ul.docx-list ol.docx-list, ul.docx-list ul.docx-list {
+  margin: 0;
+}
+.docx-list > li {
+  margin: 0;
+}
+.docx-list-marker {
+  text-indent: 0;
+  display: inline-block;
+  margin-inline-end: 0.4em;
+}
+.docx-list-pic-bullet {
+  display: inline-block;
+  vertical-align: middle;
+  margin-inline-end: 0.4em;
+}
+.docx-tab {
+  display: inline-block;
+  min-width: 2em;
+}
+.docx-tab-eq-row {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, auto) minmax(max-content, 1fr);
+  align-items: center;
+  column-gap: 0.75em;
+}
+.docx-tab-eq-row.docx-tab-has-left {
+  grid-template-columns: minmax(max-content, 1fr) minmax(0, auto) minmax(max-content, 1fr);
+}
+.docx-tab-eq-row > .docx-tab-left {
+  grid-column: 1;
+  justify-self: start;
+  min-width: 0;
+}
+.docx-tab-eq-row > .docx-tab-center {
+  grid-column: 2;
+  justify-self: center;
+  min-width: 0;
+  max-width: 100%;
+  overflow-x: auto;
+}
+.docx-tab-eq-row > .docx-tab-right {
+  grid-column: 3;
+  justify-self: end;
+  white-space: nowrap;
+}
+.docx-tab-flex-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  justify-content: space-between;
+  column-gap: 0.5em;
+}
+.docx-tab-leader-row {
+  display: flex;
+  align-items: baseline;
+  column-gap: 0.25em;
+}
+.docx-tab-leader-row > .docx-tab-left,
+.docx-tab-leader-row > .docx-tab-right {
+  flex: 0 0 auto;
+}
+.docx-tab-leader {
+  flex: 1 1 auto;
+  min-width: 1em;
+  overflow: hidden;
+}
+.docx-tab-leader-dot {
+  border-bottom: 1.5pt dotted currentColor;
+  height: 0.7em;
+}
+.docx-tab-leader-hyphen {
+  border-bottom: 1pt dashed currentColor;
+  height: 0.7em;
+}
+.docx-tab-leader-underscore {
+  border-bottom: 1pt solid currentColor;
+  height: 0.85em;
+}
+.docx-tab-leader-middledot {
+  border-bottom: 1.5pt dotted currentColor;
+  height: 0.55em;
+}
+.docx-tab-stop-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  column-gap: 0.75em;
+}
+.docx-tab-stop-cell {
+  min-width: 0;
+}
+.docx-tab-stop-center {
+  text-align: center;
+  flex: 1 1 auto;
+}
+.docx-tab-stop-right {
+  text-align: right;
+  margin-inline-start: auto;
+}
+.docx-page-break {
+  display: block;
+  height: 0;
+  break-before: page;
+  page-break-before: always;
+}
+.docx-column-break {
+  display: block;
+  height: 0;
+  break-before: column;
+}
+.docx-textbox {
+  border: 1px solid #d1d5db;
+  padding: 0.75em 1em;
+  margin: 0.8em 0;
+}
+.docx-tcy {
+  text-combine-upright: all;
+}
+.docx-combine-chars {
+  display: inline-block;
+  font-size: 0.5em;
+  line-height: 1.1;
+  vertical-align: middle;
+}
+.docx-section-watermark {
+  position: relative;
+  isolation: isolate;
+  overflow: hidden;
+  min-height: 18em;
+  margin: 0.5em 0;
+  padding: 0.5em 0 1em;
+}
+.docx-watermark {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  pointer-events: none;
+  user-select: none;
+  z-index: 0;
+  overflow: hidden;
+  color: rgba(128, 128, 128, 0.25);
+  text-align: center;
+}
+.docx-watermark-label {
+  display: inline-block;
+  font-size: 4em;
+  line-height: 1.1;
+  white-space: nowrap;
+  opacity: 0.45;
+}
+.docx-watermark-img {
+  max-width: 65%;
+  max-height: 80%;
+  width: 220pt;
+  height: auto;
+  object-fit: contain;
+}
+.docx-watermark-washout {
+  opacity: 0.42;
+  filter: brightness(1.35) contrast(0.72);
+}
+.docx-watermark-body {
+  position: relative;
+  z-index: 1;
+}
+.footnotes, .endnotes {
+  font-size: inherit;
+  margin-top: 2em;
+  border-top: 1px solid #d1d5db;
+  padding-top: 1em;
+}
+.footnotes p, .endnotes p { margin: 0.4em 0; }
+.footnote-ref, .endnote-ref { text-decoration: none; }
+.footnote-back, .endnote-back { text-decoration: none; margin-inline-start: 0.35em; }
+.insertion { text-decoration: underline; background: #e3f3e6; }
+.deletion { text-decoration: line-through; background: #fbe5e5; }
+.comment-start { background: #fff0b3; }
+.comment-end { border-right: 2px solid #d2a63c; }
+.csl-entry { margin-bottom: 0.6em; }
+.hanging-indent .csl-entry { margin-left: 1.5em; text-indent: -1.5em; }
+.csl-left-margin { float: left; padding-right: 0.5em; }
+.csl-right-inline { margin-left: 2em; }
+@supports (width: calc-size(max-content, size * 2)) and (transform: scaleX(2)) {
+  .docx-scaled-run {
+    display: inline-block;
+    width: var(--docx-advance);
+  }
+  .docx-scaled-run > span {
+    display: block;
+    width: var(--docx-inverse);
+    transform: var(--docx-stretch);
+    transform-origin: left center;
+  }
+}
+
+html { line-height: 1.4; } body { margin: 8px; padding: 0; color: inherit; background: transparent; }
+
+.docx-fmt-00543e13 {
+    color: #1f4e79;
+    font-family: "楷体", "Times New Roman";
+}
+
+.docx-fmt-00cc2ce3 {
+    font-size: 0.8571em;
+    margin-bottom: 12pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-033dc477 {
+    break-after: avoid;
+    break-inside: avoid;
+    font-size: 1.7143em;
+    line-height: 2.77;
+    margin-bottom: 16.5pt;
+    margin-top: 17pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-0490e260 {
+    color: #2e74b5;
+    font-family: "宋体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-08bccdd6 {
+    color: #c00000;
+    font-family: "楷体", "Times New Roman";
+    font-style: italic;
+}
+
+.docx-fmt-0a90b2ab {
+    color: #ffffff;
+    font-family: "宋体", "Times New Roman";
+    font-style: italic;
+    font-weight: bold;
+}
+
+.docx-fmt-0abcf4bd {
+    margin-top: 6pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-0e15e554 {
+    margin-bottom: 12pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-1159bded {
+    orphans: 1;
+    text-align: justify;
+    text-indent: 2em;
+    widows: 1;
+}
+
+.docx-fmt-11af2369 {
+    border-bottom: 1pt solid #4472c4;
+    border-left: none;
+    border-right: none;
+    border-top: 2.25pt double #4472c4;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.8pt;
+}
+
+.docx-fmt-14c3bcd1 {
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 90.3pt;
+}
+
+.docx-fmt-21755999 {
+    font-family: "黑体", "Arial", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-221024c9 {
+    font-size: 0.8571em;
+    margin-bottom: 12pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-2865c26c {
+    font-family: "Times New Roman", "宋体";
+}
+
+.docx-fmt-28d37276 {
+    border-collapse: collapse;
+    margin-left: 0pt;
+    table-layout: auto;
+}
+
+.docx-fmt-2ba5914a {
+    background-color: #d9e2f3;
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 90.25pt;
+}
+
+.docx-fmt-2bd8f8fc {
+    font-family: "黑体", "Arial", "Times New Roman";
+    font-size: 1.5238em;
+    font-weight: bold;
+}
+
+.docx-fmt-2c7fa55a {
+    orphans: 1;
+    text-align: center;
+    text-indent: 0em;
+    widows: 1;
+}
+
+.docx-fmt-3060aeb9 {
+    color: #7f7f7f;
+    font-family: "Times New Roman", "宋体";
+    font-size: 0.8571em;
+}
+
+.docx-fmt-31953a66 {
+    color: #ff0000;
+    font-family: "Times New Roman", "宋体";
+    font-size: 0.6818em;
+    font-weight: bold;
+}
+
+.docx-fmt-339f4f8c {
+    font-family: "Times New Roman", "宋体";
+    font-weight: bold;
+}
+
+.docx-fmt-348616d1 {
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 90.25pt;
+}
+
+.docx-fmt-3c1891d6 {
+    background-color: #4472c4;
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 1pt solid #4472c4;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 90.3pt;
+}
+
+.docx-fmt-4087001f {
+    color: #2f5496;
+    font-family: "宋体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-438ccee0 {
+    border-bottom: 0.75pt solid #808080;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-45029ec3 {
+    background-color: #d9e2f3;
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.85pt;
+}
+
+.docx-fmt-47459b05 {
+    break-after: avoid;
+    break-inside: avoid;
+    font-size: 1.5238em;
+    line-height: 1.99;
+    margin-bottom: 13pt;
+    margin-top: 13pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-4bf41518 {
+    color: #c00000;
+    font-family: "楷体", "Times New Roman";
+}
+
+.docx-fmt-4e88246b {
+    break-after: avoid;
+    break-inside: avoid;
+    font-size: 1.5238em;
+    line-height: 1.99;
+    margin-bottom: 13pt;
+    margin-top: 13pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-4f844e89 {
+    color: #7f7f7f;
+    font-family: "宋体", "Times New Roman";
+    font-size: 0.8571em;
+}
+
+.docx-fmt-503a9488 {
+    color: #2e74b5;
+    font-family: "Times New Roman", "宋体";
+    font-weight: bold;
+}
+
+.docx-fmt-504e815b {
+    break-after: avoid;
+    break-inside: avoid;
+    font-size: 2.0952em;
+    line-height: 2.77;
+    margin-bottom: 16.5pt;
+    margin-top: 17pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-5143f3b8 {
+    font-size: 1.1429em;
+    line-height: 1.73;
+    orphans: 1;
+    text-align: justify;
+    text-indent: 2em;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-531c049e {
+    color: #c00000;
+    font-family: "Times New Roman", "楷体";
+    font-style: italic;
+}
+
+.docx-fmt-5477cf70 {
+    background-color: #d9e2f3;
+    border-bottom: 2.25pt double #4472c4;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.85pt;
+}
+
+.docx-fmt-5652a065 {
+    break-after: avoid;
+    break-inside: avoid;
+    line-height: 2.77;
+    margin-bottom: 16.5pt;
+    margin-top: 17pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-57299754 {
+    color: #c00000;
+    font-family: "宋体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-5f295aa5 {
+    background-color: #d9e2f3;
+    border-bottom: 1pt solid #4472c4;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 90.25pt;
+}
+
+.docx-fmt-600910e1 {
+    color: #1f4e79;
+    font-family: "Times New Roman", "楷体";
+    font-weight: bold;
+}
+
+.docx-fmt-61b4d8d1 {
+    color: #1f4e79;
+    font-family: "楷体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-652221c0 {
+    line-height: 1.73;
+    margin-left: 4em;
+    orphans: 1;
+    text-align: justify;
+    text-indent: 0em;
+    widows: 1;
+}
+
+.docx-fmt-68f3e645 {
+    break-after: avoid;
+    break-inside: avoid;
+    font-size: 1.7143em;
+    line-height: 2.77;
+    margin-bottom: 16.5pt;
+    margin-top: 17pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-6b30bae7 {
+    font-size: 1.1429em;
+    line-height: 1.73;
+    margin-left: 4em;
+    orphans: 1;
+    text-align: justify;
+    text-indent: 0em;
+    widows: 1;
+}
+
+.docx-fmt-6b9b0333 {
+    margin-top: 6pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-6c186ad0 {
+    color: #00b050;
+    font-family: "宋体", "Times New Roman";
+}
+
+.docx-fmt-6f2d0927 {
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.8pt;
+}
+
+.docx-fmt-6f877afc {
+    background-color: #4472c4;
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 1pt solid #4472c4;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 90.25pt;
+}
+
+.docx-fmt-72d8161f {
+    border-bottom: 0.75pt solid #808080;
+    break-before: page;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-755ed604 {
+    font-family: "宋体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-76e6d236 {
+    color: #ff0000;
+    font-family: "宋体", "Times New Roman";
+    font-size: 0.6818em;
+    font-weight: bold;
+}
+
+.docx-fmt-7fd63f10 {
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-810f9124 {
+    border-bottom: 1pt solid #4472c4;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 90.3pt;
+}
+
+.docx-fmt-813e2315 {
+    background-color: #d9e2f3;
+    border-bottom: 2.25pt double #4472c4;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.8pt;
+}
+
+.docx-fmt-86701144 {
+    border-bottom: 0.75pt solid #808080;
+    break-before: page;
+    font-size: 1.1429em;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-90dee04f {
+    orphans: 1;
+    text-align: justify;
+    text-indent: 2em;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-97fa4f09 {
+    font-size: 1.1429em;
+    line-height: 1.73;
+    margin-left: 4em;
+    orphans: 1;
+    text-align: justify;
+    text-indent: 0em;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-97fe099b {
+    orphans: 1;
+    text-align: center;
+    widows: 1;
+}
+
+.docx-fmt-982f40d4 {
+    border-bottom: 1pt solid #4472c4;
+    border-left: none;
+    border-right: none;
+    border-top: 2.25pt double #4472c4;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.85pt;
+}
+
+.docx-fmt-9bd62a85 {
+    font-family: "Arial", "黑体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-9d16c1c6 {
+    color: #c00000;
+    font-family: "宋体", "Times New Roman";
+    font-weight: bold;
+    text-decoration-line: underline;
+}
+
+.docx-fmt-9f288da4 {
+    background-color: #d9e2f3;
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.8pt;
+}
+
+.docx-fmt-a3f7fbe2 {
+    font-family: "宋体", "Times New Roman";
+    font-size: 2.0952em;
+    font-weight: bold;
+}
+
+.docx-fmt-a52bf05f {
+    border-bottom: 0.75pt solid #808080;
+    font-size: 1.1429em;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-a723b8c4 {
+    font-family: "宋体", "Times New Roman";
+}
+
+.docx-fmt-a96df8df {
+    margin-bottom: 6pt;
+    text-align: justify;
+}
+
+.docx-fmt-ac12a6b2 {
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-ac57099e {
+    color: #7f7f7f;
+    font-family: "宋体", "Times New Roman";
+}
+
+.docx-fmt-b164ad11 {
+    margin-bottom: 6pt;
+    text-align: justify;
+    text-spacing-trim: space-first;
+}
+
+.docx-fmt-b64da48a {
+    color: #404040;
+    font-family: "黑体", "Arial", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-b9d3f83e {
+    border-bottom: 1pt solid #4472c4;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 90.25pt;
+}
+
+.docx-fmt-c4567a35 {
+    orphans: 1;
+    text-align: center;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-ca77e2fd {
+    border-bottom: 0.75pt solid #808080;
+    font-size: 1.1429em;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    widows: 1;
+}
+
+.docx-fmt-cabc3c1a {
+    color: #404040;
+    font-family: "Arial", "黑体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-d1a5ef48 {
+    orphans: 1;
+    text-align: center;
+    text-indent: 0em;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-d3c25a75 {
+    break-after: avoid;
+    break-inside: avoid;
+    font-size: 2.0952em;
+    line-height: 2.77;
+    margin-bottom: 16.5pt;
+    margin-top: 17pt;
+    orphans: 1;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-d4580db1 {
+    background-color: #4472c4;
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 1pt solid #4472c4;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.85pt;
+}
+
+.docx-fmt-d53c1986 {
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 0.5pt solid #8eaadb;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.85pt;
+}
+
+.docx-fmt-db5cc411 {
+    color: #ffffff;
+    font-family: "宋体", "Times New Roman";
+    font-weight: bold;
+}
+
+.docx-fmt-dc15e56e {
+    color: #7f7f7f;
+    font-family: "Times New Roman", "宋体";
+}
+
+.docx-fmt-dc6d8342 {
+    border-bottom: 0.75pt solid #808080;
+    break-before: page;
+    font-size: 1.1429em;
+    margin-bottom: 6pt;
+    orphans: 1;
+    padding-bottom: 4pt;
+    text-align: justify;
+    text-spacing-trim: space-first;
+    widows: 1;
+}
+
+.docx-fmt-dd042d41 {
+    line-height: 1.73;
+    orphans: 1;
+    text-align: justify;
+    text-indent: 2em;
+    widows: 1;
+}
+
+.docx-fmt-eb3741c2 {
+    color: #467886;
+    text-decoration-line: underline;
+}
+
+.docx-fmt-ee12ba9a {
+    font-family: "Times New Roman", "宋体";
+    font-style: italic;
+}
+
+.docx-fmt-ef24ae86 {
+    background-color: #4472c4;
+    border-bottom: 0.5pt solid #8eaadb;
+    border-left: none;
+    border-right: none;
+    border-top: 1pt solid #4472c4;
+    padding-bottom: 0pt;
+    padding-left: 5.4pt;
+    padding-right: 5.4pt;
+    padding-top: 0pt;
+    width: 112.8pt;
+}
+
+.docx-fmt-f4d6fee3 {
+    color: #1f4e79;
+    font-family: "Times New Roman", "楷体";
+}
+
+.docx-fmt-f8fade0a {
+    font-size: 1.1429em;
+    line-height: 1.73;
+    orphans: 1;
+    text-align: justify;
+    text-indent: 2em;
+    widows: 1;
+}
+
+.docx-fmt-f9b3513a {
+    break-after: avoid;
+    break-inside: avoid;
+    line-height: 1.99;
+    margin-bottom: 13pt;
+    margin-top: 13pt;
+    orphans: 1;
+    text-align: justify;
+    widows: 1;
+}
+
+
+.docx-toc-entry { margin-top: 0.15em; margin-bottom: 0.15em; }
+.docx-toc-entry a { text-decoration: none; }
+.docx-index-entry { display: flex; align-items: baseline; gap: 0.4em; }
+.docx-index-entry .docx-tab { flex: 1 1 auto; border-bottom: 1px dotted currentColor; opacity: 0.45; min-width: 1.5em; height: 0.8em; overflow: hidden; color: transparent; }
+.docx-index-ref { text-decoration: underline; }
+.docx-field-ref, .docx-field-pageref { text-decoration: underline; }
+.docx-field-mergefield { background: rgba(70, 120, 134, 0.08); border: 1px dashed rgba(70, 120, 134, 0.45); border-radius: 3px; padding: 0 0.25em; }
+.docx-field-print-snapshot { background: rgba(128, 128, 128, 0.1); border-bottom: 1px dotted rgba(128, 128, 128, 0.6); padding: 0 0.15em; border-radius: 2px; }
+
+/* EPUB3 note references, section notes and script-optional preview. */
+a.xp-note-ref, .xp-note-back, .xp-note-label, .xp-note-heading {
+  color: #006962;
+  font-family: sans-serif;
+  font-weight: 600;
+  text-decoration: none;
+}
+a.xp-note-ref {
+  vertical-align: super;
+  font-size: .83em;
+  line-height: 0;
+  padding: .08em .22em;
+  border-radius: .25em;
+  white-space: nowrap;
+}
+a.xp-note-ref.xp-roman { font-family: Georgia, serif; font-size: .9em; }
+a.xp-note-ref:hover, a.xp-note-ref:focus, a.xp-note-ref.xp-open {
+  background: #006962;
+  color: white;
+}
+.xp-notes { margin: 1.5em 0 2em; text-align: left; text-indent: 0; }
+.xp-notes::before { content: ""; display: block; width: 32%; border-top: 1px solid currentColor; margin-bottom: .6em; }
+.xp-note-heading { font-size: .88em; }
+.xp-note { margin: .5em 0; line-height: 1.6; scroll-margin-top: 2em; overflow-wrap: anywhere; }
+.xp-note p { margin: .3em 0; }
+.xp-note-label { vertical-align: super; font-size: .86em; line-height: 0; margin-right: .35em; }
+a.xp-note-back { font-size: .8em; white-space: nowrap; margin-left: .4em; }
+.xp-note:target, a.xp-note-ref:target { outline: 1px dotted currentColor; outline-offset: .15em; }

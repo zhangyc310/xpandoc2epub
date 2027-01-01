@@ -1,0 +1,22 @@
+{
+  "id": "REG-04",
+  "file": "inline-fraction-spaces.docx",
+  "variable": "inline OMML fraction with surrounding spaces, punctuation, and a font span",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "before": {
+      "sourceObjectId": "before",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "Before ",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    }
+  }
+}

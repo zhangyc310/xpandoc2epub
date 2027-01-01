@@ -1,0 +1,9 @@
+{
+  "id": "CAP-12",
+  "file": null,
+  "variable": "enriched JSON protocol versions (no schema / 1.0 / unknown major 2.0)",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {}
+}

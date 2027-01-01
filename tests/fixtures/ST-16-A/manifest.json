@@ -1,0 +1,20 @@
+{
+  "id": "ST-16-A",
+  "file": "cache-isolation-a.docx",
+  "variable": "document A defines style Body as 12pt FF0000",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "st-16-a-run": {
+      "sourceObjectId": "st-16-a-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "DocA-BodyRed12",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

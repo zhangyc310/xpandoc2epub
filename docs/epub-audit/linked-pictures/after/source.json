@@ -1,0 +1,132 @@
+{
+  "pictures": [
+    {
+      "id": "1",
+      "label": "crop control",
+      "href": null,
+      "crop": [
+        0.25,
+        0.1,
+        0.0,
+        0.15
+      ],
+      "angle": 0.0,
+      "flip": false,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "2",
+      "label": "crop link",
+      "href": "https://example.org/",
+      "crop": [
+        0.25,
+        0.1,
+        0.0,
+        0.15
+      ],
+      "angle": 0.0,
+      "flip": false,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "3",
+      "label": "rotate control",
+      "href": null,
+      "crop": null,
+      "angle": 30.0,
+      "flip": true,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "4",
+      "label": "rotate link",
+      "href": "https://example.org/",
+      "crop": null,
+      "angle": 30.0,
+      "flip": true,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "5",
+      "label": "both control",
+      "href": null,
+      "crop": [
+        0.25,
+        0.1,
+        0.0,
+        0.15
+      ],
+      "angle": 30.0,
+      "flip": true,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "6",
+      "label": "both link",
+      "href": "https://example.org/",
+      "crop": [
+        0.25,
+        0.1,
+        0.0,
+        0.15
+      ],
+      "angle": 30.0,
+      "flip": true,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "7",
+      "label": "plain control",
+      "href": null,
+      "crop": null,
+      "angle": 0.0,
+      "flip": false,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    },
+    {
+      "id": "8",
+      "label": "plain link",
+      "href": "https://example.org/",
+      "crop": null,
+      "angle": 0.0,
+      "flip": false,
+      "size": [
+        151.1811023622047,
+        113.38582677165354
+      ],
+      "media": "f743916efb976898bd3591e6509cc535088e61c638ee0bf39007afd01dac823b"
+    }
+  ],
+  "pages": {
+    "js": "js/EPUB/Text/ch001.xhtml",
+    "go": "go/EPUB/text/ch001.xhtml"
+  }
+}

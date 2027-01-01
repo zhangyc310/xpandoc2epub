@@ -1,0 +1,41 @@
+{
+  "id": "ST-01",
+  "input": "tests/fixtures/ST-01/docdefaults-11pt.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "only docDefaults set 11pt + body font + color; run has no rPr",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "default-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "DocDefaultBody",
+    "sourceSizeHalfPoints": null,
+    "effectiveSizePt": 11,
+    "effectiveFontAscii": "Cambria",
+    "effectiveColorRgb": "445566",
+    "provenance": {
+      "size": {
+        "layer": "docDefaults",
+        "property": "sz",
+        "sourceValue": "22"
+      },
+      "font": {
+        "layer": "docDefaults",
+        "property": "rFonts.ascii",
+        "sourceValue": "Cambria"
+      },
+      "color": {
+        "layer": "docDefaults",
+        "property": "color.val",
+        "sourceValue": "445566"
+      }
+    },
+    "mustNotAssumeFixed12pt": true
+  }
+}

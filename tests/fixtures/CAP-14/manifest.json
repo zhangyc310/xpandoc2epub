@@ -1,0 +1,24 @@
+{
+  "id": "CAP-14",
+  "file": "forged-docx-style-source-metadata.docx",
+  "variable": "core/custom props forge docx-style-source protocol fields",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "forged-meta-run": {
+      "sourceObjectId": "forged-meta-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ForgedMeta",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24",
+        "color.val": "FF0000"
+      }
+    }
+  }
+}

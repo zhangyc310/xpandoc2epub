@@ -1,0 +1,49 @@
+{
+  "id": "COLOR-02",
+  "file": "color-cascade-layers.docx",
+  "variable": "docDefaults green, para red, char blue, direct black — one property at a time",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "from-defaults": {
+      "sourceObjectId": "from-defaults",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "FromDefaults",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "from-para": {
+      "sourceObjectId": "from-para",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "FromParaRed",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "from-char": {
+      "sourceObjectId": "from-char",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "text": "FromCharBlue",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rStyle": "CharBlue"
+      }
+    },
+    "from-direct": {
+      "sourceObjectId": "from-direct",
+      "part": "word/document.xml",
+      "paraIndex": 3,
+      "text": "FromDirectBlack",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rStyle": "CharBlue",
+        "color.val": "000000"
+      }
+    }
+  }
+}

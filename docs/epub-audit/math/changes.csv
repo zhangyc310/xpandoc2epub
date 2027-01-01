@@ -1,0 +1,7 @@
+book,story,index,expected,problem,beforeJS,afterJS,beforeGo,afterGo,result
+C13-公式,body,5,"bevel(1,4)","go-omml,pair","bevel(1,4)","bevel(1,4)","fraction(1,4)","bevel(1,4)",ok
+C13-公式,body,6,"bevel(3,8)","go-omml,pair","bevel(3,8)","bevel(3,8)","fraction(3,8)","bevel(3,8)",ok
+public-samples,body,32,pair-only,"js-small-fraction,pair","scripts(P,sti,)=0,8*root(bevel(scripts(S,A,),scripts(,scripts(S,0,),)),)","scripts(P,sti,)=0,8*root(fraction(scripts(S,A,),scripts(,scripts(S,0,),)),)","scripts(P,sti,)=0,8*root(fraction(scripts(S,A,),scripts(,scripts(S,0,),)),)","scripts(P,sti,)=0,8*root(fraction(scripts(S,A,),scripts(,scripts(S,0,),)),)",pair-only
+matrix-and-integral,body,1,"limits(∫,0,1)x+table(row(a,b),row(c,d))","go-omml,pair","limits(∫,0,1)x+table(row(a,b),row(c,d))","limits(∫,0,1)x+table(row(a,b),row(c,d))","scripts(∫,0,1)x+table(row(a,b),row(c,d))","limits(∫,0,1)x+table(row(a,b),row(c,d))",ok
+Math,body,4,"multi(x,pre(),i,n)","go-omml,pair","multi(x,pre(),i,n)","multi(x,pre(),i,n)","scripts(,i,n)x","multi(x,pre(),i,n)",ok
+Math,body,7,"limits(∫,i,n)x","go-omml,pair","limits(∫,i,n)x","limits(∫,i,n)x","scripts(∫,i,n)x","limits(∫,i,n)x",ok

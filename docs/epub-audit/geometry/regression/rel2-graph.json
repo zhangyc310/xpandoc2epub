@@ -1,0 +1,39 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "46db7f32e99cb6785264229ca2007c798b0df5b05bd8e627be0f13d2a8f11fd5",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "graph",
+      "engine": "js",
+      "inputSha256": "b0f13fe1c7a3673bb77dec275644511ba1400ee70023ca21c8a6d33e23c877c9",
+      "epubSha256": "7f861f5f1e5f8a7034ff519f7c0cc7a2e117185b17a1d4a5dd8e888721f0d43d",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "graph",
+      "engine": "go",
+      "inputSha256": "b0f13fe1c7a3673bb77dec275644511ba1400ee70023ca21c8a6d33e23c877c9",
+      "epubSha256": "30f898a396909df6b693b358bf8ea5d47408c897b3cd7104a4f31a233c5ff4d9",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C08-图片与绘图",
+      "engine": "js",
+      "inputSha256": "14442b8c0cd43758c2fe736c96d22f47a0d788c581d1b26059a84744bc4834f2",
+      "epubSha256": "27a10565101a8d542946d977e4e7c405d41fd659f9febfd3f8487b6f3203135e",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C08-图片与绘图",
+      "engine": "go",
+      "inputSha256": "14442b8c0cd43758c2fe736c96d22f47a0d788c581d1b26059a84744bc4834f2",
+      "epubSha256": "d442f024d039117a164ea73d247a3e69e99254ab77bca3268872367f19a68d21",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

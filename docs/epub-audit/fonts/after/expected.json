@@ -1,0 +1,135 @@
+[
+  {
+    "text": "龘",
+    "source": [
+      "eastAsia",
+      "PingFang SC",
+      "龘"
+    ],
+    "family": "PingFang SC"
+  },
+  {
+    "text": "𠀀",
+    "source": [
+      "eastAsia",
+      "Songti SC",
+      "𠀀"
+    ],
+    "family": "Songti SC"
+  },
+  {
+    "text": "q́",
+    "source": [
+      "ascii",
+      "Arial",
+      "q́"
+    ],
+    "family": "Arial"
+  },
+  {
+    "text": "✈︎",
+    "source": [
+      "hAnsi",
+      "Arial",
+      "✈︎"
+    ],
+    "family": "Arial"
+  },
+  {
+    "text": "∑∞≠",
+    "source": [
+      "hAnsi",
+      "Arial",
+      "∑∞≠"
+    ],
+    "family": "Arial"
+  },
+  {
+    "text": "Bold",
+    "source": [
+      "ascii",
+      "Arial",
+      "Bold"
+    ],
+    "family": "Arial"
+  },
+  {
+    "text": "Missing",
+    "source": [
+      "ascii",
+      "AbsentAuditFace",
+      "Missing"
+    ],
+    "family": "AbsentAuditFace"
+  },
+  {
+    "text": "Theme",
+    "source": [
+      "asciiTheme",
+      "minorAscii",
+      "Theme"
+    ],
+    "family": "等线"
+  },
+  {
+    "text": "سلام",
+    "source": [
+      "cs",
+      "Arial",
+      "سلام"
+    ],
+    "family": "Arial"
+  },
+  {
+    "text": "é",
+    "source": [
+      "hAnsi",
+      "Georgia",
+      "é"
+    ],
+    "family": "Georgia"
+  },
+  {
+    "text": "",
+    "source": [
+      "hAnsi",
+      "AuditTriangle",
+      ""
+    ],
+    "family": "AuditTriangle"
+  },
+  {
+    "text": "✔",
+    "source": [
+      "hAnsi",
+      "Wingdings",
+      ""
+    ],
+    "family": "Wingdings"
+  },
+  {
+    "text": "𮯰",
+    "source": [
+      "eastAsia",
+      "Songti SC",
+      "𮯰"
+    ],
+    "family": "Songti SC"
+  },
+  {
+    "text": "✔",
+    "source": [
+      "Wingdings",
+      "F0FC"
+    ],
+    "family": ""
+  },
+  {
+    "text": "α",
+    "source": [
+      "Symbol",
+      "F061"
+    ],
+    "family": ""
+  }
+]

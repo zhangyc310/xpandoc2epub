@@ -1,0 +1,29 @@
+{
+  "id": "COLOR-10",
+  "file": "highlight-none-vs-missing.docx",
+  "variable": "parent yellow highlight; child none vs child missing",
+  "layer": "L2-L3",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "hl-none": {
+      "sourceObjectId": "hl-none",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "NoneClears",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "highlight.val": "none"
+      }
+    },
+    "hl-missing": {
+      "sourceObjectId": "hl-missing",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "MissingInherits",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:sz w:val="24"/><w:color w:val="111111"/></w:rPr><w:t>BodyVisible</w:t></w:r><w:r><w:rPr><w:rStyle w:val="FootnoteReference"/></w:rPr><w:footnoteReference w:id="1"/></w:r><w:r><w:rPr><w:rStyle w:val="EndnoteReference"/></w:rPr><w:endnoteReference w:id="1"/></w:r></w:p>
+<w:p><w:del w:author="tester" w:date="2020-01-01T00:00:00Z" w:id="1"><w:r><w:rPr><w:sz w:val="48"/><w:color w:val="FF00FF"/></w:rPr><w:delText>DeletedMagenta</w:delText></w:r></w:del></w:p>
+<w:tbl><w:tblPr><w:tblW w:w="0" w:type="auto"/><w:tblLook w:firstRow="0" w:lastRow="0" w:firstColumn="0" w:lastColumn="0" w:noHBand="1" w:noVBand="1" w:val="0600"/></w:tblPr><w:tblGrid><w:gridCol w:w="2400"/></w:tblGrid><w:tr><w:tc><w:p><w:r><w:rPr><w:sz w:val="20"/><w:color w:val="222222"/></w:rPr><w:t>TableCell</w:t></w:r></w:p></w:tc></w:tr></w:tbl>
+
+<w:sectPr/>
+</w:body>
+</w:document>

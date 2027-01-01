@@ -1,0 +1,21 @@
+{
+  "id": "SIZE-15",
+  "file": "size-modes-relative-absolute-off.docx",
+  "variable": "same 18pt heading / 12pt body run under relative, absolute, off",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "title-run": {
+      "sourceObjectId": "title-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ModeTitleEighteen",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    }
+  }
+}

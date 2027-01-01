@@ -1,0 +1,62 @@
+[
+  {
+    "engine": "go",
+    "fault": "stack",
+    "count": 12,
+    "hits": 12
+  },
+  {
+    "engine": "js",
+    "fault": "stack",
+    "count": 12,
+    "hits": 12
+  },
+  {
+    "engine": "go",
+    "fault": "geometry",
+    "count": 12,
+    "hits": 12
+  },
+  {
+    "engine": "js",
+    "fault": "geometry",
+    "count": 12,
+    "hits": 12
+  },
+  {
+    "engine": "go",
+    "fault": "arrow",
+    "count": 12,
+    "hits": 12
+  },
+  {
+    "engine": "js",
+    "fault": "arrow",
+    "count": 12,
+    "hits": 12
+  },
+  {
+    "engine": "go",
+    "fault": "polygon",
+    "count": 12,
+    "hits": 12
+  },
+  {
+    "engine": "js",
+    "fault": "polygon",
+    "count": 12,
+    "hits": 12
+  },
+  {
+    "engine": "go",
+    "fault": "media-swap",
+    "hits": 1,
+    "count": 1
+  },
+  {
+    "engine": "js",
+    "fault": "media-swap",
+    "hits": 1,
+    "count": 1
+  }
+]

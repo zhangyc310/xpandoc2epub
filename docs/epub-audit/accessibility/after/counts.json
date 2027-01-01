@@ -1,0 +1,30 @@
+{
+ "total": {
+  "views": 288,
+  "img": 131,
+  "AX:image": 170,
+  "AX:none": 16,
+  "a": 20,
+  "AX:link": 4,
+  "issues": 0,
+  "AX:doc-noteref": 8,
+  "AX:doc-backlink": 8,
+  "svg": 81,
+  "AX:SvgRoot": 26,
+  "drawings-positioned": 102,
+  "textboxes": 22,
+  "math": 164,
+  "AX:MathMLMath": 164,
+  "view:local-scroll": 12
+ },
+ "ace": {
+  "metadata-accessibilitysummary": 22,
+  "metadata-accessmodesufficient": 22,
+  "epub-type-has-matching-role": 3,
+  "color-contrast": 130,
+  "scrollable-region-focusable": 36
+ },
+ "formula": {
+  "ok": 93
+ }
+}

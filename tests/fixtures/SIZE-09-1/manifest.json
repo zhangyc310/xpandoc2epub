@@ -1,0 +1,21 @@
+{
+  "id": "SIZE-09-1",
+  "file": "body-12pt-1-run.docx",
+  "variable": "100 characters of 12pt body split into 1 run(s)",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "run-0": {
+      "sourceObjectId": "run-0",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "abcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghijabcdefghij",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24"
+      }
+    }
+  }
+}

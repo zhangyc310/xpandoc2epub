@@ -1,0 +1,43 @@
+doc,engine,stage,file,text,xml
+C03,js,before,ch003.xhtml,地区,"<html:td xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-fmt-fc11dbb7""><html:p class=""docx-fmt-c4567a35""><html:span class=""docx-fmt-823fc2d3"">地区</html:span></html:p></html:td>"
+C03,js,before,ch003.xhtml,合计,"<html:td xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-fmt-99172826""><html:p class=""docx-fmt-c4567a35""><html:span class=""docx-fmt-7a282379"">合计</html:span></html:p></html:td>"
+C03,js,before,ch003.xhtml,指标,"<html:td xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-fmt-90efb6a1""><html:p class=""docx-fmt-c4567a35""><html:span class=""docx-fmt-823fc2d3"">指标</html:span></html:p></html:td>"
+C03,js,after,ch003.xhtml,地区,"<html:td xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-fmt-fc11dbb7""><html:p class=""docx-fmt-c4567a35""><html:span class=""docx-fmt-db5cc411"">地区</html:span></html:p></html:td>"
+C03,js,after,ch003.xhtml,合计,"<html:td xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-fmt-99172826""><html:p class=""docx-fmt-c4567a35""><html:span class=""docx-fmt-4087001f"">合计</html:span></html:p></html:td>"
+C03,js,after,ch003.xhtml,指标,"<html:td xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-fmt-90efb6a1""><html:p class=""docx-fmt-c4567a35""><html:span class=""docx-fmt-db5cc411"">指标</html:span></html:p></html:td>"
+C03,go,before,ch003.xhtml,合计,"<html:td xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-s-c9b2ddd6""><html:div class=""docx-tc-p docx-s-743f6993"">
+<html:span class=""docx-cond-run docx-s-b57e1c20""><html:span class=""docx-normalized-run docx-s-7cec1023"">合计</html:span></html:span>
+</html:div></html:td>
+"
+C03,go,before,ch003.xhtml,地区,"<html:th xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-s-1ad41503""><html:div class=""docx-tc-p docx-s-743f6993"">
+<html:span class=""docx-cond-run docx-s-91ab752d""><html:span class=""docx-normalized-run docx-s-3acab804"">地区</html:span></html:span>
+</html:div></html:th>
+"
+C03,go,before,ch003.xhtml,指标,"<html:th xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-s-5ef52a3c""><html:div class=""docx-tc-p docx-s-743f6993"">
+<html:span class=""docx-cond-run docx-s-91ab752d""><html:span class=""docx-normalized-run docx-s-3acab804"">指标</html:span></html:span>
+</html:div></html:th>
+"
+C03,go,after,ch003.xhtml,合计,"<html:td xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-s-c9b2ddd6""><html:div class=""docx-tc-p docx-s-743f6993"">
+<html:span class=""docx-cond-run docx-s-b57e1c20""><html:span class=""docx-normalized-run docx-s-7cec1023"">合计</html:span></html:span>
+</html:div></html:td>
+"
+C03,go,after,ch003.xhtml,地区,"<html:th xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-s-1ad41503""><html:div class=""docx-tc-p docx-s-743f6993"">
+<html:span class=""docx-cond-run docx-s-91ab752d""><html:span class=""docx-normalized-run docx-s-3acab804"">地区</html:span></html:span>
+</html:div></html:th>
+"
+C03,go,after,ch003.xhtml,指标,"<html:th xmlns:html=""http://www.w3.org/1999/xhtml"" class=""docx-s-5ef52a3c""><html:div class=""docx-tc-p docx-s-743f6993"">
+<html:span class=""docx-cond-run docx-s-91ab752d""><html:span class=""docx-normalized-run docx-s-3acab804"">指标</html:span></html:span>
+</html:div></html:th>
+"
+C08,js,before,ch001.xhtml,纯色填充,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" fill=""#FFFFFF"" font-family=""sans-serif"" font-size=""9pt"" text-anchor=""middle"" x=""42.52"" y=""30.641"">纯色填充</ns0:text>"
+C08,js,before,ch001.xhtml,渐变艺术字,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" dominant-baseline=""central"" fill=""url(#d_28-grad-1)"" font-family=""'Arial Black', 'PingFang SC', 'Heiti SC', sans-serif"" font-size=""36pt"" font-weight=""900"" paint-order=""stroke fill"" stroke=""#404040"" stroke-linejoin=""round"" stroke-width=""1.5"" text-anchor=""middle"" x=""141.732"" y=""31.181"">渐变艺术字</ns0:text>"
+C08,js,before,ch001.xhtml,开始,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" fill=""#FFFFFF"" font-family=""sans-serif"" font-size=""9pt"" text-anchor=""middle"" x=""45.354"" y=""30.641"">开始</ns0:text>"
+C08,js,after,ch001.xhtml,纯色填充,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" fill=""#FFFFFF"" font-family=""'宋体', sans-serif"" font-size=""9pt"" text-anchor=""middle"" x=""42.52"" y=""30.641"">纯色填充</ns0:text>"
+C08,js,after,ch001.xhtml,渐变艺术字,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" dominant-baseline=""central"" fill=""url(#d_28-grad-1)"" font-family=""'黑体', 'Arial Black', 'PingFang SC', 'Heiti SC', sans-serif"" font-size=""36pt"" font-weight=""900"" paint-order=""stroke fill"" stroke=""#404040"" stroke-linejoin=""round"" stroke-width=""1.5"" text-anchor=""middle"" x=""141.732"" y=""31.181"">渐变艺术字</ns0:text>"
+C08,js,after,ch001.xhtml,开始,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" fill=""#FFFFFF"" font-family=""'宋体', sans-serif"" font-size=""9pt"" text-anchor=""middle"" x=""45.354"" y=""30.641"">开始</ns0:text>"
+C08,go,before,ch001.xhtml,纯色填充,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" x=""42.52"" y=""30.641"" text-anchor=""middle"" font-size=""9pt"" fill=""#FFFFFF"" font-family=""sans-serif"">纯色填充</ns0:text>"
+C08,go,before,ch001.xhtml,渐变艺术字,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" x=""141.732"" y=""31.181"" text-anchor=""middle"" dominant-baseline=""central"" font-size=""36pt"" font-weight=""900"" font-family=""'Arial Black', 'PingFang SC', 'Heiti SC', sans-serif"" fill=""url(#d43-grad-1)"" stroke=""#404040"" stroke-width=""1.5"" paint-order=""stroke fill"" stroke-linejoin=""round"" filter=""url(#d43-shdw-2)"">渐变艺术字</ns0:text>"
+C08,go,before,ch001.xhtml,开始,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" x=""45.354"" y=""30.641"" text-anchor=""middle"" font-size=""9pt"" fill=""#FFFFFF"" font-family=""sans-serif"">开始</ns0:text>"
+C08,go,after,ch001.xhtml,纯色填充,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" x=""42.52"" y=""30.641"" text-anchor=""middle"" font-size=""9pt"" fill=""#FFFFFF"" font-family=""'宋体', sans-serif"">纯色填充</ns0:text>"
+C08,go,after,ch001.xhtml,渐变艺术字,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" x=""141.732"" y=""31.181"" text-anchor=""middle"" dominant-baseline=""central"" font-size=""36pt"" font-weight=""900"" font-family=""'黑体', 'Arial Black', 'PingFang SC', 'Heiti SC', sans-serif"" fill=""url(#d43-grad-1)"" stroke=""#404040"" stroke-width=""1.5"" paint-order=""stroke fill"" stroke-linejoin=""round"" filter=""url(#d43-shdw-2)"">渐变艺术字</ns0:text>"
+C08,go,after,ch001.xhtml,开始,"<ns0:text xmlns:ns0=""http://www.w3.org/2000/svg"" x=""45.354"" y=""30.641"" text-anchor=""middle"" font-size=""9pt"" fill=""#FFFFFF"" font-family=""'宋体', sans-serif"">开始</ns0:text>"

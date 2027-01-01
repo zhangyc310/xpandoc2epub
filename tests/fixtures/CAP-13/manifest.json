@@ -1,0 +1,76 @@
+{
+  "id": "CAP-13",
+  "file": "body-table-notes-del.docx",
+  "variable": "distinct styles in body, table, footnote, endnote, and w:del",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "body-run": {
+      "sourceObjectId": "body-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "BodyVisible",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "24",
+        "color.val": "111111"
+      }
+    },
+    "table-run": {
+      "sourceObjectId": "table-run",
+      "part": "word/document.xml",
+      "paraIndex": 2,
+      "runIndex": 0,
+      "text": "TableCell",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "20",
+        "color.val": "222222"
+      }
+    },
+    "footnote-run": {
+      "sourceObjectId": "footnote-run",
+      "part": "word/footnotes.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "FootnoteBody",
+      "note": "footnote",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "18",
+        "color.val": "333333"
+      }
+    },
+    "endnote-run": {
+      "sourceObjectId": "endnote-run",
+      "part": "word/endnotes.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "EndnoteBody",
+      "note": "endnote",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "16",
+        "color.val": "444444"
+      }
+    },
+    "deleted-run": {
+      "sourceObjectId": "deleted-run",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "DeletedMagenta",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "48",
+        "color.val": "FF00FF"
+      }
+    }
+  }
+}

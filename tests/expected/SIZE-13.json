@@ -1,0 +1,37 @@
+{
+  "id": "SIZE-13",
+  "input": "tests/fixtures/SIZE-13/superscript-and-explicit-small.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "superscript with same 12pt and with explicit 8pt; no double shrink",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "super-same"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "keepSuperscriptSubscriptNodes": true,
+    "styleWrapperMustNotDoubleShrink": true
+  },
+  "expectByObjectId": {
+    "super-same": {
+      "sourceSizeHalfPoints": "24",
+      "effectiveSizePt": 12,
+      "relativeRatio": 1,
+      "vertAlign": "superscript",
+      "semanticType": "Superscript"
+    },
+    "sub-small": {
+      "sourceSizeHalfPoints": "16",
+      "effectiveSizePt": 8,
+      "relativeRatio": 0.6666666666666666,
+      "cssFontSize": "0.666667rem",
+      "vertAlign": "subscript",
+      "semanticType": "Subscript"
+    }
+  }
+}

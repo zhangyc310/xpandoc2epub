@@ -1,0 +1,52 @@
+book,story,paragraph,index,target,context,flag,js,go,verdict,js_issues,js_scroll,js_height_320_200,go_issues,go_scroll,go_height_320_200
+extensions,body,2,1,word/embeddings/eq0.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,58.2,ok,0,58.2
+extensions,body,4,2,word/embeddings/eq1.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,56.6,ok,0,56.6
+extensions,body,6,3,word/embeddings/eq2.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,53.2,ok,0,53.2
+extensions,body,8,4,word/embeddings/eq3.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,34,ok,0,34
+extensions,body,10,5,word/embeddings/eq4.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,48.9,ok,0,48.9
+extensions,body,12,6,word/embeddings/eq5.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,57.1,ok,0,57.1
+extensions,body,14,7,word/embeddings/eq6.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,128.5,ok,0,87.3
+extensions,body,16,8,word/embeddings/eq7.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,128.5,ok,0,87.3
+extensions,body,18,9,word/embeddings/eq8.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,128.5,ok,0,87.3
+extensions,body,20,10,word/embeddings/eq9.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,124.7,ok,0,87.3
+extensions,body,22,11,word/embeddings/eq10.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,124.7,ok,0,87.3
+extensions,body,24,12,word/embeddings/eq11.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,124.7,ok,0,87.3
+extensions,body,26,13,word/embeddings/eq12.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,76,ok,0,80.8
+extensions,body,28,14,word/embeddings/eq13.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,53.1,ok,0,53.1
+extensions,body,30,15,word/embeddings/eq14.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,37.5,ok,0,37.5
+public-samples,body,2,1,word/embeddings/eq0.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,52,ok,0,52
+public-samples,body,4,2,word/embeddings/eq1.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,52,ok,0,52
+public-samples,body,6,3,word/embeddings/eq2.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,52,ok,0,52
+public-samples,body,8,4,word/embeddings/eq3.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,75.9,ok,1,86.2
+public-samples,body,10,5,word/embeddings/eq4.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,76.3,ok,0,87.2
+public-samples,body,12,6,word/embeddings/eq5.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,2,87.9,ok,1,109.2
+public-samples,body,14,7,word/embeddings/eq6.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,7,91.7,ok,7,91.7
+public-samples,body,16,8,word/embeddings/eq7.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,1,111.2,ok,1,111.2
+public-samples,body,18,9,word/embeddings/eq8.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,65.2,ok,0,65.2
+public-samples,body,20,10,word/embeddings/eq9.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,62.8,ok,0,62.8
+public-samples,body,22,11,word/embeddings/eq10.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,84.2,ok,0,84.2
+public-samples,body,28,14,word/embeddings/eq13.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,52.2,ok,0,52.2
+public-samples,body,62,31,word/embeddings/eq30.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,5,98.7,ok,5,91
+public-samples,body,72,36,word/embeddings/eq35.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,2,73.7,ok,1,57.6
+structures,body,2,1,word/embeddings/eq0.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,70.9,ok,0,79.1
+structures,body,5,3,word/embeddings/eq2.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,50,ok,0,50
+structures,body,8,4,word/embeddings/eq4.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,63.9,ok,0,106.7
+structures,body,10,5,word/embeddings/eq5.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,65.1,ok,0,109.7
+structures,body,11,6,word/embeddings/eq6.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,76,ok,0,76
+structures,body,13,7,word/embeddings/eq7.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,52.2,ok,0,52.2
+structures,body,15,8,word/embeddings/eq8.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,41.7,ok,0,46.5
+structures,body,17,9,word/embeddings/eq9.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,52.2,ok,0,52.2
+structures,body,19,10,word/embeddings/eq10.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,76,ok,0,76
+structures,body,21,11,word/embeddings/eq11.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,70.9,ok,0,79.1
+structures,body,24,13,word/embeddings/eq13.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,50,ok,0,50
+structures,body,27,14,word/embeddings/eq15.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,63.9,ok,0,106.7
+structures,body,29,15,word/embeddings/eq16.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,65.1,ok,0,109.7
+structures,body,30,16,word/embeddings/eq17.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,76,ok,0,76
+structures,body,32,17,word/embeddings/eq18.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,52.2,ok,0,52.2
+structures,body,34,18,word/embeddings/eq19.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,41.7,ok,0,46.5
+structures,body,36,19,word/embeddings/eq20.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,52.2,ok,0,52.2
+structures,body,38,20,word/embeddings/eq21.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,76,ok,0,76
+structures,body,40,21,word/media/preview22.wmf,isolated,WMF-preview-carrier,inline,block,独段，容器策略差异,ok,0,49.6,ok,0,49.6
+structures,body,42,22,word/media/preview23.wmf,isolated,WMF-preview-carrier,inline,block,独段，容器策略差异,ok,0,49.6,ok,0,49.6
+structures,footnote:4,1,1,word/embeddings/eq3.bin,isolated,v3-unspecified,inline,block,独段，容器策略差异,ok,0,62.8,ok,0,62.8
+structures,footnote:15,1,1,word/embeddings/eq14.bin,isolated,v5-inline,inline,block,独段，JS 保留内部行内标志，Go 按段呈现,ok,0,62.8,ok,0,62.8

@@ -1,0 +1,32 @@
+{
+  "id": "REG-11",
+  "input": "tests/fixtures/REG-11/hyperlinks-and-bookmarks.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "internal and external links, bookmark across a run, same text different targets",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "bm"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "BookmarkHere",
+      "SameText",
+      "SameText",
+      "JumpIn"
+    ],
+    "linkTargets": [
+      "https://example.com/a",
+      "https://example.com/b",
+      "destBookmark"
+    ],
+    "astTypesInclude": [
+      "Link"
+    ]
+  }
+}

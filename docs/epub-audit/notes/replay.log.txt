@@ -1,0 +1,70 @@
+npm warn Unknown user config "python". This will stop working in the next major version of npm.
+
+> @xpandoc/docx-js-workspace@0.1.0 build
+> node scripts/build.mjs
+
+Built @docx-js/ir-schema -> packages/ir-schema/dist
+Built @docx-js/core-io -> packages/core-io/dist
+Built @docx-js/asset-pipeline -> packages/asset-pipeline/dist
+Built @docx-js/ooxml-reader -> packages/ooxml-reader/dist
+Built @docx-js/ir-style -> packages/ir-style/dist
+Built @docx-js/math-engine -> packages/math-engine/dist
+Built @docx-js/plugin-citations -> packages/plugin-citations/dist
+Built @docx-js/rich-objects -> packages/rich-objects/dist
+Built @docx-js/writers -> packages/writers/dist
+Built @docx-js/sdk -> packages/sdk/dist
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    harness/oracle/src/constants.ts:14:15:
+      14 │       : typeof import.meta !== 'undefined' && import.meta.url
+         ╵                ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    harness/oracle/src/constants.ts:14:46:
+      14 │       : typeof import.meta !== 'undefined' && import.meta.url
+         ╵                                               ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+▲ [WARNING] "import.meta" is not available with the "cjs" output format and will be empty [empty-import-meta]
+
+    harness/oracle/src/constants.ts:15:37:
+      15 │         ? path.dirname(fileURLToPath(import.meta.url))
+         ╵                                      ~~~~~~~~~~~
+
+  You need to set the output format to "esm" for "import.meta" to work correctly.
+
+Built @docx-js/oracle -> harness/oracle/dist
+✔ DJ-15: formatNoteNumber supports decimal, circled Chinese, Roman, letters, and Chicago marks (0.825083ms)
+✔ DJ-15: eachPage stays continuous within a section, restarts across sections, and docEnd places endnotes at book end (0.665ms)
+Converted Notes.docx -> /var/folders/1c/zhp0ykr928nc1vt6qnsq8v980000gn/T/note-test-Mo1Lgj/out.epub (epub3, 10061 bytes, 58 ms, formulas=1, warnings=0)
+✔ DJ-15: probe/C11-脚注与尾注.docx passes section footnotes, sectEnd endnotes, preview & script-free EPUB3 validation (108.112458ms)
+✔ Repeated references have distinct destinations and labels (0.259667ms)
+✔ Custom mark and section numbering agree with the displayed footnote labels (5.107334ms)
+✔ VML text with a reference survives shape rendering (2.088167ms)
+✔ CLI drawing pass retains the VML reference in EPUB (116.4595ms)
+✔ Mobile bottom sheet waits for activation so it cannot intercept the initiating click (0.128583ms)
+✔ EPUB previews omit unavailable section metadata (0.083541ms)
+✔ Read note bodies in reference order even when IDs repeat (2.158333ms)
+ℹ tests 10
+ℹ suites 0
+ℹ pass 10
+ℹ fail 0
+ℹ cancelled 0
+ℹ skipped 0
+ℹ todo 0
+ℹ duration_ms 310.224334
+ok  	example.com/xpandoc/wazero-standalone	1.306s
+Notes-js 0 {}
+C11-脚注与尾注-js 0 {}
+Notes-go 0 {}
+C11-脚注与尾注-go 0 {}
+Notes-js 0 {}
+C11-脚注与尾注-js 0 {}
+Notes-go 0 {}
+C11-脚注与尾注-go 0 {}
+final failures 0
+Verified browser references, preview and return, layout matrix, engine hashes

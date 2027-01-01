@@ -1,0 +1,26 @@
+--- before/unpacked/boundary-go/EPUB/text/ch001.xhtml
++++ after/unpacked/boundary-go/EPUB/text/ch001.xhtml
+@@ -20 +20 @@
+-<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX02</span> <img src="../media/file0.png" title="路线总览" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="" /></p>
++<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX02</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="路线总览" /></p>
+@@ -26 +26 @@
+-<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX04</span> <img src="../media/file0.png" title="出口" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="出口" /></p>
++<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX04</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="出口" /></p>
+@@ -29 +29 @@
+-<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX05</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="" /></p>
++<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX05</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
+@@ -32 +32 @@
+-<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX06</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="" /></p>
++<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX06</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="图片（原稿未提供替代文字）" /></p>
+@@ -38 +38 @@
+-<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX08</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="冲突装饰" /></p>
++<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX08</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="" /></p>
+@@ -41 +41 @@
+-<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX09</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="双语 &quot;A&amp;B&quot; &lt;通道&gt; 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café " /></p>
++<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX09</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="双语 &quot;A&amp;B&quot; &lt;通道&gt; 日本語 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café 长描述 café" /></p>
+@@ -77 +77 @@
+-<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX18</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="隐藏测试词" /></p>
++<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX18</span> </p>
+@@ -83 +83 @@
+-<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX20</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="" /></p>
++<p><span class="docx-normalized-run docx-s-505d1db4" lang="en-US">AX20</span> <img src="../media/file0.png" style="width:45.354pt;height:auto;aspect-ratio:45.354 / 34.016;max-width:100%;" alt="子级描述" /></p>

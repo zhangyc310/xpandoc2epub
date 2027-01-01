@@ -1,0 +1,35 @@
+{
+  "id": "SIZE-14",
+  "input": "tests/fixtures/SIZE-14/table-heading-caption-sizes.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "outer body 12pt, table heading 14pt, table caption/note 9pt",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "outer"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "coordinateProjectBaseCssWithGeneratedSizes": true
+  },
+  "expectByObjectId": {
+    "outer": {
+      "effectiveSizePt": 12,
+      "cssFontSize": "1rem"
+    },
+    "table-head": {
+      "effectiveSizePt": 14,
+      "relativeRatio": 1.1666666666666667,
+      "cssFontSize": "1.166667rem"
+    },
+    "table-note": {
+      "effectiveSizePt": 9,
+      "relativeRatio": 0.75,
+      "cssFontSize": "0.75rem"
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "REG-02",
+  "input": "tests/fixtures/REG-02/complex-numbering.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "start 3, continue, restart, nested, and lowerRoman samples",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "n1"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "StartThree-A",
+      "StartThree-B",
+      "NestedChild",
+      "RestartOne",
+      "RomanItem"
+    ],
+    "astTypesInclude": [
+      "OrderedList"
+    ],
+    "listStart": 3,
+    "listStartAndLevelUnchanged": true
+  }
+}

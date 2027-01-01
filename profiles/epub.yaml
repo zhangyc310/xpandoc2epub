@@ -1,0 +1,38 @@
+# pandoc-plus profile: epub
+#
+# EPUB 阅读系统并不共享同一个字号根节点。
+# scaleProfile 必须与宿主发布的基础 CSS 一致：
+#   - 宿主控制 html 根字号 → root-rem
+#   - 宿主只设置内容容器 font-size → container-em
+# 不能因为输出后缀是 .epub 就假定所有阅读器都使用 rem。
+# 未经实际阅读器渲染验证时，本文件只声明输出约定，不宣称适配全部 EPUB 阅读器。
+schema: pandoc-plus-profile/1
+name: epub
+capture:
+  enabled: true
+style:
+  font: source
+  color: source
+  size:
+    enabled: true
+    mode: relative
+    # 默认 container-em：许多阅读器改的是内容区而不是 html rem。
+    # 若宿主 CSS 明确驱动 html 根字号，应改为 root-rem，并同步基础 CSS。
+    scaleProfile: container-em
+    base: auto
+    fallbackPt: 12
+  theme: resolve
+  highlight: preserve
+  shading: solid-only
+output:
+  family: epub
+  math: mathml
+  css: classes
+  retainSourceDebugData: false
+conversion:
+  revisionMode: accept
+  strict: false
+security:
+  network: deny
+  embedFonts: false
+  sourceReadOnly: true

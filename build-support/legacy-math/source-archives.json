@@ -1,0 +1,36 @@
+{
+  "archives": [
+    {
+      "file": "build-support/legacy-math/sources/conduit-fad97354ac9285cd2136e13779c991177065bfbca418693f0badbd0240e728ab-conduit-extra-1.3.8.tar.gz",
+      "sha256": "ed6b63085f6757f51b77856f28ba6e56d03280608948b3e4f5efb7952c9d2cdd"
+    },
+    {
+      "file": "build-support/legacy-math/sources/hslua-f7ca1ccb744720a0192496bb7d20ea27b49c226a03d677926067bebb4cb3e9e2-lua-2.3.4.tar.gz",
+      "sha256": "cbf341d02297631c6e8beebefe5a3d29f4266325addc4106b45028a429cbe4c7"
+    },
+    {
+      "file": "build-support/legacy-math/sources/ram-42a0502b338aec39e1db033bc0155696b5821187528d2024049ed72b2c000218-ram-0.21.1.tar.gz",
+      "sha256": "e3e09673f68254a4ad789fd76f7189b98783c1a7843e18174f91cd14545d2798"
+    },
+    {
+      "file": "build-support/legacy-math/sources/splitmix-c7b52660320a9e900b29da26725d2fbd63d1785492a7acb50fbcad74bd33eb19-splitmix-0.1.3.2.tar.gz",
+      "sha256": "1c7e76e0b8029fcaf28a8a5fc19b2b41c12e91ccac97b07331dc42cc95c1d635"
+    },
+    {
+      "file": "build-support/legacy-math/sources/streaming_-33a6882167b78bfb79983b3ce3a2749cf93286625d92f2c9a4ce14046538cf4a-streaming-commons-0.2.3.1.tar.gz",
+      "sha256": "136e59537b1ed1a85bd2a72444946e6bf567f4ab0deedd71233170d3a6dbe8ad"
+    },
+    {
+      "file": "build-support/legacy-math/sources/xml-3123b46f6c8a9701bec06d580c3c7f0a62caeba555f9a216b00106c43a1ea180-xml-conduit-1.10.1.0.tar.gz",
+      "sha256": "25d4fb6bf65a3bda3eeef514d40fc935e7d92ea3a78e339d89008d40106099cf"
+    },
+    {
+      "file": "build-support/legacy-math/sources/texmath-0.13.3.3-original.tar.gz",
+      "sha256": "844015c5c6b5725fb2a39e4258923a40934c440692030d04b76f2a54fb8248dd"
+    },
+    {
+      "file": "build-support/legacy-math/sources/texmath-0.13.3.3-legacy-math.tar.gz",
+      "sha256": "88f2ed1a753bdf2f338be5daef21c4e6656e751bb04fa2f03121b6f34f88c7f9"
+    }
+  ]
+}

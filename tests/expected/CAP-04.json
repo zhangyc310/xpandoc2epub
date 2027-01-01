@@ -1,0 +1,25 @@
+{
+  "id": "CAP-04",
+  "input": "tests/fixtures/CAP-04/source-without-filter.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "docx_style_data on, JSON out, Lua filter not executed",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "source-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "SourceOnlyNoFilter",
+    "sourceFontAscii": "Times New Roman",
+    "sourceColorVal": "FF0000",
+    "sourceSizeHalfPoints": "24",
+    "mustNotSelectBodyBase": true,
+    "mustNotEmitBusinessCss": true,
+    "sourceAndContextOnly": true
+  }
+}

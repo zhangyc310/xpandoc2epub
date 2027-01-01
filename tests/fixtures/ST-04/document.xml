@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:pPr><w:pStyle w:val="ParaRed12"/></w:pPr><w:r><w:rPr><w:rStyle w:val="CharBlue"/></w:rPr><w:t>CharBlueKeepSize</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

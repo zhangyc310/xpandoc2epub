@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>xpandoc 本地 DOCX 试验</title>
+  <style>
+    :root {
+      --bg: #f4f1ea;
+      --ink: #1c1916;
+      --muted: #5c564e;
+      --card: #fffcf6;
+      --line: #d9d0c3;
+      --accent: #8c2f1b;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font: 16px/1.5 "Iowan Old Style", "Palatino Linotype", Palatino, "Songti SC", serif;
+      color: var(--ink);
+      background: var(--bg);
+    }
+    main {
+      max-width: 52rem;
+      margin: 0 auto;
+      padding: 2rem 1.25rem 4rem;
+    }
+    h1 { font-size: 1.45rem; font-weight: 600; margin: 0 0 .35rem; }
+    .lede { color: var(--muted); margin: 0 0 1.5rem; }
+    form, .out {
+      background: var(--card);
+      border: 1px solid var(--line);
+      border-radius: 10px;
+      padding: 1rem 1.1rem;
+    }
+    label.row { display: flex; gap: .5rem; align-items: center; margin: .35rem 0; }
+    fieldset { border: 0; padding: 0; margin: .75rem 0 0; }
+    legend { font-weight: 600; padding: 0; }
+    select, button, input[type=file] { font: inherit; }
+    button {
+      margin-top: 1rem;
+      background: var(--accent);
+      color: #fff;
+      border: 0;
+      border-radius: 6px;
+      padding: .45rem 1rem;
+      cursor: pointer;
+    }
+    button:disabled { opacity: .5; cursor: wait; }
+    .status { font-family: ui-monospace, Menlo, monospace; font-size: .82rem; color: var(--muted); margin: 1rem 0; }
+    iframe {
+      width: 100%;
+      min-height: 28rem;
+      border: 1px solid var(--line);
+      border-radius: 8px;
+      background: #fff;
+    }
+    .hint { color: var(--muted); font-size: .85rem; margin: .5rem 0 0; }
+    pre {
+      white-space: pre-wrap;
+      font: 12px/1.4 ui-monospace, Menlo, monospace;
+      background: #1c1916;
+      color: #f4f1ea;
+      padding: .75rem;
+      border-radius: 8px;
+      overflow: auto;
+    }
+    .err { color: var(--accent); }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>xpandoc 本地 DOCX 试验</h1>
+    <p class="lede">文件只送到本机 <code>127.0.0.1</code> 上的 <code>pandoc-plus</code>（与 CLI 测试同一份 Wasmtime 引擎），不会上传到网上。这不是 mindmap 阅读器。</p>
+    <p class="status" id="engine">正在读取引擎状态…</p>
+    <form id="form">
+      <label class="row">DOCX <input type="file" id="file" accept=".docx,application/vnd.openxmlformats-officedocument.wordprocessingml.document" required></label>
+      <fieldset>
+        <legend>保留源样式</legend>
+        <label class="row"><input type="checkbox" name="preserve" value="font" checked> 字体</label>
+        <label class="row"><input type="checkbox" name="preserve" value="color" checked> 颜色</label>
+        <label class="row"><input type="checkbox" name="preserve" value="size" checked> 字号</label>
+        <label class="row"><input type="checkbox" name="preserve" value="highlight"> 高亮</label>
+      </fieldset>
+      <label class="row">profile
+        <select id="profile">
+          <option value="academic" selected>academic</option>
+          <option value="web">web</option>
+          <option value="epub">epub</option>
+        </select>
+      </label>
+      <label class="row">输出
+        <select id="to">
+          <option value="html" selected>HTML 预览</option>
+          <option value="epub">EPUB 下载</option>
+          <option value="json">JSON</option>
+        </select>
+      </label>
+      <button type="submit" id="go">转换</button>
+    </form>
+    <p class="status" id="msg"></p>
+    <div class="out" id="out" hidden>
+      <iframe id="preview" title="HTML 预览" sandbox="allow-scripts"></iframe>
+      <p class="hint" id="mathHint" hidden>文档含公式：旧 Word 公式直接显示 MathML；无法解析时显示原公式预览，并在诊断中说明原因。</p>
+      <pre id="log"></pre>
+    </div>
+  </main>
+  <script>
+    const $ = (id) => document.getElementById(id);
+    fetch('/status').then((r) => r.json()).then((s) => {
+      if (!s.ok) { $('engine').textContent = 'dist/pandoc.wasm 不存在，无法转换。'; return; }
+      $('engine').textContent = '引擎 ' + s.wasm.sha256.slice(0, 16) + '…  ' + Math.round(s.wasm.bytes / 1048576) + ' MiB';
+    }).catch(() => { $('engine').textContent = '无法连接本地演示服务。'; });
+
+    $('form').addEventListener('submit', async (ev) => {
+      ev.preventDefault();
+      const file = $('file').files[0];
+      if (!file) return;
+      const preserve = [...document.querySelectorAll('input[name=preserve]:checked')].map((el) => el.value).join(',');
+      const to = $('to').value;
+      const qs = new URLSearchParams({
+        to,
+        profile: $('profile').value,
+        preserve,
+        filename: file.name,
+      });
+      $('go').disabled = true;
+      $('msg').textContent = '转换中…';
+      $('out').hidden = true;
+      try {
+        const res = await fetch('/convert?' + qs.toString(), {
+          method: 'POST',
+          headers: {
+            'Content-Type': 'application/octet-stream',
+            'X-Filename': file.name,
+          },
+          body: await file.arrayBuffer(),
+        });
+        if (to === 'epub') {
+          if (!res.ok) {
+            const err = await res.json().catch(() => ({ error: res.statusText }));
+            throw new Error(err.error || err.stderr || ('HTTP ' + res.status));
+          }
+          const blob = await res.blob();
+          const a = document.createElement('a');
+          a.href = URL.createObjectURL(blob);
+          a.download = file.name.replace(/\.docx$/i, '') + '.epub';
+          a.click();
+          $('msg').textContent = '已下载 EPUB';
+          return;
+        }
+        const data = await res.json();
+        $('out').hidden = false;
+        $('log').textContent = JSON.stringify({
+          ok: data.ok,
+          status: data.status,
+          stderr: data.stderr,
+          diagnostics: data.diagnostics,
+        }, null, 2);
+        if (to === 'json') {
+          setPreview('<pre>' + escapeHtml(JSON.stringify(data.json || data, null, 2)) + '</pre>');
+          $('mathHint').hidden = true;
+        } else {
+          const srcdoc = data.previewHtml || fallbackPreview(data.html || '', data.css || '');
+          setPreview(srcdoc);
+          $('mathHint').hidden = !data.hasMath;
+        }
+        $('msg').textContent = data.ok ? '完成' : ('失败，退出码 ' + data.status);
+        $('msg').className = 'status' + (data.ok ? '' : ' err');
+      } catch (err) {
+        $('msg').textContent = String(err.message || err);
+        $('msg').className = 'status err';
+      } finally {
+        $('go').disabled = false;
+      }
+    });
+
+    function setPreview(srcdoc) {
+      const old = $('preview');
+      const next = document.createElement('iframe');
+      next.id = 'preview';
+      next.title = 'HTML 预览';
+      next.setAttribute('sandbox', 'allow-scripts');
+      next.srcdoc = srcdoc;
+      old.replaceWith(next);
+    }
+
+    function fallbackPreview(html, css) {
+      const extra = css ? '<style>' + css + '</style>' : '';
+      if (/<html[\s>]/i.test(html)) {
+        return extra + html;
+      }
+      return '<!DOCTYPE html><html><head><meta charset="utf-8">' + extra + '</head><body>' + html + '</body></html>';
+    }
+
+    function escapeHtml(s) {
+      return String(s).replace(/[&<>]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;' }[c]));
+    }
+  </script>
+</body>
+</html>

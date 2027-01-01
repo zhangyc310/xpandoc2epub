@@ -1,0 +1,984 @@
+{
+  "@type": "earl:report",
+  "@context": "http://daisy.github.io/ace/ace-report-1.0.jsonld",
+  "dct:title": "Ace Report",
+  "dct:description": "Report on automated accessibility checks for EPUB",
+  "dct:date": "12/28/2026, 2:04:54 PM",
+  "earl:assertedBy": {
+    "@type": "earl:software",
+    "doap:name": "DAISY Ace",
+    "doap:description": "DAISY Accessibility Checker for EPUB",
+    "doap:homepage": "http://daisy.github.io/ace",
+    "doap:created": "2017-07-01",
+    "doap:release": {
+      "doap:revision": "1.4.6"
+    }
+  },
+  "outlines": {
+    "toc": "<ol xmlns=\"http://www.w3.org/1999/xhtml\">\n<li>fallbacks</li>\n</ol>",
+    "headings": "<ul><li><span class=\"toc-h1\">fallbacks</span><li><span class=\"toc-h1\">fallbacks</span><ul><li><span class=\"toc-h2\">Landmarks</span></li></ul></li></ul>",
+    "html": "<ol><li></li></ol>"
+  },
+  "data": {},
+  "properties": {
+    "hasManifestFallbacks": false,
+    "hasBindings": false,
+    "hasSVGContentDocuments": false,
+    "hasFormElements": false,
+    "hasMathML": false,
+    "hasPageBreaks": false
+  },
+  "earl:testSubject": {
+    "url": "../fallbacks-js.epub",
+    "metadata": {
+      "dc:identifier": "urn:uuid:b5b9ffa6-d561-5964-b964-ca276b3a9562",
+      "dc:title": "fallbacks",
+      "dc:language": "zh-CN",
+      "dcterms:modified": "2026-01-01T00:00:00Z"
+    },
+    "links": {},
+    "epubVersion": "3.0"
+  },
+  "a11y-metadata": {
+    "missing": [
+      "schema:accessMode",
+      "schema:accessibilityFeature",
+      "schema:accessibilityHazard",
+      "schema:accessibilitySummary",
+      "schema:accessModeSufficient",
+      "a11y:certifiedBy",
+      "a11y:certifierCredential",
+      "a11y:certifierReport",
+      "dcterms:conformsTo"
+    ],
+    "empty": [],
+    "present": []
+  },
+  "assertions": [
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "/EPUB/nav.xhtml"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications must declare the 'schema:accessibilityFeature' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "metadata-accessibilityfeature",
+            "dct:description": "Ensures a 'schema:accessibilityFeature' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilityFeature' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications must declare the 'schema:accessibilityHazard' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "metadata-accessibilityhazard",
+            "dct:description": "Ensures a 'schema:accessibilityHazard' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilityHazard' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessibilitySummary' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessibilitysummary",
+            "dct:description": "Ensures a 'schema:accessibilitySummary' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessibilitySummary' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications must declare the 'schema:accessMode' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "metadata-accessmode",
+            "dct:description": "Ensures a 'schema:accessMode' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessMode' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Publications should declare the 'schema:accessModeSufficient' metadata"
+          },
+          "earl:assertedBy": "Ace",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "moderate",
+            "dct:title": "metadata-accessmodesufficient",
+            "dct:description": "Ensures a 'schema:accessModeSufficient' metadata is present",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/metadata/schema.org/index.html",
+              "dct:title": "Schema.org Accessibility Metadata",
+              "dct:description": "Add a 'schema:accessModeSufficient' metadata property to the Package Document"
+            },
+            "rulesetTags": [
+              "EPUB"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "EPUB/content.opf",
+        "dct:title": "fallbacks"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "Text/title_page.xhtml",
+        "dct:title": "fallbacks"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "fail"
+      },
+      "assertions": [
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/2/4/2"
+              ],
+              "css": [
+                "p:nth-child(1) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/4/4/2"
+              ],
+              "css": [
+                "p:nth-child(2) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/6/4/2"
+              ],
+              "css": [
+                "p:nth-child(3) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/8/4/2"
+              ],
+              "css": [
+                "p:nth-child(4) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/10/4/2"
+              ],
+              "css": [
+                "p:nth-child(5) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/14/2/2"
+              ],
+              "css": [
+                "p:nth-child(7) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/18/2/2"
+              ],
+              "css": [
+                "p:nth-child(9) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/22/2/2"
+              ],
+              "css": [
+                "p:nth-child(11) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "aria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/26/2/2"
+              ],
+              "css": [
+                "p:nth-child(13) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"]"
+              ]
+            },
+            "html": "<span class=\"docx-math-preview\" role=\"img\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "role-img-alt",
+            "dct:description": "Ensure [role=\"img\"] elements have alternative text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "[role=\"img\"] elements must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.1"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/2/4/2/2"
+              ],
+              "css": [
+                "p:nth-child(1) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/4/4/2/2"
+              ],
+              "css": [
+                "p:nth-child(2) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/6/4/2/2"
+              ],
+              "css": [
+                "p:nth-child(3) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/8/4/2/2"
+              ],
+              "css": [
+                "p:nth-child(4) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/10/4/2/2"
+              ],
+              "css": [
+                "p:nth-child(5) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/14/2/2/2"
+              ],
+              "css": [
+                "p:nth-child(7) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\"><text fill=\"rgb(0,0,0)\" font-family=\"Times New Roman\" font-size=\"23.8\" x=\"12\" y=\"34\">α + x</text><text fill=\"rgb(0,0,0)\" font-family=\"Times New Roman\" font-size=\"15.3\" x=\"91\" y=\"17\">2</text></svg>"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/18/2/2/2"
+              ],
+              "css": [
+                "p:nth-child(9) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/22/2/2/2"
+              ],
+              "css": [
+                "p:nth-child(11) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        },
+        {
+          "@type": "earl:assertion",
+          "earl:result": {
+            "earl:outcome": "fail",
+            "dct:description": "Element has no child that is a title\naria-label attribute does not exist or is empty\naria-labelledby attribute does not exist, references elements that do not exist or references elements that are empty\nElement has no title attribute",
+            "earl:pointer": {
+              "cfi": [
+                "/4/2/26/2/2/2"
+              ],
+              "css": [
+                "p:nth-child(13) > .docx-math-inline.legacy-math[data-math-status=\"preview\"] > .docx-math-preview[role=\"img\"] > svg"
+              ]
+            },
+            "html": "<svg xmlns=\"http://www.w3.org/2000/svg\" height=\"80px\" role=\"img\" viewBox=\"0 0 240 80\" width=\"240px\">"
+          },
+          "earl:assertedBy": "aXe",
+          "earl:mode": "automatic",
+          "earl:test": {
+            "earl:impact": "serious",
+            "dct:title": "svg-img-alt",
+            "dct:description": "Ensure <svg> elements with an img, graphics-document or graphics-symbol role have accessible text",
+            "help": {
+              "url": "http://kb.daisy.org/publishing/docs/html/images.html",
+              "dct:title": "Images",
+              "dct:description": "<svg> elements with an img role must have alternative text"
+            },
+            "rulesetTags": [
+              "cat.text-alternatives",
+              "wcag2a",
+              "wcag111",
+              "section508",
+              "section508.22.a",
+              "TTv5",
+              "TT7.a",
+              "EN-301-549",
+              "EN-9.1.1.1",
+              "ACT",
+              "RGAAv4",
+              "RGAA-1.1.5"
+            ]
+          }
+        }
+      ],
+      "earl:testSubject": {
+        "url": "Text/ch001.xhtml",
+        "dct:title": "fallbacks"
+      }
+    },
+    {
+      "@type": "earl:assertion",
+      "earl:result": {
+        "earl:outcome": "pass"
+      },
+      "assertions": [],
+      "earl:testSubject": {
+        "url": "nav.xhtml",
+        "dct:title": "fallbacks"
+      }
+    }
+  ],
+  "earl:result": {
+    "earl:outcome": "fail"
+  }
+}

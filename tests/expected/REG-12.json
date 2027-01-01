@@ -1,0 +1,45 @@
+{
+  "id": "REG-12",
+  "input": "tests/fixtures/REG-12/track-changes-ins-del.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "colored insertion and deletion; run accept/reject/all",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "keep"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "trackChanges": {
+      "accept": {
+        "textOrder": [
+          "KeepBody",
+          "InsertedRed"
+        ],
+        "mustNotInclude": [
+          "DeletedBlue"
+        ]
+      },
+      "reject": {
+        "textOrder": [
+          "KeepBody",
+          "DeletedBlue"
+        ],
+        "mustNotInclude": [
+          "InsertedRed"
+        ]
+      },
+      "all": {
+        "textOrder": [
+          "KeepBody",
+          "InsertedRed",
+          "DeletedBlue"
+        ]
+      }
+    }
+  }
+}

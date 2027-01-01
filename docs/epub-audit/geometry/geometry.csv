@@ -1,0 +1,34 @@
+样本,定位,原稿依据,docx-js,Go,判定,原因,证据路径
+tiles,"word/document.xml ['wgp', 2]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",2.0306 → 0.0172 pt，8/8 色点,2.0306 → 0.0172 pt，8/8 色点,通过,Word 裁剪框四角最大坐标偏差，按场景去平移,word/word-corners.json | word/pixels.json
+tiles,"word/document.xml ['wgp', 4, 4]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",5.1249 → 0.0118 pt，8/8 色点,5.1249 → 0.0118 pt，8/8 色点,通过,Word 裁剪框四角最大坐标偏差，按场景去平移,word/word-corners.json | word/pixels.json
+tiles,"word/document.xml ['wgp', 4, 6]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",6.7014 → 0.0136 pt，8/8 色点,6.7014 → 0.0136 pt，8/8 色点,通过,Word 裁剪框四角最大坐标偏差，按场景去平移,word/word-corners.json | word/pixels.json
+tiles,"word/document.xml ['wpc', 2]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",0.0056 → 0.0197 pt，8/8 色点,0.0056 → 0.0197 pt，8/8 色点,通过,Word 裁剪框四角最大坐标偏差，按场景去平移,word/word-corners.json | word/pixels.json
+tiles,"word/document.xml ['wpc', 4, 4]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",1.2076 → 0.0116 pt，8/8 色点,1.2076 → 0.0116 pt，8/8 色点,通过,Word 裁剪框四角最大坐标偏差，按场景去平移,word/word-corners.json | word/pixels.json
+tiles,"word/document.xml ['wpc', 4, 6]","srcRect [0.25, 0.1, 0.12, 0.15] 190679b7c2e0",3.2896 → 0.0168 pt，8/8 色点,3.2896 → 0.0168 pt，8/8 色点,通过,Word 裁剪框四角最大坐标偏差，按场景去平移,word/word-corners.json | word/pixels.json
+tiles,"word/document.xml ['wgp', 3]",rect rect,12/12,12/12,通过,按兄弟顺序检查前景或线端,word/views.json v0
+tiles,"word/document.xml ['wgp', 4, 3]",rect img,12/12,12/12,通过,按兄弟顺序检查前景或线端,word/views.json v1
+tiles,"word/document.xml ['wgp', 4, 5]",line marker-end,12/12,12/12,通过,按兄弟顺序检查前景或线端,word/views.json v2
+tiles,"word/document.xml ['wpc', 3]",rect rect,12/12,12/12,通过,按兄弟顺序检查前景或线端,word/views.json v3
+tiles,"word/document.xml ['wpc', 4, 3]",rect img,12/12,12/12,通过,按兄弟顺序检查前景或线端,word/views.json v4
+tiles,"word/document.xml ['wpc', 4, 5]",line marker-end,12/12,12/12,通过,按兄弟顺序检查前景或线端,word/views.json v5
+ports,word/document.xml wpc #101,申请,"[153.543, 7.874, 86.614, 55.118]","[153.543, 7.874, 86.614, 55.118]",通过,按位置、尺寸与文字联合匹配,word/ports.json #101
+ports,word/document.xml wpc #102,复核（组内）,"[15.748, 90.551, 86.614, 55.118]","[15.748, 90.551, 86.614, 55.118]",通过,按位置、尺寸与文字联合匹配,word/ports.json #102
+ports,word/document.xml wpc #103,复核（组外）,"[291.339, 90.551, 86.614, 55.118]","[291.339, 90.551, 86.614, 55.118]",通过,按位置、尺寸与文字联合匹配,word/ports.json #103
+ports,word/document.xml wpc #104,归档,"[153.543, 173.228, 86.614, 55.118]","[153.543, 173.228, 86.614, 55.118]",通过,按位置、尺寸与文字联合匹配,word/ports.json #104
+ports,word/document.xml wpc #110,101:1→102:0 曲线,"[[153.543, 35.433], [106.299, 35.433], [59.055, 62.992], [59.055, 90.551]]","[[153.543, 35.433], [106.299, 35.433], [59.055, 62.992], [59.055, 90.551]]",通过,按端口计算路径并核对方向,word/ports.json #110
+ports,word/document.xml wpc #111,101:3→103:0 折线,"[[240.157, 35.433], [334.645, 35.433], [334.645, 90.551]]","[[240.157, 35.433], [334.645, 35.433], [334.645, 90.551]]",通过,按端口计算路径并核对方向,word/ports.json #111
+ports,word/document.xml wpc #112,102:2→104:1,"[[59.055, 145.669], [153.543, 200.787]]","[[59.055, 145.669], [153.543, 200.787]]",通过,按端口计算路径并核对方向,word/ports.json #112
+ports,word/document.xml wpc #113,103:2→104:3,"[[334.646, 145.669], [240.158, 200.787]]","[[334.646, 145.669], [240.158, 200.787]]",通过,按端口计算路径并核对方向,word/ports.json #113
+ports,word/diagrams/data1.xml parOf,总部 的助理是 助理,总部 的助理是 助理，折点误差 0.1025 pt,总部 的助理是 助理，折点误差 0.1025 pt,通过,可见 SVG 连接与关系描述匹配 Word,word/ports.json
+ports,word/diagrams/data1.xml parOf,总部 下设 研发,总部 下设 研发，折点误差 0.1522 pt,总部 下设 研发，折点误差 0.1522 pt,通过,可见 SVG 连接与关系描述匹配 Word,word/ports.json
+ports,word/diagrams/data1.xml parOf,总部 下设 运营,总部 下设 运营，折点误差 0.1522 pt,总部 下设 运营，折点误差 0.1522 pt,通过,可见 SVG 连接与关系描述匹配 Word,word/ports.json
+ports,word/diagrams/data1.xml parOf,研发 下设 测试,研发 下设 测试，折点误差 0.2545 pt,研发 下设 测试，折点误差 0.2545 pt,通过,可见 SVG 连接与关系描述匹配 Word,word/ports.json
+notch,word/document.xml left,wrapPolygon 与透明凹口,12/12,12/12,通过,文字进入凹口且避开不透明区域,word/notch-views.json
+notch,word/document.xml right,wrapPolygon 与透明凹口,12/12,12/12,通过,文字进入凹口且避开不透明区域,word/notch-views.json
+ports,word/diagrams/data1.xml 总部,Word PDF 蓝底白字矩形,0.1067 pt,0.1067 pt,通过,节点位置及尺寸最大偏差,word/ports.json
+ports,word/diagrams/data1.xml 助理,Word PDF 蓝底白字矩形,0.1066 pt,0.1066 pt,通过,节点位置及尺寸最大偏差,word/ports.json
+ports,word/diagrams/data1.xml 研发,Word PDF 蓝底白字矩形,0.1520 pt,0.1520 pt,通过,节点位置及尺寸最大偏差,word/ports.json
+ports,word/diagrams/data1.xml 运营,Word PDF 蓝底白字矩形,0.1520 pt,0.1520 pt,通过,节点位置及尺寸最大偏差,word/ports.json
+ports,word/diagrams/data1.xml 测试,Word PDF 蓝底白字矩形,0.2271 pt,0.2271 pt,通过,节点位置及尺寸最大偏差,word/ports.json
+tiles,word/document.xml Layers,图左下方同一行,12/12，底边差最大 4.80 px,12/12，底边差最大 4.80 px,通过,保留前置文字和 DOM 顺序,word/bounds.json
+tiles,word/document.xml Canvas,图左下方同一行,12/12，底边差最大 4.80 px,12/12，底边差最大 4.80 px,通过,保留前置文字和 DOM 顺序,word/bounds.json

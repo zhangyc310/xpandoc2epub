@@ -1,0 +1,24 @@
+{
+  "id": "CAP-11",
+  "file": "custom-style-bookmark.docx",
+  "variable": "custom paragraph style + bookmark; +styles must keep custom-style/id",
+  "layer": "L1",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "custom-run": {
+      "sourceObjectId": "custom-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "CustomKept",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Palatino Linotype",
+        "rFonts.hAnsi": "Palatino Linotype",
+        "sz.val": "24",
+        "color.val": "334455"
+      }
+    }
+  }
+}

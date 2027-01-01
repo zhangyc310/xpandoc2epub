@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:rFonts w:ascii="Times New Roman" w:cs="Traditional Arabic" w:hint="cs"/><w:cs/><w:sz w:val="24"/><w:szCs w:val="28"/><w:lang w:val="en-US" w:bidi="ar-SA"/></w:rPr><w:t>مرحبا Hello</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

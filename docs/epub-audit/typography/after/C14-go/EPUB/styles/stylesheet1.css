@@ -1,0 +1,94 @@
+html { line-height: 1.4; }
+p { margin: 0.8em 0; }
+img { max-width: 100%; }
+sup { vertical-align: super; font-size: smaller; }
+sub { vertical-align: sub; font-size: smaller; }
+span.smallcaps { font-variant: small-caps; }
+del { text-decoration: line-through; }
+h1, h2, h3, h4, h5, h6 { text-align: left; font-weight: bold; }
+table { border-collapse: collapse; }
+.docx-para-bdr > p { margin-bottom: 0; }
+.docx-p > p { margin: 0; text-indent: inherit; text-align: inherit; line-height: inherit; }
+.docx-p-box > p, .docx-p-box > .docx-p > p { margin: 0; }
+.docx-distribute-line > p { display: flex; justify-content: space-between; width: 100%; }
+.docx-tab-row > p { margin: 0; }
+.docx-tab-pos-row > p { position: relative; min-height: 1.4em; }
+.docx-tab-dec-row > p { position: relative; min-height: 1.4em; }
+.docx-tab-dec-int { position: absolute; left: 0; text-align: right; white-space: nowrap; }
+.docx-tab-dec-frac { position: absolute; white-space: nowrap; }
+.docx-tab-leader-row > p { display: flex; align-items: baseline; width: 100%; }
+.docx-tab-left, .docx-tab-right { flex: 0 0 auto; white-space: nowrap; }
+.docx-tab-leader { flex: 1 1 auto; margin: 0 0.25em; overflow: hidden; }
+.docx-tab-leader-dot { border-bottom: 1.5pt dotted currentColor; height: 0.7em; }
+.docx-tab-leader-glyph { border-bottom: none; height: auto; white-space: nowrap; text-overflow: clip; letter-spacing: 0.05em; }
+.docx-tab-leader-hyphen { letter-spacing: 0; }
+.docx-tab-leader-underscore { letter-spacing: 0; }
+.docx-tab-leader-middledot { letter-spacing: 0.1em; }
+.docx-has-dropcap-drop > p { display: flow-root; }
+.docx-has-dropcap-margin { padding-left: 4.6em; }
+.docx-has-dropcap-margin > p { position: relative; }
+.docx-dropcap-drop { float: left; line-height: 0.85; padding-right: 0.15em; padding-top: 0.05em; }
+.docx-dropcap-margin { position: absolute; left: -1.05em; top: 0; line-height: 0.85; }
+.docx-outline-heading { font-weight: normal; font-size: 1em; margin: 0; }
+section.docx-outline-heading { margin-left: 0; margin-right: 0; text-indent: 0; }
+.docx-list ol, .docx-list ul { list-style: none; margin: 0; padding: 0; }
+.docx-list li { margin: 0; padding: 0; }
+.docx-list-item > p { margin: 0; text-indent: inherit; }
+.docx-pic-bullet { vertical-align: middle; }
+.docx-table { border-collapse: collapse; max-width: 100%; box-sizing: border-box; margin: 4pt 0; }
+.docx-table thead { display: table-header-group; }
+:where(.docx-table) th, :where(.docx-table) td { text-align: start; vertical-align: top; font-weight: normal; padding: 0; box-sizing: border-box; }
+:where(.docx-table) td > p, :where(.docx-table) th > p, :where(.docx-table) td > .docx-p > p, :where(.docx-table) th > .docx-p > p { margin: 0; }
+.docx-tc-p > p { margin: 0; text-align: inherit; }
+.docx-table-fixed { table-layout: fixed; overflow-wrap: break-word; word-break: break-word; }
+.docx-table-float { margin-top: 2pt; margin-bottom: 4pt; }
+.docx-tc-spacer { border: none !important; background: transparent !important; padding: 0 !important; }
+.docx-tc-vdir { display: inline-block; writing-mode: vertical-rl; text-orientation: sideways; transform: rotate(180deg); }
+.docx-para-bdr { clear: both; }
+h1, h2, h3, h4, h5, h6 { clear: both; }
+.docx-section { box-sizing: border-box; max-width: 100%; }
+.docx-cols-equal > p:first-child, .docx-cols-equal > .docx-p:first-child > p { margin-top: 0; }
+.docx-cols-grid { width: 100%; align-items: start; }
+.docx-col-cell { min-width: 0; }
+.docx-col-cell > p:first-child, .docx-col-cell > .docx-p:first-child > p { margin-top: 0; }
+.docx-col-cell > p:last-child, .docx-col-cell > .docx-p:last-child > p { margin-bottom: 0; }
+.docx-section-watermark { position: relative; isolation: isolate; overflow: hidden; min-height: 24em; margin: 8pt 0; padding: 0.5em 0 1.5em; }
+.docx-watermark { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; pointer-events: none; user-select: none; z-index: 0; overflow: hidden; }
+.docx-watermark > p { margin: 0; text-align: center; }
+.docx-watermark-body { position: relative; z-index: 1; }
+.docx-wrap-host > p { display: flow-root; }
+.docx-wrap-none-host > p { position: relative; isolation: isolate; }
+.docx-wrap-none-text { position: relative; z-index: 1; }
+.docx-wrap-none-host > p > img, .docx-wrap-none-host .docx-vml-line { position: static !important; display: block; max-width: 100%; margin: 0.5em auto !important; }
+.docx-textbox > .docx-txbx-p { display: block; margin: 0 0 3pt 0; }
+.docx-textbox > .docx-txbx-p:last-child { margin-bottom: 0; }
+.docx-drawing-svg { max-width: 100%; height: auto; }
+.docx-chart-svg { max-width: 100%; height: auto; display: inline-block; }
+.docx-drawing-composite { max-width: 100%; }
+.docx-txbx-linked { max-width: 100%; box-sizing: border-box; }
+.docx-toc-entry > p { margin: 0.15em 0; }
+a.docx-toc-leader-link { display: flex; align-items: baseline; width: 100%; text-decoration: none; color: inherit; }
+a.docx-toc-leader-link .docx-tab-left { text-decoration: underline; }
+a.docx-field-ref, a.docx-field-pageref, a.docx-index-ref { color: #467886; text-decoration: underline; }
+a.docx-field-ref span, a.docx-field-pageref span, a.docx-index-ref span { color: inherit; }
+.docx-field-mergefield { background-color: #f4f6f8; border: 1px dashed #9aa5b1; border-radius: 3px; padding: 0 3px; }
+.docx-field-print-snapshot { border-bottom: 1px dotted #888888; color: #555555; }
+figure.docx-fig-center { text-align: center; margin: 6pt auto; }
+figure.docx-fig-center > img, figure.docx-fig-center > p > img { display: block; margin: 0 auto; }
+figure.docx-fig-right { text-align: right; }
+figure.docx-fig-right > img, figure.docx-fig-right > p > img { display: block; margin-left: auto; }
+
+math:not(.legacy-math span[style] > math) {
+  max-width:100%; overflow-x:auto;
+  padding-block:0.35em; margin-block:-0.35em;
+}
+
+p:has(> .docx-tab-stop:first-child > math:only-child):has(> .docx-tab-stop:nth-child(2):last-child) {
+  display:grid; grid-template-columns:minmax(0,1fr) auto;
+  align-items:center; column-gap:0.5em;
+}
+p:has(> .docx-tab-stop:first-child > math:only-child):has(> .docx-tab-stop:nth-child(2):last-child) > .docx-tab-stop {
+  position:static; transform:none; text-align:center; min-width:0;
+}
+
+p { overflow-wrap: break-word; }

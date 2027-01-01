@@ -1,0 +1,31 @@
+{
+  "id": "REG-13",
+  "file": "ref-field-and-visible-text.docx",
+  "variable": "REF field with visible result text; do not invent Cite semantics",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "target": {
+      "sourceObjectId": "target",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "TargetPara",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "visible": {
+      "sourceObjectId": "visible",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "VisibleRefText",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

@@ -1,0 +1,30 @@
+{
+  "id": "CAP-12",
+  "input": "tests/fixtures/CAP-12/",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "enriched JSON protocol versions (no schema / 1.0 / unknown major 2.0)",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": null,
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "noSchema": {
+      "action": "treat-as-ordinary-ast",
+      "mustNotEmitBusinessCss": true
+    },
+    "supported": {
+      "protocol": "docx-style-source",
+      "version": "1.0",
+      "mayParse": true
+    },
+    "unknownMajor": {
+      "mustRejectParse": true,
+      "mustNotBlindlyParse": true,
+      "mustNotEmitPlausibleCss": true
+    }
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "pandoc-api-version": [
+    1,
+    23,
+    1,
+    2
+  ],
+  "meta": {
+    "docx-style-source": {
+      "t": "MetaMap",
+      "c": {
+        "protocol": {
+          "t": "MetaString",
+          "c": "docx-style-source"
+        },
+        "version": {
+          "t": "MetaString",
+          "c": "1.0"
+        },
+        "doc-defaults": {
+          "t": "MetaMap",
+          "c": {
+            "rPr": {
+              "t": "MetaMap",
+              "c": {
+                "rFonts": {
+                  "t": "MetaMap",
+                  "c": {
+                    "ascii": {
+                      "t": "MetaString",
+                      "c": "Cambria"
+                    },
+                    "hAnsi": {
+                      "t": "MetaString",
+                      "c": "Cambria"
+                    }
+                  }
+                },
+                "sz": {
+                  "t": "MetaString",
+                  "c": "22"
+                },
+                "color": {
+                  "t": "MetaMap",
+                  "c": {
+                    "val": {
+                      "t": "MetaString",
+                      "c": "445566"
+                    }
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    }
+  },
+  "blocks": [
+    {
+      "t": "Para",
+      "c": [
+        {
+          "t": "Span",
+          "c": [
+            [
+              "",
+              [
+                "docx-source-run"
+              ],
+              [
+                [
+                  "data-docx-rid",
+                  "r-dd"
+                ]
+              ]
+            ],
+            [
+              {
+                "t": "Str",
+                "c": "DocDefaultBody"
+              }
+            ]
+          ]
+        }
+      ]
+    }
+  ]
+}

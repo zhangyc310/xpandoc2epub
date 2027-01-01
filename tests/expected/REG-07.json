@@ -1,0 +1,28 @@
+{
+  "id": "REG-07",
+  "input": "tests/fixtures/REG-07/math-surrounded-by-run-style.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "inline math with surrounding body font/color/size; do not force CSS onto MathML descendants",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "wrap"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "Wrap",
+      "end"
+    ],
+    "astTypesInclude": [
+      "Math"
+    ],
+    "sourceColorVal": "FF0000",
+    "sourceSizeHalfPoints": "28",
+    "mathMustNotInheritForcedBodyCss": true
+  }
+}

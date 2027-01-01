@@ -1,0 +1,24 @@
+{
+  "id": "CAP-10",
+  "input": "tests/fixtures/CAP-10/split-runs-same-rpr.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "HelloWorld split into two runs with identical rPr",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "split-a"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "concatenatedText": "HelloWorld",
+    "mustNotDuplicateContent": true,
+    "equivalentStyleAcrossSplits": true,
+    "sourceFontAscii": "Times New Roman",
+    "sourceColorVal": "FF0000",
+    "sourceSizeHalfPoints": "24"
+  }
+}

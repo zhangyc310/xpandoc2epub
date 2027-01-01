@@ -1,0 +1,13 @@
+--- docs/epub-audit/embedded-objects/before/js/EPUB/Text/ch001.xhtml	1980-01-01 00:00:00
++++ docs/epub-audit/embedded-objects/after/js/EPUB/Text/ch001.xhtml	1980-01-01 00:00:00
+@@ -12,8 +12,8 @@
+ <p>O1A<img alt="" class="docx-drw-s-b5f850f9" height="240" src="../Media/media_2.png" width="80" />O1Z</p>
+ <p>O2A<img alt="" class="docx-drw-s-232759f2" height="80" src="../Media/media_1.png" width="240" />O2Z</p>
+ <p>O3A<img alt="" class="docx-drw-s-232759f2" height="80" src="../Media/media_1.png" width="240" />O3Z</p>
+-<p>O4AO4Z</p>
+-<p>O5AO5Z</p>
++<p>O4A[Embedded object preview unavailable]O4Z</p>
++<p>O5A[Linked object preview unavailable]O5Z</p>
+ <p>O6A<img alt="" class="docx-drw-s-232759f2" height="80" src="../Media/media_1.png" width="240" />O6Z</p>
+ </section>
+ </body>

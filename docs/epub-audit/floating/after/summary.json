@@ -1,0 +1,23 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "f377cab6be8c46aa15c34b73a0ee35ca3ce42e8a95d175e677b58e98c328de81",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "float",
+      "engine": "js",
+      "inputSha256": "a7164a21854a96b80a853457bdc282ce015a3ecb2c9d9ef1cf66ce68936e2888",
+      "epubSha256": "0a4645754243b8da1697c176619f2f7e9e6928271aa7346779c509dc9d4b7873",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "float",
+      "engine": "go",
+      "inputSha256": "a7164a21854a96b80a853457bdc282ce015a3ecb2c9d9ef1cf66ce68936e2888",
+      "epubSha256": "74e29e05a77a327304e52316d16255d82ffafed602a1acef841cb3c106109f0c",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

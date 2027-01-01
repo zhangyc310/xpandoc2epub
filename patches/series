@@ -1,0 +1,25 @@
+# pandoc-plus patch series
+# Apply in order onto a *clean* upstream worktree at
+# 30b135468435dc4fbccfc2694508fa8e3e9ddc33 (tag 3.13).
+# Do not rebase an already-patched branch and then git apply the same patches again.
+# Use scripts/apply-patches.sh (fails if the tree is dirty or patches are already applied).
+0001-docx-style-extension.patch
+0002-docx-source-capture.patch
+0003-docx-source-tests.patch
+0004-docx-prefix-independent-namespaces.patch
+0005-docx-pstyle-missing-parent.patch
+0006-docx-legacy-math.patch
+0007-docx-legacy-math-tex-annotation.patch
+0008-docx-char-formatting.patch
+0009-docx-para-formatting.patch
+0010-docx-styles-and-tables.patch
+0011-docx-numbering-and-lists.patch
+0012-docx-sections-and-page.patch
+0013-docx-table-formatting.patch
+0014-docx-drawings-and-shapes.patch
+0015-docx-charts.patch
+0016-docx-fields-and-refs.patch
+0017-docx-epub-notes.patch
+0018-docx-east-asian-layout.patch
+0019-docx-eq-and-section-content.patch
+0020-docx-internationalization.patch

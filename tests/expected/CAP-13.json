@@ -1,0 +1,54 @@
+{
+  "id": "CAP-13",
+  "input": "tests/fixtures/CAP-13/body-table-notes-del.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "distinct styles in body, table, footnote, endnote, and w:del",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "body-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "revisionPolicy": "use-selected-mode",
+    "mustNotBackfillIgnoredDeletionIntoBody": true
+  },
+  "expectByObjectId": {
+    "body-run": {
+      "sourceColorVal": "111111",
+      "sourceSizeHalfPoints": "24",
+      "text": "BodyVisible",
+      "scope": "body"
+    },
+    "table-run": {
+      "sourceColorVal": "222222",
+      "sourceSizeHalfPoints": "20",
+      "text": "TableCell",
+      "scope": "table"
+    },
+    "footnote-run": {
+      "sourceColorVal": "333333",
+      "sourceSizeHalfPoints": "18",
+      "text": "FootnoteBody",
+      "scope": "footnote",
+      "sourcePart": "word/footnotes.xml"
+    },
+    "endnote-run": {
+      "sourceColorVal": "444444",
+      "sourceSizeHalfPoints": "16",
+      "text": "EndnoteBody",
+      "scope": "endnote",
+      "sourcePart": "word/endnotes.xml"
+    },
+    "deleted-run": {
+      "sourceColorVal": "FF00FF",
+      "sourceSizeHalfPoints": "48",
+      "text": "DeletedMagenta",
+      "scope": "w:del"
+    }
+  }
+}

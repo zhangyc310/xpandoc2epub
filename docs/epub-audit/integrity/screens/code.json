@@ -1,0 +1,62 @@
+{
+ "Integrity-before-js": [
+  "EPUB/Text/ch001.xhtml",
+  "VisibleLeft",
+  "t/css\" href=\"../Styles/styles.css\" />\n</head>\n<body>\n<section>\n<p><span class=\"docx-fmt-bf33e18a\">StartAlpha</span></p>\n<p><span class=\"docx-fmt-bf33e18a\">VisibleLeft</span><span class=\"docx-fmt-99dea839\" hidden=\"hidden\">HiddenDirect731</span><span class=\"docx-fmt-99dea839\" hidden=\"hidden\">HiddenWeb732</span><span class=\"docx-fmt-99dea839\" hidden=\"hidden\">HiddenInherited733</span><span class=\"docx-fmt-bf33e18a\">VisibleRight</span><"
+ ],
+ "Integrity-before-go": [
+  "EPUB/text/ch001.xhtml",
+  "VisibleLeft",
+  "unnumbered\">Integrity</h1>\n<p><span class=\"docx-normalized-run docx-s-4d2f0a2f\">StartAlpha</span></p>\n<p><span class=\"docx-normalized-run docx-s-4d2f0a2f\">VisibleLeft</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">HiddenWeb732</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">VisibleRight</span></p>\n<p><span class=\"docx-normalized-run docx-s-4d2f0a2f\">VisibleOverride</span></p>\n<p><span class=\"docx-normalized-run doc"
+ ],
+ "Integrity-after-js": [
+  "EPUB/Text/ch001.xhtml",
+  "VisibleLeft",
+  "t/css\" href=\"../Styles/styles.css\" />\n</head>\n<body>\n<section>\n<p><span class=\"docx-fmt-bf33e18a\">StartAlpha</span></p>\n<p><span class=\"docx-fmt-bf33e18a\">VisibleLeft</span><span class=\"docx-fmt-bf33e18a\">VisibleRight</span></p>\n<p><span class=\"docx-fmt-bf33e18a\">VisibleOverride</span></p>\n<p><ins class=\"insertion\"><span class=\"docx-fmt-bf33e18a\">InsertedBeta</span></ins><ins class=\"insertion\"><span class=\"docx-fmt-bf33e18a\">MovedG"
+ ],
+ "Integrity-after-go": [
+  "EPUB/text/ch001.xhtml",
+  "VisibleLeft",
+  "unnumbered\">Integrity</h1>\n<p><span class=\"docx-normalized-run docx-s-4d2f0a2f\">StartAlpha</span></p>\n<p><span class=\"docx-normalized-run docx-s-4d2f0a2f\">VisibleLeft</span><span class=\"docx-normalized-run docx-s-4d2f0a2f\">VisibleRight</span></p>\n<p><span class=\"docx-normalized-run docx-s-4d2f0a2f\">VisibleOverride</span></p>\n<p><span class=\"docx-normalized-run docx-s-4d2f0a2f\">InsertedBeta</span><span class=\"docx-normalized-run doc"
+ ],
+ "C01-before-js": [
+  "EPUB/Text/ch001.xhtml",
+  "括号应紧挨",
+  "an class=\"docx-fmt-a723b8c4\">下一句是隐藏文字，正常显示时不可见也不占位：【</span><span class=\"docx-fmt-379eed9f\" hidden=\"hidden\">这是一段隐藏文字</span><span class=\"docx-fmt-a723b8c4\">】括号应紧挨在一起。</span></p>\n<p class=\"docx-sized docx-paragraph-sized docx-fmt-dc6d8342\"><span class=\"docx-fmt-cabc3c1a\" lang=\"en-US\">C01-11  </span><span class=\"docx-fmt-b64da48a\">全部大写与小型大写字母</span></p>\n<p class=\"docx-sized docx-paragraph-sized docx-fmt-00cc2ce3\"><span class=\"docx-fmt-"
+ ],
+ "C01-before-go": [
+  "EPUB/text/ch001.xhtml",
+  "括号应紧挨",
+  "nt docx-s-37bd5b47\">\n<p><span class=\"docx-normalized-run docx-s-3ba2af0a\">下一句是隐藏文字，正常显示时不可见也不占位：【</span><span class=\"docx-normalized-run docx-s-3ba2af0a\">】括号应紧挨在一起。</span></p>\n</div>\n<div class=\"docx-para-bdr docx-s-9a141b98\">\n<p><span class=\"docx-normalized-run docx-s-3377e5a5\" lang=\"en-US\">C01-11</span> <span class=\"docx-normalized-run docx-s-5f0a612f\">全部大写与小型大写字母</span></p>\n</div>\n<div class=\"docx-p docx-s-86234053\">\n<p><span cl"
+ ],
+ "C01-after-js": [
+  "EPUB/Text/ch001.xhtml",
+  "括号应紧挨",
+  "7099e\">判定：默认不显示、不占位</span></p>\n<p class=\"docx-fmt-7fd63f10\"><span class=\"docx-fmt-a723b8c4\">下一句是隐藏文字，正常显示时不可见也不占位：【</span><span class=\"docx-fmt-a723b8c4\">】括号应紧挨在一起。</span></p>\n<p class=\"docx-sized docx-paragraph-sized docx-fmt-dc6d8342\"><span class=\"docx-fmt-cabc3c1a\" lang=\"en-US\">C01-11  </span><span class=\"docx-fmt-b64da48a\">全部大写与小型大写字母</span></p>\n<p class=\"docx-sized docx-paragraph-sized docx-fmt-00cc2ce3\"><span class=\"docx-fmt-"
+ ],
+ "C01-after-go": [
+  "EPUB/text/ch001.xhtml",
+  "括号应紧挨",
+  "nt docx-s-37bd5b47\">\n<p><span class=\"docx-normalized-run docx-s-3ba2af0a\">下一句是隐藏文字，正常显示时不可见也不占位：【</span><span class=\"docx-normalized-run docx-s-3ba2af0a\">】括号应紧挨在一起。</span></p>\n</div>\n<div class=\"docx-para-bdr docx-s-9a141b98\">\n<p><span class=\"docx-normalized-run docx-s-3377e5a5\" lang=\"en-US\">C01-11</span> <span class=\"docx-normalized-run docx-s-5f0a612f\">全部大写与小型大写字母</span></p>\n</div>\n<div class=\"docx-p docx-s-86234053\">\n<p><span cl"
+ ],
+ "REG-15-before-js": [
+  "EPUB/Text/ch001.xhtml",
+  "BodyVisibleReg15",
+  "-textbox-chart</title>\n  <link rel=\"stylesheet\" type=\"text/css\" href=\"../Styles/styles.css\" />\n</head>\n<body>\n<section>\n<p><span class=\"docx-fmt-2865c26c\">BodyVisibleReg15</span></p>\n</section>\n</body>\n</html>"
+ ],
+ "REG-15-before-go": [
+  "EPUB/text/ch001.xhtml",
+  "BodyVisibleReg15",
+  "id=\"header-textbox-chart\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">header-textbox-chart</h1>\n<p><span class=\"docx-normalized-run docx-s-505d1db4\">BodyVisibleReg15</span></p>\n</section>\n</body>\n</html>\n"
+ ],
+ "REG-15-after-js": [
+  "EPUB/Text/ch001.xhtml",
+  "BodyVisibleReg15",
+  "css\" href=\"../Styles/styles.css\" />\n</head>\n<body>\n<section>\n<p><span class=\"docx-fmt-2865c26c\">HeaderSecret</span></p>\n<p><span class=\"docx-fmt-2865c26c\">BodyVisibleReg15</span></p>\n</section>\n</body>\n</html>"
+ ],
+ "REG-15-after-go": [
+  "EPUB/text/ch001.xhtml",
+  "BodyVisibleReg15",
+  "eader-textbox-chart</h1>\n<p><span class=\"docx-normalized-run docx-s-505d1db4\">HeaderSecret</span></p>\n<p><span class=\"docx-normalized-run docx-s-505d1db4\">BodyVisibleReg15</span></p>\n</section>\n</body>\n</html>\n"
+ ]
+}

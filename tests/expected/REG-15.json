@@ -1,0 +1,21 @@
+{
+  "id": "REG-15",
+  "input": "tests/fixtures/REG-15/header-textbox-chart.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "header text, a text box, and a chart part; unsupported objects must be reported",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "body"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "BodyVisibleReg15",
+    "diagnosticsCode": "CHART_UNSUPPORTED",
+    "headerOrReported": "HeaderSecret"
+  }
+}

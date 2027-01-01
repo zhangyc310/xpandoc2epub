@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w2:document xmlns:w2="http://schemas.openxmlformats.org/wordprocessingml/2006/main" xmlns:m2="http://schemas.openxmlformats.org/officeDocument/2006/math">
+<w2:body>
+<w2:p><w2:r><w2:rPr><w2:rFonts w2:ascii="Times New Roman" w2:hAnsi="Times New Roman"/><w2:sz w2:val="24"/><w2:color w2:val="FF0000"/></w2:rPr><w2:t>Hello</w2:t></w2:r><m2:oMath><m2:r><m2:t>x</m2:t></m2:r></m2:oMath></w2:p>
+
+<w2:sectPr/>
+</w2:body>
+</w2:document>

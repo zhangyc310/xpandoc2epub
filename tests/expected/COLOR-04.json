@@ -1,0 +1,26 @@
+{
+  "id": "COLOR-04",
+  "input": "tests/fixtures/COLOR-04/theme-tint-4F81BD-99.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2-L3",
+  "variable": "accent2 srgb 4F81BD + themeTint 99 → cited golden 95B3D7",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "tint-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "TintGolden",
+    "sourceColorVal": "95B3D7",
+    "sourceThemeColor": "accent2",
+    "sourceThemeTint": "99",
+    "sourceThemeRgb": "4F81BD",
+    "effectiveColorRgb": "95B3D7",
+    "citation": "[MS-OI29500] 2.1.72.c / ISO background example",
+    "expectedNotFromProductionAlgorithm": true
+  }
+}

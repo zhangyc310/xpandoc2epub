@@ -1,0 +1,38 @@
+{
+  "id": "ST-13",
+  "input": "tests/fixtures/ST-13/table-row-banding.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "row banding on, header/first-col off; band1Horz odd rows, band2Horz even rows",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "b1c1"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "bandingModel": "ISO odd/even row banding; row 1 is odd → band1Horz",
+    "tblLookOmitsFirstRow": true
+  },
+  "expectByObjectId": {
+    "b1c1": {
+      "effectiveColorRgb": "0000FF",
+      "provenance": {
+        "color": {
+          "layer": "table-style-band1Horz"
+        }
+      }
+    },
+    "b2c1": {
+      "effectiveColorRgb": "00AA00",
+      "provenance": {
+        "color": {
+          "layer": "table-style-band2Horz"
+        }
+      }
+    }
+  }
+}

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ncx xmlns="http://www.daisy.org/z3986/2005/ncx/" version="2005-1">
+  <head>
+    <meta name="dtb:uid" content="urn:uuid:85be0691-3a2f-5a9d-8eb0-755da656f1dd" />
+    <meta name="dtb:depth" content="1" />
+    <meta name="dtb:totalPageCount" content="0" />
+    <meta name="dtb:maxPageNumber" content="0" />
+  </head>
+  <docTitle><text>fallbacks</text></docTitle>
+  <navMap>
+<navPoint id="navPoint-1" playOrder="1">
+  <navLabel><text>fallbacks</text></navLabel>
+  <content src="Text/ch001.xhtml" />
+</navPoint>
+  </navMap>
+</ncx>

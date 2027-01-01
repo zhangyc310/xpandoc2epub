@@ -1,0 +1,7 @@
+    {
+      "stage": "pictures",
+      "severity": "warning",
+      "code": "COMPOSITE_MEDIA_MISSING",
+      "message": "Unresolved picture in a drawing group or canvas"
+    },
+    {

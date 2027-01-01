@@ -1,0 +1,1 @@
+[{"action":"reported","code":"BASE_SIZE_FALLBACK","message":"auto base-size used docDefaults rPr (12.0pt)","property":"size","severity":"warning","stage":"policy"},{"action":"name-only","code":"FONT_FILE_UNVERIFIED","message":"font family emitted by name only; file not provided and rendering not verified","property":"font","severity":"warning","stage":"policy"}]

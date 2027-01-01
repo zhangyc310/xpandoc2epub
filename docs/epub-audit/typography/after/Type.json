@@ -1,0 +1,280 @@
+[
+ {
+  "id": "word/document.xml#p1",
+  "p": {
+   "kinsoku": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     3
+    ],
+    "value": "中文，",
+    "props": {
+     "lang": {
+      "val": "en-US",
+      "eastAsia": "zh-CN"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     3,
+     10
+    ],
+    "value": "Book 42",
+    "props": {
+     "lang": {
+      "val": "en-US"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     10,
+     38
+    ],
+    "value": "《排版》测试。《排版》测试。《排版》测试。《排版》测试。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p2",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     2
+    ],
+    "value": "東京",
+    "props": {},
+    "rt": "とうきょう",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "12"
+     },
+     "hpsRaise": {
+      "val": "24"
+     },
+     "hpsBaseText": {
+      "val": "24"
+     },
+     "lid": {
+      "val": "ja-JP"
+     }
+    }
+   },
+   {
+    "offset": [
+     2,
+     3
+    ],
+    "value": "駅",
+    "props": {},
+    "rt": "えき",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "12"
+     },
+     "hpsRaise": {
+      "val": "24"
+     },
+     "hpsBaseText": {
+      "val": "24"
+     },
+     "lid": {
+      "val": "ja-JP"
+     }
+    }
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p3",
+  "p": {
+   "bidi": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     17
+    ],
+    "value": "مرحبا (123)، عالم",
+    "props": {
+     "rtl": {},
+     "lang": {
+      "val": "en-US",
+      "bidi": "ar-SA"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p4",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     3
+    ],
+    "value": "ID ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     3,
+     12
+    ],
+    "value": "שלום (45)",
+    "props": {
+     "rtl": {},
+     "lang": {
+      "bidi": "he-IL"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     12,
+     16
+    ],
+    "value": " end",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p5",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     2
+    ],
+    "value": "重点",
+    "props": {
+     "spacing": {
+      "val": "20"
+     },
+     "em": {
+      "val": "dot"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     2,
+     3
+    ],
+    "value": "X",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     3,
+     4
+    ],
+    "value": "2",
+    "props": {
+     "vertAlign": {
+      "val": "superscript"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     4,
+     5
+    ],
+    "value": "i",
+    "props": {
+     "vertAlign": {
+      "val": "subscript"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p6",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     104
+    ],
+    "value": "TestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatinTestLongLatin",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p7",
+  "p": {},
+  "cell": {
+   "textDirection": {
+    "val": "tbRl"
+   }
+  },
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "繁體直書",
+    "props": {
+     "lang": {
+      "eastAsia": "zh-TW"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ }
+]

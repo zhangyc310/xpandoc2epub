@@ -1,0 +1,27 @@
+{
+  "id": "SIZE-16",
+  "input": "tests/fixtures/SIZE-16/plugin-idempotent.docx",
+  "profile": "root-rem",
+  "baseSizePt": 12,
+  "layer": "L3",
+  "variable": "18pt heading sample for a second plugin pass; no double multiply",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "title-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "sourceSizeHalfPoints": "36",
+    "effectiveSizePt": 18,
+    "relativeRatio": 1.5,
+    "cssFontSize": "1.5rem",
+    "secondPass": {
+      "noDuplicateSpans": true,
+      "noRepeatedSizeMultiply": true,
+      "cssHashStable": true
+    }
+  }
+}

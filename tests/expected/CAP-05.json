@@ -1,0 +1,22 @@
+{
+  "id": "CAP-05",
+  "input": "tests/fixtures/CAP-05/wrong-engine-handshake.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L1",
+  "variable": "input used when unpatched official WASM is paired with preserve request",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "handshake-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "WrongEngineHandshake",
+    "handshakeMustFail": true,
+    "noSilentDowngrade": true,
+    "mustReportActualEngineHash": true
+  }
+}

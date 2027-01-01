@@ -1,0 +1,40 @@
+{
+  "id": "REG-12",
+  "file": "track-changes-ins-del.docx",
+  "variable": "colored insertion and deletion; run accept/reject/all",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "keep": {
+      "sourceObjectId": "keep",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "KeepBody",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    },
+    "ins": {
+      "sourceObjectId": "ins",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "InsertedRed",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "del": {
+      "sourceObjectId": "del",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "DeletedBlue",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

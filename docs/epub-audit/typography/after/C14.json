@@ -1,0 +1,2837 @@
+[
+ {
+  "id": "word/document.xml#p1",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C14-01  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     12
+    ],
+    "value": "拼音指南",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p2",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "判定：拼音指南与",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     14
+    ],
+    "value": " Word ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     14,
+     16
+    ],
+    "value": "一致",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p3",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     1
+    ],
+    "value": "拼",
+    "props": {},
+    "rt": "pīn",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     1,
+     2
+    ],
+    "value": "音",
+    "props": {},
+    "rt": "yīn",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     2,
+     3
+    ],
+    "value": "指",
+    "props": {},
+    "rt": "zhǐ",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     3,
+     4
+    ],
+    "value": "南",
+    "props": {},
+    "rt": "nán",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     4,
+     16
+    ],
+    "value": "：每个汉字上方标注拼音。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p4",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     1
+    ],
+    "value": "长",
+    "props": {},
+    "rt": "zhǎng",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     1,
+     2
+    ],
+    "value": "大",
+    "props": {},
+    "rt": "dà",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     2,
+     3
+    ],
+    "value": "、",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     3,
+     4
+    ],
+    "value": "银",
+    "props": {},
+    "rt": "yín",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     4,
+     5
+    ],
+    "value": "行",
+    "props": {},
+    "rt": "háng",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     5,
+     6
+    ],
+    "value": "、",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     7
+    ],
+    "value": "重",
+    "props": {},
+    "rt": "chóng",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     7,
+     8
+    ],
+    "value": "复",
+    "props": {},
+    "rt": "fù",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     8,
+     17
+    ],
+    "value": "：多音字按词标注。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p5",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     7
+    ],
+    "value": "词组整体标注：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     7,
+     9
+    ],
+    "value": "饕餮",
+    "props": {},
+    "rt": "tāo tiè",
+    "rubyPr": {
+     "rubyAlign": {
+      "val": "center"
+     },
+     "hps": {
+      "val": "10"
+     },
+     "hpsRaise": {
+      "val": "20"
+     },
+     "hpsBaseText": {
+      "val": "21"
+     },
+     "lid": {
+      "val": "zh-CN"
+     }
+    }
+   },
+   {
+    "offset": [
+     9,
+     10
+    ],
+    "value": "。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p6",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   },
+   "pageBreakBefore": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C14-02  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     12
+    ],
+    "value": "带圈字符",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p7",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "判定：带圈字符与",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     14
+    ],
+    "value": " Word ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     14,
+     16
+    ],
+    "value": "一致",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p8",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     6
+    ],
+    "value": "缩小文字型：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "3"
+     },
+     "sz": {
+      "val": "14"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "3"
+     },
+     "sz": {
+      "val": "14"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "3"
+     },
+     "sz": {
+      "val": "14"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "3"
+     },
+     "sz": {
+      "val": "14"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "3"
+     },
+     "sz": {
+      "val": "14"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "3"
+     },
+     "sz": {
+      "val": "14"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p9",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     6
+    ],
+    "value": "增大圈号型：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "-4"
+     },
+     "sz": {
+      "val": "31"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "-4"
+     },
+     "sz": {
+      "val": "31"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "-4"
+     },
+     "sz": {
+      "val": "31"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "position": {
+      "val": "-4"
+     },
+     "sz": {
+      "val": "31"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     6,
+     6
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p10",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     25
+    ],
+    "value": "圈号应套住字符，字符居中，所在行行高不被明显撑开。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p11",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   },
+   "pageBreakBefore": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C14-03  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     12
+    ],
+    "value": "纵横混排",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p12",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "判定：纵横混排与",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     14
+    ],
+    "value": " Word ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     14,
+     16
+    ],
+    "value": "一致",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p13",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     14
+    ],
+    "value": "横排正文中的纵横混排：今天是",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     14,
+     16
+    ],
+    "value": "12",
+    "props": {
+     "eastAsianLayout": {
+      "id": "1",
+      "vert": "1"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     16,
+     17
+    ],
+    "value": "月",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     17,
+     19
+    ],
+    "value": "05",
+    "props": {
+     "eastAsianLayout": {
+      "id": "2",
+      "vert": "1"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     19,
+     23
+    ],
+    "value": "日，编号",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     23,
+     25
+    ],
+    "value": "AB",
+    "props": {
+     "eastAsianLayout": {
+      "id": "3",
+      "vert": "1"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     25,
+     26
+    ],
+    "value": "。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p14",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     16
+    ],
+    "value": "适应行宽（压缩到一个字宽）：数量",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     16,
+     20
+    ],
+    "value": "2026",
+    "props": {
+     "eastAsianLayout": {
+      "id": "4",
+      "vert": "1",
+      "vertCompress": "1"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     20,
+     22
+    ],
+    "value": "件。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p15",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     16
+    ],
+    "value": "纵横混排主要用于竖排，竖排效果见",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     16,
+     24
+    ],
+    "value": " C14-06 ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     24,
+     28
+    ],
+    "value": "第二页。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p16",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   },
+   "pageBreakBefore": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C14-04  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     12
+    ],
+    "value": "双行合一",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p17",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "判定：双行合一与",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     14
+    ],
+    "value": " Word ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     14,
+     16
+    ],
+    "value": "一致",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p18",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "无括号：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     4,
+     10
+    ],
+    "value": "双行合一示例",
+    "props": {
+     "eastAsianLayout": {
+      "id": "11",
+      "combine": "1"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     10,
+     16
+    ],
+    "value": "之后的正文。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p19",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "圆括号：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     4,
+     12
+    ],
+    "value": "上下两行合成一行",
+    "props": {
+     "eastAsianLayout": {
+      "id": "12",
+      "combine": "1",
+      "combineBrackets": "round"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     12,
+     18
+    ],
+    "value": "之后的正文。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p20",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "方括号：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     4,
+     12
+    ],
+    "value": "一二三四五六七八",
+    "props": {
+     "eastAsianLayout": {
+      "id": "13",
+      "combine": "1",
+      "combineBrackets": "square"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     12,
+     18
+    ],
+    "value": "之后的正文。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p21",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "花括号：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     4,
+     8
+    ],
+    "value": "ABCD",
+    "props": {
+     "eastAsianLayout": {
+      "id": "14",
+      "combine": "1",
+      "combineBrackets": "curly"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     10
+    ],
+    "value": "双行",
+    "props": {
+     "eastAsianLayout": {
+      "id": "14",
+      "combine": "1",
+      "combineBrackets": "curly"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     10,
+     16
+    ],
+    "value": "之后的正文。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p22",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   },
+   "pageBreakBefore": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C14-05  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     12
+    ],
+    "value": "合并字符",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p23",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "判定：合并字符与",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     14
+    ],
+    "value": " Word ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     14,
+     16
+    ],
+    "value": "一致",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p24",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     21
+    ],
+    "value": "合并字符（两行各两个字，合占约一个字宽）：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     21
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     21
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     21
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "sz": {
+      "val": "10"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     21
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     21
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "sz": {
+      "val": "10"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     21
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     21
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     21,
+     22
+    ],
+    "value": "。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p25",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     5
+    ],
+    "value": "三字合并：",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     5,
+     5
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     5,
+     5
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     5,
+     5
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "sz": {
+      "val": "10"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     5,
+     5
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     5,
+     5
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     },
+     "sz": {
+      "val": "10"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     5,
+     5
+    ],
+    "value": "",
+    "props": {
+     "rFonts": {
+      "ascii": "宋体",
+      "hAnsi": "宋体",
+      "hint": "eastAsia"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     5,
+     5
+    ],
+    "value": "",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     5,
+     14
+    ],
+    "value": "；与正文同一基线。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p26",
+  "p": {
+   "pStyle": {
+    "val": "ProbeTitle"
+   },
+   "pageBreakBefore": {}
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     8
+    ],
+    "value": "C14-06  ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     8,
+     12
+    ],
+    "value": "竖排文字",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p27",
+  "p": {
+   "pStyle": {
+    "val": "ProbeCheck"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     13
+    ],
+    "value": "判定：整节竖排与文本框竖排",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p28",
+  "p": {
+   "spacing": {
+    "after": "200"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "本探针跨",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     4,
+     7
+    ],
+    "value": " 2 ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     7,
+     36
+    ],
+    "value": "页：本页为横排节中的竖排文本框，下一页为整节竖排（文字方向",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     36,
+     41
+    ],
+    "value": " tbRl",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     41,
+     43
+    ],
+    "value": "）。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p29",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     50
+    ],
+    "value": "文本框中的文字竖排，自上而下书写，满列后向左换列。文本框中的文字竖排，自上而下书写，满列后向左换列。",
+    "props": {
+     "noProof": {}
+    },
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p30",
+  "p": {
+   "jc": {
+    "val": "left"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     25
+    ],
+    "value": "文本框中的文字竖排，自上而下书写，满列后向左换列。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p31",
+  "p": {
+   "jc": {
+    "val": "left"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     25
+    ],
+    "value": "文本框中的文字竖排，自上而下书写，满列后向左换列。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p32",
+  "p": {
+   "spacing": {
+    "after": "200"
+   },
+   "sectPr": {
+    "rsidR": "00D018CB"
+   }
+  },
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     22
+    ],
+    "value": "文本框内文字应自上而下排列，列从右向左推进。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p33",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     30
+    ],
+    "value": "整节竖排：本节文字方向为自上而下、从右向左。日期为二〇二六年",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     30,
+     32
+    ],
+    "value": "12",
+    "props": {
+     "eastAsianLayout": {
+      "id": "21",
+      "vert": "1"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     32,
+     33
+    ],
+    "value": "月",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     33,
+     34
+    ],
+    "value": "5",
+    "props": {
+     "eastAsianLayout": {
+      "id": "22",
+      "vert": "1"
+     }
+    },
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     34,
+     48
+    ],
+    "value": "日，数字应横向立在竖排行中。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p34",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     47
+    ],
+    "value": "第二段竖排文字：标点符号应使用竖排字形，如逗号、句号位于字的右上方，引号变为直角引号「示例」。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ },
+ {
+  "id": "word/document.xml#p35",
+  "p": {},
+  "cell": {},
+  "runs": [
+   {
+    "offset": [
+     0,
+     4
+    ],
+    "value": "拉丁字母",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     4,
+     11
+    ],
+    "value": " Latin ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     11,
+     14
+    ],
+    "value": "与数字",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     14,
+     19
+    ],
+    "value": " 123 ",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   },
+   {
+    "offset": [
+     19,
+     33
+    ],
+    "value": "在竖排中默认旋转九十度显示。",
+    "props": {},
+    "rt": null,
+    "rubyPr": {}
+   }
+  ]
+ }
+]

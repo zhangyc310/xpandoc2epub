@@ -1,0 +1,448 @@
+[
+ {
+  "file": "C09-图表-go-1-320.png",
+  "before": [
+   320,
+   3759
+  ],
+  "after": [
+   320,
+   3759
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "C09-图表-go-1-390.png",
+  "before": [
+   390,
+   2210
+  ],
+  "after": [
+   390,
+   2210
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "C09-图表-js-1-320.png",
+  "before": [
+   320,
+   3626
+  ],
+  "after": [
+   320,
+   3626
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "C09-图表-js-1-390.png",
+  "before": [
+   390,
+   2134
+  ],
+  "after": [
+   390,
+   2134
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "fallbacks-go-1-320.png",
+  "before": [
+   529,
+   2263
+  ],
+  "after": [
+   529,
+   2263
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "fallbacks-go-1-390.png",
+  "before": [
+   390,
+   1374
+  ],
+  "after": [
+   390,
+   1374
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "fallbacks-js-1-320.png",
+  "before": [
+   320,
+   1876
+  ],
+  "after": [
+   320,
+   1876
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "fallbacks-js-1-390.png",
+  "before": [
+   390,
+   1237
+  ],
+  "after": [
+   390,
+   1237
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "graph-go-1-320.png",
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "graph-go-1-390.png",
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "graph-js-1-320.png",
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "graph-js-1-390.png",
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "loop-go-1-320.png",
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "loop-go-1-390.png",
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "loop-js-1-320.png",
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "loop-js-1-390.png",
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "structures-go-1-320.png",
+  "before": [
+   320,
+   3998
+  ],
+  "after": [
+   320,
+   3998
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "structures-go-1-390.png",
+  "before": [
+   390,
+   1942
+  ],
+  "after": [
+   390,
+   1942
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "structures-js-1-320.png",
+  "before": [
+   320,
+   3499
+  ],
+  "after": [
+   320,
+   3499
+  ],
+  "identical": false,
+  "intersectionDiffBounds": [
+   8,
+   2619,
+   26,
+   2638
+  ]
+ },
+ {
+  "file": "structures-js-1-390.png",
+  "before": [
+   390,
+   1705
+  ],
+  "after": [
+   390,
+   1705
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "structures-js-2-320.png",
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "identical": false,
+  "intersectionDiffBounds": [
+   61,
+   244,
+   64,
+   246
+  ]
+ },
+ {
+  "file": "structures-js-2-390.png",
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "svg-go-1-320.png",
+  "before": [
+   320,
+   1183
+  ],
+  "after": [
+   320,
+   1183
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "svg-go-1-390.png",
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "svg-js-1-320.png",
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "svg-js-1-390.png",
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "svg-js-2-320.png",
+  "before": [
+   320,
+   844
+  ],
+  "after": [
+   320,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "svg-js-2-390.png",
+  "before": [
+   390,
+   844
+  ],
+  "after": [
+   390,
+   844
+  ],
+  "identical": true,
+  "intersectionDiffBounds": null
+ },
+ {
+  "file": "word-go-1-320.png",
+  "before": [
+   320,
+   1945
+  ],
+  "after": [
+   320,
+   1933
+  ],
+  "identical": false,
+  "intersectionDiffBounds": [
+   8,
+   1709,
+   147,
+   1909
+  ]
+ },
+ {
+  "file": "word-go-1-390.png",
+  "before": [
+   390,
+   1404
+  ],
+  "after": [
+   390,
+   1376
+  ],
+  "identical": false,
+  "intersectionDiffBounds": [
+   8,
+   1239,
+   108,
+   1376
+  ]
+ },
+ {
+  "file": "word-js-1-320.png",
+  "before": [
+   320,
+   1874
+  ],
+  "after": [
+   320,
+   1849
+  ],
+  "identical": false,
+  "intersectionDiffBounds": [
+   8,
+   1483,
+   178,
+   1837
+  ]
+ },
+ {
+  "file": "word-js-1-390.png",
+  "before": [
+   390,
+   1378
+  ],
+  "after": [
+   390,
+   1331
+  ],
+  "identical": false,
+  "intersectionDiffBounds": [
+   8,
+   1101,
+   139,
+   1331
+  ]
+ }
+]

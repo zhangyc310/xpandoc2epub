@@ -1,0 +1,13 @@
+book,code,source,output
+FONT-02-hansi-extended-greek-js,U+00B1,1,1
+FONT-02-hansi-extended-greek-go,U+00B1,1,1
+FONT-07-grapheme-clusters-js,U+1F468,1,1
+FONT-07-grapheme-clusters-js,U+1F469,1,1
+FONT-07-grapheme-clusters-js,U+1F467,1,1
+FONT-07-grapheme-clusters-js,U+263A,1,1
+FONT-07-grapheme-clusters-go,U+1F468,1,1
+FONT-07-grapheme-clusters-go,U+1F469,1,1
+FONT-07-grapheme-clusters-go,U+1F467,1,1
+FONT-07-grapheme-clusters-go,U+263A,1,1
+SIZE-13-superscript-and-explicit-small-js,U+003D,1,1
+SIZE-13-superscript-and-explicit-small-go,U+003D,1,1

@@ -1,0 +1,35 @@
+{
+  "id": "REG-16",
+  "file": "repeatable-source-map.docx",
+  "variable": "same file converted three times; source ids and content hash stay stable",
+  "layer": "L4",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "h": {
+      "sourceObjectId": "h",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "text": "StableHeading",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Cambria",
+        "rFonts.hAnsi": "Cambria",
+        "sz.val": "36",
+        "b": true
+      }
+    },
+    "b": {
+      "sourceObjectId": "b",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "text": "StableBody",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rFonts.ascii": "Times New Roman",
+        "rFonts.hAnsi": "Times New Roman",
+        "sz.val": "24"
+      }
+    }
+  }
+}

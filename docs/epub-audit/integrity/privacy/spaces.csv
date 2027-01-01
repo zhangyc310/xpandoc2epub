@@ -1,0 +1,11 @@
+book,sourceOffset,original,output,status
+Integrity-js,98,'\xa0','\xa0',same
+Integrity-js,99,'\u3000','\u3000',same
+Integrity-js,100,'\u202f','\u202f',same
+Integrity-js,110,'\n','\n',same
+Integrity-js,148,'\t','\t',same
+Integrity-go,98,'\xa0','\xa0',same
+Integrity-go,99,'\u3000','\u3000',same
+Integrity-go,100,'\u202f','\u202f',same
+Integrity-go,110,'\n','\n\n',layout
+Integrity-go,148,'\t','  ',layout

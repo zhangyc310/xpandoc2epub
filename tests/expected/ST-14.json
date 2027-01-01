@@ -1,0 +1,60 @@
+{
+  "id": "ST-14",
+  "input": "tests/fixtures/ST-14/merged-and-nested-tables.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "outer merged cells + nested table with its own firstRow style",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "out-span"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "gridUsesTableCoordinatesNotNthChild": true,
+    "mergedCellGridSpan": {
+      "OUT-R1C1SPAN": {
+        "row": 0,
+        "col": 0,
+        "gridSpan": 2
+      }
+    },
+    "vMerge": {
+      "OUT-R2C1VMERGE": {
+        "restartRow": 1,
+        "continueRow": 2,
+        "col": 0
+      }
+    },
+    "innerTableDoesNotInheritOuterFirstCol": true
+  },
+  "expectByObjectId": {
+    "out-span": {
+      "effectiveColorRgb": "0000FF",
+      "note": "first row of outer (span occupies col0-col1)"
+    },
+    "out-r2c1": {
+      "effectiveColorRgb": "FF0000",
+      "note": "first column of outer, not first row"
+    },
+    "in-r1c1": {
+      "effectiveColorRgb": "FF00AA",
+      "provenance": {
+        "color": {
+          "layer": "inner-table-firstRow"
+        }
+      }
+    },
+    "in-r2c1": {
+      "effectiveColorRgb": "666666",
+      "provenance": {
+        "color": {
+          "layer": "inner-table-whole"
+        }
+      }
+    }
+  }
+}

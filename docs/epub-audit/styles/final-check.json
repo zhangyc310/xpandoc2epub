@@ -1,0 +1,55 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "0ca7a196fff89bbaa90ee9de1d1857b6e5fc954c16d86917cfe2fff9c57165d7",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "Echo",
+      "engine": "js",
+      "inputSha256": "ae2eeb7cadbb1af5beabb674a5f23091a5e46a25e05eedecbe1ea37389c19ea6",
+      "epubSha256": "6fe83d88052720ef8c42b3171d8051e1d22d4c2878d499157117607eabbc58c1",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "Echo",
+      "engine": "go",
+      "inputSha256": "ae2eeb7cadbb1af5beabb674a5f23091a5e46a25e05eedecbe1ea37389c19ea6",
+      "epubSha256": "1b8f8b55828ea078d48d4adc49b5ad23565fe5b4303a442f8e7720ed7be8b4f8",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "DefaultOn",
+      "engine": "js",
+      "inputSha256": "9642a2821463b73e67f1fba8c11f74099d438bcefb46b3d9c03ad3432faddf55",
+      "epubSha256": "a9625c86a85c36bd4a2f92ee1e3ce394bbc47ffcf107f0d2c64dfa97f7529ce5",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "DefaultOn",
+      "engine": "go",
+      "inputSha256": "9642a2821463b73e67f1fba8c11f74099d438bcefb46b3d9c03ad3432faddf55",
+      "epubSha256": "a5b17cc2fd325b76f7ee1dfb54c9f6967b3292bf97c5f3efc9b98690ae17d3f8",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C03-样式",
+      "engine": "js",
+      "inputSha256": "3842a2a2e933a73e7df7829b17c54a19f9250a948e8f66b2351a575f4d6a0079",
+      "epubSha256": "a530c01823fd893d0303beadcc3029d808a1a05c72ebab8c3ad203e88ab5447b",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "C03-样式",
+      "engine": "go",
+      "inputSha256": "3842a2a2e933a73e7df7829b17c54a19f9250a948e8f66b2351a575f4d6a0079",
+      "epubSha256": "b025c0926a4a863d81ceb38e84ec330b6b53e9ea0a01824bb27189eceef29c7a",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

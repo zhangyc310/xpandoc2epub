@@ -1,0 +1,149 @@
+book,gap,category,parent,fragment,p,text,numId,abstract,level,heading,origin,template,fmt,legal,restart,action,reset,value,expected,parentOut,file,headingOut,depth,ordinal,observed,body,copies,status
+C04-编号与列表-js,5,number,0,1,3,第一章总述,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1,decimal,False,default,start,[],1,1,0,EPUB/Text/ch001.xhtml,0,1,1,1,第一章总述,1,ok
+C04-编号与列表-js,6,number,1,1.1,4,适用范围,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,False,default,start,[],1,1.1,1,EPUB/Text/ch001.xhtml,0,2,1,1.1,适用范围,1,ok
+C04-编号与列表-js,7,number,2,1.1.1,5,术语,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.%3,decimal,False,default,start,[],1,1.1.1,2,EPUB/Text/ch001.xhtml,0,3,1,1.1.1,术语,1,ok
+C04-编号与列表-js,8,number,2,1.1.2,6,缩略语,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.%3,decimal,False,default,advance,[],2,1.1.2,2,EPUB/Text/ch001.xhtml,0,3,2,1.1.2,缩略语,1,ok
+C04-编号与列表-js,9,number,1,1.2,7,引用文件,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,False,default,advance,[2],2,1.2,1,EPUB/Text/ch001.xhtml,0,2,2,1.2,引用文件,1,ok
+C04-编号与列表-js,10,number,0,2,8,第二章要求,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1,decimal,False,default,advance,[1],2,2,0,EPUB/Text/ch001.xhtml,0,1,2,2,第二章要求,1,ok
+C04-编号与列表-js,11,number,6,2.1,9,一般要求,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,False,default,start,[],1,2.1,6,EPUB/Text/ch001.xhtml,0,2,1,2.1,一般要求,1,ok
+C04-编号与列表-js,12,number,7,2.1.1,10,性能,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.%3,decimal,False,default,start,[],1,2.1.1,7,EPUB/Text/ch001.xhtml,0,3,1,2.1.1,性能,1,ok
+C04-编号与列表-js,13,number,0,3,11,第三章检验,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1,decimal,False,default,advance,"[1, 2]",3,3,0,EPUB/Text/ch001.xhtml,0,1,3,3,第三章检验,1,ok
+C04-编号与列表-js,14,number,0,一、,14,总则,2,1,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1、,chineseCounting,False,default,start,[],1,一、,0,EPUB/Text/ch001.xhtml,0,1,1,一、,总则,1,ok
+C04-编号与列表-js,15,number,10,（一）,15,目的,2,1,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%2）,chineseCounting,False,default,start,[],1,（一）,10,EPUB/Text/ch001.xhtml,0,2,1,（一）,目的,1,ok
+C04-编号与列表-js,16,number,10,（二）,16,依据,2,1,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%2）,chineseCounting,False,default,advance,[],2,（二）,10,EPUB/Text/ch001.xhtml,0,2,2,（二）,依据,1,ok
+C04-编号与列表-js,17,number,12,1.,17,第三级条目,2,1,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%3.,decimal,False,default,start,[],1,1.,12,EPUB/Text/ch001.xhtml,0,3,1,1.,第三级条目,1,ok
+C04-编号与列表-js,18,number,12,2.,18,第三级条目,2,1,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%3.,decimal,False,default,advance,[],2,2.,12,EPUB/Text/ch001.xhtml,0,3,2,2.,第三级条目,1,ok
+C04-编号与列表-js,19,number,14,（1）,19,第四级条目,2,1,3,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%4）,decimal,False,default,start,[],1,（1）,14,EPUB/Text/ch001.xhtml,0,4,1,（1）,第四级条目,1,ok
+C04-编号与列表-js,20,number,14,（2）,20,第四级条目,2,1,3,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%4）,decimal,False,default,advance,[],2,（2）,14,EPUB/Text/ch001.xhtml,0,4,2,（2）,第四级条目,1,ok
+C04-编号与列表-js,21,number,16,①,21,第五级条目,2,1,4,0,"{'numId': 'direct', 'ilvl': 'direct'}",%5,decimalEnclosedCircleChinese,False,default,start,[],1,①,16,EPUB/Text/ch001.xhtml,0,5,1,①,第五级条目,1,ok
+C04-编号与列表-js,22,number,16,②,22,第五级条目,2,1,4,0,"{'numId': 'direct', 'ilvl': 'direct'}",%5,decimalEnclosedCircleChinese,False,default,advance,[],2,②,16,EPUB/Text/ch001.xhtml,0,5,2,②,第五级条目,1,ok
+C04-编号与列表-js,23,number,0,二、,23,职责,2,1,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1、,chineseCounting,False,default,advance,"[1, 2, 3, 4]",2,二、,0,EPUB/Text/ch001.xhtml,0,1,2,二、,职责,1,ok
+C04-编号与列表-js,24,number,19,（一）,24,目的,2,1,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%2）,chineseCounting,False,default,start,[],1,（一）,19,EPUB/Text/ch001.xhtml,0,2,1,（一）,目的,1,ok
+C04-编号与列表-js,25,number,0,第1章,28,概述,3,2,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",第%1章,decimal,False,default,start,[],1,第1章,0,EPUB/Text/ch002.xhtml,1,0,,第1章,概述,1,ok
+C04-编号与列表-js,26,number,0,1.1,29,背景,3,2,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,start,[],1,1.1,0,EPUB/Text/ch002.xhtml,2,0,,1.1,背景,1,ok
+C04-编号与列表-js,27,number,0,1.2,30,目标,3,2,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,advance,[],2,1.2,0,EPUB/Text/ch002.xhtml,2,0,,1.2,目标,1,ok
+C04-编号与列表-js,28,number,0,第2章,32,方案,3,2,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",第%1章,decimal,False,default,advance,[1],2,第2章,0,EPUB/Text/ch003.xhtml,1,0,,第2章,方案,1,ok
+C04-编号与列表-js,29,number,0,2.1,33,架构,3,2,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,start,[],1,2.1,0,EPUB/Text/ch003.xhtml,2,0,,2.1,架构,1,ok
+C04-编号与列表-js,30,number,0,2.2,34,接口,3,2,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,advance,[],2,2.2,0,EPUB/Text/ch003.xhtml,2,0,,2.2,接口,1,ok
+C04-编号与列表-js,31,number,0,第3章,35,实施,3,2,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",第%1章,decimal,False,default,advance,[1],3,第3章,0,EPUB/Text/ch004.xhtml,1,0,,第3章,实施,1,ok
+C04-编号与列表-js,32,number,0,1.,38,列表A第一项,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/Text/ch004.xhtml,0,1,1,1.,列表A第一项,1,ok
+C04-编号与列表-js,33,number,0,2.,39,列表A第二项,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/Text/ch004.xhtml,0,1,2,2.,列表A第二项,1,ok
+C04-编号与列表-js,34,number,0,3.,40,列表A第三项,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],3,3.,0,EPUB/Text/ch004.xhtml,0,1,3,3.,列表A第三项,1,ok
+C04-编号与列表-js,35,number,0,4.,42,继续编号：应为4,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],4,4.,0,EPUB/Text/ch004.xhtml,0,1,4,4.,继续编号：应为4,1,ok
+C04-编号与列表-js,36,number,0,5.,43,继续编号：应为5,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],5,5.,0,EPUB/Text/ch004.xhtml,0,1,5,5.,继续编号：应为5,1,ok
+C04-编号与列表-js,37,number,0,1.,45,重新开始：应为1,5,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,override,[],1,1.,0,EPUB/Text/ch004.xhtml,0,1,1,1.,重新开始：应为1,1,ok
+C04-编号与列表-js,38,number,0,2.,46,重新开始：应为2,5,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/Text/ch004.xhtml,0,1,2,2.,重新开始：应为2,1,ok
+C04-编号与列表-js,39,number,0,10.,48,设置编号值：应为10,6,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,override,[],10,10.,0,EPUB/Text/ch004.xhtml,0,1,10,10.,设置编号值：应为10,1,ok
+C04-编号与列表-js,40,number,0,11.,49,设置编号值：应为11,6,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],11,11.,0,EPUB/Text/ch004.xhtml,0,1,11,11.,设置编号值：应为11,1,ok
+C04-编号与列表-js,41,number,0,第一部分,53,概况,7,4,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",第%1部分,chineseCounting,False,default,start,[],1,第一部分,0,EPUB/Text/ch004.xhtml,0,1,1,第一部分,概况,1,ok
+C04-编号与列表-js,42,number,37,1.1,54,第二级：应显示1.1,7,4,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,True,default,start,[],1,1.1,37,EPUB/Text/ch004.xhtml,0,2,1,1.1,第二级：应显示1.1,1,ok
+C04-编号与列表-js,43,number,38,1.1一.,55,第三级：未勾选正规形式，显示“一.1.1”,7,4,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.%3,decimal,False,default,start,[],1,一.1.1,38,EPUB/Text/ch004.xhtml,0,3,1,一.1.1,第三级：未勾选正规形式，显示“一.1.1”,1,ok
+C04-编号与列表-js,44,number,37,1.2,56,第二级：应显示1.2,7,4,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,True,default,advance,[2],2,1.2,37,EPUB/Text/ch004.xhtml,0,2,2,1.2,第二级：应显示1.2,1,ok
+C04-编号与列表-js,45,number,0,第二部分,57,细则,7,4,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",第%1部分,chineseCounting,False,default,advance,[1],2,第二部分,0,EPUB/Text/ch004.xhtml,0,1,2,第二部分,细则,1,ok
+C04-编号与列表-js,46,number,41,2.1,58,第二级：应显示2.1,7,4,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,True,default,start,[],1,2.1,41,EPUB/Text/ch004.xhtml,0,2,1,2.1,第二级：应显示2.1,1,ok
+C04-编号与列表-js,47,number,0,•,62,Symbol字体圆点,8,5,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,•,0,EPUB/Text/ch004.xhtml,0,1,,•,Symbol字体圆点,1,ok
+C04-编号与列表-js,48,number,43,➢,63,Wingdings箭头,8,5,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,➢,43,EPUB/Text/ch004.xhtml,0,2,,➢,Wingdings箭头,1,ok
+C04-编号与列表-js,49,number,44,▪,64,Wingdings方块,8,5,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,▪,44,EPUB/Text/ch004.xhtml,0,3,,▪,Wingdings方块,1,ok
+C04-编号与列表-js,50,number,45,✓,65,Wingdings对勾,8,5,3,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,✓,45,EPUB/Text/ch004.xhtml,0,4,,✓,Wingdings对勾,1,ok
+C04-编号与列表-js,51,number,46,●,66,普通字符●,8,5,4,0,"{'numId': 'direct', 'ilvl': 'direct'}",●,bullet,False,default,start,[],1,●,46,EPUB/Text/ch004.xhtml,0,5,,●,普通字符●,1,ok
+C04-编号与列表-js,52,number,0,•,67,回到第一级,8,5,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,advance,"[1, 2, 3, 4]",2,•,0,EPUB/Text/ch004.xhtml,0,1,,•,回到第一级,1,ok
+C04-编号与列表-js,,image,0,,69,图片项目符号第一项,9,6,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,[img],0,EPUB/Text/ch004.xhtml,0,1,,[img],图片项目符号第一项,1,ok
+C04-编号与列表-js,,image,0,,70,图片项目符号第二项,9,6,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,advance,[],2,[img],0,EPUB/Text/ch004.xhtml,0,1,,[img],图片项目符号第二项,1,ok
+C04-编号与列表-js,53,number,0,1.,74,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,10,7,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/Text/ch004.xhtml,0,1,1,1.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-js,54,number,0,2.,75,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,10,7,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/Text/ch004.xhtml,0,1,2,2.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-js,55,number,0,1.,77,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,11,8,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/Text/ch004.xhtml,0,1,1,1.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-js,56,number,0,2.,78,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,11,8,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/Text/ch004.xhtml,0,1,2,2.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-js,57,number,0,1.,80,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,12,9,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/Text/ch004.xhtml,0,1,1,1.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-js,58,number,0,2.,81,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,12,9,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/Text/ch004.xhtml,0,1,2,2.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-js,59,number,0,1.,83,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,13,10,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/Text/ch004.xhtml,0,1,1,1.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-js,60,number,0,2.,84,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,13,10,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/Text/ch004.xhtml,0,1,2,2.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-go,62,number,0,1,3,第一章总述,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1,decimal,False,default,start,[],1,1,0,EPUB/text/ch001.xhtml,0,1,1,1,第一章总述,1,ok
+C04-编号与列表-go,63,number,1,1.1,4,适用范围,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,False,default,start,[],1,1.1,1,EPUB/text/ch001.xhtml,0,2,1,1.1,适用范围,1,ok
+C04-编号与列表-go,64,number,2,1.1.1,5,术语,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.%3,decimal,False,default,start,[],1,1.1.1,2,EPUB/text/ch001.xhtml,0,3,1,1.1.1,术语,1,ok
+C04-编号与列表-go,65,number,2,1.1.2,6,缩略语,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.%3,decimal,False,default,advance,[],2,1.1.2,2,EPUB/text/ch001.xhtml,0,3,2,1.1.2,缩略语,1,ok
+C04-编号与列表-go,66,number,1,1.2,7,引用文件,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,False,default,advance,[2],2,1.2,1,EPUB/text/ch001.xhtml,0,2,2,1.2,引用文件,1,ok
+C04-编号与列表-go,67,number,0,2,8,第二章要求,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1,decimal,False,default,advance,[1],2,2,0,EPUB/text/ch001.xhtml,0,1,2,2,第二章要求,1,ok
+C04-编号与列表-go,68,number,6,2.1,9,一般要求,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,False,default,start,[],1,2.1,6,EPUB/text/ch001.xhtml,0,2,1,2.1,一般要求,1,ok
+C04-编号与列表-go,69,number,7,2.1.1,10,性能,1,0,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.%3,decimal,False,default,start,[],1,2.1.1,7,EPUB/text/ch001.xhtml,0,3,1,2.1.1,性能,1,ok
+C04-编号与列表-go,70,number,0,3,11,第三章检验,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1,decimal,False,default,advance,"[1, 2]",3,3,0,EPUB/text/ch001.xhtml,0,1,3,3,第三章检验,1,ok
+C04-编号与列表-go,71,number,0,一、,14,总则,2,1,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1、,chineseCounting,False,default,start,[],1,一、,0,EPUB/text/ch001.xhtml,0,1,1,一、,总则,1,ok
+C04-编号与列表-go,72,number,10,（一）,15,目的,2,1,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%2）,chineseCounting,False,default,start,[],1,（一）,10,EPUB/text/ch001.xhtml,0,2,1,（一）,目的,1,ok
+C04-编号与列表-go,73,number,10,（二）,16,依据,2,1,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%2）,chineseCounting,False,default,advance,[],2,（二）,10,EPUB/text/ch001.xhtml,0,2,2,（二）,依据,1,ok
+C04-编号与列表-go,74,number,12,1.,17,第三级条目,2,1,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%3.,decimal,False,default,start,[],1,1.,12,EPUB/text/ch001.xhtml,0,3,1,1.,第三级条目,1,ok
+C04-编号与列表-go,75,number,12,2.,18,第三级条目,2,1,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%3.,decimal,False,default,advance,[],2,2.,12,EPUB/text/ch001.xhtml,0,3,2,2.,第三级条目,1,ok
+C04-编号与列表-go,76,number,14,（1）,19,第四级条目,2,1,3,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%4）,decimal,False,default,start,[],1,（1）,14,EPUB/text/ch001.xhtml,0,4,1,（1）,第四级条目,1,ok
+C04-编号与列表-go,77,number,14,（2）,20,第四级条目,2,1,3,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%4）,decimal,False,default,advance,[],2,（2）,14,EPUB/text/ch001.xhtml,0,4,2,（2）,第四级条目,1,ok
+C04-编号与列表-go,78,number,16,①,21,第五级条目,2,1,4,0,"{'numId': 'direct', 'ilvl': 'direct'}",%5,decimalEnclosedCircleChinese,False,default,start,[],1,①,16,EPUB/text/ch001.xhtml,0,5,1,①,第五级条目,1,ok
+C04-编号与列表-go,79,number,16,②,22,第五级条目,2,1,4,0,"{'numId': 'direct', 'ilvl': 'direct'}",%5,decimalEnclosedCircleChinese,False,default,advance,[],2,②,16,EPUB/text/ch001.xhtml,0,5,2,②,第五级条目,1,ok
+C04-编号与列表-go,80,number,0,二、,23,职责,2,1,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1、,chineseCounting,False,default,advance,"[1, 2, 3, 4]",2,二、,0,EPUB/text/ch001.xhtml,0,1,2,二、,职责,1,ok
+C04-编号与列表-go,81,number,19,（一）,24,目的,2,1,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",（%2）,chineseCounting,False,default,start,[],1,（一）,19,EPUB/text/ch001.xhtml,0,2,1,（一）,目的,1,ok
+C04-编号与列表-go,82,number,0,第1章,28,概述,3,2,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",第%1章,decimal,False,default,start,[],1,第1章,0,EPUB/text/ch002.xhtml,1,0,,第1章,概述,1,ok
+C04-编号与列表-go,83,number,0,1.1,29,背景,3,2,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,start,[],1,1.1,0,EPUB/text/ch002.xhtml,2,0,,1.1,背景,1,ok
+C04-编号与列表-go,84,number,0,1.2,30,目标,3,2,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,advance,[],2,1.2,0,EPUB/text/ch002.xhtml,2,0,,1.2,目标,1,ok
+C04-编号与列表-go,85,number,0,第2章,32,方案,3,2,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",第%1章,decimal,False,default,advance,[1],2,第2章,0,EPUB/text/ch003.xhtml,1,0,,第2章,方案,1,ok
+C04-编号与列表-go,86,number,0,2.1,33,架构,3,2,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,start,[],1,2.1,0,EPUB/text/ch003.xhtml,2,0,,2.1,架构,1,ok
+C04-编号与列表-go,87,number,0,2.2,34,接口,3,2,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,advance,[],2,2.2,0,EPUB/text/ch003.xhtml,2,0,,2.2,接口,1,ok
+C04-编号与列表-go,88,number,0,第3章,35,实施,3,2,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",第%1章,decimal,False,default,advance,[1],3,第3章,0,EPUB/text/ch004.xhtml,1,0,,第3章,实施,1,ok
+C04-编号与列表-go,89,number,0,1.,38,列表A第一项,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/text/ch004.xhtml,0,1,1,1.,列表A第一项,1,ok
+C04-编号与列表-go,90,number,0,2.,39,列表A第二项,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/text/ch004.xhtml,0,1,2,2.,列表A第二项,1,ok
+C04-编号与列表-go,91,number,0,3.,40,列表A第三项,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],3,3.,0,EPUB/text/ch004.xhtml,0,1,3,3.,列表A第三项,1,ok
+C04-编号与列表-go,92,number,0,4.,42,继续编号：应为4,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],4,4.,0,EPUB/text/ch004.xhtml,0,1,4,4.,继续编号：应为4,1,ok
+C04-编号与列表-go,93,number,0,5.,43,继续编号：应为5,4,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],5,5.,0,EPUB/text/ch004.xhtml,0,1,5,5.,继续编号：应为5,1,ok
+C04-编号与列表-go,94,number,0,1.,45,重新开始：应为1,5,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,override,[],1,1.,0,EPUB/text/ch004.xhtml,0,1,1,1.,重新开始：应为1,1,ok
+C04-编号与列表-go,95,number,0,2.,46,重新开始：应为2,5,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/text/ch004.xhtml,0,1,2,2.,重新开始：应为2,1,ok
+C04-编号与列表-go,96,number,0,10.,48,设置编号值：应为10,6,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,override,[],10,10.,0,EPUB/text/ch004.xhtml,0,1,10,10.,设置编号值：应为10,1,ok
+C04-编号与列表-go,97,number,0,11.,49,设置编号值：应为11,6,3,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],11,11.,0,EPUB/text/ch004.xhtml,0,1,11,11.,设置编号值：应为11,1,ok
+C04-编号与列表-go,98,number,0,第一部分,53,概况,7,4,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",第%1部分,chineseCounting,False,default,start,[],1,第一部分,0,EPUB/text/ch004.xhtml,0,1,1,第一部分,概况,1,ok
+C04-编号与列表-go,99,number,37,1.1,54,第二级：应显示1.1,7,4,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,True,default,start,[],1,1.1,37,EPUB/text/ch004.xhtml,0,2,1,1.1,第二级：应显示1.1,1,ok
+C04-编号与列表-go,100,number,38,1.1一.,55,第三级：未勾选正规形式，显示“一.1.1”,7,4,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.%3,decimal,False,default,start,[],1,一.1.1,38,EPUB/text/ch004.xhtml,0,3,1,一.1.1,第三级：未勾选正规形式，显示“一.1.1”,1,ok
+C04-编号与列表-go,101,number,37,1.2,56,第二级：应显示1.2,7,4,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,True,default,advance,[2],2,1.2,37,EPUB/text/ch004.xhtml,0,2,2,1.2,第二级：应显示1.2,1,ok
+C04-编号与列表-go,102,number,0,第二部分,57,细则,7,4,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",第%1部分,chineseCounting,False,default,advance,[1],2,第二部分,0,EPUB/text/ch004.xhtml,0,1,2,第二部分,细则,1,ok
+C04-编号与列表-go,103,number,41,2.1,58,第二级：应显示2.1,7,4,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2,decimal,True,default,start,[],1,2.1,41,EPUB/text/ch004.xhtml,0,2,1,2.1,第二级：应显示2.1,1,ok
+C04-编号与列表-go,104,number,0,•,62,Symbol字体圆点,8,5,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,•,0,EPUB/text/ch004.xhtml,0,1,,•,Symbol字体圆点,1,ok
+C04-编号与列表-go,105,number,43,➢,63,Wingdings箭头,8,5,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,➢,43,EPUB/text/ch004.xhtml,0,2,,➢,Wingdings箭头,1,ok
+C04-编号与列表-go,106,number,44,▪,64,Wingdings方块,8,5,2,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,▪,44,EPUB/text/ch004.xhtml,0,3,,▪,Wingdings方块,1,ok
+C04-编号与列表-go,107,number,45,✓,65,Wingdings对勾,8,5,3,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,✓,45,EPUB/text/ch004.xhtml,0,4,,✓,Wingdings对勾,1,ok
+C04-编号与列表-go,108,number,46,●,66,普通字符●,8,5,4,0,"{'numId': 'direct', 'ilvl': 'direct'}",●,bullet,False,default,start,[],1,●,46,EPUB/text/ch004.xhtml,0,5,,●,普通字符●,1,ok
+C04-编号与列表-go,109,number,0,•,67,回到第一级,8,5,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,advance,"[1, 2, 3, 4]",2,•,0,EPUB/text/ch004.xhtml,0,1,,•,回到第一级,1,ok
+C04-编号与列表-go,,image,0,,69,图片项目符号第一项,9,6,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,start,[],1,[img],0,EPUB/text/ch004.xhtml,0,1,,[img],图片项目符号第一项,1,ok
+C04-编号与列表-go,,image,0,,70,图片项目符号第二项,9,6,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",,bullet,False,default,advance,[],2,[img],0,EPUB/text/ch004.xhtml,0,1,,[img],图片项目符号第二项,1,ok
+C04-编号与列表-go,110,number,0,1.,74,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,10,7,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/text/ch004.xhtml,0,1,1,1.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-go,111,number,0,2.,75,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,10,7,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/text/ch004.xhtml,0,1,2,2.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-go,112,number,0,1.,77,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,11,8,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/text/ch004.xhtml,0,1,1,1.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-go,113,number,0,2.,78,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,11,8,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/text/ch004.xhtml,0,1,2,2.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-go,114,number,0,1.,80,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,12,9,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/text/ch004.xhtml,0,1,1,1.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-go,115,number,0,2.,81,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,12,9,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/text/ch004.xhtml,0,1,2,2.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-go,116,number,0,1.,83,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,13,10,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/text/ch004.xhtml,0,1,1,1.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C04-编号与列表-go,117,number,0,2.,84,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,13,10,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],2,2.,0,EPUB/text/ch004.xhtml,0,1,2,2.,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,1,ok
+C10-域与引用-js,140,number,0,1,12,概述,1,0,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",%1,decimal,False,default,start,[],1,1,0,EPUB/Text/ch002.xhtml,1,0,,1,概述,1,ok
+C10-域与引用-js,141,number,0,1.1,14,目的,1,0,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,start,[],1,1.1,0,EPUB/Text/ch002.xhtml,2,0,,1.1,目的,1,ok
+C10-域与引用-js,142,number,0,1.2,16,范围,1,0,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,advance,[],2,1.2,0,EPUB/Text/ch002.xhtml,2,0,,1.2,范围,1,ok
+C10-域与引用-js,143,number,0,1.2.1,18,适用对象,1,0,2,3,"{'numId': '3', 'ilvl': 'lvl/pStyle:3', 'outlineLvl': '3'}",%1.%2.%3,decimal,False,default,start,[],1,1.2.1,0,EPUB/Text/ch002.xhtml,3,0,,1.2.1,适用对象,1,ok
+C10-域与引用-js,144,number,0,2,26,数据与图表,1,0,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",%1,decimal,False,default,advance,"[1, 2]",2,2,0,EPUB/Text/ch003.xhtml,1,0,,2,数据与图表,1,ok
+C10-域与引用-js,145,number,0,2.1,27,示例表格,1,0,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,start,[],1,2.1,0,EPUB/Text/ch003.xhtml,2,0,,2.1,示例表格,1,ok
+C10-域与引用-go,156,number,0,1,12,概述,1,0,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",%1,decimal,False,default,start,[],1,1,0,EPUB/text/ch002.xhtml,1,0,,1,概述,1,ok
+C10-域与引用-go,157,number,0,1.1,14,目的,1,0,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,start,[],1,1.1,0,EPUB/text/ch002.xhtml,2,0,,1.1,目的,1,ok
+C10-域与引用-go,158,number,0,1.2,16,范围,1,0,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,advance,[],2,1.2,0,EPUB/text/ch002.xhtml,2,0,,1.2,范围,1,ok
+C10-域与引用-go,159,number,0,1.2.1,18,适用对象,1,0,2,3,"{'numId': '3', 'ilvl': 'lvl/pStyle:3', 'outlineLvl': '3'}",%1.%2.%3,decimal,False,default,start,[],1,1.2.1,0,EPUB/text/ch002.xhtml,3,0,,1.2.1,适用对象,1,ok
+C10-域与引用-go,160,number,0,2,26,数据与图表,1,0,0,1,"{'numId': '1', 'outlineLvl': '1', 'ilvl': 'lvl/pStyle:1'}",%1,decimal,False,default,advance,"[1, 2]",2,2,0,EPUB/text/ch003.xhtml,1,0,,2,数据与图表,1,ok
+C10-域与引用-go,161,number,0,2.1,27,示例表格,1,0,1,2,"{'numId': '2', 'ilvl': 'lvl/pStyle:2', 'outlineLvl': '2'}",%1.%2,decimal,False,default,start,[],1,2.1,0,EPUB/text/ch003.xhtml,2,0,,2.1,示例表格,1,ok
+REG-02-complex-numbering-js,445,number,0,3.,1,StartThree-A,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],3,3.,0,EPUB/Text/ch001.xhtml,0,1,3,3.,StartThree-A,1,ok
+REG-02-complex-numbering-js,446,number,0,4.,2,StartThree-B,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],4,4.,0,EPUB/Text/ch001.xhtml,0,1,4,4.,StartThree-B,1,ok
+REG-02-complex-numbering-js,447,number,2,4.1.,3,NestedChild,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,start,[],1,4.1.,2,EPUB/Text/ch001.xhtml,0,2,1,4.1.,NestedChild,1,ok
+REG-02-complex-numbering-js,448,number,0,1.,4,RestartOne,2,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,override,[],1,1.,0,EPUB/Text/ch001.xhtml,0,1,1,1.,RestartOne,1,ok
+REG-02-complex-numbering-js,449,number,0,i.,5,RomanItem,3,1,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,lowerRoman,False,default,start,[],1,i.,0,EPUB/Text/ch001.xhtml,0,1,1,i.,RomanItem,1,ok
+REG-02-complex-numbering-go,450,chapter-title+number,0,complex-numbering3.,1,StartThree-A,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],3,3.,0,EPUB/text/ch001.xhtml,0,1,3,3.,StartThree-A,1,ok
+REG-02-complex-numbering-go,451,number,0,4.,2,StartThree-B,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,advance,[],4,4.,0,EPUB/text/ch001.xhtml,0,1,4,4.,StartThree-B,1,ok
+REG-02-complex-numbering-go,452,number,2,4.1.,3,NestedChild,1,0,1,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.%2.,decimal,False,default,start,[],1,4.1.,2,EPUB/text/ch001.xhtml,0,2,1,4.1.,NestedChild,1,ok
+REG-02-complex-numbering-go,453,number,0,1.,4,RestartOne,2,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,override,[],1,1.,0,EPUB/text/ch001.xhtml,0,1,1,1.,RestartOne,1,ok
+REG-02-complex-numbering-go,454,number,0,i.,5,RomanItem,3,1,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,lowerRoman,False,default,start,[],1,i.,0,EPUB/text/ch001.xhtml,0,1,1,i.,RomanItem,1,ok
+ST-08-numbering-symbol-24pt-red-body-12pt-black-js,495,number,0,1.,1,ListBodyBlack,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/Text/ch001.xhtml,0,1,1,1.,ListBodyBlack,1,ok
+ST-08-numbering-symbol-24pt-red-body-12pt-black-go,496,chapter-title+number,0,numbering-symbol-24pt-red-body-12pt-black1.,1,ListBodyBlack,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",%1.,decimal,False,default,start,[],1,1.,0,EPUB/text/ch001.xhtml,0,1,1,1.,ListBodyBlack,1,ok
+upstream-3.13-field_no_instrText-js,516,number,0,•,3,Itemone,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",•,bullet,False,default,start,[],1,•,0,EPUB/Text/ch001.xhtml,0,1,,•,Itemone,1,ok
+upstream-3.13-field_no_instrText-js,517,number,0,•,4,Itemtwo,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",•,bullet,False,default,advance,[],2,•,0,EPUB/Text/ch001.xhtml,0,1,,•,Itemtwo,1,ok
+upstream-3.13-field_no_instrText-go,519,number,0,•,3,Itemone,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",•,bullet,False,default,start,[],1,•,0,EPUB/text/ch001.xhtml,0,1,,•,Itemone,1,ok
+upstream-3.13-field_no_instrText-go,520,number,0,•,4,Itemtwo,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",•,bullet,False,default,advance,[],2,•,0,EPUB/text/ch001.xhtml,0,1,,•,Itemtwo,1,ok
+upstream-3.13-field_tracked_instrText-js,522,number,0,•,3,Itemone,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",•,bullet,False,default,start,[],1,•,0,EPUB/Text/ch001.xhtml,0,1,,•,Itemone,1,ok
+upstream-3.13-field_tracked_instrText-js,523,number,0,•,4,Itemtwo,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",•,bullet,False,default,advance,[],2,•,0,EPUB/Text/ch001.xhtml,0,1,,•,Itemtwo,1,ok
+upstream-3.13-field_tracked_instrText-go,525,number,0,•,3,Itemone,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",•,bullet,False,default,start,[],1,•,0,EPUB/text/ch001.xhtml,0,1,,•,Itemone,1,ok
+upstream-3.13-field_tracked_instrText-go,526,number,0,•,4,Itemtwo,1,0,0,0,"{'numId': 'direct', 'ilvl': 'direct'}",•,bullet,False,default,advance,[],2,•,0,EPUB/text/ch001.xhtml,0,1,,•,Itemtwo,1,ok

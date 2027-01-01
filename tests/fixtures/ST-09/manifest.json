@@ -1,0 +1,31 @@
+{
+  "id": "ST-09",
+  "file": "linked-style-is-not-basedon.docx",
+  "variable": "linked paragraph/character pair with conflicting size/color",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "para-half": {
+      "sourceObjectId": "para-half",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "ParaHalfOnly",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "char-half": {
+      "sourceObjectId": "char-half",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "CharHalfOnly",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rStyle": "LinkedChar"
+      }
+    }
+  }
+}

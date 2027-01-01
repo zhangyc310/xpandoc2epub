@@ -1,0 +1,358 @@
+{
+ "海岸-js": {
+  "opf": "EPUB/content.opf",
+  "metadata": {
+   "identifier": "urn:uuid:23ba63d3-3881-55ab-aab5-15617c23aa70",
+   "title": "海岸 Atlas",
+   "language": "fr-CA",
+   "creator": "Lin; Kim",
+   "subject": "Coast",
+   "description": "Sea & land"
+  },
+  "manifest": {
+   "EPUB/nav.xhtml": "application/xhtml+xml",
+   "EPUB/toc.ncx": "application/x-dtbncx+xml",
+   "EPUB/Styles/styles.css": "text/css",
+   "EPUB/Text/title_page.xhtml": "application/xhtml+xml",
+   "EPUB/Text/ch001.xhtml": "application/xhtml+xml",
+   "EPUB/Media/media_1.png": "image/png",
+   "EPUB/Media/media_2.png": "image/png"
+  },
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "edges": {
+   "META-INF/container.xml": [
+    "EPUB/content.opf"
+   ],
+   "EPUB/content.opf": [
+    "EPUB/Text/title_page.xhtml",
+    "EPUB/Text/ch001.xhtml",
+    "EPUB/nav.xhtml",
+    "EPUB/toc.ncx"
+   ],
+   "EPUB/nav.xhtml": [
+    "EPUB/Styles/styles.css",
+    "EPUB/Text/ch001.xhtml",
+    "EPUB/Text/ch001.xhtml"
+   ],
+   "EPUB/toc.ncx": [
+    "EPUB/Text/ch001.xhtml"
+   ],
+   "EPUB/Text/title_page.xhtml": [
+    "EPUB/Styles/styles.css"
+   ],
+   "EPUB/Text/ch001.xhtml": [
+    "EPUB/Styles/styles.css",
+    "EPUB/Media/media_1.png",
+    "EPUB/Media/media_2.png",
+    "EPUB/Media/media_1.png",
+    "EPUB/Text/ch001.xhtml"
+   ]
+  },
+  "images": [
+   "b38431cfe5793476813f72b032bf728ce1353a7512e7c40c4b5ab7604af0280e",
+   "7e7802f37fea1809df96b65a317ac5dc976f66b474ea32b0d7a0b1051b607c56",
+   "b38431cfe5793476813f72b032bf728ce1353a7512e7c40c4b5ab7604af0280e"
+  ],
+  "errors": []
+ },
+ "海岸-go": {
+  "opf": "EPUB/content.opf",
+  "metadata": {
+   "identifier": "urn:uuid:a6063fdd-1585-48cb-9376-18ca3bc3ed14",
+   "title": "海岸 Atlas",
+   "date": "2026-12-29T08:31:13Z",
+   "language": "en-US",
+   "creator": "Lin; Kim",
+   "subject": "Coast"
+  },
+  "manifest": {
+   "EPUB/toc.ncx": "application/x-dtbncx+xml",
+   "EPUB/nav.xhtml": "application/xhtml+xml",
+   "EPUB/styles/stylesheet1.css": "text/css",
+   "EPUB/styles/stylesheet2.css": "text/css",
+   "EPUB/text/title_page.xhtml": "application/xhtml+xml",
+   "EPUB/text/ch001.xhtml": "application/xhtml+xml"
+  },
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "edges": {
+   "META-INF/container.xml": [
+    "EPUB/content.opf"
+   ],
+   "EPUB/content.opf": [
+    "EPUB/text/title_page.xhtml",
+    "EPUB/text/ch001.xhtml",
+    "EPUB/toc.ncx",
+    "EPUB/nav.xhtml"
+   ],
+   "EPUB/toc.ncx": [
+    "EPUB/text/title_page.xhtml",
+    "EPUB/text/ch001.xhtml"
+   ],
+   "EPUB/nav.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css",
+    "EPUB/text/ch001.xhtml",
+    "EPUB/text/title_page.xhtml"
+   ],
+   "EPUB/text/title_page.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css"
+   ],
+   "EPUB/text/ch001.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css",
+    "EPUB/text/ch001.xhtml"
+   ]
+  },
+  "images": [],
+  "errors": []
+ },
+ "override-js": {
+  "opf": "EPUB/content.opf",
+  "metadata": {
+   "identifier": "urn:uuid:e4d01812-22ee-55cb-b9da-d057128b774a",
+   "title": "Override",
+   "language": "de",
+   "creator": "Sam",
+   "subject": "Coast",
+   "description": "Sea & land"
+  },
+  "manifest": {
+   "EPUB/nav.xhtml": "application/xhtml+xml",
+   "EPUB/toc.ncx": "application/x-dtbncx+xml",
+   "EPUB/Styles/styles.css": "text/css",
+   "EPUB/Media/封面.png": "image/png",
+   "EPUB/Text/cover.xhtml": "application/xhtml+xml",
+   "EPUB/Text/title_page.xhtml": "application/xhtml+xml",
+   "EPUB/Text/ch001.xhtml": "application/xhtml+xml",
+   "EPUB/Media/media_1.png": "image/png",
+   "EPUB/Media/media_2.png": "image/png"
+  },
+  "spine": [
+   "EPUB/Text/cover.xhtml",
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "edges": {
+   "META-INF/container.xml": [
+    "EPUB/content.opf"
+   ],
+   "EPUB/content.opf": [
+    "EPUB/Text/cover.xhtml",
+    "EPUB/Text/title_page.xhtml",
+    "EPUB/Text/ch001.xhtml",
+    "EPUB/nav.xhtml",
+    "EPUB/toc.ncx"
+   ],
+   "EPUB/nav.xhtml": [
+    "EPUB/Styles/styles.css",
+    "EPUB/Text/ch001.xhtml",
+    "EPUB/Text/cover.xhtml",
+    "EPUB/Text/ch001.xhtml"
+   ],
+   "EPUB/toc.ncx": [
+    "EPUB/Text/ch001.xhtml"
+   ],
+   "EPUB/Text/cover.xhtml": [
+    "EPUB/Styles/styles.css",
+    "EPUB/Media/封面.png"
+   ],
+   "EPUB/Text/title_page.xhtml": [
+    "EPUB/Styles/styles.css"
+   ],
+   "EPUB/Text/ch001.xhtml": [
+    "EPUB/Styles/styles.css",
+    "EPUB/Media/media_1.png",
+    "EPUB/Media/media_2.png",
+    "EPUB/Media/media_1.png",
+    "EPUB/Text/ch001.xhtml"
+   ]
+  },
+  "images": [
+   "b38431cfe5793476813f72b032bf728ce1353a7512e7c40c4b5ab7604af0280e",
+   "7e7802f37fea1809df96b65a317ac5dc976f66b474ea32b0d7a0b1051b607c56",
+   "b38431cfe5793476813f72b032bf728ce1353a7512e7c40c4b5ab7604af0280e"
+  ],
+  "errors": []
+ },
+ "override-go": {
+  "opf": "EPUB/content.opf",
+  "metadata": {
+   "identifier": "urn:uuid:a9ec65ad-18bb-4157-a02c-df9e86ef00ba",
+   "title": "Override",
+   "date": "2026-12-29T08:31:57Z",
+   "language": "de",
+   "creator": "Sam",
+   "subject": "Coast"
+  },
+  "manifest": {
+   "EPUB/toc.ncx": "application/x-dtbncx+xml",
+   "EPUB/nav.xhtml": "application/xhtml+xml",
+   "EPUB/styles/stylesheet1.css": "text/css",
+   "EPUB/styles/stylesheet2.css": "text/css",
+   "EPUB/text/cover.xhtml": "application/xhtml+xml",
+   "EPUB/text/title_page.xhtml": "application/xhtml+xml",
+   "EPUB/text/ch001.xhtml": "application/xhtml+xml",
+   "EPUB/media/file0.png": "image/png"
+  },
+  "spine": [
+   "EPUB/text/cover.xhtml",
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "edges": {
+   "META-INF/container.xml": [
+    "EPUB/content.opf"
+   ],
+   "EPUB/content.opf": [
+    "EPUB/text/cover.xhtml",
+    "EPUB/text/title_page.xhtml",
+    "EPUB/text/ch001.xhtml",
+    "EPUB/toc.ncx",
+    "EPUB/nav.xhtml"
+   ],
+   "EPUB/toc.ncx": [
+    "EPUB/text/title_page.xhtml",
+    "EPUB/text/ch001.xhtml"
+   ],
+   "EPUB/nav.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css",
+    "EPUB/text/ch001.xhtml",
+    "EPUB/text/title_page.xhtml",
+    "EPUB/text/cover.xhtml"
+   ],
+   "EPUB/text/cover.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css",
+    "EPUB/media/file0.png"
+   ],
+   "EPUB/text/title_page.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css"
+   ],
+   "EPUB/text/ch001.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css",
+    "EPUB/text/ch001.xhtml"
+   ]
+  },
+  "images": [],
+  "errors": []
+ },
+ "empty-js": {
+  "opf": "EPUB/content.opf",
+  "metadata": {
+   "identifier": "urn:uuid:b4cb19d1-d9f7-5f37-86c8-deeae2500e4b",
+   "title": "empty",
+   "language": "zh-CN"
+  },
+  "manifest": {
+   "EPUB/nav.xhtml": "application/xhtml+xml",
+   "EPUB/toc.ncx": "application/x-dtbncx+xml",
+   "EPUB/Styles/styles.css": "text/css",
+   "EPUB/Text/title_page.xhtml": "application/xhtml+xml",
+   "EPUB/Text/ch001.xhtml": "application/xhtml+xml",
+   "EPUB/Media/media_1.png": "image/png",
+   "EPUB/Media/media_2.png": "image/png"
+  },
+  "spine": [
+   "EPUB/Text/title_page.xhtml",
+   "EPUB/Text/ch001.xhtml"
+  ],
+  "edges": {
+   "META-INF/container.xml": [
+    "EPUB/content.opf"
+   ],
+   "EPUB/content.opf": [
+    "EPUB/Text/title_page.xhtml",
+    "EPUB/Text/ch001.xhtml",
+    "EPUB/nav.xhtml",
+    "EPUB/toc.ncx"
+   ],
+   "EPUB/nav.xhtml": [
+    "EPUB/Styles/styles.css",
+    "EPUB/Text/ch001.xhtml",
+    "EPUB/Text/ch001.xhtml"
+   ],
+   "EPUB/toc.ncx": [
+    "EPUB/Text/ch001.xhtml"
+   ],
+   "EPUB/Text/title_page.xhtml": [
+    "EPUB/Styles/styles.css"
+   ],
+   "EPUB/Text/ch001.xhtml": [
+    "EPUB/Styles/styles.css",
+    "EPUB/Media/media_1.png",
+    "EPUB/Media/media_2.png",
+    "EPUB/Media/media_1.png",
+    "EPUB/Text/ch001.xhtml"
+   ]
+  },
+  "images": [
+   "b38431cfe5793476813f72b032bf728ce1353a7512e7c40c4b5ab7604af0280e",
+   "7e7802f37fea1809df96b65a317ac5dc976f66b474ea32b0d7a0b1051b607c56",
+   "b38431cfe5793476813f72b032bf728ce1353a7512e7c40c4b5ab7604af0280e"
+  ],
+  "errors": []
+ },
+ "empty-go": {
+  "opf": "EPUB/content.opf",
+  "metadata": {
+   "identifier": "urn:uuid:cd12d97e-8e79-48aa-a4fd-09edb30aa8d5",
+   "title": "empty",
+   "date": "2026-12-29T08:31:13Z",
+   "language": "en-US"
+  },
+  "manifest": {
+   "EPUB/toc.ncx": "application/x-dtbncx+xml",
+   "EPUB/nav.xhtml": "application/xhtml+xml",
+   "EPUB/styles/stylesheet1.css": "text/css",
+   "EPUB/styles/stylesheet2.css": "text/css",
+   "EPUB/text/title_page.xhtml": "application/xhtml+xml",
+   "EPUB/text/ch001.xhtml": "application/xhtml+xml"
+  },
+  "spine": [
+   "EPUB/text/title_page.xhtml",
+   "EPUB/text/ch001.xhtml"
+  ],
+  "edges": {
+   "META-INF/container.xml": [
+    "EPUB/content.opf"
+   ],
+   "EPUB/content.opf": [
+    "EPUB/text/title_page.xhtml",
+    "EPUB/text/ch001.xhtml",
+    "EPUB/toc.ncx",
+    "EPUB/nav.xhtml"
+   ],
+   "EPUB/toc.ncx": [
+    "EPUB/text/title_page.xhtml",
+    "EPUB/text/ch001.xhtml"
+   ],
+   "EPUB/nav.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css",
+    "EPUB/text/ch001.xhtml",
+    "EPUB/text/title_page.xhtml"
+   ],
+   "EPUB/text/title_page.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css"
+   ],
+   "EPUB/text/ch001.xhtml": [
+    "EPUB/styles/stylesheet1.css",
+    "EPUB/styles/stylesheet2.css",
+    "EPUB/text/ch001.xhtml"
+   ]
+  },
+  "images": [],
+  "errors": []
+ }
+}

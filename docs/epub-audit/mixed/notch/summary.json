@@ -1,0 +1,23 @@
+{
+  "wasm": "73939703f5638d84e234cada97f4b28da91d337647370c32e11a53b2c22dd351",
+  "go": "c56e301b06a267ac1b373163444e8a6d13bcc113e7bd6f3fab59c26904c27f75",
+  "jar": "f7f96617c929371821609b88c8484d6dc9f24fe916499863c46094c5fb778a65",
+  "results": [
+    {
+      "sample": "notch",
+      "engine": "js",
+      "inputSha256": "a735b8779fccc711888dee1e917a362e9082730f4ba9d98ec01201b6f89b2dcb",
+      "epubSha256": "7d0ff9047642d8ac2c2fb6ad4001208c0a1bac3ec4e7fb0f33b308b99f5c8111",
+      "exit": 0,
+      "counts": {}
+    },
+    {
+      "sample": "notch",
+      "engine": "go",
+      "inputSha256": "a735b8779fccc711888dee1e917a362e9082730f4ba9d98ec01201b6f89b2dcb",
+      "epubSha256": "ae9947ff2a3b6c918e3601817a9cfd3b929771c5572cab0a94eb5c897161ad66",
+      "exit": 0,
+      "counts": {}
+    }
+  ]
+}

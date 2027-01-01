@@ -1,0 +1,40 @@
+From a3832bf79f6e28e385eb87d67ce1e0ea1138613d Mon Sep 17 00:00:00 2001
+From: xpandoc contributors <xpandoc@localhost>
+Date: Wed, 9 Sep 2026 23:00:00 +0800
+Subject: [PATCH] Preserve MTEF LaTeX alongside presentation MathML
+
+Use the same parsed expression tree for both representations. Keep the
+display tree under semantics and serialize the TeX annotation as XML text.
+---
+ src/Text/Pandoc/Readers/Docx.hs | 15 ++++++++++++---
+ 1 file changed, 12 insertions(+), 3 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index 0b5663524..d0e540b8e 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -529,9 +529,18 @@ parPartToInlines' (LegacyMath display source container prog original preview res
+       classes = ["legacy-math", if display then "display" else "inline"]
+   case result of
+     Right eq -> do
+-      let mml = T.pack $ MathXML.ppcElement
+-            (MathXML.useShortEmptyTags (const False) MathXML.defaultConfigPP)
+-            (writeMathML (if display then DisplayBlock else DisplayInline) (equationExpressions eq))
++      let exps = equationExpressions eq
++          presentation = writeMathML (if display then DisplayBlock else DisplayInline) exps
++          body = case MathXML.elChildren presentation of
++            [] -> MathXML.unode "mrow" ()
++            [child] -> child
++            children -> MathXML.unode "mrow" children
++          annotation = MathXML.unode "annotation"
++            ([MathXML.Attr (MathXML.unqual "encoding") "application/x-tex"], T.unpack (writeTeX exps))
++          annotated = presentation { MathXML.elContent =
++            [MathXML.Elem (MathXML.unode "semantics" [body, annotation])] }
++          mml = T.pack $ MathXML.ppcElement
++            (MathXML.useShortEmptyTags (const False) MathXML.defaultConfigPP) annotated
+           attrs = common ++ [("data-math-status","converted")
+             ,("data-math-producer",equationProducer eq)
+             ,("data-math-notes",T.intercalate "; " (equationWarnings eq))]
+-- 
+2.39.5 (Apple Git-154)
+

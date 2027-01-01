@@ -1,0 +1,338 @@
+From 2c9f9406309da2702b4d2c03a0fda9d034084c82 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Wed, 9 Dec 2026 12:54:35 +0800
+Subject: [PATCH] Capture extended DOCX character formatting and paragraph
+ bottom border
+
+---
+ src/Text/Pandoc/Readers/Docx/Parse.hs        |  12 +++
+ src/Text/Pandoc/Readers/Docx/Parse/Styles.hs | 104 ++++++++++++++++---
+ src/Text/Pandoc/Readers/Docx/StyleData.hs    |  80 +++++++++++++-
+ 3 files changed, 176 insertions(+), 20 deletions(-)
+
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 3b0d6ae69..5cbe447de 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -425,9 +425,21 @@ leftBiasedMergeRunStyle a b = RunStyle
+     , isDoubleStrike = isDoubleStrike a <|> isDoubleStrike b
+     , isRTL = isRTL a <|> isRTL b
+     , isForceCTL = isForceCTL a <|> isForceCTL b
++    , isVanish = isVanish a <|> isVanish b
++    , isCaps = isCaps a <|> isCaps b
++    , isShadow = isShadow a <|> isShadow b
++    , isOutline = isOutline a <|> isOutline b
++    , isImprint = isImprint a <|> isImprint b
++    , isEmboss = isEmboss a <|> isEmboss b
+     , rHighlight = rHighlight a <|> rHighlight b
+     , rVertAlign = rVertAlign a <|> rVertAlign b
+     , rUnderline = rUnderline a <|> rUnderline b
++    , rUnderlineColor = rUnderlineColor a <|> rUnderlineColor b
++    , rPosition = rPosition a <|> rPosition b
++    , rSpacing = rSpacing a <|> rSpacing b
++    , rTextScale = rTextScale a <|> rTextScale b
++    , rEm = rEm a <|> rEm b
++    , rBdr = rBdr a <|> rBdr b
+     , rParentStyle = rParentStyle a
+     , rFonts = mergeMaybeFonts (rFonts a) (rFonts b)
+     , rSz = rSz a <|> rSz b
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+index 649223677..ccd539253 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+@@ -50,6 +50,7 @@ module Text.Pandoc.Readers.Docx.Parse.Styles (
+   , RunColor(..)
+   , RunShading(..)
+   , RunLang(..)
++  , RunBorder(..)
+   , RunInstance(..)
+   ) where
+ import Codec.Archive.Zip
+@@ -157,6 +158,13 @@ data RunLang = RunLang { rlVal      :: Maybe Text
+                        }
+                deriving (Show, Eq)
+ 
++data RunBorder = RunBorder { rbVal   :: Maybe Text
++                           , rbSz    :: Maybe Text
++                           , rbColor :: Maybe Text
++                           , rbSpace :: Maybe Text
++                           }
++                 deriving (Show, Eq)
++
+ -- | Per-run capture identity. Absent on style-definition rPr.
+ data RunInstance = RunInstance { riId           :: Text
+                                , riPart         :: Text
+@@ -175,18 +183,30 @@ data RunStyle = RunStyle { isBold         :: Maybe Bool
+                          , isDoubleStrike :: Maybe Bool
+                          , isRTL          :: Maybe Bool
+                          , isForceCTL     :: Maybe Bool
++                         , isVanish       :: Maybe Bool
++                         , isCaps         :: Maybe Bool
++                         , isShadow       :: Maybe Bool
++                         , isOutline      :: Maybe Bool
++                         , isImprint      :: Maybe Bool
++                         , isEmboss       :: Maybe Bool
+                          , rHighlight     :: Maybe Text
+                          , rVertAlign     :: Maybe VertAlign
+                          , rUnderline     :: Maybe Text
++                         , rUnderlineColor :: Maybe Text
++                         , rPosition      :: Maybe Text
++                         , rSpacing       :: Maybe Text
++                         , rTextScale     :: Maybe Text
++                         , rEm            :: Maybe Text
++                         , rBdr           :: Maybe RunBorder
+                          , rParentStyle   :: Maybe CharStyle
+-                         , rFonts       :: Maybe RunFonts
+-                         , rSz          :: Maybe Text
+-                         , rSzCs        :: Maybe Text
+-                         , rColor       :: Maybe RunColor
+-                         , rShd         :: Maybe RunShading
+-                         , rLang        :: Maybe RunLang
+-                         , rStyleId     :: Maybe Text
+-                         , rInstance    :: Maybe RunInstance
++                         , rFonts         :: Maybe RunFonts
++                         , rSz            :: Maybe Text
++                         , rSzCs          :: Maybe Text
++                         , rColor         :: Maybe RunColor
++                         , rShd           :: Maybe RunShading
++                         , rLang          :: Maybe RunLang
++                         , rStyleId       :: Maybe Text
++                         , rInstance      :: Maybe RunInstance
+                          }
+                 deriving Show
+ 
+@@ -218,9 +238,21 @@ defaultRunStyle = RunStyle { isBold = Nothing
+                            , isDoubleStrike = Nothing
+                            , isRTL = Nothing
+                            , isForceCTL = Nothing
++                           , isVanish = Nothing
++                           , isCaps = Nothing
++                           , isShadow = Nothing
++                           , isOutline = Nothing
++                           , isImprint = Nothing
++                           , isEmboss = Nothing
+                            , rHighlight = Nothing
+                            , rVertAlign = Nothing
+                            , rUnderline = Nothing
++                           , rUnderlineColor = Nothing
++                           , rPosition = Nothing
++                           , rSpacing = Nothing
++                           , rTextScale = Nothing
++                           , rEm = Nothing
++                           , rBdr = Nothing
+                            , rParentStyle = Nothing
+                            , rFonts = Nothing
+                            , rSz = Nothing
+@@ -374,15 +406,21 @@ elemToRunStyle ns element parentStyle
+                 findWmlChild "rPr" element =
+     RunStyle
+       {
+-        isBold = checkOnOff ns rPr (elemName ns "w" "b")
+-      , isBoldCTL = checkOnOff ns rPr (elemName ns "w" "bCs")
+-      , isItalic = checkOnOff ns rPr (elemName ns "w" "i")
+-      , isItalicCTL = checkOnOff ns rPr (elemName ns "w" "iCs")
+-      , isSmallCaps = checkOnOff ns rPr (elemName ns "w" "smallCaps")
+-      , isStrike = checkOnOff ns rPr (elemName ns "w" "strike")
+-      , isDoubleStrike = checkOnOff ns rPr (elemName ns "w" "dstrike")
+-      , isRTL = checkOnOff ns rPr (elemName ns "w" "rtl")
+-      , isForceCTL = checkOnOff ns rPr (elemName ns "w" "cs")
++        isBold = checkOnOffWml ns rPr "b"
++      , isBoldCTL = checkOnOffWml ns rPr "bCs"
++      , isItalic = checkOnOffWml ns rPr "i"
++      , isItalicCTL = checkOnOffWml ns rPr "iCs"
++      , isSmallCaps = checkOnOffWml ns rPr "smallCaps"
++      , isStrike = checkOnOffWml ns rPr "strike"
++      , isDoubleStrike = checkOnOffWml ns rPr "dstrike"
++      , isRTL = checkOnOffWml ns rPr "rtl"
++      , isForceCTL = checkOnOffWml ns rPr "cs"
++      , isVanish = checkOnOffWml ns rPr "vanish"
++      , isCaps = checkOnOffWml ns rPr "caps"
++      , isShadow = checkOnOffWml ns rPr "shadow"
++      , isOutline = checkOnOffWml ns rPr "outline"
++      , isImprint = checkOnOffWml ns rPr "imprint"
++      , isEmboss = checkOnOffWml ns rPr "emboss"
+       , rHighlight =
+           (findChildByName ns "w" "highlight" rPr <|> findWmlChild "highlight" rPr) >>=
+             \el -> findAttrByName ns "w" "val" el <|> findWmlAttr "val" el
+@@ -396,6 +434,12 @@ elemToRunStyle ns element parentStyle
+       , rUnderline =
+           (findChildByName ns "w" "u" rPr <|> findWmlChild "u" rPr) >>=
+           \el -> findAttrByName ns "w" "val" el <|> findWmlAttr "val" el
++      , rUnderlineColor = wmlChild ns "u" rPr >>= wmlAttr ns "color"
++      , rPosition = wmlChild ns "position" rPr >>= wmlAttr ns "val"
++      , rSpacing = wmlChild ns "spacing" rPr >>= wmlAttr ns "val"
++      , rTextScale = wmlChild ns "w" rPr >>= wmlAttr ns "val"
++      , rEm = wmlChild ns "em" rPr >>= wmlAttr ns "val"
++      , rBdr = elemToRunBorder ns rPr
+       , rParentStyle = parentStyle
+       , rFonts = elemToRunFonts ns rPr
+       , rSz = elemToHpsMeasure ns "sz" rPr
+@@ -410,6 +454,32 @@ elemToRunStyle ns element parentStyle
+       }
+ elemToRunStyle _ _ _ = defaultRunStyle
+ 
++checkOnOffWml :: NameSpaces -> Element -> Text -> Maybe Bool
++checkOnOffWml ns rPr tag =
++  case wmlChild ns tag rPr of
++    Nothing -> Nothing
++    Just t ->
++      case wmlAttr ns "val" t of
++        Just val -> Just $ case val of
++          "true"  -> True
++          "false" -> False
++          "on"    -> True
++          "off"   -> False
++          "1"     -> True
++          "0"     -> False
++          _       -> False
++        Nothing -> Just True
++
++elemToRunBorder :: NameSpaces -> Element -> Maybe RunBorder
++elemToRunBorder ns rPr = do
++  el <- wmlChild ns "bdr" rPr
++  return $ RunBorder
++    { rbVal   = wmlAttr ns "val" el
++    , rbSz    = wmlAttr ns "sz" el
++    , rbColor = wmlAttr ns "color" el
++    , rbSpace = wmlAttr ns "space" el
++    }
++
+ wmlChild :: NameSpaces -> Text -> Element -> Maybe Element
+ wmlChild ns name el = findChildByName ns "w" name el <|> findWmlChild name el
+ 
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+index e382e9554..7c8838379 100644
+--- a/src/Text/Pandoc/Readers/Docx/StyleData.hs
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -50,7 +50,8 @@ import Text.Pandoc.Builder (Inlines, singleton, spanWith)
+ import Text.Pandoc.Definition
+     ( Attr, Inline(Image), Meta(..), MetaValue(..) )
+ import Text.Pandoc.Readers.Docx.Parse.Styles
+-    ( RunColor(..)
++    ( RunBorder(..)
++    , RunColor(..)
+     , RunFonts(..)
+     , RunInstance(..)
+     , RunLang(..)
+@@ -129,6 +130,7 @@ data StyleGraphEntry = StyleGraphEntry
+   , sgeCustom     :: Maybe Text
+   , sgeDefault    :: Maybe Text
+   , sgeRPr        :: Maybe RunStyle
++  , sgePBdrBottom :: Maybe RunBorder
+   , sgeTblStylePr :: [TblStylePrSource]
+   } deriving (Show)
+ 
+@@ -220,7 +222,35 @@ directRPrKVs rs =
+   highlightKVs (rHighlight rs) ++
+   maybe [] shdKVs (rShd rs) ++
+   maybe [] langKVs (rLang rs) ++
+-  opt "data-docx-rstyle" (rStyleId rs)
++  opt "data-docx-rstyle" (rStyleId rs) ++
++  optBool "data-docx-bold" (isBold rs) ++
++  optBool "data-docx-italic" (isItalic rs) ++
++  optBool "data-docx-vanish" (isVanish rs) ++
++  optBool "data-docx-caps" (isCaps rs) ++
++  optBool "data-docx-dstrike" (isDoubleStrike rs) ++
++  opt "data-docx-u" (rUnderline rs) ++
++  opt "data-docx-u-color" (rUnderlineColor rs) ++
++  opt "data-docx-position-hp" (rPosition rs) ++
++  opt "data-docx-spacing-twips" (rSpacing rs) ++
++  opt "data-docx-text-scale" (rTextScale rs) ++
++  opt "data-docx-em" (rEm rs) ++
++  maybe [] bdrKVs (rBdr rs) ++
++  optBool "data-docx-shadow" (isShadow rs) ++
++  optBool "data-docx-outline" (isOutline rs) ++
++  optBool "data-docx-imprint" (isImprint rs) ++
++  optBool "data-docx-emboss" (isEmboss rs)
++
++optBool :: Text -> Maybe Bool -> [(Text, Text)]
++optBool k (Just True)  = [(k, "true")]
++optBool k (Just False) = [(k, "false")]
++optBool _ Nothing      = []
++
++bdrKVs :: RunBorder -> [(Text, Text)]
++bdrKVs b =
++  opt "data-docx-bdr-val" (rbVal b) ++
++  opt "data-docx-bdr-sz" (rbSz b) ++
++  opt "data-docx-bdr-color" (rbColor b) ++
++  opt "data-docx-bdr-space" (rbSpace b)
+ 
+ opt :: Text -> Maybe Text -> [(Text, Text)]
+ opt k (Just v) | not (T.null v) = [(k, v)]
+@@ -333,7 +363,35 @@ rPrToMeta rs =
+         Nothing -> []) ++
+     maybe [] shdMeta (rShd rs) ++
+     maybe [] langMeta (rLang rs) ++
+-    optM "rStyle" (rStyleId rs)
++    optM "rStyle" (rStyleId rs) ++
++    optBM "bold" (isBold rs) ++
++    optBM "italic" (isItalic rs) ++
++    optBM "vanish" (isVanish rs) ++
++    optBM "caps" (isCaps rs) ++
++    optBM "dstrike" (isDoubleStrike rs) ++
++    optM "u" (rUnderline rs) ++
++    optM "uColor" (rUnderlineColor rs) ++
++    optM "position" (rPosition rs) ++
++    optM "spacing" (rSpacing rs) ++
++    optM "w" (rTextScale rs) ++
++    optM "em" (rEm rs) ++
++    maybe [] bdrMeta (rBdr rs) ++
++    optBM "shadow" (isShadow rs) ++
++    optBM "outline" (isOutline rs) ++
++    optBM "imprint" (isImprint rs) ++
++    optBM "emboss" (isEmboss rs)
++
++optBM :: Text -> Maybe Bool -> [(Text, MetaValue)]
++optBM k (Just b) = [(k, MetaBool b)]
++optBM _ Nothing  = []
++
++bdrMeta :: RunBorder -> [(Text, MetaValue)]
++bdrMeta b =
++  [("bdr", MetaMap $ M.fromList $
++      optM "val" (rbVal b) ++
++      optM "sz" (rbSz b) ++
++      optM "color" (rbColor b) ++
++      optM "space" (rbSpace b))]
+ 
+ optM :: Text -> Maybe Text -> [(Text, MetaValue)]
+ optM k (Just v) = [(k, MetaString v)]
+@@ -393,6 +451,11 @@ styleEntryToMeta e =
+     optM "customStyle" (sgeCustom e) ++
+     optM "default" (sgeDefault e) ++
+     maybeToList (fmap (\rs -> ("rPr", rPrToMeta rs)) (sgeRPr e)) ++
++    maybe [] (\b -> [("pBdrBottom", MetaMap $ M.fromList $
++        optM "val" (rbVal b) ++
++        optM "sz" (rbSz b) ++
++        optM "color" (rbColor b) ++
++        optM "space" (rbSpace b))]) (sgePBdrBottom e) ++
+     [ ("tblStylePr", MetaList $ map tblStylePrToMeta (sgeTblStylePr e))
+     | not (null (sgeTblStylePr e)) ]
+ 
+@@ -624,6 +687,16 @@ elemToStyleGraphEntry ns el = do
+       hasRPr = maybe False (const True)
+                  (findWmlChild "rPr" el <|> findChildByName ns "w" "rPr" el)
+       rPr = if hasRPr then Just (elemToRunStyle ns el Nothing) else Nothing
++      pBdrBottom =
++        (findWmlChild "pPr" el <|> findChildByName ns "w" "pPr" el) >>=
++        (\p -> findWmlChild "pBdr" p <|> findChildByName ns "w" "pBdr" p) >>=
++        (\b -> findWmlChild "bottom" b <|> findChildByName ns "w" "bottom" b) >>=
++        \bot -> Just $ RunBorder
++          { rbVal   = findWmlAttr "val" bot <|> findAttrByName ns "w" "val" bot
++          , rbSz    = findWmlAttr "sz" bot <|> findAttrByName ns "w" "sz" bot
++          , rbColor = findWmlAttr "color" bot <|> findAttrByName ns "w" "color" bot
++          , rbSpace = findWmlAttr "space" bot <|> findAttrByName ns "w" "space" bot
++          }
+       tblPrs = mapMaybe (elemToTblStylePr ns)
+                  (findWmlChildren "tblStylePr" el
+                   ++ findChildrenByName ns "w" "tblStylePr" el)
+@@ -636,6 +709,7 @@ elemToStyleGraphEntry ns el = do
+     , sgeCustom = custom
+     , sgeDefault = deflt
+     , sgeRPr = rPr
++    , sgePBdrBottom = pBdrBottom
+     , sgeTblStylePr = tblPrs
+     }
+ 
+-- 
+2.39.5 (Apple Git-154)
+

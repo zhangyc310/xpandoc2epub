@@ -1,0 +1,1318 @@
+From b9eb7b03816798b4a396f841c4c0c9620e8dafe6 Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Thu, 5 Nov 2026 15:21:03 +0800
+Subject: [PATCH] Parse legacy MTEF equations with structured MathML and
+ fallback diagnostics
+
+---
+ pandoc.cabal                                |   4 +
+ src/Text/Pandoc/Readers/Docx.hs             |  62 +-
+ src/Text/Pandoc/Readers/Docx/Math/Binary.hs |  47 ++
+ src/Text/Pandoc/Readers/Docx/Math/CFB.hs    | 148 +++++
+ src/Text/Pandoc/Readers/Docx/Math/MTEF.hs   | 672 ++++++++++++++++++++
+ src/Text/Pandoc/Readers/Docx/Math/WMF.hs    |  95 +++
+ src/Text/Pandoc/Readers/Docx/Parse.hs       |  99 ++-
+ src/Text/Pandoc/Readers/OOXML/Shared.hs     |   1 +
+ 8 files changed, 1114 insertions(+), 14 deletions(-)
+ create mode 100644 src/Text/Pandoc/Readers/Docx/Math/Binary.hs
+ create mode 100644 src/Text/Pandoc/Readers/Docx/Math/CFB.hs
+ create mode 100644 src/Text/Pandoc/Readers/Docx/Math/MTEF.hs
+ create mode 100644 src/Text/Pandoc/Readers/Docx/Math/WMF.hs
+
+diff --git a/pandoc.cabal b/pandoc.cabal
+index 13934f5e7..e632fc76d 100644
+--- a/pandoc.cabal
++++ b/pandoc.cabal
+@@ -762,6 +762,10 @@ library
+                    Text.Pandoc.Readers.Docx.Parse,
+                    Text.Pandoc.Readers.Docx.Parse.Styles,
+                    Text.Pandoc.Readers.Docx.StyleData,
++                   Text.Pandoc.Readers.Docx.Math.Binary,
++                   Text.Pandoc.Readers.Docx.Math.CFB,
++                   Text.Pandoc.Readers.Docx.Math.MTEF,
++                   Text.Pandoc.Readers.Docx.Math.WMF,
+                    Text.Pandoc.Readers.Docx.Util,
+                    Text.Pandoc.Readers.Docx.Symbols,
+                    Text.Pandoc.Readers.Docx.Fields,
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index acd51db75..0b5663524 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -60,7 +60,7 @@ module Text.Pandoc.Readers.Docx
+ 
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
+-import Control.Monad ( liftM, unless )
++import Control.Monad ( liftM, unless, forM_ )
+ import Control.Monad.Reader
+     ( asks,
+       MonadReader(local),
+@@ -99,7 +99,13 @@ import Text.Pandoc.Readers.Docx.StyleData
+     )
+ import Text.Pandoc.Shared
+ import Text.Pandoc.Walk
+-import Text.TeXMath (writeTeX)
++import Text.TeXMath (writeTeX, writeMathML)
++import Text.TeXMath.Types (DisplayType(..))
++import qualified Text.XML.Light as MathXML
++import Text.Pandoc.Readers.Docx.Math.Binary (MathError(..), mathErrorText)
++import Text.Pandoc.Readers.Docx.Math.CFB (readEquationNative)
++import Text.Pandoc.Readers.Docx.Math.MTEF (Equation(..))
++import Text.Pandoc.Readers.Docx.Math.WMF (readWMFMTEF)
+ import Control.Monad.Except (throwError, catchError)
+ import Text.Pandoc.Class.PandocMonad (PandocMonad)
+ import qualified Text.Pandoc.Class.PandocMonad as P
+@@ -129,6 +135,7 @@ readDocx opts bytes =
+                   "couldn't unpack docx container: " <> T.pack err
+ 
+ data DState = DState { docxAnchorMap :: M.Map T.Text T.Text
++                     , docxLegacyMathId :: Int
+                      , docxAnchorSet :: Set.Set T.Text
+                      , docxImmedPrevAnchor :: Maybe T.Text
+                      , docxMediaBag  :: MediaBag
+@@ -148,6 +155,7 @@ data DState = DState { docxAnchorMap :: M.Map T.Text T.Text
+ 
+ instance Default DState where
+   def = DState { docxAnchorMap = M.empty
++               , docxLegacyMathId = 0
+                , docxAnchorSet = mempty
+                , docxImmedPrevAnchor = Nothing
+                , docxMediaBag  = mempty
+@@ -500,6 +508,44 @@ parPartToInlines' (BookMark _ anchor) =
+ parPartToInlines' (Drawing fp title alt bs ext) = do
+   (lift . lift) $ P.insertMedia fp Nothing bs
+   return $ imageWith (extentToAttr ext) (T.pack fp) title $ text alt
++parPartToInlines' (LegacyMath display source container prog original preview result) = do
++  formulaId <- gets docxLegacyMathId
++  modify $ \s -> s { docxLegacyMathId = formulaId + 1 }
++  unless (B.null original) $ (lift . lift) $ P.insertMedia source Nothing original
++  forM_ preview $ \(fp,bs,_) -> (lift . lift) $ P.insertMedia fp Nothing bs
++  let version = case result of
++        Right eq -> Just (equationVersion eq)
++        Left _ -> case (if container == "ole" then readEquationNative (B.toStrict original)
++          else readWMFMTEF (B.toStrict original) >>= maybe
++            (Left (MathError "MATH_NOT_EQUATION" 0 "missing MTEF")) Right) of
++            Right bs | not (B.null (B.fromStrict bs)) -> Just (fromIntegral (B.head (B.fromStrict bs)))
++            _ -> Nothing
++      common = [("data-math-id", T.pack (show formulaId))
++               ,("data-math-source", T.pack source), ("data-math-container",container)
++               ,("data-math-progid",prog), ("data-math-protocol","1")]
++        ++ maybe [] (\n -> [("data-mtef-version",T.pack (show n))]) version
++        ++ (if B.null original then [] else [("data-math-original",T.pack source)])
++        ++ maybe [] (\(fp,_,_) -> [("data-math-preview",T.pack fp)]) preview
++      classes = ["legacy-math", if display then "display" else "inline"]
++  case result of
++    Right eq -> do
++      let mml = T.pack $ MathXML.ppcElement
++            (MathXML.useShortEmptyTags (const False) MathXML.defaultConfigPP)
++            (writeMathML (if display then DisplayBlock else DisplayInline) (equationExpressions eq))
++          attrs = common ++ [("data-math-status","converted")
++            ,("data-math-producer",equationProducer eq)
++            ,("data-math-notes",T.intercalate "; " (equationWarnings eq))]
++      pure $ spanWith ("",classes,attrs) (rawInline "html" mml)
++    Left err -> do
++      (lift . lift) $ P.report $ DocxParserWarning (T.pack source <> ": " <> mathErrorText err)
++      let attrs = common ++ [("data-math-status",if isJust preview then "preview" else "failed")
++                           ,("data-math-error",mathErrorCode err)
++                           ,("data-math-error-offset",T.pack (show (mathErrorOffset err)))
++                           ,("data-math-error-message",mathErrorMessage err)]
++          contents = case preview of
++            Just (fp,_,ext) -> imageWith (extentToAttr ext) (T.pack fp) "" (text "原公式预览")
++            Nothing -> text "[公式暂无法转换]"
++      pure $ spanWith ("",classes,attrs) contents
+ parPartToInlines' Chart =
+   return $ spanWith ("", ["chart"], []) $ text "[CHART]"
+ parPartToInlines' Diagram =
+@@ -890,7 +936,17 @@ paragraphToBlocks pPr parparts = do
+               T.concat $
+               map parPartToText parparts
+         | otherwise = do
+-          ils <- trimSps . smushInlines <$> mapM parPartToInlines parparts
++          let passive (PlainRun r) = T.null (T.strip (parPartToText (PlainRun r)))
++              passive BookMark{} = True
++              passive CommentStart{} = True
++              passive CommentEnd{} = True
++              passive LegacyMath{} = True
++              passive _ = False
++              standalone = all passive parparts && length [() | LegacyMath{} <- parparts] == 1
++              displayMathPart (LegacyMath _ fp c prog bs preview result) =
++                LegacyMath standalone fp c prog bs preview result
++              displayMathPart part = part
++          ils <- trimSps . smushInlines <$> mapM (parPartToInlines . displayMathPart) parparts
+           prevParaIls <- gets docxPrevPara
+           dropIls <- gets docxDropCap
+           let ils' = dropIls <> ils
+diff --git a/src/Text/Pandoc/Readers/Docx/Math/Binary.hs b/src/Text/Pandoc/Readers/Docx/Math/Binary.hs
+new file mode 100644
+index 000000000..1b1e86732
+--- /dev/null
++++ b/src/Text/Pandoc/Readers/Docx/Math/Binary.hs
+@@ -0,0 +1,47 @@
++{-# LANGUAGE OverloadedStrings #-}
++-- | Bounded binary reads shared by the legacy equation readers.
++-- License: GNU GPL, version 2 or above.
++module Text.Pandoc.Readers.Docx.Math.Binary
++  ( MathError(..), mathErrorText, checked, bytesAt, byteAt, word16At
++  , word32At, maxObjectBytes ) where
++
++import Data.Bits ((.|.), shiftL)
++import qualified Data.ByteString as B
++import qualified Data.Text as T
++
++data MathError = MathError
++  { mathErrorCode :: T.Text
++  , mathErrorOffset :: Int
++  , mathErrorMessage :: T.Text
++  } deriving (Eq, Show)
++
++maxObjectBytes :: Int
++maxObjectBytes = 16 * 1024 * 1024
++
++mathErrorText :: MathError -> T.Text
++mathErrorText (MathError c n m) = c <> " at byte " <> T.pack (show n) <> ": " <> m
++
++checked :: Bool -> T.Text -> Int -> T.Text -> Either MathError ()
++checked True _ _ _ = Right ()
++checked False c p m = Left (MathError c p m)
++
++bytesAt :: B.ByteString -> Int -> Int -> Either MathError B.ByteString
++bytesAt bs p n = do
++  checked (p >= 0 && n >= 0 && p <= B.length bs && n <= B.length bs - p)
++    "MATH_TRUNCATED" p "read outside binary object"
++  pure $ B.take n (B.drop p bs)
++
++byteAt :: B.ByteString -> Int -> Either MathError Int
++byteAt bs p = fromIntegral . B.head <$> bytesAt bs p 1
++
++word16At :: B.ByteString -> Int -> Either MathError Int
++word16At bs p = do
++  a <- byteAt bs p
++  b <- byteAt bs (p + 1)
++  pure $ a .|. (b `shiftL` 8)
++
++-- Integer is intentional: hostile uint32 values must not wrap on wasm32.
++word32At :: B.ByteString -> Int -> Either MathError Integer
++word32At bs p = do
++  xs <- B.unpack <$> bytesAt bs p 4
++  pure $ sum $ zipWith (\v s -> toInteger v `shiftL` s) xs [0,8,16,24]
+diff --git a/src/Text/Pandoc/Readers/Docx/Math/CFB.hs b/src/Text/Pandoc/Readers/Docx/Math/CFB.hs
+new file mode 100644
+index 000000000..ae6aa28c3
+--- /dev/null
++++ b/src/Text/Pandoc/Readers/Docx/Math/CFB.hs
+@@ -0,0 +1,148 @@
++{-# LANGUAGE OverloadedStrings #-}
++-- | Read-only CFB stream extraction. Never executes or activates OLE objects.
++-- License: GNU GPL, version 2 or above.
++module Text.Pandoc.Readers.Docx.Math.CFB (readEquationNative) where
++
++import Control.Monad (forM, unless)
++import qualified Data.Array as A
++import qualified Data.ByteString as B
++import qualified Data.Set as S
++import qualified Data.Text as T
++import qualified Data.Text.Encoding as TE
++import Text.Pandoc.Readers.Docx.Math.Binary
++
++type Sector = Integer
++endOfChain, freeSector :: Sector
++endOfChain = 0xfffffffe
++freeSector = 0xffffffff
++
++data Directory = Directory T.Text Int Sector Integer deriving Show
++
++readEquationNative :: B.ByteString -> Either MathError B.ByteString
++readEquationNative bs = do
++  checked (B.length bs <= maxObjectBytes) "MATH_BUDGET" 0 "OLE object exceeds 16 MiB"
++  magic <- bytesAt bs 0 8
++  checked (magic == B.pack [0xd0,0xcf,0x11,0xe0,0xa1,0xb1,0x1a,0xe1])
++    "MATH_CFB_INVALID" 0 "not a compound file"
++  version <- word16At bs 26
++  byteOrder <- word16At bs 28
++  shift <- word16At bs 30
++  miniShift <- word16At bs 32
++  checked (byteOrder == 65534 && ((version == 3 && shift == 9) ||
++    (version == 4 && shift == 12)) && miniShift == 6)
++    "MATH_CFB_INVALID" 26 "unsupported CFB header"
++  let sectorSize = 2 ^ shift
++      sectorCount = B.length bs `div` sectorSize - 1
++      sector sid = do
++        checked (sid >= 0 && sid < toInteger sectorCount)
++          "MATH_CFB_INVALID" 0 "sector index outside file"
++        bytesAt bs ((fromInteger sid + 1) * sectorSize) sectorSize
++  checked (sectorCount > 0 && B.length bs `mod` sectorSize == 0)
++    "MATH_CFB_INVALID" 0 "invalid compound file length"
++  nFat <- boundedCount bs 44 sectorCount
++  dirStart <- word32At bs 48
++  cutoff <- word32At bs 56
++  miniStart <- word32At bs 60
++  nMini <- boundedCount bs 64 sectorCount
++  difatStart <- word32At bs 68
++  nDifat <- boundedCount bs 72 sectorCount
++  checked (cutoff == 4096) "MATH_CFB_INVALID" 56 "invalid mini-stream cutoff"
++  initial <- forM [76,80..508] (word32At bs)
++  extra <- difat sector (sectorSize `div` 4) nDifat S.empty difatStart
++  let fatSectors = filter (/= freeSector) (initial ++ extra)
++  checked (length fatSectors == nFat && S.size (S.fromList fatSectors) == nFat)
++    "MATH_CFB_INVALID" 44 "inconsistent or duplicated FAT sectors"
++  fatChunks <- mapM sector fatSectors
++  fat <- table (B.concat fatChunks)
++  let chain start = walk fat sectorCount S.empty start
++      stream size start = do
++        checked (size >= 0 && size <= toInteger maxObjectBytes)
++          "MATH_BUDGET" 0 "stream exceeds 16 MiB"
++        ids <- chain start
++        checked (toInteger (length ids * sectorSize) >= size &&
++                 toInteger (length ids * sectorSize) < size + toInteger sectorSize)
++          "MATH_CFB_INVALID" 0 "stream length does not match sector chain"
++        B.take (fromInteger size) . B.concat <$> mapM sector ids
++  dirIds <- chain dirStart
++  dirBytes <- B.concat <$> mapM sector dirIds
++  dirs <- mapM (directory dirBytes version) [0,128..B.length dirBytes - 128]
++  root <- case dirs of
++    r@(Directory _ 5 _ _):_ -> Right r
++    _ -> Left (MathError "MATH_CFB_INVALID" 0 "missing root directory")
++  eq <- case [d | d@(Directory name 2 _ _) <- dirs, T.toCaseFold name == "equation native"] of
++    [d] -> Right d
++    [] -> Left (MathError "MATH_NOT_EQUATION" 0 "Equation Native stream not found")
++    _ -> Left (MathError "MATH_CFB_INVALID" 0 "ambiguous Equation Native streams")
++  native <- case (root, eq) of
++    (Directory _ _ rootStart rootSize, Directory _ _ eqStart eqSize)
++      | eqSize < cutoff -> do
++          rootBytes <- stream rootSize rootStart
++          mfBytes <- stream (toInteger (nMini * sectorSize)) miniStart
++          mf <- table mfBytes
++          ids <- walk mf (B.length rootBytes `div` 64) S.empty eqStart
++          checked (toInteger (length ids * 64) >= eqSize &&
++                   toInteger (length ids * 64) < eqSize + 64)
++            "MATH_CFB_INVALID" 0 "invalid mini-stream chain length"
++          chunks <- mapM (\sid -> bytesAt rootBytes (fromInteger sid * 64) 64) ids
++          pure $ B.take (fromInteger eqSize) (B.concat chunks)
++      | otherwise -> stream eqSize eqStart
++  hdrSize <- word16At native 0
++  hdrVersion <- word32At native 2
++  dataSize <- word32At native 8
++  checked (hdrSize >= 28 && hdrSize <= B.length native && hdrVersion == 0x20000)
++    "MATH_NATIVE_INVALID" 0 "invalid Equation Native header"
++  checked (dataSize > 0 && dataSize <= toInteger (B.length native - hdrSize))
++    "MATH_NATIVE_INVALID" 8 "MTEF length outside Equation Native stream"
++  bytesAt native hdrSize (fromInteger dataSize)
++
++boundedCount :: B.ByteString -> Int -> Int -> Either MathError Int
++boundedCount bs p limit = do
++  n <- word32At bs p
++  checked (n <= toInteger limit) "MATH_CFB_INVALID" p "sector count exceeds file"
++  pure $ fromInteger n
++
++table :: B.ByteString -> Either MathError (A.Array Int Sector)
++table bs = A.listArray (0, B.length bs `div` 4 - 1) <$>
++  mapM (word32At bs) [0,4..B.length bs - 4]
++
++walk :: A.Array Int Sector -> Int -> S.Set Sector -> Sector -> Either MathError [Sector]
++walk fat limit seen sid
++  | sid == endOfChain = Right []
++  | otherwise = do
++      checked (sid >= 0 && sid < toInteger limit &&
++               sid <= toInteger (snd (A.bounds fat)) && not (S.member sid seen))
++        "MATH_CFB_INVALID" 0 "invalid or cyclic sector chain"
++      rest <- walk fat limit (S.insert sid seen) (fat A.! fromInteger sid)
++      pure (sid : rest)
++
++difat :: (Sector -> Either MathError B.ByteString) -> Int -> Int -> S.Set Sector
++      -> Sector -> Either MathError [Sector]
++difat _ _ 0 _ sid = do
++  checked (sid == endOfChain || sid == freeSector)
++    "MATH_CFB_INVALID" 68 "DIFAT chain longer than declared"
++  pure []
++difat getSector count n seen sid = do
++  checked (not (S.member sid seen)) "MATH_CFB_INVALID" 68 "cyclic DIFAT"
++  sec <- getSector sid
++  ids <- mapM (word32At sec . (*4)) [0..count - 2]
++  next <- word32At sec ((count - 1) * 4)
++  rest <- difat getSector count (n - 1) (S.insert sid seen) next
++  pure (ids ++ rest)
++
++directory :: B.ByteString -> Int -> Int -> Either MathError Directory
++directory bs version p = do
++  kind <- byteAt bs (p + 66)
++  if kind == 0 then pure (Directory "" 0 0 0) else do
++    len <- word16At bs (p + 64)
++    checked (len >= 2 && len <= 64 && even len)
++      "MATH_CFB_INVALID" p "invalid directory name"
++    nameBytes <- bytesAt bs p (len - 2)
++    -- CFB names are UTF-16LE; reject surrogate names before decoding.
++    units <- mapM (word16At nameBytes) [0,2..len - 4]
++    unless (all (\c -> c < 0xd800 || c > 0xdfff) units) $
++      Left (MathError "MATH_CFB_INVALID" p "invalid directory name encoding")
++    start <- word32At bs (p + 116)
++    lo <- word32At bs (p + 120)
++    hi <- word32At bs (p + 124)
++    let size = if version == 3 then lo else lo + hi * 4294967296
++    pure $ Directory (TE.decodeUtf16LE nameBytes) kind start size
+diff --git a/src/Text/Pandoc/Readers/Docx/Math/MTEF.hs b/src/Text/Pandoc/Readers/Docx/Math/MTEF.hs
+new file mode 100644
+index 000000000..1a3dccf33
+--- /dev/null
++++ b/src/Text/Pandoc/Readers/Docx/Math/MTEF.hs
+@@ -0,0 +1,672 @@
++{-# LANGUAGE OverloadedStrings #-}
++-- | MTEF v3/v5 -> texmath expressions. No TeX intermediate representation.
++-- The local Record type describes MTEF syntax only, not a new formula AST.
++-- License: GNU GPL, version 2 or above.
++module Text.Pandoc.Readers.Docx.Math.MTEF
++  ( Equation(..), readMTEF ) where
++
++import Control.Monad (replicateM, unless, when, foldM)
++import Control.Monad.State.Strict
++import Data.Bits ((.&.), (.|.), shiftL, shiftR, testBit)
++import qualified Data.ByteString as B
++import Data.Char (chr, isDigit, isLetter, isSpace)
++import qualified Data.Map.Strict as M
++import qualified Data.Set as S
++import qualified Data.Text as T
++import qualified Data.Text.Encoding as TE
++import Data.Text.Encoding.Error (lenientDecode)
++import Numeric (showHex)
++import Text.TeXMath.Types hiding (Record)
++import qualified Text.Pandoc.Readers.Docx.Symbols as Symbols
++import Text.Pandoc.Readers.Docx.Math.Binary
++
++data Equation = Equation
++  { equationVersion :: Int
++  , equationInline :: Maybe Bool
++  , equationProducer :: T.Text
++  , equationExpressions :: [Exp]
++  , equationWarnings :: [T.Text]
++  } deriving Show
++
++data Record = Line Int [Record] | Character Int Int Int [Int]
++            | Template Int Int Int [Record] | Pile Int Int [Record]
++            | Matrix Int Int Int Int [LineStyle] [LineStyle] [Record] | Embellishment Int Int
++            deriving Show
++
++data ParseState = ParseState
++  { input :: B.ByteString, position :: Int, recordCount :: Int, formatVersion :: Int
++  , notes :: S.Set T.Text
++  , fontDefs :: M.Map Int (T.Text, Int), nextFont :: Int
++  , fontStyles :: M.Map Int (Int, Int), nextStyle :: Int
++  } deriving Show
++type Parser = StateT ParseState (Either MathError)
++
++readMTEF :: B.ByteString -> Either MathError Equation
++readMTEF bs = do
++  checked (B.length bs <= maxObjectBytes) "MATH_BUDGET" 0 "MTEF exceeds 16 MiB"
++  let initial = ParseState bs 0 0 0 S.empty M.empty 1 M.empty 1
++  ((v, inline, producer, rs), st) <- runStateT parse initial
++  exps <- lowerList v rs
++  checked (any visible exps) "MATH_EMPTY" 0 "equation contains no visible content"
++  pure $ Equation v inline producer exps (S.toList (notes st))
++ where
++  parse = do
++    v <- u8
++    unless (v == 3 || v == 5) $ bad "MATH_VERSION_UNSUPPORTED" "only MTEF v3 and v5 are supported"
++    modify' $ \s -> s { formatVersion = v }
++    platform <- u8
++    producer <- u8
++    _ <- u8
++    _ <- u8
++    unless (platform <= 1) $ bad "MATH_HEADER_INVALID" "unknown MTEF platform"
++    inline <- if v == 5 then do
++      _ <- zstring
++      options <- u8
++      unless (options .&. 0xfe == 0) $ bad "MATH_HEADER_INVALID" "unknown equation options"
++      pure $ Just (testBit options 0)
++      else pure Nothing
++    rs <- recordList 0
++    remaining <- gets (\s -> B.drop (position s) (input s))
++    -- Some Equation Native writers include zero allocation padding in cbObject.
++    unless (B.all (== 0) remaining) $ bad "MATH_TRAILING_DATA" "data after equation END"
++    pure (v, inline, if producer == 1 then "equation-editor" else "mathtype", rs)
++
++bad :: T.Text -> T.Text -> Parser a
++bad code msg = do
++  p <- gets position
++  lift $ Left (MathError code p msg)
++
++readBytes :: Int -> Parser B.ByteString
++readBytes n = do
++  st <- get
++  x <- lift $ bytesAt (input st) (position st) n
++  put st { position = position st + n }
++  pure x
++
++u8 :: Parser Int
++u8 = fromIntegral . B.head <$> readBytes 1
++
++u16 :: Parser Int
++u16 = do
++  a <- u8
++  b <- u8
++  pure $ a .|. (b `shiftL` 8)
++
++uint :: Parser Int
++uint = do
++  n <- u8
++  if n == 255 then u16 else pure n
++
++signed :: Parser Int
++signed = do
++  n <- u8
++  if n == 255 then subtract 32768 <$> u16 else pure (n - 128)
++
++zstring :: Parser T.Text
++zstring = do
++  st <- get
++  let s = B.drop (position st) (input st)
++      (str, rest) = B.break (== 0) s
++  when (B.null rest || B.length str > 4096) $ bad "MATH_STRING_INVALID" "unterminated or oversized string"
++  _ <- readBytes (B.length str + 1)
++  pure $ TE.decodeUtf8With lenientDecode str
++
++note :: T.Text -> Parser ()
++note msg = modify' $ \s -> s { notes = S.insert msg (notes s) }
++
++nudge :: Int -> Parser ()
++nudge opts = when (testBit opts 3) $ do
++  x <- u8
++  y <- u8
++  when (x == 128 && y == 128) $ readBytes 4 >> pure ()
++  note "manual positioning normalized"
++
++ruler :: Parser ()
++ruler = do
++  n <- u8
++  _ <- readBytes (n * 3)
++  pure ()
++
++recordList :: Int -> Parser [Record]
++recordList depth = do
++  when (depth > 128) $ bad "MATH_BUDGET" "MTEF nesting exceeds 128"
++  go []
++ where
++  go acc = do
++    p <- gets position
++    tag <- u8
++    v <- gets formatVersion
++    let kind = if v == 3 then tag .&. 15 else tag
++    count <- gets recordCount
++    when (count >= 100000) $ bad "MATH_BUDGET" "too many MTEF records"
++    modify' $ \s -> s { recordCount = count + 1 }
++    if kind == 0 then do
++      unless (tag == 0) $ bad "MATH_RECORD_INVALID" "END has option bits"
++      pure (reverse acc)
++    else do
++      r <- record depth p v kind (tag `shiftR` 4)
++      go (maybe acc (:acc) r)
++
++record :: Int -> Int -> Int -> Int -> Int -> Parser (Maybe Record)
++record depth p v kind tagOptions = case kind of
++  1 -> do
++    opts <- options
++    nudge opts
++    when (testBit opts 2) $ readBytes 2 >> note "line spacing normalized"
++    when (testBit opts 1) ruler
++    rs <- if testBit opts 0 then pure [] else children
++    pure $ Just (Line p rs)
++  2 -> do
++    opts <- options
++    nudge opts
++    face <- if v == 5 then signed else do
++      x <- u8
++      pure $ if x >= 128 then x - 128 else x + 128
++    code <- if v == 3 || not (testBit opts 5) then Just <$> u16 else pure Nothing
++    when (v == 5 && testBit opts 2 && testBit opts 4) $
++      bad "MATH_CHARACTER_INVALID" "both 8-bit and 16-bit font positions present"
++    fontPos <- if v == 5 && testBit opts 2 then Just <$> u8
++      else if v == 5 && testBit opts 4 then Just <$> u16 else pure Nothing
++    c <- case code of
++      Just c -> pure c
++      Nothing -> case fontPos of
++        Nothing -> bad "MATH_CHARACTER_INVALID" "character has no encoding"
++        Just pos -> decodeFontPosition face pos
++    embs <- if testBit opts (if v == 3 then 1 else 0) then do
++      rs <- children
++      mapM (\r -> case r of
++        Embellishment _ e -> pure e
++        _ -> bad "MATH_RECORD_INVALID" "non-embellishment in character embellishment list") rs
++      else pure []
++    pure $ Just (Character p face c embs)
++  3 -> do
++    opts <- options
++    nudge opts
++    selector <- u8
++    first <- u8
++    variation <- if v == 5 && testBit first 7 then do
++      second <- u8
++      pure ((first .&. 127) .|. (second `shiftL` 8))
++      else pure first
++    specific <- u8
++    unless (specific == 0) $ bad "MATH_LAYOUT_UNSUPPORTED" "non-default template alignment requires preview"
++    rs <- children
++    pure $ Just (Template p selector variation rs)
++  4 -> do
++    opts <- options
++    nudge opts
++    halign <- u8
++    _valign <- u8
++    when (testBit opts 1) ruler
++    Just . Pile p halign <$> children
++  5 -> do
++    opts <- options
++    nudge opts
++    _valign <- u8
++    halign <- u8
++    _vjust <- u8
++    rows <- u8
++    cols <- u8
++    when (rows == 0 || cols == 0 || rows * cols > 4096) $
++      bad "MATH_MATRIX_INVALID" "invalid matrix dimensions"
++    horizontal <- partitions (rows + 1)
++    vertical <- partitions (cols + 1)
++    Just . Matrix p rows cols halign horizontal vertical <$> children
++  6 -> do
++    opts <- options
++    nudge opts
++    emb <- u8
++    when (v == 3) $ do
++      end <- u8
++      unless (end == 0) $ bad "MATH_RECORD_INVALID" "invalid v3 embellishment terminator"
++    pure $ Just (Embellishment p emb)
++  7 -> ruler >> pure Nothing
++  8 -> do
++    if v == 3 then do
++      face <- u8
++      style <- u8
++      name <- zstring
++      modify' $ \s -> s { fontDefs = M.insert face (name,0) (fontDefs s)
++                          , fontStyles = M.insert face (face,style) (fontStyles s) }
++    else do
++      idx <- uint
++      style <- u8
++      modify' $ \s -> s { fontStyles = M.insert (nextStyle s) (idx,style) (fontStyles s)
++                          , nextStyle = nextStyle s + 1 }
++    pure Nothing
++  9 -> do
++    n <- u8
++    _ <- readBytes (if n == 101 then 2 else if n == 100 then 3 else 1)
++    note "explicit sizes normalized"
++    pure Nothing
++  k | k >= 10 && k <= 14 -> pure Nothing
++  15 | v == 5 -> uint >> note "equation colors normalized" >> pure Nothing
++  16 | v == 5 -> do
++    opts <- u8
++    _ <- readBytes (if testBit opts 0 then 8 else 6)
++    when (testBit opts 2) $ zstring >> pure ()
++    pure Nothing
++  17 | v == 5 -> do
++    encoding <- uint
++    name <- zstring
++    modify' $ \s -> s { fontDefs = M.insert (nextFont s) (name,encoding) (fontDefs s)
++                        , nextFont = nextFont s + 1 }
++    pure Nothing
++  18 | v == 5 -> do
++    _ <- u8
++    dimensionArray
++    dimensionArray
++    count <- u8
++    styles <- replicateM count $ do
++      f <- uint
++      sty <- if f == 0 then pure 0 else u8
++      pure (f,sty)
++    modify' $ \s -> s { fontStyles = M.union (M.fromList (zip [1..] styles)) (fontStyles s) }
++    pure Nothing
++  19 | v == 5 -> zstring >> pure Nothing
++  k | v == 5 && k >= 100 -> do
++    n <- uint
++    _ <- readBytes n
++    -- MTEF explicitly makes future records length-delimited and skippable.
++    note "non-structural application records skipped"
++    pure Nothing
++  _ -> bad "MATH_RECORD_UNSUPPORTED" ("record " <> T.pack (show kind))
++ where
++  options = do
++    opts <- if v == 3 then pure tagOptions else u8
++    let mask = case kind of
++          1 -> 15
++          2 -> if v == 3 then 11 else 63
++          4 -> 10
++          _ -> 8
++    unless (opts .&. mask == opts) $ bad "MATH_OPTIONS_UNSUPPORTED" "unknown record options"
++    pure opts
++  children = recordList (depth + 1)
++
++dimensionArray :: Parser ()
++dimensionArray = do
++  count <- u8
++  -- Packed dimensions share nibbles within an array; the next array is byte-aligned.
++  let nibble pending = case pending of
++        Just n -> pure (n, Nothing)
++        Nothing -> do x <- u8; pure (x `shiftR` 4, Just (x .&. 15))
++      digits pending n = do
++        when (n > 64) $ bad "MATH_RECORD_INVALID" "unterminated dimension"
++        (x, next) <- nibble pending
++        if x == 15 then pure next else digits next (n + 1)
++      dimension pending _ = do
++        (_unit, next) <- nibble pending
++        digits next (0 :: Int)
++  _ <- foldM dimension Nothing [1..count]
++  pure ()
++
++decodeFontPosition :: Int -> Int -> Parser Int
++decodeFontPosition face pos = do
++  st <- get
++  let idx = if face < 0 then Just (-face) else fst <$> M.lookup face (fontStyles st)
++      font = idx >>= (`M.lookup` fontDefs st)
++  case font of
++    Just ("Symbol",_) -> case M.lookup (Symbols.Symbol,pos) Symbols.symbolMap of
++      Just c -> pure c
++      Nothing -> bad "MATH_CHARACTER_UNSUPPORTED" "unknown Symbol font position"
++    Just (_,enc) | enc `elem` [1,2,5] && pos >= 32 && pos < 127 -> pure pos
++    _ -> bad "MATH_CHARACTER_UNSUPPORTED" "font-only character has no reliable Unicode mapping"
++
++-- Partitions are packed low pair first, including exterior edges.
++partitions :: Int -> Parser [LineStyle]
++partitions n = do
++  raw <- readBytes ((n + 3) `div` 4)
++  pure $ take n [ [NoLine, SolidLine, DashedLine, DottedLine] !!
++    (fromIntegral b `shiftR` shift .&. 3) | b <- B.unpack raw, shift <- [0,2,4,6] ]
++
++lowerList :: Int -> [Record] -> Either MathError [Exp]
++lowerList v = fmap (coalesce . reverse) . go []
++ where
++  go acc [] = Right acc
++  go acc (Template p s variation rs:rest)
++    | Just (which, pre) <- scriptType v s variation = do
++        pair@(sub,sup) <- scriptSlots v p which variation rs
++        if pre then do
++          (pres, suffix) <- collectPres [pair] rest
++          (base, following) <- takeBase suffix
++          go (EMultiscripts base pres [] : acc) following
++        else do
++          let (base, previous) = case reverse (coalesce (reverse acc)) of
++                [] -> (EGrouped [], []) -- valid standalone sub/sup template
++                x:xs -> (x,xs)
++              scripted = case base of
++                EMultiscripts x pres posts -> EMultiscripts x pres (posts ++ [pair])
++                _ -> case which of
++                  27 -> ESub base sub
++                  28 -> ESuper base sup
++                  _ -> ESubsup base sub sup
++          go (scripted:previous) rest
++  go acc (r:rest) = do
++    x <- lower v r
++    go (x:acc) rest
++  -- MTEF uses display order; our Exp stores prescripts nearest first.
++  collectPres pairs (Template p s var rs:rest)
++    | Just (which,True) <- scriptType v s var = do
++        pair <- scriptSlots v p which var rs
++        collectPres (pair:pairs) rest
++  collectPres pairs rest = Right (pairs,rest)
++  takeBase [] = Right (EGrouped [], [])
++  takeBase (r:rs) = do x <- lower v r; joinChars x rs
++  -- Keep a multi-digit number or a spelled-out function as one script base.
++  joinChars x (r@Character{}:rs) = do
++    y <- lower v r
++    case coalesce [x,y] of
++      [z] -> joinChars z rs
++      _ -> Right (x,r:rs)
++  joinChars x rs = Right (x,rs)
++
++scriptSlots :: Int -> Int -> Int -> Int -> [Record] -> Either MathError (Exp,Exp)
++scriptSlots v p which variation rs = do
++  checked (v /= 5 || variation <= 1) "MATH_TEMPLATE_UNSUPPORTED" p "unknown script variation"
++  validateGlyphs p [] rs
++  slots <- templateSlots v p rs
++  case slots of
++    [sub,sup] -> do
++      checked ((which /= 27 || sup == EGrouped []) && (which /= 28 || sub == EGrouped []))
++        "MATH_TEMPLATE_INVALID" p "inactive script slot is not empty"
++      pure (sub,sup)
++    _ -> Left (MathError "MATH_TEMPLATE_INVALID" p "script requires sub/sup slots")
++
++coalesce :: [Exp] -> [Exp]
++coalesce (ENumber a:ENumber b:xs) = coalesce (ENumber (a<>b):xs)
++coalesce (EMathOperator a:EMathOperator b:xs) = coalesce (EMathOperator (a<>b):xs)
++coalesce (EText ty a:EText ty' b:xs) | ty == ty' = coalesce (EText ty (a<>b):xs)
++coalesce (x:xs) = x:coalesce xs
++coalesce [] = []
++
++group :: [Exp] -> Exp
++group [x] = x
++group xs = EGrouped xs
++
++visible :: Exp -> Bool
++visible (EGrouped xs) = any visible xs
++visible (EMultiscripts x pres posts) = any visible (x : concatMap (\(a,b) -> [a,b]) (pres ++ posts))
++visible (ESub x y) = visible x || visible y
++visible (ESuper x y) = visible x || visible y
++visible (ESubsup x y z) = any visible [x,y,z]
++visible (ESpace _) = False
++visible (EText _ t) = not (T.null (T.strip t))
++visible _ = True
++
++lower :: Int -> Record -> Either MathError Exp
++lower v (Line _ rs) = group <$> lowerList v rs
++lower v (Character p face code embs) = do
++  x <- character v p face code
++  foldM (embellish p) x embs
++lower v (Pile p align rs) = do
++  validateGlyphs p [] rs
++  slots <- templateSlots v p rs
++  pure $ EArray [alignment align] (map (\x -> [[x]]) slots)
++lower v (Matrix p rows cols align horizontal vertical rs) = do
++  validateGlyphs p [] rs
++  slots <- templateSlots v p rs
++  checked (length slots == rows * cols) "MATH_MATRIX_INVALID" p "matrix cell count mismatch"
++  let aligns = replicate cols (alignment align)
++      cells = chunk cols (map (:[]) slots)
++  pure $ if all (== NoLine) (horizontal ++ vertical)
++    then EArray aligns cells
++    else EArrayWithLines aligns cells horizontal vertical
++
++lower v (Template p s variation rs) = template v p s variation rs
++lower _ (Embellishment p _) = Left (MathError "MATH_RECORD_INVALID" p "orphan embellishment")
++
++alignment :: Int -> Alignment
++alignment 1 = AlignLeft
++alignment 3 = AlignRight
++alignment _ = AlignCenter
++
++chunk :: Int -> [a] -> [[a]]
++chunk _ [] = []
++chunk n xs = take n xs : chunk n (drop n xs)
++
++templateSlots :: Int -> Int -> [Record] -> Either MathError [Exp]
++templateSlots v p = mapM slot . filter notChar
++ where
++  notChar Character{} = False
++  notChar _ = True
++  slot r@Line{} = lower v r
++  slot r@Pile{} = lower v r
++  slot r@Matrix{} = lower v r
++  slot _ = Left (MathError "MATH_TEMPLATE_INVALID" p "unexpected record in template slots")
++
++validateGlyphs :: Int -> [Int] -> [Record] -> Either MathError ()
++validateGlyphs p allowed rs = mapM_ valid [r | r@Character{} <- rs]
++ where
++  valid (Character _ _ c es) = checked (c `elem` allowed && null es)
++    "MATH_TEMPLATE_UNSUPPORTED" p "unrecognized or embellished template glyph"
++  valid _ = Right ()
++
++templateGlyphs :: Int -> [Int]
++templateGlyphs s = case s of
++  0 -> [0x2329,0x232a,0x27e8,0x27e9]
++  1 -> [40,41]
++  2 -> [123,125]
++  3 -> [91,93]
++  4 -> [124,0xec07,0xec08]
++  5 -> [0x2016,0xec09,0xec0a]
++  6 -> [0x230a,0x230b,0xf8f0,0xf8fb]
++  7 -> [0x2308,0x2309,0xf8ee,0xf8f9]
++  8 -> [0x301a,0x301b,0x27e6,0x27e7]
++  9 -> [40,41,91,93]
++  14 -> [0x2190,0x2192,0x2194,0x21bd,0x21c0]
++  15 -> [0x222b,0x222c,0x222d,0x222e,0x222f,0x2230,0xee00,0xee01,0xee11,0xee12,0xee13]
++  16 -> [0x2211]
++  17 -> [0x220f]
++  18 -> [0x2210]
++  19 -> [0x222a,0x22c3]
++  20 -> [0x2229,0x22c2]
++  24 -> [0xfe37,0xfe38,0x23de,0x23df]
++  25 -> [0xec0c,0xec0d,0x23b4,0x23b5]
++  30 -> [0x2329,0x232a,0xec07,0x27e8,0x27e9,124]
++  _ -> []
++
++scriptType :: Int -> Int -> Int -> Maybe (Int, Bool)
++scriptType 3 s var | s == 15 || s == 44 = case var of
++  0 -> Just (28, s == 44)
++  1 -> Just (27, s == 44)
++  2 -> Just (29, s == 44)
++  _ -> Nothing
++scriptType 5 s var | s `elem` [27,28,29] = Just (s,testBit var 0)
++scriptType _ _ _ = Nothing
++
++character :: Int -> Int -> Int -> Int -> Either MathError Exp
++character v p face code
++  -- fnSPACE carries legacy EBxx spacing codes even in some v5 producers.
++  -- Never interpret these through the symbol-font private-use arrow map.
++  | face == 24 && code `elem` [0xeb01,0xeb02,0xeb04,0xeb05,0xeb08] =
++      Right (ESpace (case code of
++        0xeb01 -> 0
++        0xeb02 -> 1/6
++        0xeb04 -> 1/3
++        0xeb05 -> 1
++        _ -> 1/4))
++  | code `elem` [0xef01,0xef02,0xef03,0xef04,0xef05,0xef06,0xef08] =
++      Right (ESpace (case code of
++        0xef01 -> 0; 0xef02 -> 1/6; 0xef03 -> 2/9; 0xef04 -> 5/18
++        0xef05 -> 1; 0xef06 -> 2; _ -> 1/12))
++  | Just mapped <- lookup code [(0xeb01,0x2942),(0xeb02,0x2944),(0xeb05,0x2922),(0xeb06,0x2921)] =
++      character v p face mapped
++  | code < 32 || (code >= 0x7f && code < 0xa0) ||
++    (code >= 0xd800 && code <= 0xf8ff) || code >= 0xfffe =
++      Left (MathError "MATH_CHARACTER_UNSUPPORTED" p ("unmapped MTCode 0x" <> T.pack (showHex code "")))
++  | isSpace c = Right (ESpace (1/4))
++  | face `elem` [1,9,10] = Right (EText TextNormal t)
++  | isDigit c = Right (ENumber t)
++  | face == 2 && isLetter c = Right (EMathOperator t)
++  | face == 7 = Right (EStyled TextBold [EIdentifier t])
++  | isLetter c = Right (EIdentifier t)
++  | c `elem` ("=<>≤≥≠≈≡∈∉⊂⊃⊆⊇→←↔" :: String) = Right (ESymbol Rel t)
++  | c `elem` ("+-−±∓×÷⋅∪∩" :: String) = Right (ESymbol Bin t)
++  | c `elem` ("∑∏∐∫∬∭∮∯∰⋃⋂" :: String) = Right (ESymbol Op t)
++  | c `elem` (",;:" :: String) = Right (ESymbol Pun t)
++  | otherwise = Right (ESymbol Ord t)
++ where c = chr code; t = T.singleton c
++
++embellish :: Int -> Exp -> Int -> Either MathError Exp
++embellish p x e = case e of
++  2 -> over "˙"; 3 -> over "¨"; 4 -> over "⃛"; 24 -> over "⃜"
++  7 -> pure (EMultiscripts x [(EGrouped [], ESymbol Ord "‵")] [])
++  16 -> pure (EHorizontalStrike x)
++  5 -> prime "′"; 6 -> prime "″"; 18 -> prime "‴"
++  8 -> over "~"; 9 -> over "^"; 10 -> pure (ECancel ForwardSlash x)
++  11 -> over "→"; 12 -> over "←"; 13 -> over "↔"
++  14 -> over "⇀"; 15 -> over "↼"; 17 -> over "¯"
++  19 -> over "⌢"; 20 -> over "⌣"
++  21 -> pure (ECancel XSlash x); 22 -> pure (ECancel ForwardSlash x); 23 -> pure (ECancel BackSlash x)
++  25 -> under "˙"; 26 -> under "¨"; 27 -> under "⃛"; 28 -> under "⃜"
++  29 -> under "¯"; 30 -> under "~"; 31 -> under "⌢"; 32 -> under "⌣"
++  33 -> under "→"; 34 -> under "←"; 35 -> under "↔"; 36 -> under "⇀"; 37 -> under "↼"
++  _ -> Left (MathError "MATH_EMBELLISHMENT_UNSUPPORTED" p (T.pack (show e)))
++ where
++  over t = pure (EOver False x (ESymbol Accent t))
++  under t = pure (EUnder False x (ESymbol BotAccent t))
++  prime t = pure (ESuper x (ESymbol Ord t))
++
++-- Normalize legacy selectors into the v5 families, retaining variation semantics.
++normalizeTemplate :: Int -> Int -> Int -> (Int,Int)
++normalizeTemplate 5 s var = (s,var)
++normalizeTemplate _ s var
++  | s <= 7 = (s, if var == 0 then 3 else if var == 1 then 1 else 2)
++  | s == 13 = (10,var)
++  | s == 14 = (11,var)
++  | s == 16 = (12,var)
++  | s == 17 = (13,var)
++  | s >= 18 && s <= 20 = (14, (if var == 0 then 4 else 8) .|.
++      (if s == 18 then 16 else if s == 19 then 32 else 48))
++  | s >= 21 && s <= 26 = (15, (1 + (s - 21) `mod` 3) .|.
++      (if s >= 24 then 64 else 0) .|. (if var `elem` [1,4] then 16 else if var == 2 then 48 else 0))
++  | s == 27 || s == 28 = (24, if s == 27 then 1 else 0)
++  | s >= 29 && s <= 38 = (16 + (s - 29) `div` 2,
++      (if even (s - 29) then 64 else 0) .|. (if var == 0 then 48 else 16))
++  | s == 39 = (23, if var == 0 then 16 else if var == 1 then 32 else 48)
++  | s == 41 = (11,2 .|. (if var == 1 then 4 else if var == 2 then 1 else 0))
++  | s == 42 || s == 43 = (if s == 42 then 21 else 22,
++      (if s == 43 then 64 else 0) .|. (if var == 0 then 16 else if var == 1 then 32 else 48))
++  | s == 45 = (30, if var == 0 then 3 else if var == 1 then 1 else 2)
++  | s == 46 || s == 47 = (31,(if s == 46 then 4 else 0) .|. (var + 1))
++  | otherwise = (-1,var)
++
++template :: Int -> Int -> Int -> Int -> [Record] -> Either MathError Exp
++template v p original originalVar rs = do
++  slots <- templateSlots v p rs
++  let (s,var) = normalizeTemplate v original originalVar
++      failure msg = Left (MathError "MATH_TEMPLATE_UNSUPPORTED" p msg)
++      single f = case slots of [x] -> pure (f x); _ -> failure "expected one template slot"
++      empty = EGrouped []
++      pair l r x = EDelimited l r [Right x]
++      over t x = EOver False x (ESymbol Accent t)
++      under t x = EUnder False x (ESymbol BotAccent t)
++      mask = case s of
++        k | k >= 0 && k <= 8 -> 3
++        9 -> 51
++        10 -> 1
++        11 -> 7
++        12 -> 1
++        13 -> 1
++        14 -> 63
++        15 -> 383
++        k | k >= 16 && k <= 23 -> 115
++        24 -> 1
++        25 -> 1
++        30 -> 3
++        31 -> 15
++        36 -> 7
++        37 -> 31
++        _ -> 0
++  checked (var .&. mask == var) "MATH_TEMPLATE_UNSUPPORTED" p "unknown template variation bits"
++  unless (s == 21 || s == 22) $ validateGlyphs p (templateGlyphs s) rs
++  case s of
++    k | k >= 0 && k <= 8 -> do
++      let (l,r) = [("⟨","⟩"),("(",")"),("{","}"),("[","]"),("|","|"),
++                   ("‖","‖"),("⌊","⌋"),("⌈","⌉"),("⟦","⟧")] !! k
++      single (pair (if testBit var 0 then l else "") (if testBit var 1 then r else ""))
++    9 -> do
++      let delimiters = ["(",")","[","]"]
++      single (pair (delimiters !! (var .&. 3)) (delimiters !! ((var `shiftR` 4) .&. 3)))
++    10 -> case slots of
++      [body,index] | var == 0 && index == empty -> pure (ESqrt body)
++      [body,index] | var == 1 -> pure (ERoot index body)
++      [body] | var == 0 -> pure (ESqrt body)
++      _ -> failure "invalid radical slots"
++    11 -> case slots of
++      [num,den] | testBit var 1 -> pure (EGrouped [num, ESymbol Bin "/", den])
++                | otherwise -> pure (EFraction (if testBit var 0 then InlineFrac else NormalFrac) num den)
++      _ -> failure "invalid fraction slots"
++    12 -> single (if testBit var 0 then under "¯" . under "¯" else under "¯")
++    13 -> single (if testBit var 0 then over "¯" . over "¯" else over "¯")
++    14 -> case slots of
++      [top,bottom] -> do
++        let arrow = ESymbol Rel (if testBit var 4 && testBit var 5 then "↔"
++              else if testBit var 4 then "←" else "→")
++        checked (var .&. 3 /= 3 && (var .&. 3 == 0 || var .&. 48 /= 48))
++          "MATH_TEMPLATE_INVALID" p "conflicting arrow variations"
++        checked ((testBit var 2 || top == empty) && (testBit var 3 || bottom == empty))
++          "MATH_TEMPLATE_INVALID" p "inactive arrow label slot is not empty"
++        let base = if var .&. 3 == 0 then arrow else
++              EPairedArrows (testBit var 1) (if testBit var 4 then GT else if testBit var 5 then LT else EQ)
++        pure $ if top == empty then (if bottom == empty then base else EUnder False base bottom)
++          else if bottom == empty then EOver False base top else EUnderover False base bottom top
++      _ -> failure "invalid arrow slots"
++    k | k >= 15 && k <= 22 -> case slots of
++      body:lo:hi:additional -> do
++        let integralCount = max 1 (var .&. 3)
++            integral = case var .&. 12 of
++              4 -> ["∮","∯","∰"] !! (integralCount - 1)
++              8 -> "∲"
++              12 -> "∳"
++              _ -> ["∫","∬","∭"] !! (integralCount - 1)
++            standard = [integral,"∑","∏","∐","⋃","⋂"]
++        op <- if k <= 20 then pure (ESymbol Op (standard !! (k - 15)))
++          else case additional of
++            [x] -> pure x
++            [] -> case [c | c@Character{} <- rs] of
++              [c] -> lower v c
++              _ -> failure "custom operator missing"
++            _ -> failure "invalid operator slots"
++        unless (k > 20 || null additional) $ failure "unexpected big operator slots"
++        let withLimits = limits (testBit var 6) op lo hi
++        pure (group [withLimits, body])
++      _ -> failure "invalid big operator slots"
++    23 -> case slots of
++      [base,lo,hi] -> pure (limits True base lo hi)
++      [base,lo] -> pure (EUnder True base lo)
++      _ -> failure "invalid limit slots"
++    24 -> case slots of
++      [body,annotation] -> pure $ if testBit var 0
++        then EOver False (over "⏞" body) annotation
++        else EUnder False (under "⏟" body) annotation
++      _ -> failure "invalid horizontal brace slots"
++    25 -> case slots of
++      [body,annotation] -> pure $ if testBit var 0
++        then EOver False (over "⎴" body) annotation
++        else EUnder False (under "⎵" body) annotation
++      _ -> failure "invalid horizontal bracket slots"
++    30 -> case slots of
++      [l,r] -> pure (EDelimited (if testBit var 0 then "⟨" else "")
++        (if testBit var 1 then "⟩" else "") [Right l,Left "|",Right r])
++      _ -> failure "invalid Dirac slots"
++    31 -> let arrow = if var .&. 3 == 3 then "↔" else if testBit var 0 then "←" else "→"
++          in if testBit var 3 then failure "harpoon vector requires preview"
++             else single (if testBit var 2 then under arrow else over arrow)
++    32 -> single (over "~")
++    33 -> single (over "^")
++    34 -> single (over "⌢")
++    36 -> single $ \x ->
++      let diagonal = if var .&. 6 == 0 then x else
++            ECancel (if var .&. 6 == 6 then XSlash else if testBit var 1 then ForwardSlash else BackSlash) x
++      in if testBit var 0 then EHorizontalStrike diagonal else diagonal
++    37 -> if var == 30 then single EBoxed else failure "partial or rounded box requires preview"
++    _ -> failure ("template " <> T.pack (show original) <> " variation " <> T.pack (show originalVar))
++
++limits :: Bool -> Exp -> Exp -> Exp -> Exp
++limits underOver base lo hi
++  | lo == EGrouped [] && hi == EGrouped [] = base
++  | lo == EGrouped [] = if underOver then EOver True base hi else ESuper base hi
++  | hi == EGrouped [] = if underOver then EUnder True base lo else ESub base lo
++  | underOver = EUnderover True base lo hi
++  | otherwise = ESubsup base lo hi
+diff --git a/src/Text/Pandoc/Readers/Docx/Math/WMF.hs b/src/Text/Pandoc/Readers/Docx/Math/WMF.hs
+new file mode 100644
+index 000000000..b103108fc
+--- /dev/null
++++ b/src/Text/Pandoc/Readers/Docx/Math/WMF.hs
+@@ -0,0 +1,95 @@
++{-# LANGUAGE OverloadedStrings #-}
++-- | Extract MathType data only from bounded META_ESCAPE/MFCOMMENT records.
++-- Supports the legacy MathType/0x5555 header and AppsMFCC v1 chunks.
++-- License: GNU GPL, version 2 or above.
++module Text.Pandoc.Readers.Docx.Math.WMF (readWMFMTEF) where
++
++import qualified Data.ByteString as B
++import qualified Data.ByteString.Char8 as C
++import Text.Pandoc.Readers.Docx.Math.Binary
++
++data Chunk = Chunk B.ByteString Int B.ByteString | Legacy B.ByteString | Barrier
++
++readWMFMTEF :: B.ByteString -> Either MathError (Maybe B.ByteString)
++readWMFMTEF bs = do
++  checked (B.length bs <= maxObjectBytes) "MATH_BUDGET" 0 "WMF exceeds 16 MiB"
++  magic <- word32At bs 0
++  let base = if magic == 0x9ac6cdd7 then 22 else 0
++  kind <- word16At bs base
++  hdr <- word16At bs (base + 2)
++  version <- word16At bs (base + 4)
++  size <- word32At bs (base + 6)
++  checked (kind `elem` [1,2] && hdr == 9 && version `elem` [0x100,0x300] &&
++           size >= 12 && size * 2 <= toInteger (B.length bs - base))
++    "MATH_WMF_INVALID" base "invalid WMF header"
++  chunks <- records bs (base + fromInteger (size * 2)) (base + 18) 0
++  payloads <- assemble chunks
++  case payloads of
++    [] -> Right Nothing
++    [x] -> Right (Just x)
++    _ -> Left (MathError "MATH_WMF_INVALID" 0 "multiple equation payloads in one WMF")
++
++records :: B.ByteString -> Int -> Int -> Int -> Either MathError [Chunk]
++records bs end pos count = do
++  checked (count < 100000 && pos <= end - 6) "MATH_WMF_INVALID" pos "missing EOF or too many records"
++  size <- word32At bs pos
++  kind <- word16At bs (pos + 4)
++  checked (size >= 3 && size * 2 <= toInteger (end - pos))
++    "MATH_WMF_INVALID" pos "record length outside WMF"
++  let next = pos + fromInteger (size * 2)
++  if kind == 0 then do
++    checked (size == 3 && next == end) "MATH_WMF_INVALID" pos "invalid WMF EOF"
++    pure []
++  else do
++    current <- if kind == 0x626 then do
++      esc <- word16At bs (pos + 6)
++      n <- word16At bs (pos + 8)
++      checked (size >= 5 && n <= next - pos - 10)
++        "MATH_WMF_INVALID" pos "escape data exceeds record"
++      if esc == 15 then bytesAt bs (pos + 10) n >>= parseComment pos else pure []
++      else pure []
++    rest <- records bs end next (count + 1)
++    pure (current ++ rest)
++
++parseComment :: Int -> B.ByteString -> Either MathError [Chunk]
++parseComment offset bs
++  | "MathTypeUU" `B.isPrefixOf` bs = do
++      n <- word16At bs 10
++      checked (n > 0 && n <= B.length bs - 12)
++        "MATH_WMF_INVALID" offset "invalid legacy MathType comment length"
++      x <- bytesAt bs 12 n
++      pure [Legacy x]
++  | "AppsMFCC" `B.isPrefixOf` bs = do
++      v <- word16At bs 8
++      total <- word32At bs 10
++      n <- word32At bs 14
++      checked (v == 1 && total > 0 && total <= toInteger maxObjectBytes && n > 0 && n <= total)
++        "MATH_WMF_INVALID" offset "invalid AppsMFCC lengths or version"
++      let suffix = B.drop 18 bs
++          (signature, after) = B.break (== 0) suffix
++          parts = C.split '/' signature
++          isMTEF = case parts of
++            org:"MTEF":_ -> org `elem` ["Design Science, Inc.","Design Science","Wiris","WIRIS"]
++            _ -> False
++      checked (not (B.null after) && B.length signature <= 1024 &&
++               n <= toInteger (B.length after - 1))
++        "MATH_WMF_INVALID" offset "truncated AppsMFCC signature or data"
++      if isMTEF then pure [Chunk signature (fromInteger total) (B.take (fromInteger n) (B.drop 1 after))]
++        else pure [Barrier]
++  | otherwise = pure []
++
++assemble :: [Chunk] -> Either MathError [B.ByteString]
++assemble [] = Right []
++assemble (Barrier:rest) = assemble rest
++assemble (Legacy x:rest) = (x :) <$> assemble rest
++assemble (Chunk sig total x:rest) = do
++  (payload, remaining) <- gather [x] (B.length x) rest
++  (payload :) <$> assemble remaining
++ where
++  gather chunks n rest
++    | n == total = Right (B.concat (reverse chunks), rest)
++    | n > total = Left (MathError "MATH_WMF_INVALID" 0 "AppsMFCC chunks exceed total length")
++    | otherwise = case rest of
++        Chunk nextSig nextTotal next:tailChunks | nextSig == sig && nextTotal == total ->
++          gather (next:chunks) (n + B.length next) tailChunks
++        _ -> Left (MathError "MATH_WMF_INVALID" 0 "missing or mismatched AppsMFCC continuation")
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index f3ebe805d..3b0d6ae69 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -87,6 +87,10 @@ import Data.Maybe
+ import System.FilePath
+ import Text.Pandoc.Readers.Docx.Util
+ import Text.Pandoc.Readers.Docx.Fields
++import Text.Pandoc.Readers.Docx.Math.Binary (MathError(..))
++import Text.Pandoc.Readers.Docx.Math.CFB (readEquationNative)
++import Text.Pandoc.Readers.Docx.Math.MTEF (Equation, readMTEF)
++import Text.Pandoc.Readers.Docx.Math.WMF (readWMFMTEF)
+ import Text.Pandoc.Shared (filteredFilesFromArchive, safeRead)
+ import qualified Text.Pandoc.UTF8 as UTF8
+ import Text.TeXMath (Exp)
+@@ -289,7 +293,7 @@ data Level = Level T.Text T.Text T.Text (Maybe Integer) (Maybe Integer)
+ data DocumentLocation = InDocument | InFootnote | InEndnote
+                       deriving (Eq,Show)
+ 
+-data Relationship = Relationship DocumentLocation RelId Target
++data Relationship = Relationship DocumentLocation RelId Target Bool
+                   deriving Show
+ 
+ data Notes = Notes NameSpaces
+@@ -460,6 +464,8 @@ data ParPart = PlainRun Run
+              | InternalHyperLink Anchor T.Text [ParPart]          -- tooltip
+              | ExternalHyperLink URL T.Text [ParPart]             -- tooltip
+              | Drawing FilePath T.Text T.Text B.ByteString Extent -- title, alt
++             | LegacyMath Bool FilePath T.Text T.Text B.ByteString
++                 (Maybe (FilePath, B.ByteString, Extent)) (Either MathError Equation)
+              | Chart                                              -- placeholder for now
+              | Diagram                                            -- placeholder for now
+              | PlainOMath [Exp]
+@@ -501,7 +507,8 @@ archiveToDocxWithWarnings archive = do
+       comments  = archiveToComments archive
+       numbering = archiveToNumbering archive
+       rels      = archiveToRelationships archive docXmlPath
+-      media     = filteredFilesFromArchive archive filePathIsMedia
++      media     = filteredFilesFromArchive archive (\fp -> filePathIsMedia fp ||
++                    "embeddings" `elem` splitDirectories (takeDirectory fp))
+       (styles, parstyles, tabstyles) = archiveToStyles archive
+       textWidth = archiveToTextWidth archive
+       rEnv = ReaderEnv { envNotes = notes
+@@ -661,11 +668,12 @@ relElemToRelationship relType element | qName (elName element) == "Relationship"
+     relId <- findAttr (QName "Id" Nothing Nothing) element
+     target <- findAttr (QName "Target" Nothing Nothing) element
+     -- target may be relative (media/image1.jpeg) or absolute (/word/media/image1.jpg)
+-    return $ Relationship relType relId target
++    let external = findAttr (QName "TargetMode" Nothing Nothing) element == Just "External"
++    return $ Relationship relType relId target external
+ relElemToRelationship _ _ = Nothing
+ 
+ extractTarget :: Element -> Maybe Target
+-extractTarget element = do (Relationship _ _ target) <- relElemToRelationship InDocument element
++extractTarget element = do (Relationship _ _ target _) <- relElemToRelationship InDocument element
+                            return target
+ 
+ filePathToRelationships :: Archive -> FilePath -> FilePath ->  [Relationship]
+@@ -1124,7 +1132,7 @@ lookupRelationship :: DocumentLocation -> RelId -> [Relationship] -> Maybe Targe
+ lookupRelationship docLocation relid rels =
+   lookup (docLocation, relid) pairs
+   where
+-    pairs = map (\(Relationship loc relid' target) -> ((loc, relid'), target)) rels
++    pairs = map (\(Relationship loc relid' target _) -> ((loc, relid'), target)) rels
+ 
+ openFldCharsToParParts :: [FldCharState] -> [ParPart]
+ openFldCharsToParParts [] = []
+@@ -1175,6 +1183,78 @@ getTitleAndAlt ns element =
+       alt = fromMaybe "" (mbDocPr >>= findAttrByName ns "" "descr")
+   in (title, alt)
+ 
++-- Relationship targets are resolved against the containing document part.
++-- Only ZIP members are read; OLE links and external files are never activated.
++expandLegacyId :: T.Text -> D (FilePath, B.ByteString)
++expandLegacyId rid = do
++  location <- asks envLocation
++  external <- asks (any (\(Relationship loc ident _ ext) -> loc == location && ident == rid && ext) . envRelationships)
++  when external $ throwError DocxError
++  target <- asks (lookupRelationship location rid . envRelationships)
++  docPath <- asks envDocXmlPath
++  let source = case location of
++        InFootnote -> "word/footnotes.xml"
++        InEndnote -> "word/endnotes.xml"
++        InDocument -> docPath
++  case target of
++    Just t | not (T.any (== ':') t), not (T.isInfixOf "\\" t) -> do
++      let targetPath = T.unpack t
++          fp = normalise $ if isAbsolute targetPath then dropWhile (== '/') targetPath
++            else takeDirectory source </> targetPath
++      when (".." `elem` splitDirectories fp) $ throwError DocxError
++      found <- asks (lookup fp . envMedia)
++      maybe (throwError DocxError) (pure . (,) fp) found
++    _ -> throwError DocxError
++
++legacyDrawing :: FilePath -> T.Text -> T.Text -> B.ByteString -> Extent -> D ParPart
++legacyDrawing fp title alt bs extent
++  | map toLowerAscii (takeExtension fp) == ".wmf" =
++      case readWMFMTEF (B.toStrict bs) of
++        Right (Just mtef) -> do
++          media <- asks envMedia
++          let source = if isJust (lookup fp media) then fp else "word/" ++ fp
++          pure $ LegacyMath False source "wmf" "" bs
++            (Just (source,bs,extent)) (readMTEF mtef)
++        -- A WMF without an identified equation remains an ordinary image.
++        _ -> pure $ Drawing fp title alt bs extent
++  | otherwise = pure $ Drawing fp title alt bs extent
++ where
++  toLowerAscii c | c >= 'A' && c <= 'Z' = chr (fromEnum c + 32)
++                | otherwise = c
++
++legacyObject :: NameSpaces -> Element -> Element -> D [ParPart]
++legacyObject ns run object = do
++  let ole = findElementByName ns "o" "OLEObject" object
++      prog = fromMaybe "" (ole >>= findAttrByName ns "" "ProgID")
++      rid = ole >>= findAttrByName ns "r" "id"
++      objectType = ole >>= findAttrByName ns "" "Type"
++      known = any (`T.isPrefixOf` T.toCaseFold prog) ["equation.","mathtype"]
++      previewId = findElementByName ns "v" "imagedata" object >>= findAttrByName ns "r" "id"
++      extent = elemToExtent object <|> elemToExtent run
++      missing = MathError "MATH_RELATIONSHIP_MISSING" 0 "embedded equation relationship or data missing"
++  preview <- case previewId of
++    Nothing -> pure Nothing
++    Just r -> ((\(fp,bs) -> Just (fp,bs,extent)) <$> expandLegacyId r)
++      `catchError` (\_ -> pure Nothing)
++  original <- case (objectType,rid) of
++    (Just "Link",_) -> pure Nothing
++    (_,Just r) -> (Just <$> expandLegacyId r) `catchError` (\_ -> pure Nothing)
++    _ -> pure Nothing
++  let result = case original of
++        Just (_,bs) -> readEquationNative (B.toStrict bs) >>= readMTEF
++        Nothing -> Left missing
++      recognized = known || case result of
++        Right _ -> True
++        Left err -> mathErrorCode err `notElem` ["MATH_NOT_EQUATION","MATH_CFB_INVALID","MATH_TRUNCATED","MATH_RELATIONSHIP_MISSING"]
++  if recognized then do
++    let (fp,bs) = fromMaybe (maybe "" T.unpack rid, B.empty) original
++        result' = if objectType == Just "Link"
++          then Left (MathError "MATH_EXTERNAL_OBJECT" 0 "linked OLE equations are not read") else result
++    pure [LegacyMath False fp "ole" prog bs preview result']
++  else case preview of
++    Just (fp,bs,ext) -> (:[]) <$> legacyDrawing fp "" "" bs ext
++    Nothing -> pure []
++
+ elemToParPart :: NameSpaces -> Element -> D [ParPart]
+ {-
+ The next one is a bit complicated. fldChar fields work by first
+@@ -1301,7 +1381,7 @@ elemToParPart' ns element
+                 (Just s, el) -> do
+                   (fp, bs) <- expandDrawingId s
+                   let extent = elemToExtent el <|> elemToExtent element
+-                  return $ Drawing fp title alt bs extent
++                  legacyDrawing fp title alt bs extent
+                 (Nothing, _) -> throwError WrongElem)
+             drawings
+ -- The two cases below are an attempt to deal with images in deprecated vml format.
+@@ -1313,15 +1393,12 @@ elemToParPart' ns element
+                   >>= findAttrByName ns "r" "id"
+     in
+      case drawing of
+-       Just s -> expandDrawingId s >>= (\(fp, bs) -> return [Drawing fp "" "" bs Nothing])
++       Just s -> expandDrawingId s >>= (\(fp, bs) -> (:[]) <$> legacyDrawing fp "" "" bs Nothing)
+        Nothing -> throwError WrongElem
+ elemToParPart' ns element
+   | isElem ns "w" "r" element
+   , Just objectElem <- findChildByName ns "w" "object" element
+-  , Just shapeElem <- findChildByName ns "v" "shape" objectElem
+-  , Just imagedataElem <- findChildByName ns "v" "imagedata" shapeElem
+-  , Just drawingId <- findAttrByName ns "r" "id" imagedataElem
+-  = expandDrawingId drawingId >>= (\(fp, bs) -> return [Drawing fp "" "" bs Nothing])
++  = legacyObject ns element objectElem
+ -- Diagram
+ elemToParPart' ns element
+   | isElem ns "w" "r" element
+diff --git a/src/Text/Pandoc/Readers/OOXML/Shared.hs b/src/Text/Pandoc/Readers/OOXML/Shared.hs
+index e1f347b53..171965ead 100644
+--- a/src/Text/Pandoc/Readers/OOXML/Shared.hs
++++ b/src/Text/Pandoc/Readers/OOXML/Shared.hs
+@@ -83,6 +83,7 @@ conventionalUri "r"   = Just "http://schemas.openxmlformats.org/officeDocument/2
+ conventionalUri "wp"  = Just "http://schemas.openxmlformats.org/drawingml/2006/wordprocessingDrawing"
+ conventionalUri "a"   = Just "http://schemas.openxmlformats.org/drawingml/2006/main"
+ conventionalUri "v"   = Just "urn:schemas-microsoft-com:vml"
++conventionalUri "o"   = Just "urn:schemas-microsoft-com:office:office"
+ conventionalUri _     = Nothing
+ 
+ lookupNs :: NameSpaces -> Text -> Maybe Text
+-- 
+2.39.5 (Apple Git-154)
+

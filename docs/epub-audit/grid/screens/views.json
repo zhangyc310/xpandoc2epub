@@ -1,0 +1,544 @@
+{
+  "before-Grid-js": {
+    "text": "Alpha\n\n\t\n\nBeta\n\n\n\n\nGamma\n\n\t\n\nDelta\n\n\n\n\nEcho",
+    "cells": [
+      {
+        "text": "Alpha",
+        "span": 1,
+        "fill": "rgb(204, 255, 221)",
+        "pad": [
+          "16px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(204, 209, 216)",
+          "6px double rgb(0, 0, 255)",
+          "1px solid rgb(119, 119, 119)",
+          "1px solid rgb(204, 209, 216)"
+        ],
+        "bounds": [
+          8.5,
+          18.328125,
+          72.734375,
+          82.921875,
+          45.796875,
+          68.1875
+        ]
+      },
+      {
+        "text": "Beta",
+        "span": 1,
+        "fill": "rgb(255, 221, 204)",
+        "pad": [
+          "16px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(204, 209, 216)",
+          "1px solid rgb(204, 209, 216)",
+          "1px solid rgb(119, 119, 119)",
+          "4px solid rgb(255, 0, 0)"
+        ],
+        "bounds": [
+          82.921875,
+          95.25,
+          149.65625,
+          157.34375,
+          45.796875,
+          68.1875
+        ]
+      },
+      {
+        "text": "Gamma",
+        "span": 2,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(119, 119, 119)",
+          "1px solid rgb(204, 209, 216)",
+          "1px solid rgb(204, 209, 216)",
+          "1px solid rgb(204, 209, 216)"
+        ],
+        "bounds": [
+          8.5,
+          18.328125,
+          75.234375,
+          82.921875,
+          94.78125,
+          117.171875
+        ]
+      },
+      {
+        "text": "Delta",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(119, 119, 119)",
+          "1px solid rgb(204, 209, 216)",
+          "1px solid rgb(119, 119, 119)",
+          "1px solid rgb(204, 209, 216)"
+        ],
+        "bounds": [
+          82.921875,
+          92.75,
+          149.65625,
+          157.34375,
+          94.78125,
+          117.171875
+        ]
+      },
+      {
+        "text": "Echo",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(119, 119, 119)",
+          "1px solid rgb(204, 209, 216)",
+          "1px solid rgb(204, 209, 216)",
+          "1px solid rgb(204, 209, 216)"
+        ],
+        "bounds": [
+          82.921875,
+          92.75,
+          149.65625,
+          157.34375,
+          143.765625,
+          166.15625
+        ]
+      }
+    ],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<table class=\"docx-fmt-5d9348bb\"><tbody><tr><td class=\"docx-fmt-25602196\"><p><span class=\"docx-fmt-bf33e18a\">Alpha</span></p></td><td class=\"docx-fmt-41a29ca7\"><p><span class=\"docx-fmt-bf33e18a\">Beta</span></p></td></tr><tr><td class=\"docx-fmt-59eb8542\" rowspan=\"2\"><p><span class=\"docx-fmt-bf33e18a\">Gamma</span></p></td><td class=\"docx-fmt-f69ead92\"><p><span class=\"docx-fmt-bf33e18a\">Delta</span></p></td></tr><tr><td class=\"docx-fmt-59eb8542\"><p><span class=\"docx-fmt-bf33e18a\">Echo</span></p></td></tr></tbody></table>\n</section>\n</body>"
+  },
+  "before-Grid-go": {
+    "text": "Grid\nAlpha\tBeta\nGamma\tDelta\nEcho",
+    "cells": [
+      {
+        "text": "Alpha",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(119, 119, 119)",
+          "6px double rgb(0, 0, 255)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          8,
+          17.328125,
+          58.25,
+          223.703125,
+          90.671875,
+          107.671875
+        ]
+      },
+      {
+        "text": "Beta",
+        "span": 1,
+        "fill": "rgb(255, 221, 204)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          223.703125,
+          236.03125,
+          268.953125,
+          382,
+          90.671875,
+          107.671875
+        ]
+      },
+      {
+        "text": "Gamma",
+        "span": 2,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "2px solid rgb(0, 136, 0)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          8,
+          17.328125,
+          74.234375,
+          223.703125,
+          114.0625,
+          131.0625
+        ]
+      },
+      {
+        "text": "Delta",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          223.703125,
+          233.03125,
+          270.390625,
+          382,
+          114.0625,
+          131.0625
+        ]
+      },
+      {
+        "text": "Echo",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          223.703125,
+          233.03125,
+          269.5,
+          382,
+          137.453125,
+          154.453125
+        ]
+      }
+    ],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"grid\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">Grid</h1>\n<table class=\"docx-table docx-s-cad980f4\">\n<thead>\n<tr>\n<th class=\"docx-s-ecf3b21d\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Alpha</span></th>\n<th class=\"docx-s-c4ba245b\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Beta</span></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td rowspan=\"2\" class=\"docx-s-d48cebb3\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Gamma</span></td>\n<td class=\"docx-s-aa07d8af\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Delta</span></td>\n</tr>\n<tr>\n<td class=\"docx-s-aa07d8af\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Echo</span></td>\n</tr>\n</tbody>\n</table>\n</section>\n</body>"
+  },
+  "before-header-textbox-chart-js": {
+    "text": "HeaderSecret\n\nBodyVisibleReg15",
+    "cells": [],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<p><span class=\"docx-fmt-2865c26c\">HeaderSecret</span></p>\n<p><span class=\"docx-fmt-2865c26c\">BodyVisibleReg15</span></p>\n</section>\n</body>"
+  },
+  "before-header-textbox-chart-go": {
+    "text": "header-textbox-chart\n\nHeaderSecret\n\nBodyVisibleReg15",
+    "cells": [],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"header-textbox-chart\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">header-textbox-chart</h1>\n<p><span class=\"docx-normalized-run docx-s-505d1db4\">HeaderSecret</span></p>\n<p><span class=\"docx-normalized-run docx-s-505d1db4\">BodyVisibleReg15</span></p>\n</section>\n</body>"
+  },
+  "before-namespace-prefix-w2-js": {
+    "text": "Hello\n𝑥",
+    "cells": [],
+    "math": [
+      "x"
+    ],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<p><span class=\"docx-fmt-63ea45e3\">Hello</span><span class=\"docx-math-inline\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mi>x</mi><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span></p>\n</section>\n</body>"
+  },
+  "before-namespace-prefix-w2-go": {
+    "text": "namespace-prefix-w2\n\nHello",
+    "cells": [],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"namespace-prefix-w2\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">namespace-prefix-w2</h1>\n<p><span class=\"docx-normalized-run docx-s-1095ce5b\">Hello</span></p>\n</section>\n</body>"
+  },
+  "after-Grid-js": {
+    "text": "Alpha\n\n\t\n\nBeta\n\n\n\n\nGamma\n\n\t\n\nDelta\n\n\n\n\nEcho",
+    "cells": [
+      {
+        "text": "Alpha",
+        "span": 1,
+        "fill": "rgb(204, 255, 221)",
+        "pad": [
+          "16px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "6px double rgb(0, 0, 255)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          8,
+          17.328125,
+          71.234375,
+          81.421875,
+          44.796875,
+          67.1875
+        ]
+      },
+      {
+        "text": "Beta",
+        "span": 1,
+        "fill": "rgb(255, 221, 204)",
+        "pad": [
+          "16px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "1px solid rgb(119, 119, 119)",
+          "6px double rgb(0, 0, 255)"
+        ],
+        "bounds": [
+          81.421875,
+          93.75,
+          147.65625,
+          154.84375,
+          44.796875,
+          67.1875
+        ]
+      },
+      {
+        "text": "Gamma",
+        "span": 2,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)",
+          "2px solid rgb(0, 136, 0)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          8,
+          17.328125,
+          74.234375,
+          81.421875,
+          93.78125,
+          116.171875
+        ]
+      },
+      {
+        "text": "Delta",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          81.421875,
+          90.75,
+          147.65625,
+          154.84375,
+          93.78125,
+          116.171875
+        ]
+      },
+      {
+        "text": "Echo",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          81.421875,
+          90.75,
+          147.65625,
+          154.84375,
+          142.765625,
+          165.15625
+        ]
+      }
+    ],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<table class=\"docx-fmt-5d9348bb\"><tbody><tr><td class=\"docx-fmt-28e65714\"><p><span class=\"docx-fmt-bf33e18a\">Alpha</span></p></td><td class=\"docx-fmt-fbdb6d08\"><p><span class=\"docx-fmt-bf33e18a\">Beta</span></p></td></tr><tr><td class=\"docx-fmt-4fb489aa\" rowspan=\"2\"><p><span class=\"docx-fmt-bf33e18a\">Gamma</span></p></td><td class=\"docx-fmt-8aa7dde9\"><p><span class=\"docx-fmt-bf33e18a\">Delta</span></p></td></tr><tr><td class=\"docx-fmt-f3322dc2\"><p><span class=\"docx-fmt-bf33e18a\">Echo</span></p></td></tr></tbody></table>\n</section>\n</body>"
+  },
+  "after-Grid-go": {
+    "text": "Grid\nAlpha\tBeta\nGamma\tDelta\nEcho",
+    "cells": [
+      {
+        "text": "Alpha",
+        "span": 1,
+        "fill": "rgb(204, 255, 221)",
+        "pad": [
+          "16px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "6px double rgb(0, 0, 255)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          8,
+          17.328125,
+          58.25,
+          223.703125,
+          105.671875,
+          122.671875
+        ]
+      },
+      {
+        "text": "Beta",
+        "span": 1,
+        "fill": "rgb(255, 221, 204)",
+        "pad": [
+          "16px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          223.703125,
+          236.03125,
+          268.953125,
+          382,
+          105.671875,
+          122.671875
+        ]
+      },
+      {
+        "text": "Gamma",
+        "span": 2,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "2px solid rgb(0, 136, 0)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          8,
+          17.328125,
+          74.234375,
+          223.703125,
+          129.0625,
+          146.0625
+        ]
+      },
+      {
+        "text": "Delta",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "1px solid rgb(119, 119, 119)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          223.703125,
+          233.03125,
+          270.390625,
+          382,
+          129.0625,
+          146.0625
+        ]
+      },
+      {
+        "text": "Echo",
+        "span": 1,
+        "fill": "rgba(0, 0, 0, 0)",
+        "pad": [
+          "0px",
+          "9.33333px"
+        ],
+        "borders": [
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)",
+          "0px none rgb(0, 0, 0)"
+        ],
+        "bounds": [
+          223.703125,
+          233.03125,
+          269.5,
+          382,
+          152.453125,
+          169.453125
+        ]
+      }
+    ],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"grid\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">Grid</h1>\n<table class=\"docx-table docx-s-cad980f4\">\n<thead>\n<tr>\n<th class=\"docx-s-02a99c47\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Alpha</span></th>\n<th class=\"docx-s-579f1497\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Beta</span></th>\n</tr>\n</thead>\n<tbody>\n<tr>\n<td rowspan=\"2\" class=\"docx-s-d48cebb3\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Gamma</span></td>\n<td class=\"docx-s-aa07d8af\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Delta</span></td>\n</tr>\n<tr>\n<td class=\"docx-s-60b045a2\"><span class=\"docx-normalized-run docx-s-4d2f0a2f\">Echo</span></td>\n</tr>\n</tbody>\n</table>\n</section>\n</body>"
+  },
+  "after-header-textbox-chart-js": {
+    "text": "BodyVisibleReg15",
+    "cells": [],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<p><span class=\"docx-fmt-2865c26c\">BodyVisibleReg15</span></p>\n</section>\n</body>"
+  },
+  "after-header-textbox-chart-go": {
+    "text": "header-textbox-chart\n\nBodyVisibleReg15",
+    "cells": [],
+    "math": [],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"header-textbox-chart\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">header-textbox-chart</h1>\n<p><span class=\"docx-normalized-run docx-s-505d1db4\">BodyVisibleReg15</span></p>\n</section>\n</body>"
+  },
+  "after-namespace-prefix-w2-js": {
+    "text": "Hello\n𝑥",
+    "cells": [],
+    "math": [
+      "x"
+    ],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\">\n<section>\n<p><span class=\"docx-fmt-63ea45e3\">Hello</span><span class=\"docx-math-inline\"><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mi>x</mi><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></span></p>\n</section>\n</body>"
+  },
+  "after-namespace-prefix-w2-go": {
+    "text": "namespace-prefix-w2\n\nHello\n𝑥",
+    "cells": [],
+    "math": [
+      "x"
+    ],
+    "html": "<body xmlns=\"http://www.w3.org/1999/xhtml\" xmlns:epub=\"http://www.idpf.org/2007/ops\" epub:type=\"bodymatter\">\n<section id=\"namespace-prefix-w2\" class=\"level1 unnumbered\">\n<h1 class=\"unnumbered\">namespace-prefix-w2</h1>\n<p><span class=\"docx-normalized-run docx-s-1095ce5b\">Hello</span><math xmlns=\"http://www.w3.org/1998/Math/MathML\" display=\"inline\"><semantics><mi>x</mi><annotation encoding=\"application/x-tex\">x</annotation></semantics></math></p>\n</section>\n</body>"
+  }
+}

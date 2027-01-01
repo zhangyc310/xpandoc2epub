@@ -1,0 +1,593 @@
+doc,source,property,text,mode,js,go,details
+C01-字符格式,p9/r2,alignment, ,space,ch001.xhtml#10@333-334:gap,ch001.xhtml#20@357-358:gap,1 / 1
+C01-字符格式,p10/r2,alignment, ,space,ch001.xhtml#11@344-345:gap,ch001.xhtml#22@370-371:gap,1 / 1
+C01-字符格式,p11/r2,alignment, ,space,ch001.xhtml#12@355-356:gap,ch001.xhtml#24@383-384:gap,1 / 1
+C01-字符格式,p12/r2,alignment, ,space,ch001.xhtml#13@366-367:gap,ch001.xhtml#26@396-397:gap,1 / 1
+C01-字符格式,p13/r2,alignment, ,space,ch001.xhtml#14@377-378:gap,ch001.xhtml#28@409-410:gap,1 / 1
+C01-字符格式,p14/r2,alignment, ,space,ch001.xhtml#15@388-389:gap,ch001.xhtml#30@422-423:gap,1 / 1
+C01-字符格式,p15/r2,alignment, ,space,ch001.xhtml#16@399-400:gap,ch001.xhtml#32@435-436:gap,1 / 1
+C01-字符格式,p16/r2,alignment, ,space,ch001.xhtml#17@410-411:gap,ch001.xhtml#34@448-449:gap,1 / 1
+C01-字符格式,p17/r2,alignment, ,space,ch001.xhtml#18@421-422:gap,ch001.xhtml#36@461-462:gap,1 / 1
+C01-字符格式,p18/r2,alignment, ,space,ch001.xhtml#19@432-433:gap,ch001.xhtml#38@474-475:gap,1 / 1
+C01-字符格式,p19/r2,alignment, ,space,ch001.xhtml#20@443-444:gap,ch001.xhtml#40@487-488:gap,1 / 1
+C01-字符格式,p20/r2,alignment, ,space,ch001.xhtml#21@454-455:gap,ch001.xhtml#42@500-501:gap,1 / 1
+C01-字符格式,p21/r2,alignment, ,space,ch001.xhtml#22@465-466:gap,ch001.xhtml#44@513-514:gap,1 / 1
+C01-字符格式,p22/r2,alignment, ,space,ch001.xhtml#23@476-477:gap,ch001.xhtml#46@526-527:gap,1 / 1
+C01-字符格式,p23/r2,alignment, ,space,ch001.xhtml#24@487-488:gap,ch001.xhtml#48@539-540:gap,1 / 1
+C01-字符格式,p24/r2,alignment, ,space,ch001.xhtml#25@498-499:gap,ch001.xhtml#50@552-553:gap,1 / 1
+C01-字符格式,p84/r2,alignment, ,space,ch001.xhtml#85@2278-2279:gap,ch001.xhtml#170@2433-2434:gap,1 / 1
+C01-字符格式,p85/r2,alignment, ,space,ch001.xhtml#86@2332-2333:gap,ch001.xhtml#172@2489-2490:gap,1 / 1
+C02-段落,p61/r2,alignment,1,text,ch001.xhtml#62@1970-1971:block,ch001.xhtml#124@2093-2094:block,
+C02-段落,p62/r2,alignment,12,text,ch001.xhtml#63@1978-1980:block,ch001.xhtml#126@2263-2265:bidirectional,
+C02-段落,p63/r3,alignment,23,text,ch001.xhtml#64@1987-1989:block,ch001.xhtml#128@2434-2436:bidirectional,
+C02-段落,p64/r2,alignment,34,text,ch001.xhtml#65@1996-1998:block,ch001.xhtml#130@2605-2607:bidirectional,
+C02-段落,p92/r1,alignment,填充行,text,ch001.xhtml#93@2507-2510:ordered-block,ch001.xhtml#192@3182-3185:ordered-block,
+C02-段落,p92/r2,alignment, 09,text,ch001.xhtml#93@2511-2513:ordered-block,ch001.xhtml#192@3186-3188:ordered-block,
+C02-段落,p93/r1,alignment,填充行,text,ch001.xhtml#94@2514-2517:ordered-block,ch001.xhtml#194@3191-3194:ordered-block,
+C02-段落,p93/r2,alignment, 10,text,ch001.xhtml#94@2518-2520:ordered-block,ch001.xhtml#194@3195-3197:ordered-block,
+C02-段落,p94/r1,alignment,填充行,text,ch001.xhtml#95@2521-2524:ordered-block,ch001.xhtml#196@3200-3203:ordered-block,
+C02-段落,p94/r2,alignment, 11,text,ch001.xhtml#95@2525-2527:ordered-block,ch001.xhtml#196@3204-3206:ordered-block,
+C02-段落,p95/r1,alignment,填充行,text,ch001.xhtml#96@2528-2531:ordered-block,ch001.xhtml#198@3209-3212:ordered-block,
+C02-段落,p95/r2,alignment, 12,text,ch001.xhtml#96@2532-2534:ordered-block,ch001.xhtml#198@3213-3215:ordered-block,
+C02-段落,p96/r1,alignment,填充行,text,ch001.xhtml#97@2535-2538:ordered-block,ch001.xhtml#200@3218-3221:ordered-block,
+C02-段落,p96/r2,alignment, 13,text,ch001.xhtml#97@2539-2541:ordered-block,ch001.xhtml#200@3222-3224:ordered-block,
+C02-段落,p97/r1,alignment,填充行,text,ch001.xhtml#98@2542-2545:ordered-block,ch001.xhtml#202@3227-3230:ordered-block,
+C02-段落,p97/r2,alignment, 14,text,ch001.xhtml#98@2546-2548:ordered-block,ch001.xhtml#202@3231-3233:ordered-block,
+C02-段落,p98/r1,alignment,填充行,text,ch001.xhtml#99@2549-2552:ordered-block,ch001.xhtml#204@3236-3239:ordered-block,
+C02-段落,p98/r2,alignment, 15,text,ch001.xhtml#99@2553-2555:ordered-block,ch001.xhtml#204@3240-3242:ordered-block,
+C02-段落,p99/r1,alignment,填充行,text,ch001.xhtml#100@2556-2559:ordered-block,ch001.xhtml#206@3245-3248:ordered-block,
+C02-段落,p99/r2,alignment, 16,text,ch001.xhtml#100@2560-2562:ordered-block,ch001.xhtml#206@3249-3251:ordered-block,
+C02-段落,p100/r1,alignment,填充行,text,ch001.xhtml#101@2563-2566:ordered-block,ch001.xhtml#208@3254-3257:ordered-block,
+C02-段落,p100/r2,alignment, 17,text,ch001.xhtml#101@2567-2569:ordered-block,ch001.xhtml#208@3258-3260:ordered-block,
+C02-段落,p101/r1,alignment,填充行,text,ch001.xhtml#102@2570-2573:ordered-block,ch001.xhtml#210@3263-3266:ordered-block,
+C02-段落,p101/r2,alignment, 18,text,ch001.xhtml#102@2574-2576:ordered-block,ch001.xhtml#210@3267-3269:ordered-block,
+C02-段落,p102/r1,alignment,填充行,text,ch001.xhtml#103@2577-2580:ordered-block,ch001.xhtml#212@3272-3275:ordered-block,
+C02-段落,p102/r2,alignment, 19,text,ch001.xhtml#103@2581-2583:ordered-block,ch001.xhtml#212@3276-3278:ordered-block,
+C02-段落,p103/r1,alignment,填充行,text,ch001.xhtml#104@2584-2587:ordered-block,ch001.xhtml#214@3281-3284:ordered-block,
+C02-段落,p103/r2,alignment, 20,text,ch001.xhtml#104@2588-2590:ordered-block,ch001.xhtml#214@3285-3287:ordered-block,
+C02-段落,p104/r1,alignment,填充行,text,ch001.xhtml#105@2591-2594:ordered-block,ch001.xhtml#216@3290-3293:ordered-block,
+C02-段落,p104/r2,alignment, 21,text,ch001.xhtml#105@2595-2597:ordered-block,ch001.xhtml#216@3294-3296:ordered-block,
+C02-段落,p105/r1,alignment,填充行,text,ch001.xhtml#106@2598-2601:ordered-block,ch001.xhtml#218@3299-3302:ordered-block,
+C02-段落,p105/r2,alignment, 22,text,ch001.xhtml#106@2602-2604:ordered-block,ch001.xhtml#218@3303-3305:ordered-block,
+C02-段落,p106/r1,alignment,填充行,text,ch001.xhtml#107@2605-2608:ordered-block,ch001.xhtml#220@3308-3311:ordered-block,
+C02-段落,p106/r2,alignment, 23,text,ch001.xhtml#107@2609-2611:ordered-block,ch001.xhtml#220@3312-3314:ordered-block,
+C02-段落,p107/r1,alignment,填充行,text,ch001.xhtml#108@2612-2615:ordered-block,ch001.xhtml#222@3317-3320:ordered-block,
+C02-段落,p107/r2,alignment, 24,text,ch001.xhtml#108@2616-2618:ordered-block,ch001.xhtml#222@3321-3323:ordered-block,
+C02-段落,p108/r1,alignment,填充行,text,ch001.xhtml#109@2619-2622:ordered-block,ch001.xhtml#224@3326-3329:ordered-block,
+C02-段落,p108/r2,alignment, 25,text,ch001.xhtml#109@2623-2625:ordered-block,ch001.xhtml#224@3330-3332:ordered-block,
+C02-段落,p109/r1,alignment,填充行,text,ch001.xhtml#110@2626-2629:ordered-block,ch001.xhtml#226@3335-3338:ordered-block,
+C02-段落,p109/r2,alignment, 26,text,ch001.xhtml#110@2630-2632:ordered-block,ch001.xhtml#226@3339-3341:ordered-block,
+C02-段落,p110/r1,alignment,填充行,text,ch001.xhtml#111@2633-2636:ordered-block,ch001.xhtml#228@3344-3347:ordered-block,
+C02-段落,p110/r2,alignment, 27,text,ch001.xhtml#111@2637-2639:ordered-block,ch001.xhtml#228@3348-3350:ordered-block,
+C02-段落,p111/r1,alignment,填充行,text,ch001.xhtml#112@2640-2643:ordered-block,ch001.xhtml#230@3353-3356:ordered-block,
+C02-段落,p111/r2,alignment, 28,text,ch001.xhtml#112@2644-2646:ordered-block,ch001.xhtml#230@3357-3359:ordered-block,
+C02-段落,p112/r1,alignment,填充行,text,ch001.xhtml#113@2647-2650:ordered-block,ch001.xhtml#232@3362-3365:ordered-block,
+C02-段落,p112/r2,alignment, 29,text,ch001.xhtml#113@2651-2653:ordered-block,ch001.xhtml#232@3366-3368:ordered-block,
+C02-段落,p113/r1,alignment,填充行,text,ch001.xhtml#114@2654-2657:ordered-block,ch001.xhtml#234@3371-3374:ordered-block,
+C02-段落,p113/r2,alignment, 30,text,ch001.xhtml#114@2658-2660:ordered-block,ch001.xhtml#234@3375-3377:ordered-block,
+C02-段落,p114/r1,alignment,填充行,text,ch001.xhtml#115@2661-2664:ordered-block,ch001.xhtml#236@3380-3383:ordered-block,
+C02-段落,p114/r2,alignment, 31,text,ch001.xhtml#115@2665-2667:ordered-block,ch001.xhtml#236@3384-3386:ordered-block,
+C02-段落,p115/r1,alignment,填充行,text,ch001.xhtml#116@2668-2671:ordered-block,ch001.xhtml#238@3389-3392:ordered-block,
+C02-段落,p115/r2,alignment, 32,text,ch001.xhtml#116@2672-2674:ordered-block,ch001.xhtml#238@3393-3395:ordered-block,
+C02-段落,p116/r1,alignment,填充行,text,ch001.xhtml#117@2675-2678:ordered-block,ch001.xhtml#240@3398-3401:ordered-block,
+C02-段落,p116/r2,alignment, 33,text,ch001.xhtml#117@2679-2681:ordered-block,ch001.xhtml#240@3402-3404:ordered-block,
+C02-段落,p117/r1,alignment,填充行,text,ch001.xhtml#118@2682-2685:ordered-block,ch001.xhtml#242@3407-3410:ordered-block,
+C02-段落,p117/r2,alignment, 34,text,ch001.xhtml#118@2686-2688:ordered-block,ch001.xhtml#242@3411-3413:ordered-block,
+C02-段落,p118/r1,alignment,填充行,text,ch001.xhtml#119@2689-2692:ordered-block,ch001.xhtml#244@3416-3419:ordered-block,
+C02-段落,p118/r2,alignment, 35,text,ch001.xhtml#119@2693-2695:ordered-block,ch001.xhtml#244@3420-3422:ordered-block,
+C02-段落,p119/r1,alignment,填充行,text,ch001.xhtml#120@2696-2699:ordered-block,ch001.xhtml#246@3425-3428:ordered-block,
+C02-段落,p119/r2,alignment, 36,text,ch001.xhtml#120@2700-2702:ordered-block,ch001.xhtml#246@3429-3431:ordered-block,
+C02-段落,p120/r1,alignment,填充行,text,ch001.xhtml#121@2703-2706:ordered-block,ch001.xhtml#248@3434-3437:ordered-block,
+C02-段落,p120/r2,alignment, 37,text,ch001.xhtml#121@2707-2709:ordered-block,ch001.xhtml#248@3438-3440:ordered-block,
+C02-段落,p134/r1,alignment,填充行,text,ch001.xhtml#135@2848-2851:ordered-block,ch001.xhtml#276@3609-3612:ordered-block,
+C02-段落,p134/r2,alignment, 10,text,ch001.xhtml#135@2852-2854:ordered-block,ch001.xhtml#276@3613-3615:ordered-block,
+C02-段落,p135/r1,alignment,填充行,text,ch001.xhtml#136@2855-2858:ordered-block,ch001.xhtml#278@3618-3621:ordered-block,
+C02-段落,p135/r2,alignment, 11,text,ch001.xhtml#136@2859-2861:ordered-block,ch001.xhtml#278@3622-3624:ordered-block,
+C02-段落,p136/r1,alignment,填充行,text,ch001.xhtml#137@2862-2865:ordered-block,ch001.xhtml#280@3627-3630:ordered-block,
+C02-段落,p136/r2,alignment, 12,text,ch001.xhtml#137@2866-2868:ordered-block,ch001.xhtml#280@3631-3633:ordered-block,
+C02-段落,p137/r1,alignment,填充行,text,ch001.xhtml#138@2869-2872:ordered-block,ch001.xhtml#282@3636-3639:ordered-block,
+C02-段落,p137/r2,alignment, 13,text,ch001.xhtml#138@2873-2875:ordered-block,ch001.xhtml#282@3640-3642:ordered-block,
+C02-段落,p138/r1,alignment,填充行,text,ch001.xhtml#139@2876-2879:ordered-block,ch001.xhtml#284@3645-3648:ordered-block,
+C02-段落,p138/r2,alignment, 14,text,ch001.xhtml#139@2880-2882:ordered-block,ch001.xhtml#284@3649-3651:ordered-block,
+C02-段落,p139/r1,alignment,填充行,text,ch001.xhtml#140@2883-2886:ordered-block,ch001.xhtml#286@3654-3657:ordered-block,
+C02-段落,p139/r2,alignment, 15,text,ch001.xhtml#140@2887-2889:ordered-block,ch001.xhtml#286@3658-3660:ordered-block,
+C02-段落,p140/r1,alignment,填充行,text,ch001.xhtml#141@2890-2893:ordered-block,ch001.xhtml#288@3663-3666:ordered-block,
+C02-段落,p140/r2,alignment, 16,text,ch001.xhtml#141@2894-2896:ordered-block,ch001.xhtml#288@3667-3669:ordered-block,
+C02-段落,p141/r1,alignment,填充行,text,ch001.xhtml#142@2897-2900:ordered-block,ch001.xhtml#290@3672-3675:ordered-block,
+C02-段落,p141/r2,alignment, 17,text,ch001.xhtml#142@2901-2903:ordered-block,ch001.xhtml#290@3676-3678:ordered-block,
+C02-段落,p142/r1,alignment,填充行,text,ch001.xhtml#143@2904-2907:ordered-block,ch001.xhtml#292@3681-3684:ordered-block,
+C02-段落,p142/r2,alignment, 18,text,ch001.xhtml#143@2908-2910:ordered-block,ch001.xhtml#292@3685-3687:ordered-block,
+C02-段落,p143/r1,alignment,填充行,text,ch001.xhtml#144@2911-2914:ordered-block,ch001.xhtml#294@3690-3693:ordered-block,
+C02-段落,p143/r2,alignment, 19,text,ch001.xhtml#144@2915-2917:ordered-block,ch001.xhtml#294@3694-3696:ordered-block,
+C02-段落,p144/r1,alignment,填充行,text,ch001.xhtml#145@2918-2921:ordered-block,ch001.xhtml#296@3699-3702:ordered-block,
+C02-段落,p144/r2,alignment, 20,text,ch001.xhtml#145@2922-2924:ordered-block,ch001.xhtml#296@3703-3705:ordered-block,
+C02-段落,p145/r1,alignment,填充行,text,ch001.xhtml#146@2925-2928:ordered-block,ch001.xhtml#298@3708-3711:ordered-block,
+C02-段落,p145/r2,alignment, 21,text,ch001.xhtml#146@2929-2931:ordered-block,ch001.xhtml#298@3712-3714:ordered-block,
+C02-段落,p146/r1,alignment,填充行,text,ch001.xhtml#147@2932-2935:ordered-block,ch001.xhtml#300@3717-3720:ordered-block,
+C02-段落,p146/r2,alignment, 22,text,ch001.xhtml#147@2936-2938:ordered-block,ch001.xhtml#300@3721-3723:ordered-block,
+C02-段落,p147/r1,alignment,填充行,text,ch001.xhtml#148@2939-2942:ordered-block,ch001.xhtml#302@3726-3729:ordered-block,
+C02-段落,p147/r2,alignment, 23,text,ch001.xhtml#148@2943-2945:ordered-block,ch001.xhtml#302@3730-3732:ordered-block,
+C02-段落,p148/r1,alignment,填充行,text,ch001.xhtml#149@2946-2949:ordered-block,ch001.xhtml#304@3735-3738:ordered-block,
+C02-段落,p148/r2,alignment, 24,text,ch001.xhtml#149@2950-2952:ordered-block,ch001.xhtml#304@3739-3741:ordered-block,
+C02-段落,p149/r1,alignment,填充行,text,ch001.xhtml#150@2953-2956:ordered-block,ch001.xhtml#306@3744-3747:ordered-block,
+C02-段落,p149/r2,alignment, 25,text,ch001.xhtml#150@2957-2959:ordered-block,ch001.xhtml#306@3748-3750:ordered-block,
+C02-段落,p150/r1,alignment,填充行,text,ch001.xhtml#151@2960-2963:ordered-block,ch001.xhtml#308@3753-3756:ordered-block,
+C02-段落,p150/r2,alignment, 26,text,ch001.xhtml#151@2964-2966:ordered-block,ch001.xhtml#308@3757-3759:ordered-block,
+C02-段落,p151/r1,alignment,填充行,text,ch001.xhtml#152@2967-2970:ordered-block,ch001.xhtml#310@3762-3765:ordered-block,
+C02-段落,p151/r2,alignment, 27,text,ch001.xhtml#152@2971-2973:ordered-block,ch001.xhtml#310@3766-3768:ordered-block,
+C02-段落,p152/r1,alignment,填充行,text,ch001.xhtml#153@2974-2977:ordered-block,ch001.xhtml#312@3771-3774:ordered-block,
+C02-段落,p152/r2,alignment, 28,text,ch001.xhtml#153@2978-2980:ordered-block,ch001.xhtml#312@3775-3777:ordered-block,
+C02-段落,p153/r1,alignment,填充行,text,ch001.xhtml#154@2981-2984:ordered-block,ch001.xhtml#314@3780-3783:ordered-block,
+C02-段落,p153/r2,alignment, 29,text,ch001.xhtml#154@2985-2987:ordered-block,ch001.xhtml#314@3784-3786:ordered-block,
+C02-段落,p154/r1,alignment,填充行,text,ch001.xhtml#155@2988-2991:ordered-block,ch001.xhtml#316@3789-3792:ordered-block,
+C02-段落,p154/r2,alignment, 30,text,ch001.xhtml#155@2992-2994:ordered-block,ch001.xhtml#316@3793-3795:ordered-block,
+C02-段落,p155/r1,alignment,填充行,text,ch001.xhtml#156@2995-2998:ordered-block,ch001.xhtml#318@3798-3801:ordered-block,
+C02-段落,p155/r2,alignment, 31,text,ch001.xhtml#156@2999-3001:ordered-block,ch001.xhtml#318@3802-3804:ordered-block,
+C02-段落,p156/r1,alignment,填充行,text,ch001.xhtml#157@3002-3005:ordered-block,ch001.xhtml#320@3807-3810:ordered-block,
+C02-段落,p156/r2,alignment, 32,text,ch001.xhtml#157@3006-3008:ordered-block,ch001.xhtml#320@3811-3813:ordered-block,
+C02-段落,p157/r1,alignment,填充行,text,ch001.xhtml#158@3009-3012:ordered-block,ch001.xhtml#322@3816-3819:ordered-block,
+C02-段落,p157/r2,alignment, 33,text,ch001.xhtml#158@3013-3015:ordered-block,ch001.xhtml#322@3820-3822:ordered-block,
+C02-段落,p158/r1,alignment,填充行,text,ch001.xhtml#159@3016-3019:ordered-block,ch001.xhtml#324@3825-3828:ordered-block,
+C02-段落,p158/r2,alignment, 34,text,ch001.xhtml#159@3020-3022:ordered-block,ch001.xhtml#324@3829-3831:ordered-block,
+C02-段落,p159/r1,alignment,填充行,text,ch001.xhtml#160@3023-3026:ordered-block,ch001.xhtml#326@3834-3837:ordered-block,
+C02-段落,p159/r2,alignment, 35,text,ch001.xhtml#160@3027-3029:ordered-block,ch001.xhtml#326@3838-3840:ordered-block,
+C02-段落,p160/r1,alignment,填充行,text,ch001.xhtml#161@3030-3033:ordered-block,ch001.xhtml#328@3843-3846:ordered-block,
+C02-段落,p160/r2,alignment, 36,text,ch001.xhtml#161@3034-3036:ordered-block,ch001.xhtml#328@3847-3849:ordered-block,
+C02-段落,p161/r1,alignment,填充行,text,ch001.xhtml#162@3037-3040:ordered-block,ch001.xhtml#330@3852-3855:ordered-block,
+C02-段落,p161/r2,alignment, 37,text,ch001.xhtml#162@3041-3043:ordered-block,ch001.xhtml#330@3856-3858:ordered-block,
+C02-段落,p176/r1,alignment,填充行,text,ch001.xhtml#177@3162-3165:ordered-block,ch001.xhtml#360@4007-4010:ordered-block,
+C02-段落,p176/r2,alignment, 09,text,ch001.xhtml#177@3166-3168:ordered-block,ch001.xhtml#360@4011-4013:ordered-block,
+C02-段落,p177/r1,alignment,填充行,text,ch001.xhtml#178@3169-3172:ordered-block,ch001.xhtml#362@4016-4019:ordered-block,
+C02-段落,p177/r2,alignment, 10,text,ch001.xhtml#178@3173-3175:ordered-block,ch001.xhtml#362@4020-4022:ordered-block,
+C02-段落,p178/r1,alignment,填充行,text,ch001.xhtml#179@3176-3179:ordered-block,ch001.xhtml#364@4025-4028:ordered-block,
+C02-段落,p178/r2,alignment, 11,text,ch001.xhtml#179@3180-3182:ordered-block,ch001.xhtml#364@4029-4031:ordered-block,
+C02-段落,p179/r1,alignment,填充行,text,ch001.xhtml#180@3183-3186:ordered-block,ch001.xhtml#366@4034-4037:ordered-block,
+C02-段落,p179/r2,alignment, 12,text,ch001.xhtml#180@3187-3189:ordered-block,ch001.xhtml#366@4038-4040:ordered-block,
+C02-段落,p180/r1,alignment,填充行,text,ch001.xhtml#181@3190-3193:ordered-block,ch001.xhtml#368@4043-4046:ordered-block,
+C02-段落,p180/r2,alignment, 13,text,ch001.xhtml#181@3194-3196:ordered-block,ch001.xhtml#368@4047-4049:ordered-block,
+C02-段落,p181/r1,alignment,填充行,text,ch001.xhtml#182@3197-3200:ordered-block,ch001.xhtml#370@4052-4055:ordered-block,
+C02-段落,p181/r2,alignment, 14,text,ch001.xhtml#182@3201-3203:ordered-block,ch001.xhtml#370@4056-4058:ordered-block,
+C02-段落,p182/r1,alignment,填充行,text,ch001.xhtml#183@3204-3207:ordered-block,ch001.xhtml#372@4061-4064:ordered-block,
+C02-段落,p182/r2,alignment, 15,text,ch001.xhtml#183@3208-3210:ordered-block,ch001.xhtml#372@4065-4067:ordered-block,
+C02-段落,p183/r1,alignment,填充行,text,ch001.xhtml#184@3211-3214:ordered-block,ch001.xhtml#374@4070-4073:ordered-block,
+C02-段落,p183/r2,alignment, 16,text,ch001.xhtml#184@3215-3217:ordered-block,ch001.xhtml#374@4074-4076:ordered-block,
+C02-段落,p184/r1,alignment,填充行,text,ch001.xhtml#185@3218-3221:ordered-block,ch001.xhtml#376@4079-4082:ordered-block,
+C02-段落,p184/r2,alignment, 17,text,ch001.xhtml#185@3222-3224:ordered-block,ch001.xhtml#376@4083-4085:ordered-block,
+C02-段落,p185/r1,alignment,填充行,text,ch001.xhtml#186@3225-3228:ordered-block,ch001.xhtml#378@4088-4091:ordered-block,
+C02-段落,p185/r2,alignment, 18,text,ch001.xhtml#186@3229-3231:ordered-block,ch001.xhtml#378@4092-4094:ordered-block,
+C02-段落,p186/r1,alignment,填充行,text,ch001.xhtml#187@3232-3235:ordered-block,ch001.xhtml#380@4097-4100:ordered-block,
+C02-段落,p186/r2,alignment, 19,text,ch001.xhtml#187@3236-3238:ordered-block,ch001.xhtml#380@4101-4103:ordered-block,
+C02-段落,p187/r1,alignment,填充行,text,ch001.xhtml#188@3239-3242:ordered-block,ch001.xhtml#382@4106-4109:ordered-block,
+C02-段落,p187/r2,alignment, 20,text,ch001.xhtml#188@3243-3245:ordered-block,ch001.xhtml#382@4110-4112:ordered-block,
+C02-段落,p188/r1,alignment,填充行,text,ch001.xhtml#189@3246-3249:ordered-block,ch001.xhtml#384@4115-4118:ordered-block,
+C02-段落,p188/r2,alignment, 21,text,ch001.xhtml#189@3250-3252:ordered-block,ch001.xhtml#384@4119-4121:ordered-block,
+C02-段落,p189/r1,alignment,填充行,text,ch001.xhtml#190@3253-3256:ordered-block,ch001.xhtml#386@4124-4127:ordered-block,
+C02-段落,p189/r2,alignment, 22,text,ch001.xhtml#190@3257-3259:ordered-block,ch001.xhtml#386@4128-4130:ordered-block,
+C02-段落,p190/r1,alignment,填充行,text,ch001.xhtml#191@3260-3263:ordered-block,ch001.xhtml#388@4133-4136:ordered-block,
+C02-段落,p190/r2,alignment, 23,text,ch001.xhtml#191@3264-3266:ordered-block,ch001.xhtml#388@4137-4139:ordered-block,
+C02-段落,p191/r1,alignment,填充行,text,ch001.xhtml#192@3267-3270:ordered-block,ch001.xhtml#390@4142-4145:ordered-block,
+C02-段落,p191/r2,alignment, 24,text,ch001.xhtml#192@3271-3273:ordered-block,ch001.xhtml#390@4146-4148:ordered-block,
+C02-段落,p192/r1,alignment,填充行,text,ch001.xhtml#193@3274-3277:ordered-block,ch001.xhtml#392@4151-4154:ordered-block,
+C02-段落,p192/r2,alignment, 25,text,ch001.xhtml#193@3278-3280:ordered-block,ch001.xhtml#392@4155-4157:ordered-block,
+C02-段落,p193/r1,alignment,填充行,text,ch001.xhtml#194@3281-3284:ordered-block,ch001.xhtml#394@4160-4163:ordered-block,
+C02-段落,p193/r2,alignment, 26,text,ch001.xhtml#194@3285-3287:ordered-block,ch001.xhtml#394@4164-4166:ordered-block,
+C02-段落,p194/r1,alignment,填充行,text,ch001.xhtml#195@3288-3291:ordered-block,ch001.xhtml#396@4169-4172:ordered-block,
+C02-段落,p194/r2,alignment, 27,text,ch001.xhtml#195@3292-3294:ordered-block,ch001.xhtml#396@4173-4175:ordered-block,
+C02-段落,p195/r1,alignment,填充行,text,ch001.xhtml#196@3295-3298:ordered-block,ch001.xhtml#398@4178-4181:ordered-block,
+C02-段落,p195/r2,alignment, 28,text,ch001.xhtml#196@3299-3301:ordered-block,ch001.xhtml#398@4182-4184:ordered-block,
+C02-段落,p196/r1,alignment,填充行,text,ch001.xhtml#197@3302-3305:ordered-block,ch001.xhtml#400@4187-4190:ordered-block,
+C02-段落,p196/r2,alignment, 29,text,ch001.xhtml#197@3306-3308:ordered-block,ch001.xhtml#400@4191-4193:ordered-block,
+C02-段落,p197/r1,alignment,填充行,text,ch001.xhtml#198@3309-3312:ordered-block,ch001.xhtml#402@4196-4199:ordered-block,
+C02-段落,p197/r2,alignment, 30,text,ch001.xhtml#198@3313-3315:ordered-block,ch001.xhtml#402@4200-4202:ordered-block,
+C02-段落,p198/r1,alignment,填充行,text,ch001.xhtml#199@3316-3319:ordered-block,ch001.xhtml#404@4205-4208:ordered-block,
+C02-段落,p198/r2,alignment, 31,text,ch001.xhtml#199@3320-3322:ordered-block,ch001.xhtml#404@4209-4211:ordered-block,
+C02-段落,p199/r1,alignment,填充行,text,ch001.xhtml#200@3323-3326:ordered-block,ch001.xhtml#406@4214-4217:ordered-block,
+C02-段落,p199/r2,alignment, 32,text,ch001.xhtml#200@3327-3329:ordered-block,ch001.xhtml#406@4218-4220:ordered-block,
+C02-段落,p200/r1,alignment,填充行,text,ch001.xhtml#201@3330-3333:ordered-block,ch001.xhtml#408@4223-4226:ordered-block,
+C02-段落,p200/r2,alignment, 33,text,ch001.xhtml#201@3334-3336:ordered-block,ch001.xhtml#408@4227-4229:ordered-block,
+C02-段落,p201/r1,alignment,填充行,text,ch001.xhtml#202@3337-3340:ordered-block,ch001.xhtml#410@4232-4235:ordered-block,
+C02-段落,p201/r2,alignment, 34,text,ch001.xhtml#202@3341-3343:ordered-block,ch001.xhtml#410@4236-4238:ordered-block,
+C02-段落,p202/r1,alignment,填充行,text,ch001.xhtml#203@3344-3347:ordered-block,ch001.xhtml#412@4241-4244:ordered-block,
+C02-段落,p202/r2,alignment, 35,text,ch001.xhtml#203@3348-3350:ordered-block,ch001.xhtml#412@4245-4247:ordered-block,
+C02-段落,p203/r1,alignment,填充行,text,ch001.xhtml#204@3351-3354:ordered-block,ch001.xhtml#414@4250-4253:ordered-block,
+C02-段落,p203/r2,alignment, 36,text,ch001.xhtml#204@3355-3357:ordered-block,ch001.xhtml#414@4254-4256:ordered-block,
+C04-编号与列表,p3/r2,alignment, ,space,ch001.xhtml#4@54-55:gap,ch001.xhtml#11@70-71:gap,1 / 1
+C04-编号与列表,p3/r3,alignment,总述,text,ch001.xhtml#4@55-57:paragraph,ch001.xhtml#11@71-73:paragraph,
+C04-编号与列表,p5/r1,alignment,术语,text,ch001.xhtml#6@71-73:paragraph,ch001.xhtml#21@97-99:paragraph,
+C04-编号与列表,p8/r2,alignment, ,space,ch001.xhtml#9@95-96:gap,ch001.xhtml#30@135-136:gap,1 / 1
+C04-编号与列表,p8/r3,alignment,要求,text,ch001.xhtml#9@96-98:paragraph,ch001.xhtml#30@136-138:paragraph,
+C04-编号与列表,p10/r1,alignment,性能,text,ch001.xhtml#11@112-114:paragraph,ch001.xhtml#40@162-164:paragraph,
+C04-编号与列表,p11/r2,alignment, ,space,ch001.xhtml#12@119-120:gap,ch001.xhtml#43@175-176:gap,1 / 1
+C04-编号与列表,p11/r3,alignment,检验,text,ch001.xhtml#12@120-122:paragraph,ch001.xhtml#43@176-178:paragraph,
+C04-编号与列表,p13/r5,alignment,（,text,ch001.xhtml#14@155-156:block,ch001.xhtml#47@217-218:block,
+C04-编号与列表,p13/r6,alignment,1,text,ch001.xhtml#14@156-157:block,ch001.xhtml#47@218-219:block,
+C04-编号与列表,p13/r7,alignment,）,text,ch001.xhtml#14@157-158:block,ch001.xhtml#47@219-220:block,
+C04-编号与列表,p13/r8,alignment, / ①,text,ch001.xhtml#14@159-162:block,ch001.xhtml#47@221-224:block,
+C04-编号与列表,p14/r1,alignment,总则,text,ch001.xhtml#15@166-168:paragraph,ch001.xhtml#52@232-234:paragraph,
+C04-编号与列表,p15/r1,alignment,目的,text,ch001.xhtml#16@172-174:bidirectional,ch001.xhtml#57@243-245:bidirectional,
+C04-编号与列表,p16/r1,alignment,依据,text,ch001.xhtml#17@178-180:paragraph,ch001.xhtml#60@253-255:paragraph,
+C04-编号与列表,p17/r1,alignment,第三级条目,text,ch001.xhtml#18@183-188:bidirectional,ch001.xhtml#65@263-268:bidirectional,
+C04-编号与列表,p18/r1,alignment,第三级条目,text,ch001.xhtml#19@191-196:bidirectional,ch001.xhtml#68@275-280:bidirectional,
+C04-编号与列表,p19/r1,alignment,第四级条目,text,ch001.xhtml#20@200-205:bidirectional,ch001.xhtml#73@289-294:bidirectional,
+C04-编号与列表,p20/r1,alignment,第四级条目,text,ch001.xhtml#21@209-214:bidirectional,ch001.xhtml#76@302-307:bidirectional,
+C04-编号与列表,p21/r1,alignment,第五级条目,text,ch001.xhtml#22@216-221:bidirectional,ch001.xhtml#81@314-319:bidirectional,
+C04-编号与列表,p22/r1,alignment,第五级条目,text,ch001.xhtml#23@223-228:bidirectional,ch001.xhtml#84@325-330:bidirectional,
+C04-编号与列表,p23/r1,alignment,职责,text,ch001.xhtml#24@231-233:paragraph,ch001.xhtml#87@341-343:paragraph,
+C04-编号与列表,p24/r1,alignment,目的,text,ch001.xhtml#25@237-239:bidirectional,ch001.xhtml#92@352-354:bidirectional,
+C04-编号与列表,p28/r1,alignment,概述,text,ch002.xhtml#2@336-338:paragraph,ch002.xhtml#2@461-463:paragraph,
+C04-编号与列表,p29/r1,alignment,背景,text,ch002.xhtml#3@343-345:paragraph,ch002.xhtml#4@469-471:paragraph,
+C04-编号与列表,p30/r1,alignment,目标,text,ch002.xhtml#4@350-352:paragraph,ch002.xhtml#6@478-480:paragraph,
+C04-编号与列表,p32/r1,alignment,方案,text,ch003.xhtml#2@376-378:paragraph,ch003.xhtml#2@507-509:paragraph,
+C04-编号与列表,p33/r1,alignment,架构,text,ch003.xhtml#3@383-385:paragraph,ch003.xhtml#4@515-517:paragraph,
+C04-编号与列表,p34/r1,alignment,接口,text,ch003.xhtml#4@390-392:paragraph,ch003.xhtml#6@524-526:paragraph,
+C04-编号与列表,p35/r1,alignment,实施,text,ch004.xhtml#2@400-402:paragraph,ch004.xhtml#2@535-537:paragraph,
+C04-编号与列表,p37/r2,alignment, Word ,text,ch004.xhtml#4@435-439:block,ch004.xhtml#6@572-576:block,
+C04-编号与列表,p37/r3,alignment,一致,text,ch004.xhtml#4@440-442:block,ch004.xhtml#6@577-579:block,
+C04-编号与列表,p38/r1,alignment,列表,text,ch004.xhtml#5@446-448:paragraph,ch004.xhtml#11@587-589:paragraph,
+C04-编号与列表,p38/r2,alignment, A ,text,ch004.xhtml#5@449-450:paragraph,ch004.xhtml#11@590-591:paragraph,
+C04-编号与列表,p38/r3,alignment,第一项,text,ch004.xhtml#5@451-454:paragraph,ch004.xhtml#11@592-595:paragraph,
+C04-编号与列表,p39/r1,alignment,列表,text,ch004.xhtml#6@457-459:paragraph,ch004.xhtml#14@602-604:paragraph,
+C04-编号与列表,p39/r2,alignment, A ,text,ch004.xhtml#6@460-461:paragraph,ch004.xhtml#14@605-606:paragraph,
+C04-编号与列表,p39/r3,alignment,第二项,text,ch004.xhtml#6@462-465:paragraph,ch004.xhtml#14@607-610:paragraph,
+C04-编号与列表,p40/r1,alignment,列表,text,ch004.xhtml#7@468-470:paragraph,ch004.xhtml#17@617-619:paragraph,
+C04-编号与列表,p40/r2,alignment, A ,text,ch004.xhtml#7@471-472:paragraph,ch004.xhtml#17@620-621:paragraph,
+C04-编号与列表,p42/r1,alignment,继续编号：应为,text,ch004.xhtml#9@512-519:paragraph,ch004.xhtml#24@670-677:paragraph,
+C04-编号与列表,p42/r2,alignment, 4,text,ch004.xhtml#9@520-521:paragraph,ch004.xhtml#24@678-679:paragraph,
+C04-编号与列表,p43/r1,alignment,继续编号：应为,text,ch004.xhtml#10@524-531:paragraph,ch004.xhtml#27@686-693:paragraph,
+C04-编号与列表,p44/r4,alignment, 1”,text,ch004.xhtml#11@561-563:block,ch004.xhtml#29@728-730:block,
+C04-编号与列表,p44/r5,alignment,。,text,ch004.xhtml#11@563-564:block,ch004.xhtml#29@730-731:block,
+C04-编号与列表,p45/r1,alignment,重新开始：应为,text,ch004.xhtml#12@568-575:paragraph,ch004.xhtml#34@739-746:paragraph,
+C04-编号与列表,p45/r2,alignment, 1,text,ch004.xhtml#12@576-577:paragraph,ch004.xhtml#34@747-748:paragraph,
+C04-编号与列表,p46/r1,alignment,重新开始：应为,text,ch004.xhtml#13@580-587:paragraph,ch004.xhtml#37@755-762:paragraph,
+C04-编号与列表,p47/r2,alignment, 10,text,ch004.xhtml#14@603-605:block,ch004.xhtml#39@783-785:block,
+C04-编号与列表,p47/r3,alignment,。,text,ch004.xhtml#14@605-606:block,ch004.xhtml#39@785-786:block,
+C04-编号与列表,p48/r1,alignment,设置编号值：应为,text,ch004.xhtml#15@611-619:paragraph,ch004.xhtml#44@795-803:paragraph,
+C04-编号与列表,p48/r2,alignment, 10,text,ch004.xhtml#15@620-622:paragraph,ch004.xhtml#44@804-806:paragraph,
+C04-编号与列表,p49/r1,alignment,设置编号值：应为,text,ch004.xhtml#16@626-634:paragraph,ch004.xhtml#47@814-822:paragraph,
+C04-编号与列表,p53/r1,alignment,概况,text,ch004.xhtml#20@733-735:paragraph,ch004.xhtml#58@934-936:paragraph,
+C04-编号与列表,p54/r1,alignment,第二级：应显示,text,ch004.xhtml#21@739-746:paragraph,ch004.xhtml#63@945-952:paragraph,
+C04-编号与列表,p54/r2,alignment, 1.1,text,ch004.xhtml#21@747-750:paragraph,ch004.xhtml#63@953-956:paragraph,
+C04-编号与列表,p55/r3,alignment,一,text,ch004.xhtml#22@771-772:paragraph,ch004.xhtml#68@982-983:paragraph,
+C04-编号与列表,p56/r1,alignment,第二级：应显示,text,ch004.xhtml#23@781-788:paragraph,ch004.xhtml#71@997-1004:paragraph,
+C04-编号与列表,p56/r2,alignment, 1.2,text,ch004.xhtml#23@789-792:paragraph,ch004.xhtml#71@1005-1008:paragraph,
+C04-编号与列表,p57/r1,alignment,细则,text,ch004.xhtml#24@797-799:paragraph,ch004.xhtml#74@1019-1021:paragraph,
+C04-编号与列表,p58/r1,alignment,第二级：应显示,text,ch004.xhtml#25@803-810:paragraph,ch004.xhtml#79@1030-1037:paragraph,
+C04-编号与列表,p62/r1,alignment,Symbol ,text,ch004.xhtml#29@892-898:paragraph,ch004.xhtml#90@1132-1138:paragraph,
+C04-编号与列表,p63/r1,alignment,Wingdings ,text,ch004.xhtml#30@905-914:bidirectional,ch004.xhtml#95@1150-1159:bidirectional,
+C04-编号与列表,p63/r2,alignment,箭头,text,ch004.xhtml#30@915-917:bidirectional,ch004.xhtml#95@1160-1162:bidirectional,
+C04-编号与列表,p64/r1,alignment,Wingdings ,text,ch004.xhtml#31@919-928:paragraph,ch004.xhtml#100@1169-1178:paragraph,
+C04-编号与列表,p64/r2,alignment,方块,text,ch004.xhtml#31@929-931:paragraph,ch004.xhtml#100@1179-1181:paragraph,
+C04-编号与列表,p65/r1,alignment,Wingdings ,text,ch004.xhtml#32@933-942:paragraph,ch004.xhtml#105@1188-1197:paragraph,
+C04-编号与列表,p65/r2,alignment,对勾,text,ch004.xhtml#32@943-945:paragraph,ch004.xhtml#105@1198-1200:paragraph,
+C04-编号与列表,p66/r2,alignment, ●,text,ch004.xhtml#33@952-953:paragraph,ch004.xhtml#110@1212-1213:paragraph,
+C04-编号与列表,p73/r2,alignment, 42 ,text,ch004.xhtml#40@1063-1065:block,ch004.xhtml#129@1354-1356:block,
+C04-编号与列表,p74/r1,alignment,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,text,ch004.xhtml#41@1073-1114:bidirectional,ch004.xhtml#134@1368-1409:bidirectional,
+C04-编号与列表,p75/r1,alignment,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,text,ch004.xhtml#42@1117-1158:bidirectional,ch004.xhtml#137@1416-1457:bidirectional,
+C04-编号与列表,p76/r8,alignment, 63 ,text,ch004.xhtml#43@1208-1210:block,ch004.xhtml#139@1512-1514:block,
+C04-编号与列表,p77/r1,alignment,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,text,ch004.xhtml#44@1220-1261:bidirectional,ch004.xhtml#144@1528-1569:bidirectional,
+C04-编号与列表,p78/r1,alignment,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,text,ch004.xhtml#45@1264-1305:bidirectional,ch004.xhtml#147@1576-1617:bidirectional,
+C04-编号与列表,p80/r1,alignment,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,text,ch004.xhtml#47@1317-1358:bidirectional,ch004.xhtml#154@1639-1680:bidirectional,
+C04-编号与列表,p81/r1,alignment,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,text,ch004.xhtml#48@1361-1402:bidirectional,ch004.xhtml#157@1688-1729:bidirectional,
+C04-编号与列表,p83/r1,alignment,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,text,ch004.xhtml#50@1423-1464:bidirectional,ch004.xhtml#164@1759-1800:bidirectional,
+C04-编号与列表,p84/r1,alignment,列表项正文较长时会折行，折行后的文字应与编号后的文字起点对齐，而不是回到编号下方。,text,ch004.xhtml#51@1467-1508:bidirectional,ch004.xhtml#167@1807-1848:bidirectional,
+C05-页面与分节,p5/r8,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#7@339-399:block,ch001.xhtml#12@354-414:block,
+C05-页面与分节,p5/r9,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#7@400-462:block,ch001.xhtml#12@415-477:block,
+C05-页面与分节,p10/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#14@896-956:ordered-block,ch001.xhtml#22@914-974:ordered-block,
+C05-页面与分节,p10/r3,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#14@957-1019:ordered-block,ch001.xhtml#22@975-1037:ordered-block,
+C05-页面与分节,p10/r4,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#14@1019-1079:ordered-block,ch001.xhtml#22@1037-1097:ordered-block,
+C05-页面与分节,p10/r5,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#14@1080-1142:ordered-block,ch001.xhtml#22@1098-1160:ordered-block,
+C05-页面与分节,p10/r6,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#14@1142-1202:ordered-block,ch001.xhtml#22@1160-1220:ordered-block,
+C05-页面与分节,p11/r1,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#15@1204-1266:ordered-block,ch001.xhtml#24@1223-1285:ordered-block,
+C05-页面与分节,p11/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#15@1266-1326:ordered-block,ch001.xhtml#24@1285-1345:ordered-block,
+C05-页面与分节,p11/r3,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#15@1327-1389:ordered-block,ch001.xhtml#24@1346-1408:ordered-block,
+C05-页面与分节,p22/r2,alignment,Word ,text,ch001.xhtml#32@1803-1807:block,ch001.xhtml#47@1830-1834:block,
+C05-页面与分节,p22/r3,alignment,会平衡各栏的高度。栏间距与分隔线属于节属性。分栏把版心划分为若干等宽或不等宽的栏，文字先填满一栏再进入下一栏。连续分节符结束时，,text,ch001.xhtml#32@1808-1872:block,ch001.xhtml#47@1835-1899:block,
+C05-页面与分节,p22/r4,alignment,Word ,text,ch001.xhtml#32@1872-1876:block,ch001.xhtml#47@1899-1903:block,
+C05-页面与分节,p22/r5,alignment,会平衡各栏的高度。栏间距与分隔线属于节属性。分栏把版心划分为若干等宽或不等宽的栏，文字先填满一栏再进入下一栏。连续分节符结束时，,text,ch001.xhtml#32@1877-1941:block,ch001.xhtml#47@1904-1968:block,
+C05-页面与分节,p22/r6,alignment,Word ,text,ch001.xhtml#32@1941-1945:block,ch001.xhtml#47@1968-1972:block,
+C05-页面与分节,p22/r7,alignment,会平衡各栏的高度。栏间距与分隔线属于节属性。,text,ch001.xhtml#32@1946-1968:block,ch001.xhtml#47@1973-1995:block,
+C05-页面与分节,p23/r1,alignment,分栏把版心划分为若干等宽或不等宽的栏，文字先填满一栏再进入下一栏。连续分节符结束时，,text,ch001.xhtml#33@1969-2011:block,ch001.xhtml#49@1998-2040:block,
+C05-页面与分节,p23/r2,alignment,Word ,text,ch001.xhtml#33@2011-2015:block,ch001.xhtml#49@2040-2044:block,
+C05-页面与分节,p25/r4,alignment,Word ,text,ch001.xhtml#36@2193-2197:block,ch001.xhtml#57@2230-2234:block,
+C05-页面与分节,p26/r4,alignment,Word ,text,ch001.xhtml#37@2345-2349:block,ch001.xhtml#60@2386-2390:block,
+C05-页面与分节,p49/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#62@3108-3168:ordered-block,ch001.xhtml#109@3195-3255:ordered-block,
+C05-页面与分节,p49/r3,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#62@3169-3231:ordered-block,ch001.xhtml#109@3256-3318:ordered-block,
+C05-页面与分节,p49/r4,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#62@3231-3291:ordered-block,ch001.xhtml#109@3318-3378:ordered-block,
+C05-页面与分节,p49/r5,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#62@3292-3354:ordered-block,ch001.xhtml#109@3379-3441:ordered-block,
+C05-页面与分节,p53/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#67@3563-3623:ordered-block,ch001.xhtml#117@3657-3717:ordered-block,
+C05-页面与分节,p53/r3,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#67@3624-3686:ordered-block,ch001.xhtml#117@3718-3780:ordered-block,
+C05-页面与分节,p53/r4,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#67@3686-3746:ordered-block,ch001.xhtml#117@3780-3840:ordered-block,
+C05-页面与分节,p54/r1,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#68@3748-3810:ordered-block,ch001.xhtml#119@3843-3905:ordered-block,
+C05-页面与分节,p55/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#69@3941-4001:block,ch001.xhtml#121@4037-4097:block,
+C05-页面与分节,p56/r1,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#70@4003-4065:ordered-block,ch001.xhtml#123@4100-4162:ordered-block,
+C05-页面与分节,p56/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#70@4065-4125:ordered-block,ch001.xhtml#123@4162-4222:ordered-block,
+C05-页面与分节,p56/r3,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#70@4126-4188:ordered-block,ch001.xhtml#123@4223-4285:ordered-block,
+C05-页面与分节,p56/r4,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#70@4188-4248:ordered-block,ch001.xhtml#123@4285-4345:ordered-block,
+C05-页面与分节,p57/r1,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#71@4250-4312:ordered-block,ch001.xhtml#125@4348-4410:ordered-block,
+C05-页面与分节,p62/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#78@4640-4700:block,ch001.xhtml#135@4741-4801:block,
+C05-页面与分节,p66/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#84@4858-4918:ordered-block,ch001.xhtml#148@4968-5028:ordered-block,
+C05-页面与分节,p66/r3,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#84@4919-4981:ordered-block,ch001.xhtml#148@5029-5091:ordered-block,
+C05-页面与分节,p67/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#86@5114-5174:block,ch001.xhtml#154@5231-5291:block,
+C05-页面与分节,p67/r3,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#86@5175-5237:block,ch001.xhtml#154@5292-5354:block,
+C05-页面与分节,p71/r2,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#91@5471-5531:ordered-block,ch001.xhtml#162@5595-5655:ordered-block,
+C05-页面与分节,p71/r3,alignment,页面设置决定版心的位置与大小：纸张尺寸减去上下左右页边距与装订线即为正文区域。本段文字用于填充版心，便于观察左右边界与行宽。,text,ch001.xhtml#91@5532-5594:ordered-block,ch001.xhtml#162@5656-5718:ordered-block,
+C05-页面与分节,p71/r4,alignment,The text area equals the page size minus margins and gutter. ,text,ch001.xhtml#91@5594-5654:ordered-block,ch001.xhtml#162@5718-5778:ordered-block,
+C07-表格,p252/r4,alignment, ,space,ch001.xhtml#248@1031-1032:gap,ch001.xhtml#347@1935-1936:gap,1 / 1
+C07-表格,p253/r4,alignment, ,space,ch001.xhtml#249@1043-1044:gap,ch001.xhtml#348@1950-1951:gap,1 / 1
+C07-表格,p254/r4,alignment, ,space,ch001.xhtml#250@1055-1056:gap,ch001.xhtml#349@1965-1966:gap,1 / 1
+C07-表格,p255/r4,alignment, ,space,ch001.xhtml#251@1067-1068:gap,ch001.xhtml#350@1980-1981:gap,1 / 1
+C07-表格,p256/r4,alignment, ,space,ch001.xhtml#252@1079-1080:gap,ch001.xhtml#351@1995-1996:gap,1 / 1
+C07-表格,p257/r4,alignment, ,space,ch001.xhtml#253@1091-1092:gap,ch001.xhtml#352@2010-2011:gap,1 / 1
+C07-表格,p258/r4,alignment, ,space,ch001.xhtml#254@1103-1104:gap,ch001.xhtml#353@2025-2026:gap,1 / 1
+C07-表格,p259/r4,alignment, ,space,ch001.xhtml#255@1115-1116:gap,ch001.xhtml#354@2040-2041:gap,1 / 1
+C07-表格,p260/r4,alignment, ,space,ch001.xhtml#256@1127-1128:gap,ch001.xhtml#355@2055-2056:gap,1 / 1
+C07-表格,p261/r4,alignment, ,space,ch001.xhtml#257@1139-1140:gap,ch001.xhtml#356@2070-2071:gap,1 / 1
+C07-表格,p262/r4,alignment, ,space,ch001.xhtml#258@1151-1152:gap,ch001.xhtml#357@2085-2086:gap,1 / 1
+C07-表格,p263/r4,alignment, ,space,ch001.xhtml#259@1163-1164:gap,ch001.xhtml#358@2100-2101:gap,1 / 1
+C07-表格,p264/r4,alignment, ,space,ch001.xhtml#260@1175-1176:gap,ch001.xhtml#359@2115-2116:gap,1 / 1
+C07-表格,p265/r4,alignment, ,space,ch001.xhtml#261@1187-1188:gap,ch001.xhtml#360@2130-2131:gap,1 / 1
+C07-表格,p266/r4,alignment, ,space,ch001.xhtml#262@1199-1200:gap,ch001.xhtml#361@2145-2146:gap,1 / 1
+C07-表格,p267/r4,alignment, ,space,ch001.xhtml#263@1211-1212:gap,ch001.xhtml#362@2160-2161:gap,1 / 1
+C07-表格,p268/r4,alignment, ,space,ch001.xhtml#264@1223-1224:gap,ch001.xhtml#363@2175-2176:gap,1 / 1
+C07-表格,p269/r4,alignment, ,space,ch001.xhtml#265@1235-1236:gap,ch001.xhtml#364@2190-2191:gap,1 / 1
+C07-表格,p270/r4,alignment, ,space,ch001.xhtml#266@1247-1248:gap,ch001.xhtml#365@2205-2206:gap,1 / 1
+C07-表格,p271/r4,alignment, ,space,ch001.xhtml#267@1259-1260:gap,ch001.xhtml#366@2220-2221:gap,1 / 1
+C07-表格,p272/r4,alignment, ,space,ch001.xhtml#268@1271-1272:gap,ch001.xhtml#367@2235-2236:gap,1 / 1
+C07-表格,p273/r4,alignment, ,space,ch001.xhtml#269@1283-1284:gap,ch001.xhtml#368@2250-2251:gap,1 / 1
+C07-表格,p274/r4,alignment, ,space,ch001.xhtml#270@1295-1296:gap,ch001.xhtml#369@2265-2266:gap,1 / 1
+C07-表格,p275/r4,alignment, ,space,ch001.xhtml#271@1307-1308:gap,ch001.xhtml#370@2280-2281:gap,1 / 1
+C07-表格,p276/r4,alignment, ,space,ch001.xhtml#272@1319-1320:gap,ch001.xhtml#371@2295-2296:gap,1 / 1
+C07-表格,p277/r4,alignment, ,space,ch001.xhtml#273@1331-1332:gap,ch001.xhtml#372@2310-2311:gap,1 / 1
+C07-表格,p278/r4,alignment, ,space,ch001.xhtml#274@1343-1344:gap,ch001.xhtml#373@2325-2326:gap,1 / 1
+C07-表格,p279/r4,alignment, ,space,ch001.xhtml#275@1355-1356:gap,ch001.xhtml#374@2340-2341:gap,1 / 1
+C07-表格,p280/r4,alignment, ,space,ch001.xhtml#276@1367-1368:gap,ch001.xhtml#375@2355-2356:gap,1 / 1
+C07-表格,p281/r4,alignment, ,space,ch001.xhtml#277@1379-1380:gap,ch001.xhtml#376@2370-2371:gap,1 / 1
+C07-表格,p283/r4,alignment, ,space,ch001.xhtml#279@1417-1418:gap,ch001.xhtml#382@2418-2419:gap,1 / 1
+C07-表格,p284/r4,alignment, ,space,ch001.xhtml#280@1429-1430:gap,ch001.xhtml#383@2433-2434:gap,1 / 1
+C07-表格,p285/r4,alignment, ,space,ch001.xhtml#281@1441-1442:gap,ch001.xhtml#384@2448-2449:gap,1 / 1
+C07-表格,p286/r4,alignment, ,space,ch001.xhtml#282@1453-1454:gap,ch001.xhtml#385@2463-2464:gap,1 / 1
+C07-表格,p287/r4,alignment, ,space,ch001.xhtml#283@1465-1466:gap,ch001.xhtml#386@2478-2479:gap,1 / 1
+C07-表格,p288/r4,alignment, ,space,ch001.xhtml#284@1477-1478:gap,ch001.xhtml#387@2493-2494:gap,1 / 1
+C07-表格,p289/r4,alignment, ,space,ch001.xhtml#285@1489-1490:gap,ch001.xhtml#388@2508-2509:gap,1 / 1
+C07-表格,p290/r4,alignment, ,space,ch001.xhtml#286@1501-1502:gap,ch001.xhtml#389@2523-2524:gap,1 / 1
+C07-表格,p291/r4,alignment, ,space,ch001.xhtml#287@1513-1514:gap,ch001.xhtml#390@2538-2539:gap,1 / 1
+C07-表格,p292/r4,alignment, ,space,ch001.xhtml#288@1525-1526:gap,ch001.xhtml#391@2553-2554:gap,1 / 1
+C07-表格,p293/r4,alignment, ,space,ch001.xhtml#289@1537-1538:gap,ch001.xhtml#392@2568-2569:gap,1 / 1
+C07-表格,p294/r4,alignment, ,space,ch001.xhtml#290@1549-1550:gap,ch001.xhtml#393@2583-2584:gap,1 / 1
+C07-表格,p295/r4,alignment, ,space,ch001.xhtml#291@1561-1562:gap,ch001.xhtml#394@2598-2599:gap,1 / 1
+C07-表格,p296/r4,alignment, ,space,ch001.xhtml#292@1573-1574:gap,ch001.xhtml#395@2613-2614:gap,1 / 1
+C07-表格,p297/r4,alignment, ,space,ch001.xhtml#293@1585-1586:gap,ch001.xhtml#396@2628-2629:gap,1 / 1
+C07-表格,p298/r4,alignment, ,space,ch001.xhtml#294@1597-1598:gap,ch001.xhtml#397@2643-2644:gap,1 / 1
+C07-表格,p299/r4,alignment, ,space,ch001.xhtml#295@1609-1610:gap,ch001.xhtml#398@2658-2659:gap,1 / 1
+C07-表格,p300/r4,alignment, ,space,ch001.xhtml#296@1621-1622:gap,ch001.xhtml#399@2673-2674:gap,1 / 1
+C07-表格,p301/r4,alignment, ,space,ch001.xhtml#297@1633-1634:gap,ch001.xhtml#400@2688-2689:gap,1 / 1
+C07-表格,p302/r4,alignment, ,space,ch001.xhtml#298@1645-1646:gap,ch001.xhtml#401@2703-2704:gap,1 / 1
+C07-表格,p303/r4,alignment, ,space,ch001.xhtml#299@1657-1658:gap,ch001.xhtml#402@2718-2719:gap,1 / 1
+C07-表格,p304/r4,alignment, ,space,ch001.xhtml#300@1669-1670:gap,ch001.xhtml#403@2733-2734:gap,1 / 1
+C07-表格,p305/r4,alignment, ,space,ch001.xhtml#301@1681-1682:gap,ch001.xhtml#404@2748-2749:gap,1 / 1
+C07-表格,p306/r4,alignment, ,space,ch001.xhtml#302@1693-1694:gap,ch001.xhtml#405@2763-2764:gap,1 / 1
+C07-表格,p307/r4,alignment, ,space,ch001.xhtml#303@1705-1706:gap,ch001.xhtml#406@2778-2779:gap,1 / 1
+C07-表格,p308/r4,alignment, ,space,ch001.xhtml#304@1717-1718:gap,ch001.xhtml#407@2793-2794:gap,1 / 1
+C07-表格,p309/r4,alignment, ,space,ch001.xhtml#305@1729-1730:gap,ch001.xhtml#408@2808-2809:gap,1 / 1
+C07-表格,p310/r4,alignment, ,space,ch001.xhtml#306@1741-1742:gap,ch001.xhtml#409@2823-2824:gap,1 / 1
+C07-表格,p311/r4,alignment, ,space,ch001.xhtml#307@1753-1754:gap,ch001.xhtml#410@2838-2839:gap,1 / 1
+C07-表格,p312/r4,alignment, ,space,ch001.xhtml#308@1765-1766:gap,ch001.xhtml#411@2853-2854:gap,1 / 1
+C07-表格,p314/r4,alignment, ,space,ch001.xhtml#310@1815-1816:gap,ch001.xhtml#416@2911-2912:gap,1 / 1
+C07-表格,p315/r4,alignment, ,space,ch001.xhtml#311@1827-1828:gap,ch001.xhtml#417@2926-2927:gap,1 / 1
+C07-表格,p316/r4,alignment, ,space,ch001.xhtml#312@1839-1840:gap,ch001.xhtml#418@2941-2942:gap,1 / 1
+C07-表格,p317/r4,alignment, ,space,ch001.xhtml#313@1851-1852:gap,ch001.xhtml#419@2956-2957:gap,1 / 1
+C07-表格,p318/r4,alignment, ,space,ch001.xhtml#314@1863-1864:gap,ch001.xhtml#420@2971-2972:gap,1 / 1
+C07-表格,p319/r4,alignment, ,space,ch001.xhtml#315@1875-1876:gap,ch001.xhtml#421@2986-2987:gap,1 / 1
+C07-表格,p320/r4,alignment, ,space,ch001.xhtml#316@1887-1888:gap,ch001.xhtml#422@3001-3002:gap,1 / 1
+C07-表格,p321/r4,alignment, ,space,ch001.xhtml#317@1899-1900:gap,ch001.xhtml#423@3016-3017:gap,1 / 1
+C07-表格,p322/r4,alignment, ,space,ch001.xhtml#318@1911-1912:gap,ch001.xhtml#424@3031-3032:gap,1 / 1
+C07-表格,p323/r4,alignment, ,space,ch001.xhtml#319@1923-1924:gap,ch001.xhtml#425@3046-3047:gap,1 / 1
+C07-表格,p324/r4,alignment, ,space,ch001.xhtml#320@1935-1936:gap,ch001.xhtml#426@3061-3062:gap,1 / 1
+C07-表格,p325/r4,alignment, ,space,ch001.xhtml#321@1947-1948:gap,ch001.xhtml#427@3076-3077:gap,1 / 1
+C07-表格,p326/r4,alignment, ,space,ch001.xhtml#322@1959-1960:gap,ch001.xhtml#428@3091-3092:gap,1 / 1
+C07-表格,p327/r4,alignment, ,space,ch001.xhtml#323@1971-1972:gap,ch001.xhtml#429@3106-3107:gap,1 / 1
+C07-表格,p328/r4,alignment, ,space,ch001.xhtml#324@1983-1984:gap,ch001.xhtml#430@3121-3122:gap,1 / 1
+C07-表格,p329/r4,alignment, ,space,ch001.xhtml#325@1995-1996:gap,ch001.xhtml#431@3136-3137:gap,1 / 1
+C07-表格,p330/r4,alignment, ,space,ch001.xhtml#326@2007-2008:gap,ch001.xhtml#432@3151-3152:gap,1 / 1
+C07-表格,p331/r4,alignment, ,space,ch001.xhtml#327@2019-2020:gap,ch001.xhtml#433@3166-3167:gap,1 / 1
+C07-表格,p332/r4,alignment, ,space,ch001.xhtml#328@2031-2032:gap,ch001.xhtml#434@3181-3182:gap,1 / 1
+C07-表格,p333/r4,alignment, ,space,ch001.xhtml#329@2043-2044:gap,ch001.xhtml#435@3196-3197:gap,1 / 1
+C07-表格,p334/r4,alignment, ,space,ch001.xhtml#330@2055-2056:gap,ch001.xhtml#436@3211-3212:gap,1 / 1
+C07-表格,p335/r4,alignment, ,space,ch001.xhtml#331@2067-2068:gap,ch001.xhtml#437@3226-3227:gap,1 / 1
+C07-表格,p336/r4,alignment, ,space,ch001.xhtml#332@2079-2080:gap,ch001.xhtml#438@3241-3242:gap,1 / 1
+C07-表格,p337/r4,alignment, ,space,ch001.xhtml#333@2091-2092:gap,ch001.xhtml#439@3256-3257:gap,1 / 1
+C07-表格,p338/r4,alignment, ,space,ch001.xhtml#334@2103-2104:gap,ch001.xhtml#440@3271-3272:gap,1 / 1
+C07-表格,p339/r4,alignment, ,space,ch001.xhtml#335@2115-2116:gap,ch001.xhtml#441@3286-3287:gap,1 / 1
+C07-表格,p340/r4,alignment, ,space,ch001.xhtml#336@2127-2128:gap,ch001.xhtml#442@3301-3302:gap,1 / 1
+C07-表格,p341/r4,alignment, ,space,ch001.xhtml#337@2139-2140:gap,ch001.xhtml#443@3316-3317:gap,1 / 1
+C07-表格,p342/r4,alignment, ,space,ch001.xhtml#338@2151-2152:gap,ch001.xhtml#444@3331-3332:gap,1 / 1
+C07-表格,p343/r4,alignment, ,space,ch001.xhtml#339@2163-2164:gap,ch001.xhtml#445@3346-3347:gap,1 / 1
+C08-图片与绘图,p21/r2,alignment,排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位,text,ch001.xhtml#22@1390-1650:block,ch001.xhtml#42@1433-1693:block,
+C08-图片与绘图,p22/r5,alignment,排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位,text,ch001.xhtml#24@1672-1932:ordered-block,ch001.xhtml#45@1717-1977:ordered-block,
+C08-图片与绘图,p24/r5,alignment,排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文,text,ch001.xhtml#27@1959-2159:block,ch001.xhtml#48@2005-2205:block,
+C08-图片与绘图,p25/r3,alignment,厘米,drawing,ch001.xhtml#26@1957-1959:block,ch001.xhtml#47@2003-2005:block,
+C08-图片与绘图,p26/r7,alignment,排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文,text,ch001.xhtml#28@2192-2392:bidirectional,ch001.xhtml#50@2240-2440:bidirectional,
+C08-图片与绘图,p27/r4,alignment, 0,drawing,ch001.xhtml#29@2191-2192:block,ch001.xhtml#51@2239-2240:block,
+C08-图片与绘图,p46/r3,alignment, ,space,ch001.xhtml#43@2609-2610:object-gap,ch001.xhtml#83@2714-2715:object-gap,1 / 1
+C08-图片与绘图,p46/r6,alignment, ,space,ch001.xhtml#43@2614-2615:object-gap,ch001.xhtml#83@2719-2720:object-gap,1 / 1
+C08-图片与绘图,p46/r9,alignment, ,space,ch001.xhtml#43@2619-2620:object-gap,ch001.xhtml#83@2724-2725:object-gap,1 / 1
+C08-图片与绘图,p51/r2,alignment, ,space,ch001.xhtml#47@2624-2625:object-gap,ch001.xhtml#88@2731-2732:object-gap,1 / 1
+C08-图片与绘图,p51/r5,alignment, ,space,ch001.xhtml#47@2627-2628:object-gap,ch001.xhtml#88@2734-2735:object-gap,1 / 1
+C08-图片与绘图,p51/r7,alignment, ,space,ch001.xhtml#47@2628-2629:object-gap,ch001.xhtml#88@2735-2736:object-gap,1 / 1
+C08-图片与绘图,p58/r2,alignment,  ,space,ch001.xhtml#54@2767-2769:object-gap,ch001.xhtml#100@2883-2884:object-gap,2 / 1
+C08-图片与绘图,p58/r4,alignment,  ,space,ch001.xhtml#54@2769-2771:object-gap,ch001.xhtml#100@2884-2885:object-gap,2 / 1
+C08-图片与绘图,p59/r2,alignment,  ,space,ch001.xhtml#55@2772-2774:object-gap,ch001.xhtml#102@2888-2889:object-gap,2 / 1
+C08-图片与绘图,p59/r4,alignment,  ,space,ch001.xhtml#55@2774-2776:object-gap,ch001.xhtml#102@2889-2890:object-gap,2 / 1
+C08-图片与绘图,p59/r6,alignment,  ,space,ch001.xhtml#55@2776-2778:object-gap,ch001.xhtml#102@2890-2891:object-gap,2 / 1
+C08-图片与绘图,p66/r1,alignment,组内椭圆,drawing,ch001.xhtml#61@2942-2946:ordered-block,ch001.xhtml#113@3064-3068:ordered-block,
+C08-图片与绘图,p69/r1,alignment,组内矩形,drawing,ch001.xhtml#63@2951-2955:ordered-block,ch001.xhtml#116@3075-3079:ordered-block,
+C08-图片与绘图,p70/r1,alignment,组内椭圆,drawing,ch001.xhtml#64@2955-2959:ordered-block,ch001.xhtml#117@3079-3083:ordered-block,
+C08-图片与绘图,p71/r1,alignment,嵌套组合,drawing,ch001.xhtml#65@2959-2963:ordered-block,ch001.xhtml#118@3083-3087:ordered-block,
+C08-图片与绘图,p74/r2,alignment, Word ,text,ch001.xhtml#69@3069-3073:block,ch001.xhtml#125@3198-3202:block,
+C08-图片与绘图,p74/r3,alignment,一致,text,ch001.xhtml#69@3074-3076:block,ch001.xhtml#125@3203-3205:block,
+C08-图片与绘图,p75/r4,alignment,排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位置取决于环绕方式与对象的外框。这段文字用于观察换行位置、行间距以及文字与图片之间的距离是否与原文档一致。排版引擎需要在图片周围重新安排每一行文字，行的起止位,text,ch001.xhtml#72@3110-3370:ordered-block,ch001.xhtml#129@3241-3501:ordered-block,
+C08-图片与绘图,p76/r1,alignment,浮动文本框,drawing,ch001.xhtml#70@3077-3082:block,ch001.xhtml#127@3208-3213:block,
+C08-图片与绘图,p79/r3,alignment,  ,space,ch001.xhtml#76@3647-3649:object-gap,ch001.xhtml#135@3782-3783:object-gap,2 / 1
+C08-图片与绘图,p109/r4,alignment,  ,space,ch001.xhtml#104@4113-4115:object-gap,ch001.xhtml#185@4287-4288:object-gap,2 / 1
+C08-图片与绘图,p109/r6,alignment,  ,space,ch001.xhtml#104@4115-4117:object-gap,ch001.xhtml#185@4288-4289:object-gap,2 / 1
+C09-图表,p17/r3,alignment,。,text,ch001.xhtml#103@605-606:block,ch001.xhtml#121@642-643:block,
+C10-域与引用,p3/r1,alignment,目录,text,ch001.xhtml#4@57-59:block,ch001.xhtml#8@68-70:block,
+C10-域与引用,p4/r4,alignment,1 ,text,ch001.xhtml#5@60-61:field-label,ch001.xhtml#10@73-74:field-label,
+C10-域与引用,p4/r5,alignment,概述,text,ch001.xhtml#5@62-64:field-label,ch001.xhtml#10@75-77:field-label,
+C10-域与引用,p4/r11,alignment,1,page-link,ch001.xhtml#5@60-64:page-link,ch001.xhtml#10@73-77:page-link,ch002.xhtml#_Toc190000001 / ch002.xhtml#概述
+C10-域与引用,p5/r1,alignment,1.1 ,text,ch001.xhtml#6@65-68:field-label,ch001.xhtml#12@80-83:field-label,
+C10-域与引用,p5/r2,alignment,目的,text,ch001.xhtml#6@69-71:field-label,ch001.xhtml#12@84-86:field-label,
+C10-域与引用,p5/r8,alignment,1,page-link,ch001.xhtml#6@65-71:page-link,ch001.xhtml#12@80-86:page-link,ch002.xhtml#_Toc190000002 / ch002.xhtml#目的
+C10-域与引用,p6/r1,alignment,1.2 ,text,ch001.xhtml#7@72-75:field-label,ch001.xhtml#14@89-92:field-label,
+C10-域与引用,p6/r2,alignment,范围,text,ch001.xhtml#7@76-78:field-label,ch001.xhtml#14@93-95:field-label,
+C10-域与引用,p6/r8,alignment,1,page-link,ch001.xhtml#7@72-78:page-link,ch001.xhtml#14@89-95:page-link,ch002.xhtml#_Toc190000003 / ch002.xhtml#范围
+C10-域与引用,p7/r1,alignment,1.2.1 ,text,ch001.xhtml#8@79-84:field-label,ch001.xhtml#16@98-103:field-label,
+C10-域与引用,p7/r2,alignment,适用对象,text,ch001.xhtml#8@85-89:field-label,ch001.xhtml#16@104-108:field-label,
+C10-域与引用,p7/r8,alignment,1,page-link,ch001.xhtml#8@79-89:page-link,ch001.xhtml#16@98-108:page-link,ch002.xhtml#_Toc190000004 / ch002.xhtml#适用对象
+C10-域与引用,p8/r1,alignment,2 ,text,ch001.xhtml#9@90-91:field-label,ch001.xhtml#18@111-112:field-label,
+C10-域与引用,p8/r2,alignment,数据与图表,text,ch001.xhtml#9@92-97:field-label,ch001.xhtml#18@113-118:field-label,
+C10-域与引用,p8/r8,alignment,2,page-link,ch001.xhtml#9@90-97:page-link,ch001.xhtml#18@111-118:page-link,ch003.xhtml#_Toc190000005 / ch003.xhtml#数据与图表
+C10-域与引用,p9/r1,alignment,2.1 ,text,ch001.xhtml#10@98-101:field-label,ch001.xhtml#20@121-124:field-label,
+C10-域与引用,p9/r2,alignment,示例表格,text,ch001.xhtml#10@102-106:field-label,ch001.xhtml#20@125-129:field-label,
+C10-域与引用,p9/r8,alignment,2,page-link,ch001.xhtml#10@98-106:page-link,ch001.xhtml#20@121-129:page-link,ch003.xhtml#_Toc190000006 / ch003.xhtml#示例表格
+C10-域与引用,p11/r8,alignment, 1,text,ch001.xhtml#11@158-159:block,ch001.xhtml#22@182-183:block,
+C10-域与引用,p11/r9,alignment,、,text,ch001.xhtml#11@159-160:block,ch001.xhtml#22@183-184:block,
+C10-域与引用,p11/r10,alignment,2 ,text,ch001.xhtml#11@160-161:block,ch001.xhtml#22@184-185:block,
+C10-域与引用,p11/r11,alignment,页。,text,ch001.xhtml#11@162-164:block,ch001.xhtml#22@186-188:block,
+C10-域与引用,p12/r1,alignment,概述,text,ch002.xhtml#2@170-172:bidirectional,ch002.xhtml#2@195-197:bidirectional,
+C10-域与引用,p14/r1,alignment,目的,text,ch002.xhtml#4@192-194:bidirectional,ch002.xhtml#6@220-222:bidirectional,
+C10-域与引用,p16/r1,alignment,范围,text,ch002.xhtml#6@224-226:bidirectional,ch002.xhtml#10@256-258:bidirectional,
+C10-域与引用,p18/r1,alignment,适用对象,text,ch002.xhtml#8@267-271:bidirectional,ch002.xhtml#14@302-306:bidirectional,
+C10-域与引用,p24/r2,alignment, ,space,ch002.xhtml#13@352-353:gap,ch002.xhtml#25@396-397:gap,1 / 1
+C10-域与引用,p24/r16,alignment, ,space,ch002.xhtml#13@356-357:gap,ch002.xhtml#25@400-401:gap,1 / 1
+C10-域与引用,p26/r1,alignment,数据与图表,text,ch003.xhtml#2@415-420:bidirectional,ch003.xhtml#2@465-470:bidirectional,
+C10-域与引用,p27/r1,alignment,示例表格,text,ch003.xhtml#3@425-429:bidirectional,ch003.xhtml#4@476-480:bidirectional,
+C10-域与引用,p28/r1,alignment,表,text,ch003.xhtml#4@430-431:block,ch003.xhtml#7@483-484:block,
+C10-域与引用,p28/r2,alignment, ,space,ch003.xhtml#4@431-432:gap,ch003.xhtml#7@484-485:gap,1 / 1
+C10-域与引用,p28/r6,alignment,2,text,ch003.xhtml#4@432-433:block,ch003.xhtml#7@485-486:block,
+C10-域与引用,p28/r16,alignment, ,space,ch003.xhtml#4@435-436:gap,ch003.xhtml#7@488-489:gap,1 / 1
+C10-域与引用,p33/r2,alignment, ,space,ch003.xhtml#9@453-454:gap,ch003.xhtml#18@529-530:gap,1 / 1
+C10-域与引用,p33/r16,alignment, ,space,ch003.xhtml#9@457-458:gap,ch003.xhtml#18@533-534:gap,1 / 1
+C10-域与引用,p38/r2,alignment, ,space,ch003.xhtml#14@473-474:gap,ch003.xhtml#29@572-573:gap,1 / 1
+C10-域与引用,p38/r16,alignment, ,space,ch003.xhtml#14@477-478:gap,ch003.xhtml#29@576-577:gap,1 / 1
+C10-域与引用,p46/r2,alignment, ,space,ch003.xhtml#22@574-575:gap,ch003.xhtml#45@700-701:gap,1 / 1
+C10-域与引用,p46/r8,alignment, ,space,ch003.xhtml#22@578-579:gap,ch003.xhtml#45@704-705:gap,1 / 1
+C10-域与引用,p48/r2,alignment, ,space,ch003.xhtml#24@619-620:gap,ch003.xhtml#49@749-750:gap,1 / 1
+C10-域与引用,p48/r8,alignment, ,space,ch003.xhtml#24@621-622:gap,ch003.xhtml#49@751-752:gap,1 / 1
+C10-域与引用,p49/r9,alignment, ,space,ch003.xhtml#25@643-644:gap,ch003.xhtml#51@775-776:gap,1 / 1
+C10-域与引用,p49/r15,alignment, ,space,ch003.xhtml#25@645-646:gap,ch003.xhtml#51@777-778:gap,1 / 1
+C10-域与引用,p50/r9,alignment, ,space,ch003.xhtml#26@668-669:gap,ch003.xhtml#53@802-803:gap,1 / 1
+C10-域与引用,p50/r15,alignment, ,space,ch003.xhtml#26@670-671:gap,ch003.xhtml#53@804-805:gap,1 / 1
+C10-域与引用,p123/r2,alignment, ,space,ch003.xhtml#99@1961-1962:gap,ch003.xhtml#175@2331-2332:gap,1 / 1
+C10-域与引用,p123/r18,alignment, ,space,ch003.xhtml#99@1968-1969:gap,ch003.xhtml#175@2338-2339:gap,1 / 1
+C10-域与引用,p123/r20,alignment, ,space,ch003.xhtml#99@1977-1978:gap,ch003.xhtml#175@2347-2348:gap,1 / 1
+C10-域与引用,p123/r30,alignment, ,space,ch003.xhtml#99@1982-1983:gap,ch003.xhtml#175@2352-2353:gap,1 / 1
+C10-域与引用,p123/r32,alignment, ,space,ch003.xhtml#99@1988-1989:gap,ch003.xhtml#175@2358-2359:gap,1 / 1
+C10-域与引用,p123/r42,alignment, ,space,ch003.xhtml#99@1995-1996:gap,ch003.xhtml#175@2365-2366:gap,1 / 1
+C10-域与引用,p130/r5,alignment,表格,text,ch003.xhtml#106@2127-2129:field-label,ch003.xhtml#189@2510-2512:field-label,
+C10-域与引用,p130/r6,sz,"2, 6",page-link,ch003.xhtml#106@2129-2137:page-link,ch003.xhtml#189@2512-2520:page-link,#docx-xe-3|#docx-xe-7 / ch003.xhtml#docx-xe-3|ch003.xhtml#docx-xe-7
+C10-域与引用,p130/r6,jc,"2, 6",page-link,ch003.xhtml#106@2129-2137:page-link,ch003.xhtml#189@2512-2520:page-link,#docx-xe-3|#docx-xe-7 / ch003.xhtml#docx-xe-3|ch003.xhtml#docx-xe-7
+C10-域与引用,p131/r1,alignment,目录,text,ch003.xhtml#107@2138-2140:field-label,ch003.xhtml#191@2523-2525:field-label,
+C10-域与引用,p131/r2,alignment,1,page-link,ch003.xhtml#107@2140-2143:page-link,ch003.xhtml#191@2525-2528:page-link,ch002.xhtml#docx-xe-1 / ch002.xhtml#docx-xe-1
+C10-域与引用,p132/r1,alignment,书签,text,ch003.xhtml#108@2144-2146:field-label,ch003.xhtml#193@2531-2533:field-label,
+C10-域与引用,p132/r2,alignment,4,page-link,ch003.xhtml#108@2146-2149:page-link,ch003.xhtml#193@2533-2536:page-link,#docx-xe-4 / ch003.xhtml#docx-xe-4
+C10-域与引用,p133/r1,alignment,题注,text,ch003.xhtml#109@2150-2152:field-label,ch003.xhtml#195@2539-2541:field-label,
+C10-域与引用,p133/r2,alignment,2,page-link,ch003.xhtml#109@2152-2155:page-link,ch003.xhtml#195@2541-2544:page-link,ch002.xhtml#docx-xe-2 / ch002.xhtml#docx-xe-2
+C10-域与引用,p134/r1,alignment,域,text,ch003.xhtml#110@2156-2157:field-label,ch003.xhtml#197@2547-2548:field-label,
+C10-域与引用,p134/r2,alignment,5,page-link,ch003.xhtml#110@2157-2160:page-link,ch003.xhtml#197@2548-2551:page-link,#docx-xe-5 / ch003.xhtml#docx-xe-5
+C10-域与引用,p135/r1,alignment,计算域,text,ch003.xhtml#111@2161-2164:field-label,ch003.xhtml#199@2554-2557:field-label,
+C10-域与引用,p135/r2,alignment,6,page-link,ch003.xhtml#111@2164-2167:page-link,ch003.xhtml#199@2557-2560:page-link,#docx-xe-6 / ch003.xhtml#docx-xe-6
+C10-域与引用,p136/r1,alignment,邮件合并域,text,ch003.xhtml#112@2168-2173:field-label,ch003.xhtml#201@2563-2568:field-label,
+C10-域与引用,p136/r2,alignment,7,page-link,ch003.xhtml#112@2173-2176:page-link,ch003.xhtml#201@2568-2571:page-link,#docx-xe-8 / ch003.xhtml#docx-xe-8
+C11-脚注与尾注,p4/r7,alignment,。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面,text,ch001.xhtml#5@122-323:bidirectional,ch001.xhtml#10@138-339:bidirectional,
+C11-脚注与尾注,p7/r5,alignment,。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段,text,ch001.xhtml#7@647-768:bidirectional,ch001.xhtml#15@669-790:bidirectional,
+C11-脚注与尾注,p11/r2,alignment,文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需,text,ch001.xhtml#12@1371-1883:block,ch001.xhtml#35@1522-2034:block,
+C11-脚注与尾注,p12/r3,alignment,，其后强制分页。,text,ch001.xhtml#13@2221-2229:bidirectional,ch001.xhtml#37@2374-2382:bidirectional,
+C11-脚注与尾注,p14/r3,alignment,。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎,text,ch001.xhtml#14@2276-2377:bidirectional,ch001.xhtml#40@2433-2534:same-block,
+C11-脚注与尾注,p18/r5,alignment,。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面,text,ch001.xhtml#19@2469-2670:bidirectional,ch001.xhtml#56@3445-3646:bidirectional,
+C11-脚注与尾注,p22/r8,alignment,”,text,ch001.xhtml#28@2906-2907:block,ch001.xhtml#71@3899-3900:block,
+C11-脚注与尾注,p22/r9,alignment,。,text,ch001.xhtml#28@2907-2908:block,ch001.xhtml#71@3900-3901:block,
+C11-脚注与尾注,p23/r7,alignment,。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，,text,ch001.xhtml#29@2926-3438:bidirectional,ch001.xhtml#73@3921-4433:bidirectional,
+C11-脚注与尾注,p23/r8,alignment,正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎需要在分页时同时考虑正文行与脚注行。这段文字只用来占据版面，方便观察脚注出现的位置。脚注排在引用它的那一页底部，正文可用高度因此减少；排版引擎,text,ch001.xhtml#29@3438-3950:bidirectional,ch001.xhtml#73@4433-4945:bidirectional,
+C11-脚注与尾注,p24/r3,alignment,，其后强制分页。,text,ch001.xhtml#30@4036-4044:bidirectional,ch001.xhtml#75@5033-5041:bidirectional,
+C13-公式,p2/r3,alignment,一致,text,ch001.xhtml#3@41-43:block,ch001.xhtml#6@50-52:block,
+C13-公式,p3/r2,alignment, ,space,ch001.xhtml#4@48-49:after,ch001.xhtml#8@59-60:after,1 / 1
+C13-公式,p3/r3,alignment, ,space,ch001.xhtml#4@54-55:before,ch001.xhtml#8@65-66:before,1 / 1
+C13-公式,p4/r2,alignment, ,space,ch001.xhtml#5@75-76:after,ch001.xhtml#10@88-89:after,1 / 1
+C13-公式,p4/r3,alignment, ,space,ch001.xhtml#5@81-82:before,ch001.xhtml#10@94-95:before,1 / 1
+C13-公式,p4/r5,alignment, ,space,ch001.xhtml#5@100-101:after,ch001.xhtml#10@113-114:after,1 / 1
+C13-公式,p4/r6,alignment, ,space,ch001.xhtml#5@102-103:before,ch001.xhtml#10@115-116:before,1 / 1
+C13-公式,p4/r8,alignment, ,space,ch001.xhtml#5@108-109:after,ch001.xhtml#10@121-122:after,1 / 1
+C13-公式,p4/r9,alignment, ,space,ch001.xhtml#5@111-112:before,ch001.xhtml#10@124-125:before,1 / 1
+C13-公式,p5/r2,alignment, ,space,ch001.xhtml#6@120-121:after,ch001.xhtml#12@135-136:after,1 / 1
+C13-公式,p5/r3,alignment, ,space,ch001.xhtml#6@123-124:before,ch001.xhtml#12@138-139:before,1 / 1
+C13-公式,p5/r5,alignment, ,space,ch001.xhtml#6@128-129:after,ch001.xhtml#12@143-144:after,1 / 1
+C13-公式,p5/r6,alignment,。,text,ch001.xhtml#6@131-132:bidirectional,ch001.xhtml#12@146-147:bidirectional,
+C13-公式,p14/r2,alignment, Word ,text,ch001.xhtml#22@282-286:block,ch001.xhtml#29@311-315:block,
+C13-公式,p14/r3,alignment,一致,text,ch001.xhtml#22@287-289:block,ch001.xhtml#29@316-318:block,
+C13-公式,p22/r2,alignment, & ,text,ch001.xhtml#76@408-409:block,ch001.xhtml#41@444-445:block,
+C13-公式,p25/r2,alignment, Word ,text,ch001.xhtml#95@463-467:block,ch001.xhtml#46@502-506:block,
+C13-公式,p25/r3,alignment,一致,text,ch001.xhtml#95@468-470:block,ch001.xhtml#46@507-509:block,
+C13-公式,p33/r3,alignment, ,space,ch001.xhtml#148@666-667:gap,ch001.xhtml#58@712-713:gap,1 / 1
+C14-中文特殊排版,p2/r2,alignment, Word ,text,ch001.xhtml#3@40-44:block,ch001.xhtml#6@53-57:block,
+C14-中文特殊排版,p2/r3,alignment,一致,text,ch001.xhtml#3@45-47:block,ch001.xhtml#6@58-60:block,
+C14-中文特殊排版,p3/r2,alignment,p,ruby,ch001.xhtml#4@49-50:block,ch001.xhtml#8@64-65:block,
+C14-中文特殊排版,p3/r3,alignment,ī,ruby,ch001.xhtml#4@50-51:block,ch001.xhtml#8@65-66:block,
+C14-中文特殊排版,p3/r4,alignment,n,ruby,ch001.xhtml#4@51-52:block,ch001.xhtml#8@66-67:block,
+C14-中文特殊排版,p3/r5,alignment,拼,text,ch001.xhtml#4@48-49:block,ch001.xhtml#8@63-64:block,
+C14-中文特殊排版,p3/r7,alignment,y,ruby,ch001.xhtml#4@53-54:block,ch001.xhtml#8@68-69:block,
+C14-中文特殊排版,p3/r8,alignment,ī,ruby,ch001.xhtml#4@54-55:block,ch001.xhtml#8@69-70:block,
+C14-中文特殊排版,p3/r9,alignment,n,ruby,ch001.xhtml#4@55-56:block,ch001.xhtml#8@70-71:block,
+C14-中文特殊排版,p3/r10,alignment,音,text,ch001.xhtml#4@52-53:block,ch001.xhtml#8@67-68:block,
+C14-中文特殊排版,p3/r12,alignment,zh,ruby,ch001.xhtml#4@57-59:block,ch001.xhtml#8@72-74:block,
+C14-中文特殊排版,p3/r13,alignment,ǐ,ruby,ch001.xhtml#4@59-60:block,ch001.xhtml#8@74-75:block,
+C14-中文特殊排版,p3/r14,alignment,指,text,ch001.xhtml#4@56-57:block,ch001.xhtml#8@71-72:block,
+C14-中文特殊排版,p3/r16,alignment,n,ruby,ch001.xhtml#4@61-62:block,ch001.xhtml#8@76-77:block,
+C14-中文特殊排版,p3/r17,alignment,á,ruby,ch001.xhtml#4@62-63:block,ch001.xhtml#8@77-78:block,
+C14-中文特殊排版,p3/r18,alignment,n,ruby,ch001.xhtml#4@63-64:block,ch001.xhtml#8@78-79:block,
+C14-中文特殊排版,p3/r19,alignment,南,text,ch001.xhtml#4@60-61:block,ch001.xhtml#8@75-76:block,
+C14-中文特殊排版,p4/r2,alignment,zh,ruby,ch001.xhtml#5@78-80:block,ch001.xhtml#10@95-97:block,
+C14-中文特殊排版,p4/r3,alignment,ǎ,ruby,ch001.xhtml#5@80-81:block,ch001.xhtml#10@97-98:block,
+C14-中文特殊排版,p4/r4,alignment,ng,ruby,ch001.xhtml#5@81-83:block,ch001.xhtml#10@98-100:block,
+C14-中文特殊排版,p4/r5,alignment,长,text,ch001.xhtml#5@77-78:block,ch001.xhtml#10@94-95:block,
+C14-中文特殊排版,p4/r7,alignment,d,ruby,ch001.xhtml#5@84-85:block,ch001.xhtml#10@101-102:block,
+C14-中文特殊排版,p4/r8,alignment,à,ruby,ch001.xhtml#5@85-86:block,ch001.xhtml#10@102-103:block,
+C14-中文特殊排版,p4/r9,alignment,大,text,ch001.xhtml#5@83-84:block,ch001.xhtml#10@100-101:block,
+C14-中文特殊排版,p4/r10,alignment,、,text,ch001.xhtml#5@86-87:block,ch001.xhtml#10@103-104:block,
+C14-中文特殊排版,p4/r12,alignment,y,ruby,ch001.xhtml#5@88-89:block,ch001.xhtml#10@105-106:block,
+C14-中文特殊排版,p4/r13,alignment,í,ruby,ch001.xhtml#5@89-90:block,ch001.xhtml#10@106-107:block,
+C14-中文特殊排版,p4/r14,alignment,n,ruby,ch001.xhtml#5@90-91:block,ch001.xhtml#10@107-108:block,
+C14-中文特殊排版,p4/r15,alignment,银,text,ch001.xhtml#5@87-88:block,ch001.xhtml#10@104-105:block,
+C14-中文特殊排版,p4/r17,alignment,h,ruby,ch001.xhtml#5@92-93:block,ch001.xhtml#10@109-110:block,
+C14-中文特殊排版,p4/r18,alignment,á,ruby,ch001.xhtml#5@93-94:block,ch001.xhtml#10@110-111:block,
+C14-中文特殊排版,p4/r19,alignment,ng,ruby,ch001.xhtml#5@94-96:block,ch001.xhtml#10@111-113:block,
+C14-中文特殊排版,p4/r20,alignment,行,text,ch001.xhtml#5@91-92:block,ch001.xhtml#10@108-109:block,
+C14-中文特殊排版,p4/r21,alignment,、,text,ch001.xhtml#5@96-97:block,ch001.xhtml#10@113-114:block,
+C14-中文特殊排版,p4/r23,alignment,ch,ruby,ch001.xhtml#5@98-100:block,ch001.xhtml#10@115-117:block,
+C14-中文特殊排版,p4/r24,alignment,ó,ruby,ch001.xhtml#5@100-101:block,ch001.xhtml#10@117-118:block,
+C14-中文特殊排版,p4/r25,alignment,ng,ruby,ch001.xhtml#5@101-103:block,ch001.xhtml#10@118-120:block,
+C14-中文特殊排版,p4/r26,alignment,重,text,ch001.xhtml#5@97-98:block,ch001.xhtml#10@114-115:block,
+C14-中文特殊排版,p4/r28,alignment,f,ruby,ch001.xhtml#5@104-105:block,ch001.xhtml#10@121-122:block,
+C14-中文特殊排版,p4/r29,alignment,ù,ruby,ch001.xhtml#5@105-106:block,ch001.xhtml#10@122-123:block,
+C14-中文特殊排版,p4/r30,alignment,复,text,ch001.xhtml#5@103-104:block,ch001.xhtml#10@120-121:block,
+C14-中文特殊排版,p5/r3,alignment,t,ruby,ch001.xhtml#6@125-126:block,ch001.xhtml#12@144-145:block,
+C14-中文特殊排版,p5/r4,alignment,ā,ruby,ch001.xhtml#6@126-127:block,ch001.xhtml#12@145-146:block,
+C14-中文特殊排版,p5/r6,alignment,è,ruby,ch001.xhtml#6@131-132:block,ch001.xhtml#12@150-151:block,
+C14-中文特殊排版,p5/r7,alignment,饕餮,text,ch001.xhtml#6@123-125:block,ch001.xhtml#12@142-144:block,
+C14-中文特殊排版,p5/r8,alignment,。,text,ch001.xhtml#6@132-133:block,ch001.xhtml#12@151-152:block,
+C14-中文特殊排版,p18/r3,alignment,之后的正文。,text,ch001.xhtml#19@363-369:block,ch001.xhtml#38@405-411:block,
+C14-中文特殊排版,p19/r3,alignment,之后的正文。,text,ch001.xhtml#20@384-390:bidirectional,ch001.xhtml#40@428-434:bidirectional,
+C14-中文特殊排版,p20/r3,alignment,之后的正文。,text,ch001.xhtml#21@405-411:bidirectional,ch001.xhtml#42@451-457:bidirectional,
+C14-中文特殊排版,p21/r3,alignment,双行,text,ch001.xhtml#22@421-423:bidirectional,ch001.xhtml#44@469-471:bidirectional,
+C14-中文特殊排版,p21/r4,alignment,之后的正文。,text,ch001.xhtml#22@424-430:bidirectional,ch001.xhtml#44@472-478:bidirectional,
+C14-中文特殊排版,p24/r9,alignment,。,text,ch001.xhtml#25@486-487:bidirectional,ch001.xhtml#50@539-540:bidirectional,
+C14-中文特殊排版,p30/r1,alignment,文本框中的文字竖排，自上而下书写，满列后向左换列。,drawing,ch001.xhtml#30@580-605:choice,ch001.xhtml#60@642-667:choice,
+C14-中文特殊排版,p31/r1,alignment,文本框中的文字竖排，自上而下书写，满列后向左换列。,fallback,ch001.xhtml#30@580-605:fallback,ch001.xhtml#60@642-667:fallback,
+C15-控件与对象,p8/r2,alignment, ,space,ch001.xhtml#9@125-126:gap,ch001.xhtml#18@149-150:gap,1 / 1
+C15-控件与对象,p8/r5,alignment, ,space,ch001.xhtml#9@130-131:gap,ch001.xhtml#18@154-155:gap,1 / 1
+C15-控件与对象,p24/r6,alignment,  ,space,ch001.xhtml#24@291-293:before,ch001.xhtml#47@363-364:before,2 / 1
+C16-国际化,p18/r5,alignment, ,space,ch001.xhtml#18@379-380:gap,ch001.xhtml#35@432-433:gap,1 / 1
+C16-国际化,p18/r8,alignment, ,space,ch001.xhtml#18@391-392:gap,ch001.xhtml#35@444-445:gap,1 / 1
+C16-国际化,p22/r5,alignment, ,space,ch001.xhtml#22@509-510:gap,ch001.xhtml#43@570-571:gap,1 / 1
+C16-国际化,p22/r7,alignment, ,space,ch001.xhtml#22@513-514:gap,ch001.xhtml#43@574-575:gap,1 / 1
+C17-文档级设置,p10/r5,alignment,      ,space,ch001.xhtml#11@327-333:after,ch001.xhtml#22@352-358:after,6 / 6

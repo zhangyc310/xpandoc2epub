@@ -1,0 +1,27 @@
+{
+  "id": "ST-10",
+  "input": "tests/fixtures/ST-10/missing-basedon-parent.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "style basedOn points at a missing styleId; own sz still usable",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "orphan-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "OrphanHasOwnSize",
+    "missingParentStyleId": "DoesNotExist",
+    "treatMissingParentAsRoot": true,
+    "diagnosticCode": "DOCX_STYLE_PARENT_MISSING",
+    "effectiveSizePt": 13,
+    "effectiveColorRgb": "226688",
+    "ownValuesStillApply": true,
+    "strictMode": "fail",
+    "lenientMode": "degrade-with-diagnostic"
+  }
+}

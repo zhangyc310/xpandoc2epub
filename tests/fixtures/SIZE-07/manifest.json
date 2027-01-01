@@ -1,0 +1,32 @@
+{
+  "id": "SIZE-07",
+  "file": "rem-not-tied-to-body.docx",
+  "variable": "body 14pt, heading 18pt; root-rem uses 12pt html root not body",
+  "layer": "L3",
+  "profile": "root-rem",
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "body-14": {
+      "sourceObjectId": "body-14",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "BodyFourteenPoint",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "28"
+      }
+    },
+    "title-run": {
+      "sourceObjectId": "title-run",
+      "part": "word/document.xml",
+      "paraIndex": 1,
+      "runIndex": 0,
+      "text": "HeadingEighteen",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "sz.val": "36"
+      }
+    }
+  }
+}

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="UTF-8" standalone="yes"?>
+<w:document xmlns:w="http://schemas.openxmlformats.org/wordprocessingml/2006/main">
+<w:body>
+<w:p><w:r><w:rPr><w:sz w:val="24"/></w:rPr><w:t>E=mc</w:t></w:r><w:r><w:rPr><w:sz w:val="24"/><w:vertAlign w:val="superscript"/></w:rPr><w:t>2</w:t></w:r></w:p>
+<w:p><w:r><w:rPr><w:sz w:val="24"/></w:rPr><w:t>n</w:t></w:r><w:r><w:rPr><w:sz w:val="16"/><w:vertAlign w:val="subscript"/></w:rPr><w:t>k</w:t></w:r></w:p>
+
+<w:sectPr/>
+</w:body>
+</w:document>

@@ -1,0 +1,20 @@
+{
+  "id": "ST-01",
+  "file": "docdefaults-11pt.docx",
+  "variable": "only docDefaults set 11pt + body font + color; run has no rPr",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "default-run": {
+      "sourceObjectId": "default-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "DocDefaultBody",
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

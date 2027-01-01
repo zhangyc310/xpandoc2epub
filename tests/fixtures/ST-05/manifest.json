@@ -1,0 +1,23 @@
+{
+  "id": "ST-05",
+  "file": "direct-overrides-char-style.docx",
+  "variable": "character style 14pt blue; direct run 10pt red; font still inherited",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "direct-run": {
+      "sourceObjectId": "direct-run",
+      "part": "word/document.xml",
+      "paraIndex": 0,
+      "runIndex": 0,
+      "text": "DirectTenRed",
+      "rPrFingerprint": {
+        "directRpr": true,
+        "rStyle": "Char14Blue",
+        "sz.val": "20",
+        "color.val": "FF0000"
+      }
+    }
+  }
+}

@@ -1,0 +1,1665 @@
+From 253421bcba5ee1a77094deb4a03837e5d2fe730a Mon Sep 17 00:00:00 2001
+From: =?UTF-8?q?=E5=9D=9A=E6=85=A7?= <26365685@qq.com>
+Date: Thu, 5 Nov 2026 15:20:40 +0800
+Subject: [PATCH] Capture DOCX source style data on Pandoc 3.13
+
+---
+ pandoc.cabal                                 |   1 +
+ src/Text/Pandoc/Readers/Docx.hs              |  42 +-
+ src/Text/Pandoc/Readers/Docx/Parse.hs        | 299 ++++++-
+ src/Text/Pandoc/Readers/Docx/Parse/Styles.hs | 157 +++-
+ src/Text/Pandoc/Readers/Docx/StyleData.hs    | 777 +++++++++++++++++++
+ src/Text/Pandoc/Readers/Docx/Util.hs         |  13 +-
+ src/Text/Pandoc/Readers/OOXML/Shared.hs      |  70 ++
+ 7 files changed, 1306 insertions(+), 53 deletions(-)
+ create mode 100644 src/Text/Pandoc/Readers/Docx/StyleData.hs
+
+diff --git a/pandoc.cabal b/pandoc.cabal
+index cdc266af3..07ed386a3 100644
+--- a/pandoc.cabal
++++ b/pandoc.cabal
+@@ -761,6 +761,7 @@ library
+                    Text.Pandoc.Readers.Docx.Combine,
+                    Text.Pandoc.Readers.Docx.Parse,
+                    Text.Pandoc.Readers.Docx.Parse.Styles,
++                   Text.Pandoc.Readers.Docx.StyleData,
+                    Text.Pandoc.Readers.Docx.Util,
+                    Text.Pandoc.Readers.Docx.Symbols,
+                    Text.Pandoc.Readers.Docx.Fields,
+diff --git a/src/Text/Pandoc/Readers/Docx.hs b/src/Text/Pandoc/Readers/Docx.hs
+index c930eee94..acd51db75 100644
+--- a/src/Text/Pandoc/Readers/Docx.hs
++++ b/src/Text/Pandoc/Readers/Docx.hs
+@@ -90,6 +90,13 @@ import Text.Pandoc.Options
+ import Text.Pandoc.Readers.Docx.Combine
+ import Text.Pandoc.Readers.Docx.Lists
+ import Text.Pandoc.Readers.Docx.Parse as Docx
++import Text.Pandoc.Readers.Docx.StyleData
++    ( applySourceWrap
++    , emptyStyleSourceDoc
++    , installStyleSourceMeta
++    , runStyleToSourceAttr
++    , StyleSourceDoc
++    )
+ import Text.Pandoc.Shared
+ import Text.Pandoc.Walk
+ import Text.TeXMath (writeTeX)
+@@ -155,10 +162,11 @@ instance Default DState where
+ data DEnv = DEnv { docxOptions       :: ReaderOptions
+                  , docxInHeaderBlock :: Bool
+                  , docxInBidi        :: Bool
++                 , docxStyleSource   :: StyleSourceDoc
+                  }
+ 
+ instance Default DEnv where
+-  def = DEnv def False False
++  def = DEnv def False False emptyStyleSourceDoc
+ 
+ type DocxContext m = ReaderT DEnv (StateT DState m)
+ 
+@@ -337,20 +345,30 @@ runStyleToTransform rPr' = do
+   return $ go rPr'
+ 
+ 
++-- | After runStyleToTransform so Emph/Strong stay intact. Source Attr
++-- is taken from the unflattened run (direct rPr only).
++wrapSourceRun :: PandocMonad m => RunStyle -> Inlines -> DocxContext m Inlines
++wrapSourceRun rs ils = do
++  opts <- asks docxOptions
++  if isEnabled Ext_docx_style_data opts
++     then return $ applySourceWrap (runStyleToSourceAttr rs) ils
++     else return ils
++
+ runToInlines :: PandocMonad m => Run -> DocxContext m Inlines
+ runToInlines (Run rs runElems)
+   | maybe False isCodeCharStyle $ rParentStyle rs = do
+       rPr <- resolveDependentRunStyle rs
+       let codeString = code $ T.concat $ map runElemToText runElems
+-      return $ case rVertAlign rPr of
+-        Just SupScrpt -> superscript codeString
+-        Just SubScrpt -> subscript codeString
+-        _             -> codeString
++      let ils = case rVertAlign rPr of
++            Just SupScrpt -> superscript codeString
++            Just SubScrpt -> subscript codeString
++            _             -> codeString
++      wrapSourceRun rs ils
+   | otherwise = do
+       rPr <- resolveDependentRunStyle rs
+       let ils = smushInlines (map runElemToInlines runElems)
+       transform <- runStyleToTransform rPr
+-      return $ transform ils
++      wrapSourceRun rs (transform ils)
+ runToInlines (Footnote bps) = note <$> notePartsToBlocks bps
+ runToInlines (Endnote bps) = note <$> notePartsToBlocks bps
+ runToInlines (InlineDrawing fp title alt bs ext) = do
+@@ -965,17 +983,23 @@ bodyToOutput (Body bps) = do
+   blks' <- rewriteLinks $ blocksToDefinitions $ blocksToBullets $ toList blks
+   blks'' <- removeOrphanAnchors blks'
+   refs <- gets (map referenceToMetaValue . M.elems . docxReferences)
+-  let meta' = if null refs
++  let metaRefs = if null refs
+                  then meta
+                  else setMeta "references" refs meta
++  -- Capture Meta is written last so user metadata cannot overwrite it.
++  opts <- asks docxOptions
++  src <- asks docxStyleSource
++  let meta' = if isEnabled Ext_docx_style_data opts
++                 then installStyleSourceMeta metaRefs src
++                 else metaRefs
+   return (meta', blks'')
+ 
+ docxToOutput :: PandocMonad m
+              => ReaderOptions
+              -> Docx
+              -> m (Meta, [Block])
+-docxToOutput opts (Docx (Document _ body)) =
+-  let dEnv   = def { docxOptions  = opts} in
++docxToOutput opts (Docx (Document _ body) src) =
++  let dEnv   = def { docxOptions  = opts, docxStyleSource = src } in
+    evalDocxContext (bodyToOutput body) dEnv def
+ 
+ addAuthorAndDate :: T.Text -> Maybe T.Text -> [(T.Text, T.Text)]
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse.hs b/src/Text/Pandoc/Readers/Docx/Parse.hs
+index 367cb74cc..c108c2b43 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse.hs
+@@ -61,6 +61,15 @@ module Text.Pandoc.Readers.Docx.Parse ( Docx(..)
+                                       , extractTarget
+                                       ) where
+ import Text.Pandoc.Readers.Docx.Parse.Styles
++import Text.Pandoc.Readers.Docx.StyleData
++    ( SourceContext(..)
++    , StyleSourceDoc
++    , TableContext(..)
++    , extractBaseStyleSource
++    , formatCtxId
++    , formatRid
++    , mergeContexts
++    )
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
+ import Control.Monad
+@@ -113,14 +122,38 @@ data ReaderEnv = ReaderEnv { envNotes         :: Notes
+                            , envLocation      :: DocumentLocation
+                            , envDocXmlPath    :: FilePath
+                            , envTextWidth     :: Int
++                           , envPart          :: T.Text
+                            }
+                deriving Show
+ 
+ data ReaderState = ReaderState { stateWarnings :: [T.Text]
+                                , stateFldCharState :: [FldCharState]
++                               , stateNextRid :: Int
++                               , stateNextCtx :: Int
++                               , stateCurrentCtx :: Maybe SourceContext
++                               , stateContexts :: [SourceContext]
++                               , stateTable :: Maybe TableParse
+                                }
+                  deriving Show
+ 
++-- | Transient table geometry for run context (text conditions only).
++data TableParse = TableParse
++  { tpStyle     :: Maybe T.Text
++  , tpLookVal   :: Maybe T.Text
++  , tpFirstRow  :: Maybe T.Text
++  , tpLastRow   :: Maybe T.Text
++  , tpFirstCol  :: Maybe T.Text
++  , tpLastCol   :: Maybe T.Text
++  , tpNoHBand   :: Maybe T.Text
++  , tpNoVBand   :: Maybe T.Text
++  , tpGrid      :: [T.Text]
++  , tpRow       :: Int
++  , tpCol       :: Int
++  , tpGridSpan  :: Maybe T.Text
++  , tpCnfVal    :: Maybe T.Text
++  , tpCnfAttrs  :: [(T.Text, T.Text)]
++  } deriving Show
++
+ data FldCharState = FldCharOpen
+                   | FldCharFieldInfo T.Text
+                   | FldCharContent FieldInfo [ParPart]
+@@ -219,7 +252,7 @@ walkDocument :: NameSpaces -> Element -> Element
+ walkDocument ns element =
+   element{ elContent = concatMap (unwrapContent ns) (elContent element) }
+ 
+-newtype Docx = Docx Document
++data Docx = Docx Document StyleSourceDoc
+           deriving Show
+ 
+ data Document = Document NameSpaces Body
+@@ -392,8 +425,30 @@ leftBiasedMergeRunStyle a b = RunStyle
+     , rVertAlign = rVertAlign a <|> rVertAlign b
+     , rUnderline = rUnderline a <|> rUnderline b
+     , rParentStyle = rParentStyle a
++    , rFonts = mergeMaybeFonts (rFonts a) (rFonts b)
++    , rSz = rSz a <|> rSz b
++    , rSzCs = rSzCs a <|> rSzCs b
++    , rColor = rColor a <|> rColor b
++    , rShd = rShd a <|> rShd b
++    , rLang = rLang a <|> rLang b
++    , rStyleId = rStyleId a
++    , rInstance = rInstance a
+     }
+ 
++mergeMaybeFonts :: Maybe RunFonts -> Maybe RunFonts -> Maybe RunFonts
++mergeMaybeFonts (Just a) (Just b) = Just $ RunFonts
++  { rfAscii = rfAscii a <|> rfAscii b
++  , rfHAnsi = rfHAnsi a <|> rfHAnsi b
++  , rfEastAsia = rfEastAsia a <|> rfEastAsia b
++  , rfCs = rfCs a <|> rfCs b
++  , rfAsciiTheme = rfAsciiTheme a <|> rfAsciiTheme b
++  , rfHAnsiTheme = rfHAnsiTheme a <|> rfHAnsiTheme b
++  , rfEastAsiaTheme = rfEastAsiaTheme a <|> rfEastAsiaTheme b
++  , rfCsTheme = rfCsTheme a <|> rfCsTheme b
++  , rfHint = rfHint a <|> rfHint b
++  }
++mergeMaybeFonts a b = a <|> b
++
+ -- (width, height) in EMUs
+ type Extent = Maybe (Double, Double)
+ 
+@@ -461,13 +516,23 @@ archiveToDocxWithWarnings archive = do
+                        , envLocation = InDocument
+                        , envDocXmlPath = docXmlPath
+                        , envTextWidth = fromMaybe 9360 textWidth
++                       , envPart = "document"
+                        }
+       rState = ReaderState { stateWarnings = []
+                            , stateFldCharState = []
++                           , stateNextRid = 1
++                           , stateNextCtx = 1
++                           , stateCurrentCtx = Nothing
++                           , stateContexts = []
++                           , stateTable = Nothing
+                            }
+       (eitherDoc, st) = runD (archiveToDocument archive) rEnv rState
+   case eitherDoc of
+-    Right doc -> Right (Docx doc, stateWarnings st)
++    Right doc ->
++      let src = mergeContexts
++                  (extractBaseStyleSource archive docXmlPath)
++                  (stateContexts st)
++      in Right (Docx doc src, stateWarnings st)
+     Left e    -> Left e
+ 
+ parseXMLFromEntry :: Entry -> Maybe Element
+@@ -798,6 +863,9 @@ elemToRow ns element | isElem ns "w" "tr" element =
+                      >>= stringToInteger
+     let cellElems = findChildrenByName ns "w" "tc" element
+     let beforeCells = genericReplicate (fromMaybe 0 gridBefore) emptyCell
++    modify $ \s -> s { stateTable = fmap (\tp -> tp { tpRow = tpRow tp + 1
++                                                    , tpCol = 0 })
++                                         (stateTable s) }
+     cells <- mapD (elemToCell ns) cellElems
+     let hasTblHeader =
+           case (properties >>= findChildByName ns "w" "tblHeader") of
+@@ -825,6 +893,17 @@ elemToCell ns element | isElem ns "w" "tc" element =
+                          "continue" -> Just Continue
+                          "restart" -> Just Restart
+                          _ -> Nothing
++    let (cnfVal, cnfAttrs) = parseCnfStyle ns
++          (properties >>= findChildByName ns "w" "cnfStyle")
++        spanLit = properties
++                    >>= findChildByName ns "w" "gridSpan"
++                    >>= findAttrByName ns "w" "val"
++    modify $ \s -> s { stateTable = fmap (\tp -> tp
++                         { tpCol = tpCol tp + 1
++                         , tpGridSpan = spanLit
++                         , tpCnfVal = cnfVal
++                         , tpCnfAttrs = cnfAttrs
++                         }) (stateTable s) }
+     cellContents <- mapD (elemToBodyPart ns) (elChildren element)
+     let align = case cellContents of -- take alignment from first paragraph
+                   Paragraph pstyle _ : _ ->
+@@ -907,7 +986,8 @@ elemToBodyPart ns element
+       parstyle <- elemToParagraphStyle ns element
+                   <$> asks envParStyles
+                   <*> asks envNumbering
+-      return $ Paragraph parstyle [OMathPara expsLst]
++      inParaContext ns element parstyle $
++        return $ Paragraph parstyle [OMathPara expsLst]
+ elemToBodyPart ns element
+   | isElem ns "w" "p" element
+   , Just (numId, lvl) <- getNumInfo ns element = do
+@@ -916,12 +996,13 @@ elemToBodyPart ns element
+     parstyle <- elemToParagraphStyle ns element
+                 <$> asks envParStyles
+                 <*> asks envNumbering
+-    parparts <- mconcat <$> mapD (elemToParPart ns) (elChildren element)
+-    case pHeading parstyle of
+-      Nothing -> mkListItem parstyle numId lvl parparts
+-      Just (parstylename, lev)
+-        -> let (absNumId, _) = lookupNumberingInfo numId lvl numbering
+-           in return $ Heading lev parstylename parstyle absNumId lvl lvlInfo parparts
++    inParaContext ns element parstyle $ do
++      parparts <- mconcat <$> mapD (elemToParPart ns) (elChildren element)
++      case pHeading parstyle of
++        Nothing -> mkListItem parstyle numId lvl parparts
++        Just (parstylename, lev)
++          -> let (absNumId, _) = lookupNumberingInfo numId lvl numbering
++             in return $ Heading lev parstylename parstyle absNumId lvl lvlInfo parparts
+ elemToBodyPart ns element
+   | isElem ns "w" "p" element
+   , [ppr] <- elChildren element
+@@ -953,22 +1034,23 @@ elemToBodyPart ns element
+                 then stripCaptionLabel
+                 else id) (elChildren element)
+ 
+-      parparts' <- mconcat <$> mapD (elemToParPart ns) children
+-      fldCharState <- gets stateFldCharState
+-      modify $ \st -> st {stateFldCharState = emptyFldCharContents fldCharState}
+-      -- Word uses list enumeration for numbered headings, so we only
+-      -- want to infer a list from the styles if it is NOT a heading.
+-      let parparts = parparts' ++ openFldCharsToParParts fldCharState
+-      case pHeading parstyle of
+-        Nothing | Just (numId, lvl) <- pNumInfo parstyle -> do
+-                    mkListItem parstyle numId lvl parparts
+-        Just (parstylename, lev) -> do
+-          let (numId, lvl) = fromMaybe ("","") $ pNumInfo parstyle
+-          numbering <- asks envNumbering
+-          let lvlInfo = lookupLevel numId lvl numbering
+-              (absNumId, _) = lookupNumberingInfo numId lvl numbering
+-          return $ Heading lev parstylename parstyle absNumId lvl lvlInfo parparts
+-        Nothing -> return $ Paragraph parstyle parparts
++      inParaContext ns element parstyle $ do
++        parparts' <- mconcat <$> mapD (elemToParPart ns) children
++        fldCharState <- gets stateFldCharState
++        modify $ \st -> st {stateFldCharState = emptyFldCharContents fldCharState}
++        -- Word uses list enumeration for numbered headings, so we only
++        -- want to infer a list from the styles if it is NOT a heading.
++        let parparts = parparts' ++ openFldCharsToParParts fldCharState
++        case pHeading parstyle of
++          Nothing | Just (numId, lvl) <- pNumInfo parstyle -> do
++                      mkListItem parstyle numId lvl parparts
++          Just (parstylename, lev) -> do
++            let (numId, lvl) = fromMaybe ("","") $ pNumInfo parstyle
++            numbering <- asks envNumbering
++            let lvlInfo = lookupLevel numId lvl numbering
++                (absNumId, _) = lookupNumberingInfo numId lvl numbering
++            return $ Heading lev parstylename parstyle absNumId lvl lvlInfo parparts
++          Nothing -> return $ Paragraph parstyle parparts
+ elemToBodyPart ns element
+   | isElem ns "w" "tbl" element = do
+     let tblProperties = findChildByName ns "w" "tblPr" element
+@@ -992,7 +1074,32 @@ elemToBodyPart ns element
+ 
+     grid'' <- grid'
+     tblLook <- tblLook'
++    let lookEl = tblProperties >>= findChildByName ns "w" "tblLook"
++        (lookVal, firstRowA, lastRowA, firstColA, lastColA, noH, noV) =
++          parseTblLookSource ns lookEl
++        gridLits = case findChildByName ns "w" "tblGrid" element of
++                     Just g -> gridColLiterals ns g
++                     Nothing -> []
++        tblParse = TableParse
++          { tpStyle = mbstyle
++          , tpLookVal = lookVal
++          , tpFirstRow = firstRowA
++          , tpLastRow = lastRowA
++          , tpFirstCol = firstColA
++          , tpLastCol = lastColA
++          , tpNoHBand = noH
++          , tpNoVBand = noV
++          , tpGrid = gridLits
++          , tpRow = 0
++          , tpCol = 0
++          , tpGridSpan = Nothing
++          , tpCnfVal = Nothing
++          , tpCnfAttrs = []
++          }
++    oldTbl <- gets stateTable
++    modify $ \s -> s { stateTable = Just tblParse }
+     rows <- mapD (elemToRow ns) (elChildren element)
++    modify $ \s -> s { stateTable = oldTbl }
+     let grid = if null grid''
+                   then let numcols = case rowsToRowspans rows of
+                                        (cs@(_:_):_) -> sum (map fst cs)
+@@ -1282,7 +1389,8 @@ elemToCommentStart ns element
+   , Just cmtId <- findAttrByName ns "w" "id" element
+   , Just cmtAuthor <- findAttrByName ns "w" "author" element
+   , cmtDate <- findAttrByName ns "w" "date" element = do
+-      bps <- mapD (elemToBodyPart ns) (elChildren element)
++      bps <- local (\r -> r { envPart = "comment" }) $
++               mapD (elemToBodyPart ns) (elChildren element)
+       return [CommentStart cmtId cmtAuthor cmtDate bps]
+ elemToCommentStart _ _ = throwError WrongElem
+ 
+@@ -1333,7 +1441,7 @@ childElemToRun ns element
+   , Just fnId <- findAttrByName ns "w" "id" element = do
+     notes@(Notes notesNs _ _) <- asks envNotes
+     case lookupFootnote fnId notes of
+-      Just e -> do bps <- local (\r -> r {envLocation=InFootnote}) $ mapD (elemToBodyPart notesNs) (elChildren e)
++      Just e -> do bps <- local (\r -> r {envLocation=InFootnote, envPart="footnote"}) $ mapD (elemToBodyPart notesNs) (elChildren e)
+                    return [Footnote bps]
+       Nothing  -> return [Footnote []]
+ childElemToRun ns element
+@@ -1341,7 +1449,7 @@ childElemToRun ns element
+   , Just enId <- findAttrByName ns "w" "id" element = do
+     notes@(Notes notesNs _ _) <- asks envNotes
+     case lookupEndnote enId notes of
+-      Just e -> do bps <- local (\r -> r {envLocation=InEndnote}) $ mapD (elemToBodyPart notesNs) (elChildren e)
++      Just e -> do bps <- local (\r -> r {envLocation=InEndnote, envPart="endnote"}) $ mapD (elemToBodyPart notesNs) (elChildren e)
+                    return [Endnote bps]
+       Nothing  -> return [Endnote []]
+ childElemToRun _ _ = throwError WrongElem
+@@ -1445,15 +1553,134 @@ elemToParagraphStyle ns element sty numbering
+   | otherwise = defaultParagraphStyle
+ 
+ elemToRunStyleD :: NameSpaces -> Element -> D RunStyle
+-elemToRunStyleD ns element
+-  | Just rPr <- findChildByName ns "w" "rPr" element = do
+-    charStyles <- asks envCharStyles
+-    let parentSty =
+-          findChildByName ns "w" "rStyle" rPr >>=
+-          findAttrByName ns "w" "val" >>=
++elemToRunStyleD ns element = do
++  charStyles <- asks envCharStyles
++  let rPr = findChildByName ns "w" "rPr" element <|> findWmlChild "rPr" element
++      parentSty =
++          rPr >>=
++          (\el -> findChildByName ns "w" "rStyle" el <|> findWmlChild "rStyle" el) >>=
++          (\el -> findAttrByName ns "w" "val" el <|> findWmlAttr "val" el) >>=
+           flip M.lookup charStyles . CharStyleId
+-    return $ elemToRunStyle ns element parentSty
+-elemToRunStyleD _ _ = return defaultRunStyle
++      rs = case rPr of
++             Just _  -> elemToRunStyle ns element parentSty
++             Nothing -> defaultRunStyle
++  stampRunInstance ns element rs
++
++stampRunInstance :: NameSpaces -> Element -> RunStyle -> D RunStyle
++stampRunInstance ns element rs = do
++  n <- gets stateNextRid
++  modify $ \s -> s { stateNextRid = n + 1 }
++  part <- asks envPart
++  mctx <- gets stateCurrentCtx
++  ctxId <- case mctx of
++    Just c -> return (scId c)
++    Nothing -> do
++      k <- gets stateNextCtx
++      modify $ \s -> s { stateNextCtx = k + 1 }
++      let cid = formatCtxId k
++          ctx = SourceContext cid part Nothing Nothing Nothing Nothing Nothing
++      modify $ \s -> s { stateContexts = ctx : stateContexts s }
++      return cid
++  let hasRPr = isJust (findChildByName ns "w" "rPr" element
++                       <|> findWmlChild "rPr" element)
++  return rs { rInstance = Just RunInstance
++      { riId = formatRid n
++      , riPart = part
++      , riHasDirectRPr = hasRPr
++      , riContextId = ctxId
++      } }
++
++inParaContext :: NameSpaces -> Element -> ParagraphStyle -> D a -> D a
++inParaContext ns element parstyle act = do
++  n <- gets stateNextCtx
++  modify $ \s -> s { stateNextCtx = n + 1 }
++  part <- asks envPart
++  tbl <- gets stateTable
++  numbering <- asks envNumbering
++  let (numId, ilvl) =
++        case getNumInfo ns element of
++          Just (a, b) -> (Just a, Just b)
++          Nothing ->
++            case getParStyleField numInfo (pStyle parstyle) of
++              Just (a, b) -> (Just a, Just b)
++              Nothing -> (Nothing, Nothing)
++      styleId = case pStyle parstyle of
++                  (s:_) -> Just (fromStyleId (pStyleId s))
++                  []    -> Nothing
++      absNum = case (numId, ilvl) of
++                 (Just nid, Just lv) ->
++                   Just (fst (lookupNumberingInfo nid lv numbering))
++                 _ -> Nothing
++      ctx = SourceContext
++        { scId = formatCtxId n
++        , scPart = part
++        , scParaStyleId = styleId
++        , scNumId = numId
++        , scIlvl = ilvl
++        , scAbsNumId = absNum
++        , scTable = fmap tableParseToContext tbl
++        }
++  old <- gets stateCurrentCtx
++  modify $ \s -> s { stateCurrentCtx = Just ctx
++                   , stateContexts = ctx : stateContexts s }
++  r <- act
++  modify $ \s -> s { stateCurrentCtx = old }
++  return r
++
++tableParseToContext :: TableParse -> TableContext
++tableParseToContext tp = TableContext
++  { tcStyleId     = tpStyle tp
++  , tcLookVal     = tpLookVal tp
++  , tcFirstRow    = tpFirstRow tp
++  , tcLastRow     = tpLastRow tp
++  , tcFirstColumn = tpFirstCol tp
++  , tcLastColumn  = tpLastCol tp
++  , tcNoHBand     = tpNoHBand tp
++  , tcNoVBand     = tpNoVBand tp
++  , tcGrid        = tpGrid tp
++  , tcRow         = tpRow tp
++  , tcCol         = tpCol tp
++  , tcGridSpan    = tpGridSpan tp
++  , tcCnfVal      = tpCnfVal tp
++  , tcCnfAttrs    = tpCnfAttrs tp
++  }
++
++parseTblLookSource :: NameSpaces -> Maybe Element ->
++                      (Maybe T.Text, Maybe T.Text, Maybe T.Text,
++                       Maybe T.Text, Maybe T.Text, Maybe T.Text, Maybe T.Text)
++parseTblLookSource ns (Just el) =
++  ( findAttrByName ns "w" "val" el <|> findWmlAttr "val" el
++  , findAttrByName ns "w" "firstRow" el <|> findWmlAttr "firstRow" el
++  , findAttrByName ns "w" "lastRow" el <|> findWmlAttr "lastRow" el
++  , findAttrByName ns "w" "firstColumn" el <|> findWmlAttr "firstColumn" el
++  , findAttrByName ns "w" "lastColumn" el <|> findWmlAttr "lastColumn" el
++  , findAttrByName ns "w" "noHBand" el <|> findWmlAttr "noHBand" el
++  , findAttrByName ns "w" "noVBand" el <|> findWmlAttr "noVBand" el
++  )
++parseTblLookSource _ Nothing =
++  (Nothing, Nothing, Nothing, Nothing, Nothing, Nothing, Nothing)
++
++parseCnfStyle :: NameSpaces -> Maybe Element -> (Maybe T.Text, [(T.Text, T.Text)])
++parseCnfStyle ns (Just el) =
++  let keys = [ "firstRow", "lastRow", "firstColumn", "lastColumn"
++             , "oddVBand", "evenVBand", "oddHBand", "evenHBand"
++             , "firstRowFirstColumn", "firstRowLastColumn"
++             , "lastRowFirstColumn", "lastRowLastColumn"
++             , "val"
++             ]
++      attrs = [ (k, v)
++              | k <- keys
++              , Just v <- [findAttrByName ns "w" k el <|> findWmlAttr k el]
++              ]
++      val = lookup "val" attrs
++  in (val <|> findAttrByName ns "w" "val" el <|> findWmlAttr "val" el, attrs)
++parseCnfStyle _ Nothing = (Nothing, [])
++
++gridColLiterals :: NameSpaces -> Element -> [T.Text]
++gridColLiterals ns element =
++  mapMaybe (\e -> findAttrByName ns "w" "w" e <|> findWmlAttr "w" e)
++           (findChildrenByName ns "w" "gridCol" element
++            ++ findWmlChildren "gridCol" element)
+ 
+ elemToRunElem :: NameSpaces -> Element -> D RunElem
+ elemToRunElem ns element
+diff --git a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+index 31e8e46a8..649223677 100644
+--- a/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
++++ b/src/Text/Pandoc/Readers/Docx/Parse/Styles.hs
+@@ -46,6 +46,11 @@ module Text.Pandoc.Readers.Docx.Parse.Styles (
+   , elemToRunStyle
+   , defaultRunStyle
+   , checkOnOff
++  , RunFonts(..)
++  , RunColor(..)
++  , RunShading(..)
++  , RunLang(..)
++  , RunInstance(..)
+   ) where
+ import Codec.Archive.Zip
+ import Control.Applicative ((<|>))
+@@ -110,6 +115,57 @@ data CharStyle = CharStyle { cStyleId   :: CharStyleId
+                            , cStyleData :: RunStyle
+                            } deriving (Show)
+ 
++-- | Direct @w:rFonts@ slots. 'Nothing' on the whole record means the
++-- element is missing; a slot 'Nothing' means that slot was not written.
++data RunFonts = RunFonts { rfAscii          :: Maybe Text
++                         , rfHAnsi          :: Maybe Text
++                         , rfEastAsia       :: Maybe Text
++                         , rfCs             :: Maybe Text
++                         , rfAsciiTheme     :: Maybe Text
++                         , rfHAnsiTheme     :: Maybe Text
++                         , rfEastAsiaTheme  :: Maybe Text
++                         , rfCsTheme        :: Maybe Text
++                         , rfHint           :: Maybe Text
++                         }
++                deriving Show
++
++-- | Direct @w:color@. 'rcAuto' is True only for an explicit @val="auto"@.
++data RunColor = RunColor { rcVal        :: Maybe Text
++                         , rcThemeColor :: Maybe Text
++                         , rcThemeTint  :: Maybe Text
++                         , rcThemeShade :: Maybe Text
++                         , rcAuto       :: Bool
++                         }
++                deriving Show
++
++-- | Direct @w:shd@ on @rPr@. Patterned @val@ is stored, not interpreted.
++data RunShading = RunShading { rsVal            :: Maybe Text
++                             , rsFill           :: Maybe Text
++                             , rsColor          :: Maybe Text
++                             , rsThemeFill      :: Maybe Text
++                             , rsThemeFillTint  :: Maybe Text
++                             , rsThemeFillShade :: Maybe Text
++                             , rsThemeColor     :: Maybe Text
++                             , rsThemeTint      :: Maybe Text
++                             , rsThemeShade     :: Maybe Text
++                             }
++                  deriving Show
++
++data RunLang = RunLang { rlVal      :: Maybe Text
++                       , rlEastAsia :: Maybe Text
++                       , rlBidi     :: Maybe Text
++                       }
++               deriving (Show, Eq)
++
++-- | Per-run capture identity. Absent on style-definition rPr.
++data RunInstance = RunInstance { riId           :: Text
++                               , riPart         :: Text
++                               , riHasDirectRPr :: Bool
++                               , riContextId    :: Text
++                               }
++                   deriving Show
++
++
+ data RunStyle = RunStyle { isBold         :: Maybe Bool
+                          , isBoldCTL      :: Maybe Bool
+                          , isItalic       :: Maybe Bool
+@@ -123,6 +179,14 @@ data RunStyle = RunStyle { isBold         :: Maybe Bool
+                          , rVertAlign     :: Maybe VertAlign
+                          , rUnderline     :: Maybe Text
+                          , rParentStyle   :: Maybe CharStyle
++                         , rFonts       :: Maybe RunFonts
++                         , rSz          :: Maybe Text
++                         , rSzCs        :: Maybe Text
++                         , rColor       :: Maybe RunColor
++                         , rShd         :: Maybe RunShading
++                         , rLang        :: Maybe RunLang
++                         , rStyleId     :: Maybe Text
++                         , rInstance    :: Maybe RunInstance
+                          }
+                 deriving Show
+ 
+@@ -158,6 +222,14 @@ defaultRunStyle = RunStyle { isBold = Nothing
+                            , rVertAlign = Nothing
+                            , rUnderline = Nothing
+                            , rParentStyle = Nothing
++                           , rFonts = Nothing
++                           , rSz = Nothing
++                           , rSzCs = Nothing
++                           , rColor = Nothing
++                           , rShd = Nothing
++                           , rLang = Nothing
++                           , rStyleId = Nothing
++                           , rInstance = Nothing
+                            }
+ 
+ archiveToStyles'
+@@ -298,7 +370,8 @@ elemToCharStyle ns element parentStyle
+ 
+ elemToRunStyle :: NameSpaces -> Element -> Maybe CharStyle -> RunStyle
+ elemToRunStyle ns element parentStyle
+-  | Just rPr <- findChildByName ns "w" "rPr" element =
++  | Just rPr <- findChildByName ns "w" "rPr" element <|>
++                findWmlChild "rPr" element =
+     RunStyle
+       {
+         isBold = checkOnOff ns rPr (elemName ns "w" "b")
+@@ -311,22 +384,92 @@ elemToRunStyle ns element parentStyle
+       , isRTL = checkOnOff ns rPr (elemName ns "w" "rtl")
+       , isForceCTL = checkOnOff ns rPr (elemName ns "w" "cs")
+       , rHighlight =
+-          findChildByName ns "w" "highlight" rPr >>=
+-            findAttrByName ns "w" "val"
++          (findChildByName ns "w" "highlight" rPr <|> findWmlChild "highlight" rPr) >>=
++            \el -> findAttrByName ns "w" "val" el <|> findWmlAttr "val" el
+       , rVertAlign =
+-           findChildByName ns "w" "vertAlign" rPr >>=
+-           findAttrByName ns "w" "val" >>=
++           (findChildByName ns "w" "vertAlign" rPr <|> findWmlChild "vertAlign" rPr) >>=
++           (\el -> findAttrByName ns "w" "val" el <|> findWmlAttr "val" el) >>=
+            \v -> Just $ case v of
+              "superscript" -> SupScrpt
+              "subscript"   -> SubScrpt
+              _             -> BaseLn
+       , rUnderline =
+-          findChildByName ns "w" "u" rPr >>=
+-          findAttrByName ns "w" "val"
++          (findChildByName ns "w" "u" rPr <|> findWmlChild "u" rPr) >>=
++          \el -> findAttrByName ns "w" "val" el <|> findWmlAttr "val" el
+       , rParentStyle = parentStyle
++      , rFonts = elemToRunFonts ns rPr
++      , rSz = elemToHpsMeasure ns "sz" rPr
++      , rSzCs = elemToHpsMeasure ns "szCs" rPr
++      , rColor = elemToRunColor ns rPr
++      , rShd = elemToRunShading ns rPr
++      , rLang = elemToRunLang ns rPr
++      , rStyleId =
++          (findChildByName ns "w" "rStyle" rPr <|> findWmlChild "rStyle" rPr) >>=
++          \el -> findAttrByName ns "w" "val" el <|> findWmlAttr "val" el
++      , rInstance = Nothing
+       }
+ elemToRunStyle _ _ _ = defaultRunStyle
+ 
++wmlChild :: NameSpaces -> Text -> Element -> Maybe Element
++wmlChild ns name el = findChildByName ns "w" name el <|> findWmlChild name el
++
++wmlAttr :: NameSpaces -> Text -> Element -> Maybe Text
++wmlAttr ns name el = findAttrByName ns "w" name el <|> findWmlAttr name el
++
++elemToHpsMeasure :: NameSpaces -> Text -> Element -> Maybe Text
++elemToHpsMeasure ns tag rPr = wmlChild ns tag rPr >>= wmlAttr ns "val"
++
++elemToRunFonts :: NameSpaces -> Element -> Maybe RunFonts
++elemToRunFonts ns rPr = do
++  el <- wmlChild ns "rFonts" rPr
++  return $ RunFonts
++    { rfAscii         = wmlAttr ns "ascii" el
++    , rfHAnsi         = wmlAttr ns "hAnsi" el
++    , rfEastAsia      = wmlAttr ns "eastAsia" el
++    , rfCs            = wmlAttr ns "cs" el
++    , rfAsciiTheme    = wmlAttr ns "asciiTheme" el
++    , rfHAnsiTheme    = wmlAttr ns "hAnsiTheme" el
++    , rfEastAsiaTheme = wmlAttr ns "eastAsiaTheme" el
++    , rfCsTheme       = wmlAttr ns "cstheme" el
++    , rfHint          = wmlAttr ns "hint" el
++    }
++
++elemToRunColor :: NameSpaces -> Element -> Maybe RunColor
++elemToRunColor ns rPr = do
++  el <- wmlChild ns "color" rPr
++  let val = wmlAttr ns "val" el
++  return $ RunColor
++    { rcVal        = val
++    , rcThemeColor = wmlAttr ns "themeColor" el
++    , rcThemeTint  = wmlAttr ns "themeTint" el
++    , rcThemeShade = wmlAttr ns "themeShade" el
++    , rcAuto       = maybe False ((== "auto") . T.toCaseFold) val
++    }
++
++elemToRunShading :: NameSpaces -> Element -> Maybe RunShading
++elemToRunShading ns rPr = do
++  el <- wmlChild ns "shd" rPr
++  return $ RunShading
++    { rsVal            = wmlAttr ns "val" el
++    , rsFill           = wmlAttr ns "fill" el
++    , rsColor          = wmlAttr ns "color" el
++    , rsThemeFill      = wmlAttr ns "themeFill" el
++    , rsThemeFillTint  = wmlAttr ns "themeFillTint" el
++    , rsThemeFillShade = wmlAttr ns "themeFillShade" el
++    , rsThemeColor     = wmlAttr ns "themeColor" el
++    , rsThemeTint      = wmlAttr ns "themeTint" el
++    , rsThemeShade     = wmlAttr ns "themeShade" el
++    }
++
++elemToRunLang :: NameSpaces -> Element -> Maybe RunLang
++elemToRunLang ns rPr = do
++  el <- wmlChild ns "lang" rPr
++  return $ RunLang
++    { rlVal      = wmlAttr ns "val" el
++    , rlEastAsia = wmlAttr ns "eastAsia" el
++    , rlBidi     = wmlAttr ns "bidi" el
++    }
++
+ getHeaderLevel :: NameSpaces -> Element -> Maybe (ParaStyleName, Int)
+ getHeaderLevel ns element
+   | Just styleName <- getElementStyleName ns element
+diff --git a/src/Text/Pandoc/Readers/Docx/StyleData.hs b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+new file mode 100644
+index 000000000..e382e9554
+--- /dev/null
++++ b/src/Text/Pandoc/Readers/Docx/StyleData.hs
+@@ -0,0 +1,777 @@
++{-# LANGUAGE OverloadedStrings #-}
++{- |
++   Module      : Text.Pandoc.Readers.Docx.StyleData
++   Copyright   : Copyright (C) 2026 pandoc-plus contributors
++   License     : GNU GPL, version 2 or above
++
++   Maintainer  : Jesse Rosenthal <jrosenthal@jhu.edu>
++   Stability   : alpha
++   Portability : portable
++
++Encode DOCX source style data as Pandoc 'Attr' / 'Meta' under protocol
++@docx-style-source@ 1.0. No CSS, em/rem, or base-size choice lives here.
++-}
++module Text.Pandoc.Readers.Docx.StyleData
++  ( styleSourceProtocol
++  , styleSourceVersion
++  , styleSourceMetaKey
++  , styleSourceRunClass
++  , StyleSourceDoc(..)
++  , StyleGraphEntry(..)
++  , TblStylePrSource(..)
++  , ThemeSource(..)
++  , ThemeColor(..)
++  , ThemeFontSlot(..)
++  , ThemeFontScheme(..)
++  , SettingsSource(..)
++  , NumberingLevelRPr(..)
++  , SourceContext(..)
++  , TableContext(..)
++  , emptyStyleSourceDoc
++  , formatRid
++  , formatCtxId
++  , runStyleToSourceAttr
++  , applySourceWrap
++  , installStyleSourceMeta
++  , extractBaseStyleSource
++  , mergeContexts
++  ) where
++
++import Codec.Archive.Zip
++import Control.Applicative ((<|>))
++import Data.Foldable (toList)
++import Data.List (find)
++import qualified Data.Map as M
++import Data.Maybe (fromMaybe, mapMaybe, maybeToList)
++import Data.Text (Text)
++import qualified Data.Text as T
++import System.FilePath (normalise, takeDirectory, takeFileName, (</>))
++import Text.Pandoc.Builder (Inlines, singleton, spanWith)
++import Text.Pandoc.Definition
++    ( Attr, Inline(Image), Meta(..), MetaValue(..) )
++import Text.Pandoc.Readers.Docx.Parse.Styles
++    ( RunColor(..)
++    , RunFonts(..)
++    , RunInstance(..)
++    , RunLang(..)
++    , RunShading(..)
++    , RunStyle(..)
++    , elemToRunStyle
++    )
++import Text.Pandoc.Readers.Docx.Util
++import qualified Text.Pandoc.UTF8 as UTF8
++import Text.Pandoc.XML.Light
++    ( Element(..)
++    , QName(..)
++    , elChildren
++    , filterChildrenName
++    , findAttr
++    , parseXMLElement
++    )
++
++-- | Protocol name written to Meta. Independent of Pandoc AST version.
++styleSourceProtocol :: Text
++styleSourceProtocol = "docx-style-source"
++
++styleSourceVersion :: Text
++styleSourceVersion = "1.0"
++
++styleSourceMetaKey :: Text
++styleSourceMetaKey = "docx-style-source"
++
++styleSourceRunClass :: Text
++styleSourceRunClass = "docx-source-run"
++
++data ThemeColor = ThemeColor
++  { tcSlot    :: Text
++  , tcSrgb    :: Maybe Text
++  , tcSysVal  :: Maybe Text
++  , tcLastClr :: Maybe Text
++  } deriving (Show, Eq)
++
++data ThemeFontSlot = ThemeFontSlot
++  { tfsLatin   :: Maybe Text
++  , tfsEastAsia :: Maybe Text
++  , tfsCs      :: Maybe Text
++  , tfsScripts :: [(Text, Text)]
++  } deriving (Show, Eq)
++
++data ThemeFontScheme = ThemeFontScheme
++  { tfsName  :: Maybe Text
++  , tfsMajor :: Maybe ThemeFontSlot
++  , tfsMinor :: Maybe ThemeFontSlot
++  } deriving (Show, Eq)
++
++data ThemeSource = ThemeSource
++  { tsPart       :: Text
++  , tsName       :: Maybe Text
++  , tsClrScheme  :: [ThemeColor]
++  , tsFontScheme :: Maybe ThemeFontScheme
++  } deriving (Show, Eq)
++
++data SettingsSource = SettingsSource
++  { ssPart          :: Text
++  , ssThemeFontLang :: Maybe RunLang
++  , ssClrMap        :: [(Text, Text)]
++  } deriving (Show, Eq)
++
++data TblStylePrSource = TblStylePrSource
++  { tspType :: Text
++  , tspRPr  :: RunStyle
++  } deriving (Show)
++
++data StyleGraphEntry = StyleGraphEntry
++  { sgeId         :: Text
++  , sgeName       :: Maybe Text
++  , sgeType       :: Text
++  , sgeBasedOn    :: Maybe Text
++  , sgeLinked     :: Maybe Text
++  , sgeCustom     :: Maybe Text
++  , sgeDefault    :: Maybe Text
++  , sgeRPr        :: Maybe RunStyle
++  , sgeTblStylePr :: [TblStylePrSource]
++  } deriving (Show)
++
++data NumberingLevelRPr = NumberingLevelRPr
++  { nlrAbsNumId :: Text
++  , nlrIlvl     :: Text
++  , nlrRPr      :: RunStyle
++  } deriving (Show)
++
++data TableContext = TableContext
++  { tcStyleId    :: Maybe Text
++  , tcLookVal    :: Maybe Text
++  , tcFirstRow   :: Maybe Text
++  , tcLastRow    :: Maybe Text
++  , tcFirstColumn :: Maybe Text
++  , tcLastColumn :: Maybe Text
++  , tcNoHBand    :: Maybe Text
++  , tcNoVBand    :: Maybe Text
++  , tcGrid       :: [Text]
++  , tcRow        :: Int
++  , tcCol        :: Int
++  , tcGridSpan   :: Maybe Text
++  , tcCnfVal     :: Maybe Text
++  , tcCnfAttrs   :: [(Text, Text)]
++  } deriving (Show, Eq)
++
++data SourceContext = SourceContext
++  { scId          :: Text
++  , scPart        :: Text
++  , scParaStyleId :: Maybe Text
++  , scNumId       :: Maybe Text
++  , scIlvl        :: Maybe Text
++  , scAbsNumId    :: Maybe Text
++  , scTable       :: Maybe TableContext
++  } deriving (Show, Eq)
++
++data StyleSourceDoc = StyleSourceDoc
++  { ssdDocDefaultsRPr :: Maybe RunStyle
++  , ssdStyles         :: [StyleGraphEntry]
++  , ssdTheme          :: Maybe ThemeSource
++  , ssdSettings       :: Maybe SettingsSource
++  , ssdNumberingRPr   :: [NumberingLevelRPr]
++  , ssdContexts       :: [SourceContext]
++  , ssdWarnings       :: [Text]
++  } deriving (Show)
++
++emptyStyleSourceDoc :: StyleSourceDoc
++emptyStyleSourceDoc = StyleSourceDoc
++  { ssdDocDefaultsRPr = Nothing
++  , ssdStyles         = []
++  , ssdTheme          = Nothing
++  , ssdSettings       = Nothing
++  , ssdNumberingRPr   = []
++  , ssdContexts       = []
++  , ssdWarnings       = []
++  }
++
++formatRid :: Int -> Text
++formatRid n = "r" <> T.justifyRight 6 '0' (T.pack (show n))
++
++formatCtxId :: Int -> Text
++formatCtxId n = "ctx" <> T.justifyRight 6 '0' (T.pack (show n))
++
++mergeContexts :: StyleSourceDoc -> [SourceContext] -> StyleSourceDoc
++mergeContexts doc ctxs = doc { ssdContexts = reverse ctxs }
++
++-- | Direct rPr only. Inherited-only runs emit rid + context, no rPr keys.
++runStyleToSourceAttr :: RunStyle -> Attr
++runStyleToSourceAttr rs =
++  case rInstance rs of
++    Nothing -> ("", [], [])
++    Just inst ->
++      let kvs0 =
++            [ ("data-docx-rid", riId inst)
++            , ("data-docx-part", riPart inst)
++            , ("data-docx-context", riContextId inst)
++            ]
++          kvs = if riHasDirectRPr inst
++                   then kvs0 ++ directRPrKVs rs
++                   else kvs0
++      in ("", [styleSourceRunClass], kvs)
++
++directRPrKVs :: RunStyle -> [(Text, Text)]
++directRPrKVs rs =
++  maybe [] fontsKVs (rFonts rs) ++
++  opt "data-docx-size-hp" (rSz rs) ++
++  opt "data-docx-size-cs-hp" (rSzCs rs) ++
++  maybe [] colorKVs (rColor rs) ++
++  highlightKVs (rHighlight rs) ++
++  maybe [] shdKVs (rShd rs) ++
++  maybe [] langKVs (rLang rs) ++
++  opt "data-docx-rstyle" (rStyleId rs)
++
++opt :: Text -> Maybe Text -> [(Text, Text)]
++opt k (Just v) | not (T.null v) = [(k, v)]
++opt _ _ = []
++
++fontsKVs :: RunFonts -> [(Text, Text)]
++fontsKVs f =
++  opt "data-docx-font-ascii" (rfAscii f) ++
++  opt "data-docx-font-hAnsi" (rfHAnsi f) ++
++  opt "data-docx-font-eastAsia" (rfEastAsia f) ++
++  opt "data-docx-font-cs" (rfCs f) ++
++  opt "data-docx-font-ascii-theme" (rfAsciiTheme f) ++
++  opt "data-docx-font-hAnsi-theme" (rfHAnsiTheme f) ++
++  opt "data-docx-font-eastAsia-theme" (rfEastAsiaTheme f) ++
++  opt "data-docx-font-cs-theme" (rfCsTheme f) ++
++  opt "data-docx-font-hint" (rfHint f)
++
++colorKVs :: RunColor -> [(Text, Text)]
++colorKVs c =
++  opt "data-docx-color" (rcVal c) ++
++  [("data-docx-color-auto", "true") | rcAuto c] ++
++  opt "data-docx-theme-color" (rcThemeColor c) ++
++  opt "data-docx-theme-tint" (rcThemeTint c) ++
++  opt "data-docx-theme-shade" (rcThemeShade c)
++
++-- | Missing highlight: no key. Explicit @none@ is stored as the value.
++highlightKVs :: Maybe Text -> [(Text, Text)]
++highlightKVs (Just v) = [("data-docx-highlight", v)]
++highlightKVs Nothing  = []
++
++shdKVs :: RunShading -> [(Text, Text)]
++shdKVs s =
++  opt "data-docx-shd-val" (rsVal s) ++
++  opt "data-docx-shd-fill" (rsFill s) ++
++  opt "data-docx-shd-color" (rsColor s) ++
++  opt "data-docx-shd-theme-fill" (rsThemeFill s) ++
++  opt "data-docx-shd-theme-fill-tint" (rsThemeFillTint s) ++
++  opt "data-docx-shd-theme-fill-shade" (rsThemeFillShade s) ++
++  opt "data-docx-shd-theme-color" (rsThemeColor s) ++
++  opt "data-docx-shd-theme-tint" (rsThemeTint s) ++
++  opt "data-docx-shd-theme-shade" (rsThemeShade s)
++
++langKVs :: RunLang -> [(Text, Text)]
++langKVs l =
++  opt "data-docx-lang" (rlVal l) ++
++  opt "data-docx-lang-eastAsia" (rlEastAsia l) ++
++  opt "data-docx-lang-bidi" (rlBidi l)
++
++-- | Wrap after semantic transforms. A lone Image keeps its constructor
++-- so @Captioned@ figure matching on @Para [Image{}]@ still works.
++applySourceWrap :: Attr -> Inlines -> Inlines
++applySourceWrap attr@(_, _, []) ils | attr == ("", [], []) = ils
++applySourceWrap attr ils =
++  case toList ils of
++    [Image ia alt tgt] ->
++      singleton $ Image (mergeSourceAttr attr ia) alt tgt
++    _ -> spanWith attr ils
++
++mergeSourceAttr :: Attr -> Attr -> Attr
++mergeSourceAttr (_, scls, skvs) (iid, icls, ikvs) =
++  ( iid
++  , icls ++ filter (`notElem` icls) scls
++  , ikvs ++ filter (\(k, _) -> k `notElem` map fst ikvs) skvs
++  )
++
++-- | Write capture Meta last so in-document user metadata cannot overwrite
++-- @docx-style-source@ (CAP-14). A prior value is recorded as a conflict
++-- and replaced.
++installStyleSourceMeta :: Meta -> StyleSourceDoc -> Meta
++installStyleSourceMeta (Meta m) doc =
++  let conflict = M.member styleSourceMetaKey m
++      payload = styleSourceToMetaValue doc conflict
++  in Meta (M.insert styleSourceMetaKey payload m)
++
++styleSourceToMetaValue :: StyleSourceDoc -> Bool -> MetaValue
++styleSourceToMetaValue doc conflict =
++  MetaMap $ M.fromList $
++    [ ("protocol", MetaString styleSourceProtocol)
++    , ("version", MetaString styleSourceVersion)
++    , ("engine", MetaMap $ M.fromList
++        [ ("extension", MetaString "docx_style_data") ])
++    ] ++
++    [ ("conflict", MetaBool True)
++    | conflict ] ++
++    [ ("conflict-note", MetaString
++        "user metadata attempted to set docx-style-source; capture replaced it")
++    | conflict ] ++
++    maybeToList (fmap (\rs -> ("doc-defaults",
++                               MetaMap $ M.singleton "rPr" (rPrToMeta rs)))
++                      (ssdDocDefaultsRPr doc)) ++
++    [ ("styles", MetaList $ map styleEntryToMeta (ssdStyles doc)) ] ++
++    maybeToList (fmap (\t -> ("theme", themeToMeta t)) (ssdTheme doc)) ++
++    maybeToList (fmap (\s -> ("settings", settingsToMeta s)) (ssdSettings doc)) ++
++    [ ("numbering", MetaMap $ M.singleton "levels"
++        (MetaList $ map numberingToMeta (ssdNumberingRPr doc))) ] ++
++    [ ("contexts", MetaMap $ M.fromList
++        [ (scId c, contextToMeta c) | c <- ssdContexts doc ]) ] ++
++    [ ("warnings", MetaList $ map MetaString (ssdWarnings doc))
++    | not (null (ssdWarnings doc)) ]
++
++rPrToMeta :: RunStyle -> MetaValue
++rPrToMeta rs =
++  MetaMap $ M.fromList $
++    maybe [] fontsMeta (rFonts rs) ++
++    optM "sz" (rSz rs) ++
++    optM "szCs" (rSzCs rs) ++
++    maybe [] colorMeta (rColor rs) ++
++    (case rHighlight rs of
++        Just v -> [("highlight", MetaString v)]
++        Nothing -> []) ++
++    maybe [] shdMeta (rShd rs) ++
++    maybe [] langMeta (rLang rs) ++
++    optM "rStyle" (rStyleId rs)
++
++optM :: Text -> Maybe Text -> [(Text, MetaValue)]
++optM k (Just v) = [(k, MetaString v)]
++optM _ Nothing  = []
++
++fontsMeta :: RunFonts -> [(Text, MetaValue)]
++fontsMeta f =
++  [("rFonts", MetaMap $ M.fromList $
++      optM "ascii" (rfAscii f) ++
++      optM "hAnsi" (rfHAnsi f) ++
++      optM "eastAsia" (rfEastAsia f) ++
++      optM "cs" (rfCs f) ++
++      optM "asciiTheme" (rfAsciiTheme f) ++
++      optM "hAnsiTheme" (rfHAnsiTheme f) ++
++      optM "eastAsiaTheme" (rfEastAsiaTheme f) ++
++      optM "cstheme" (rfCsTheme f) ++
++      optM "hint" (rfHint f))]
++
++colorMeta :: RunColor -> [(Text, MetaValue)]
++colorMeta c =
++  [("color", MetaMap $ M.fromList $
++      optM "val" (rcVal c) ++
++      [("auto", MetaBool True) | rcAuto c] ++
++      optM "themeColor" (rcThemeColor c) ++
++      optM "themeTint" (rcThemeTint c) ++
++      optM "themeShade" (rcThemeShade c))]
++
++shdMeta :: RunShading -> [(Text, MetaValue)]
++shdMeta s =
++  [("shd", MetaMap $ M.fromList $
++      optM "val" (rsVal s) ++
++      optM "fill" (rsFill s) ++
++      optM "color" (rsColor s) ++
++      optM "themeFill" (rsThemeFill s) ++
++      optM "themeFillTint" (rsThemeFillTint s) ++
++      optM "themeFillShade" (rsThemeFillShade s) ++
++      optM "themeColor" (rsThemeColor s) ++
++      optM "themeTint" (rsThemeTint s) ++
++      optM "themeShade" (rsThemeShade s))]
++
++langMeta :: RunLang -> [(Text, MetaValue)]
++langMeta l =
++  [("lang", MetaMap $ M.fromList $
++      optM "val" (rlVal l) ++
++      optM "eastAsia" (rlEastAsia l) ++
++      optM "bidi" (rlBidi l))]
++
++styleEntryToMeta :: StyleGraphEntry -> MetaValue
++styleEntryToMeta e =
++  MetaMap $ M.fromList $
++    [ ("id", MetaString (sgeId e))
++    , ("type", MetaString (sgeType e))
++    ] ++
++    optM "name" (sgeName e) ++
++    optM "basedOn" (sgeBasedOn e) ++
++    optM "linked" (sgeLinked e) ++
++    optM "customStyle" (sgeCustom e) ++
++    optM "default" (sgeDefault e) ++
++    maybeToList (fmap (\rs -> ("rPr", rPrToMeta rs)) (sgeRPr e)) ++
++    [ ("tblStylePr", MetaList $ map tblStylePrToMeta (sgeTblStylePr e))
++    | not (null (sgeTblStylePr e)) ]
++
++tblStylePrToMeta :: TblStylePrSource -> MetaValue
++tblStylePrToMeta p =
++  MetaMap $ M.fromList
++    [ ("type", MetaString (tspType p))
++    , ("rPr", rPrToMeta (tspRPr p))
++    ]
++
++themeToMeta :: ThemeSource -> MetaValue
++themeToMeta t =
++  MetaMap $ M.fromList $
++    [ ("part", MetaString (tsPart t)) ] ++
++    optM "name" (tsName t) ++
++    [ ("color-scheme", MetaList $ map themeColorToMeta (tsClrScheme t)) ] ++
++    maybeToList (fmap (\fs -> ("font-scheme", fontSchemeToMeta fs))
++                      (tsFontScheme t))
++
++themeColorToMeta :: ThemeColor -> MetaValue
++themeColorToMeta c =
++  MetaMap $ M.fromList $
++    [ ("slot", MetaString (tcSlot c)) ] ++
++    optM "srgb" (tcSrgb c) ++
++    optM "sys" (tcSysVal c) ++
++    optM "lastClr" (tcLastClr c)
++
++fontSchemeToMeta :: ThemeFontScheme -> MetaValue
++fontSchemeToMeta fs =
++  MetaMap $ M.fromList $
++    optM "name" (tfsName fs) ++
++    maybeToList (fmap (\s -> ("major", fontSlotToMeta s)) (tfsMajor fs)) ++
++    maybeToList (fmap (\s -> ("minor", fontSlotToMeta s)) (tfsMinor fs))
++
++fontSlotToMeta :: ThemeFontSlot -> MetaValue
++fontSlotToMeta s =
++  MetaMap $ M.fromList $
++    optM "latin" (tfsLatin s) ++
++    optM "ea" (tfsEastAsia s) ++
++    optM "cs" (tfsCs s) ++
++    [ ("script", MetaList
++        [ MetaMap $ M.fromList
++            [ ("script", MetaString a)
++            , ("typeface", MetaString b)
++            ]
++        | (a, b) <- tfsScripts s ])
++    | not (null (tfsScripts s)) ]
++
++settingsToMeta :: SettingsSource -> MetaValue
++settingsToMeta s =
++  MetaMap $ M.fromList $
++    [ ("part", MetaString (ssPart s)) ] ++
++    maybeToList (fmap (\l -> ("themeFontLang", MetaMap $ M.fromList $
++                                optM "val" (rlVal l) ++
++                                optM "eastAsia" (rlEastAsia l) ++
++                                optM "bidi" (rlBidi l)))
++                      (ssThemeFontLang s)) ++
++    [ ("clrSchemeMapping", MetaMap $ M.fromList
++        [ (k, MetaString v) | (k, v) <- ssClrMap s ])
++    | not (null (ssClrMap s)) ]
++
++numberingToMeta :: NumberingLevelRPr -> MetaValue
++numberingToMeta n =
++  MetaMap $ M.fromList
++    [ ("abstract-num-id", MetaString (nlrAbsNumId n))
++    , ("ilvl", MetaString (nlrIlvl n))
++    , ("rPr", rPrToMeta (nlrRPr n))
++    ]
++
++contextToMeta :: SourceContext -> MetaValue
++contextToMeta c =
++  MetaMap $ M.fromList $
++    [ ("part", MetaString (scPart c)) ] ++
++    optM "pStyle" (scParaStyleId c) ++
++    optM "numId" (scNumId c) ++
++    optM "ilvl" (scIlvl c) ++
++    optM "abstractNumId" (scAbsNumId c) ++
++    maybeToList (fmap (\t -> ("table", tableCtxToMeta t)) (scTable c))
++
++tableCtxToMeta :: TableContext -> MetaValue
++tableCtxToMeta t =
++  MetaMap $ M.fromList $
++    optM "style" (tcStyleId t) ++
++    optM "tblLook-val" (tcLookVal t) ++
++    optM "firstRow" (tcFirstRow t) ++
++    optM "lastRow" (tcLastRow t) ++
++    optM "firstColumn" (tcFirstColumn t) ++
++    optM "lastColumn" (tcLastColumn t) ++
++    optM "noHBand" (tcNoHBand t) ++
++    optM "noVBand" (tcNoVBand t) ++
++    [ ("grid", MetaList $ map MetaString (tcGrid t))
++    | not (null (tcGrid t)) ] ++
++    [ ("row", MetaString (T.pack (show (tcRow t))))
++    , ("col", MetaString (T.pack (show (tcCol t))))
++    ] ++
++    optM "gridSpan" (tcGridSpan t) ++
++    optM "cnfStyle" (tcCnfVal t) ++
++    [ ("cnfStyle-attrs", MetaMap $ M.fromList
++        [ (k, MetaString v) | (k, v) <- tcCnfAttrs t ])
++    | not (null (tcCnfAttrs t)) ]
++
++------------------------------------------------------------------------
++-- Archive extraction (theme via relationships; no assumed theme1.xml)
++------------------------------------------------------------------------
++
++extractBaseStyleSource :: Archive -> FilePath -> StyleSourceDoc
++extractBaseStyleSource archive docXmlPath =
++  let (stylesPath, stylesWarn) =
++        resolveOfficePart archive docXmlPath "relationships/styles"
++                          "word/styles.xml"
++      (themePath, themeWarn) =
++        resolveOfficePart archive docXmlPath "relationships/theme" ""
++      (settingsPath, settingsWarn) =
++        resolveOfficePart archive docXmlPath "relationships/settings"
++                          "word/settings.xml"
++      (numberingPath, numberingWarn) =
++        resolveOfficePart archive docXmlPath "relationships/numbering"
++                          "word/numbering.xml"
++      warns = mapMaybe id [stylesWarn, themeWarn, settingsWarn, numberingWarn]
++      (docDefaults, styles, styleWarns) = parseStylesPart archive stylesPath
++      theme = themePath >>= parseThemePart archive
++      settings = parseSettingsPart archive settingsPath
++      numbering = parseNumberingRPr archive numberingPath
++      missingTheme =
++        [ "theme part not found via officeDocument relationships"
++        | maybe True null themePath ]
++  in StyleSourceDoc
++       { ssdDocDefaultsRPr = docDefaults
++       , ssdStyles         = styles
++       , ssdTheme          = theme
++       , ssdSettings       = settings
++       , ssdNumberingRPr   = numbering
++       , ssdContexts       = []
++       , ssdWarnings       = warns ++ styleWarns ++ missingTheme
++       }
++
++-- | Look up a related part by relationship Type URI, not file name.
++-- Fallback is used only when the relationship is absent.
++resolveOfficePart :: Archive -> FilePath -> Text -> FilePath
++                  -> (Maybe FilePath, Maybe Text)
++resolveOfficePart archive sourcePath relKind fallback =
++  case lookupRelTarget archive sourcePath "officeDocument" relKind of
++    Just fp -> (Just fp, Nothing)
++    Nothing
++      | null fallback -> (Nothing, Nothing)
++      | otherwise ->
++          let exists = isJustEntry archive fallback
++              warn = if exists
++                        then Nothing
++                        else Just $ "missing part " <> T.pack fallback
++                                 <> " (no relationship " <> relKind <> ")"
++          in (if exists then Just fallback else Nothing, warn)
++
++isJustEntry :: Archive -> FilePath -> Bool
++isJustEntry archive fp = maybe False (const True) (findEntryByPath fp archive)
++
++lookupRelTarget :: Archive -> FilePath -> Text -> Text -> Maybe FilePath
++lookupRelTarget archive sourcePath primary secondary = do
++  let dir = takeDirectory sourcePath
++      relsPath = dir </> "_rels" </> takeFileName sourcePath ++ ".rels"
++  entry <- findEntryByPath (normalise relsPath) archive
++           <|> findEntryByPath relsPath archive
++  relsElem <- parseEntryXml entry
++  let rels = filterChildrenName (\n -> qName n == "Relationship") relsElem
++  rel <- find (\e ->
++           case findAttr (QName "Type" Nothing Nothing) e of
++             Just u -> isOpenXmlNamespace primary secondary u
++             Nothing -> False) rels
++  fp <- findAttr (QName "Target" Nothing Nothing) rel
++  -- Skip external hyperlinks; theme/styles are internal.
++  let mode = findAttr (QName "TargetMode" Nothing Nothing) rel
++  if mode == Just "External"
++     then Nothing
++     else Just $ resolveRelTarget sourcePath (T.unpack fp)
++
++resolveRelTarget :: FilePath -> FilePath -> FilePath
++resolveRelTarget source target =
++  normalise $ case target of
++    '/':rest -> rest
++    _        -> takeDirectory source </> target
++
++parseEntryXml :: Entry -> Maybe Element
++parseEntryXml entry =
++  case parseXMLElement (UTF8.toTextLazy (fromEntry entry)) of
++    Left _  -> Nothing
++    Right e -> Just e
++
++archiveElement :: Archive -> FilePath -> Maybe Element
++archiveElement archive fp = do
++  entry <- findEntryByPath fp archive
++  parseEntryXml entry
++
++parseStylesPart :: Archive -> Maybe FilePath
++                -> (Maybe RunStyle, [StyleGraphEntry], [Text])
++parseStylesPart _ Nothing = (Nothing, [], ["styles part not found"])
++parseStylesPart archive (Just fp) =
++  case archiveElement archive fp of
++    Nothing -> (Nothing, [], ["could not parse " <> T.pack fp])
++    Just root ->
++      let ns = elemToNameSpaces root
++          stylesRoot = if isWmlElem "styles" root || isElem ns "w" "styles" root
++                          then root
++                          else fromMaybe root (findWmlChild "styles" root)
++          docDef = findWmlChild "docDefaults" stylesRoot
++                   <|> findChildByName ns "w" "docDefaults" stylesRoot
++          rPrDefault = docDef >>=
++            \el -> findWmlChild "rPrDefault" el
++               <|> findChildByName ns "w" "rPrDefault" el
++          docDefaultsRPr = fmap (\el -> elemToRunStyle ns el Nothing) rPrDefault
++          styleEls = findWmlChildren "style" stylesRoot
++                     ++ filter (not . isWmlElem "style")
++                          (findChildrenByName ns "w" "style" stylesRoot)
++          entries = mapMaybe (elemToStyleGraphEntry ns) styleEls
++      in (docDefaultsRPr, entries, [])
++
++elemToStyleGraphEntry :: NameSpaces -> Element -> Maybe StyleGraphEntry
++elemToStyleGraphEntry ns el = do
++  styleId <- findWmlAttr "styleId" el <|> findAttrByName ns "w" "styleId" el
++  let ty = fromMaybe "paragraph" $
++             findWmlAttr "type" el <|> findAttrByName ns "w" "type" el
++      name = (findWmlChild "name" el <|> findChildByName ns "w" "name" el)
++             >>= \n -> findWmlAttr "val" n <|> findAttrByName ns "w" "val" n
++      basedOn = (findWmlChild "basedOn" el <|> findChildByName ns "w" "basedOn" el)
++                >>= \n -> findWmlAttr "val" n <|> findAttrByName ns "w" "val" n
++      linked = (findWmlChild "link" el <|> findChildByName ns "w" "link" el)
++               >>= \n -> findWmlAttr "val" n <|> findAttrByName ns "w" "val" n
++      custom = findWmlAttr "customStyle" el <|> findAttrByName ns "w" "customStyle" el
++      deflt = findWmlAttr "default" el <|> findAttrByName ns "w" "default" el
++      hasRPr = maybe False (const True)
++                 (findWmlChild "rPr" el <|> findChildByName ns "w" "rPr" el)
++      rPr = if hasRPr then Just (elemToRunStyle ns el Nothing) else Nothing
++      tblPrs = mapMaybe (elemToTblStylePr ns)
++                 (findWmlChildren "tblStylePr" el
++                  ++ findChildrenByName ns "w" "tblStylePr" el)
++  return $ StyleGraphEntry
++    { sgeId = styleId
++    , sgeName = name
++    , sgeType = ty
++    , sgeBasedOn = basedOn
++    , sgeLinked = linked
++    , sgeCustom = custom
++    , sgeDefault = deflt
++    , sgeRPr = rPr
++    , sgeTblStylePr = tblPrs
++    }
++
++elemToTblStylePr :: NameSpaces -> Element -> Maybe TblStylePrSource
++elemToTblStylePr ns el = do
++  ty <- findWmlAttr "type" el <|> findAttrByName ns "w" "type" el
++  return $ TblStylePrSource ty (elemToRunStyle ns el Nothing)
++
++parseThemePart :: Archive -> FilePath -> Maybe ThemeSource
++parseThemePart archive fp = do
++  root <- archiveElement archive fp
++  let name = findDmlAttr "name" root
++             <|> findAttr (QName "name" Nothing Nothing) root
++      elements = findDmlChild "themeElements" root
++      clrScheme = elements >>= findDmlChild "clrScheme"
++      colors = maybe [] parseClrScheme clrScheme
++      fontSchemeEl = elements >>= findDmlChild "fontScheme"
++      fontScheme = fmap parseFontScheme fontSchemeEl
++  return $ ThemeSource
++    { tsPart = T.pack fp
++    , tsName = name
++    , tsClrScheme = colors
++    , tsFontScheme = fontScheme
++    }
++
++parseClrScheme :: Element -> [ThemeColor]
++parseClrScheme el =
++  mapMaybe parseThemeColor (elChildren el)
++
++parseThemeColor :: Element -> Maybe ThemeColor
++parseThemeColor el =
++  let slot = qName (elName el)
++      -- only colour slots, not extra markup
++      known = slot `elem`
++        [ "dk1","lt1","dk2","lt2"
++        , "accent1","accent2","accent3","accent4","accent5","accent6"
++        , "hlink","folHlink"
++        ]
++  in if not known
++        then Nothing
++        else Just $ ThemeColor
++          { tcSlot = slot
++          , tcSrgb = findDmlChild "srgbClr" el >>= findDmlAttr "val"
++          , tcSysVal = findDmlChild "sysClr" el >>= findDmlAttr "val"
++          , tcLastClr = findDmlChild "sysClr" el >>= findDmlAttr "lastClr"
++          }
++
++parseFontScheme :: Element -> ThemeFontScheme
++parseFontScheme el =
++  ThemeFontScheme
++    { tfsName = findDmlAttr "name" el
++    , tfsMajor = findDmlChild "majorFont" el >>= parseFontSlot
++    , tfsMinor = findDmlChild "minorFont" el >>= parseFontSlot
++    }
++
++parseFontSlot :: Element -> Maybe ThemeFontSlot
++parseFontSlot el =
++  let typeface n = findDmlChild n el >>=
++        \c -> findDmlAttr "typeface" c
++              <|> findAttr (QName "typeface" Nothing Nothing) c
++      scripts = mapMaybe scriptFont (findDmlChildren "font" el)
++      scriptFont e = do
++        s <- findDmlAttr "script" e <|> findAttr (QName "script" Nothing Nothing) e
++        t <- findDmlAttr "typeface" e <|> findAttr (QName "typeface" Nothing Nothing) e
++        return (s, t)
++  in Just $ ThemeFontSlot
++       { tfsLatin = typeface "latin"
++       , tfsEastAsia = typeface "ea"
++       , tfsCs = typeface "cs"
++       , tfsScripts = scripts
++       }
++
++parseSettingsPart :: Archive -> Maybe FilePath -> Maybe SettingsSource
++parseSettingsPart _ Nothing = Nothing
++parseSettingsPart archive (Just fp) = do
++  root <- archiveElement archive fp
++  let ns = elemToNameSpaces root
++      langEl = findWmlChild "themeFontLang" root
++               <|> findChildByName ns "w" "themeFontLang" root
++      lang = fmap (\el -> RunLang
++                    { rlVal = findWmlAttr "val" el <|> findAttrByName ns "w" "val" el
++                    , rlEastAsia = findWmlAttr "eastAsia" el
++                                   <|> findAttrByName ns "w" "eastAsia" el
++                    , rlBidi = findWmlAttr "bidi" el
++                               <|> findAttrByName ns "w" "bidi" el
++                    }) langEl
++      clrEl = findWmlChild "clrSchemeMapping" root
++              <|> findChildByName ns "w" "clrSchemeMapping" root
++      clrPairs = maybe [] (clrMapAttrs ns) clrEl
++  return $ SettingsSource
++    { ssPart = T.pack fp
++    , ssThemeFontLang = lang
++    , ssClrMap = clrPairs
++    }
++
++clrMapAttrs :: NameSpaces -> Element -> [(Text, Text)]
++clrMapAttrs ns el =
++  let keys = [ "bg1","t1","bg2","t2"
++             , "accent1","accent2","accent3","accent4","accent5","accent6"
++             , "hyperlink","followedHyperlink"
++             ]
++  in [ (k, v)
++     | k <- keys
++     , Just v <- [findWmlAttr k el <|> findAttrByName ns "w" k el]
++     ]
++
++parseNumberingRPr :: Archive -> Maybe FilePath -> [NumberingLevelRPr]
++parseNumberingRPr _ Nothing = []
++parseNumberingRPr archive (Just fp) =
++  case archiveElement archive fp of
++    Nothing -> []
++    Just root ->
++      let ns = elemToNameSpaces root
++          absNums = findWmlChildren "abstractNum" root
++                    ++ findChildrenByName ns "w" "abstractNum" root
++      in concatMap (absNumLevels ns) absNums
++
++absNumLevels :: NameSpaces -> Element -> [NumberingLevelRPr]
++absNumLevels ns el =
++  let absId = fromMaybe "" $
++        findWmlAttr "abstractNumId" el
++        <|> findAttrByName ns "w" "abstractNumId" el
++      lvls = findWmlChildren "lvl" el ++ findChildrenByName ns "w" "lvl" el
++  in mapMaybe (lvlToRPr ns absId) lvls
++
++lvlToRPr :: NameSpaces -> Text -> Element -> Maybe NumberingLevelRPr
++lvlToRPr ns absId el = do
++  ilvl <- findWmlAttr "ilvl" el <|> findAttrByName ns "w" "ilvl" el
++  -- Numbering glyph rPr only; never applied to body text.
++  case findWmlChild "rPr" el <|> findChildByName ns "w" "rPr" el of
++    Nothing -> Nothing
++    Just _  ->
++      Just $ NumberingLevelRPr
++        { nlrAbsNumId = absId
++        , nlrIlvl = ilvl
++        , nlrRPr = elemToRunStyle ns el Nothing
++        }
++
++
+diff --git a/src/Text/Pandoc/Readers/Docx/Util.hs b/src/Text/Pandoc/Readers/Docx/Util.hs
+index b8c51534b..27e1c58b6 100644
+--- a/src/Text/Pandoc/Readers/Docx/Util.hs
++++ b/src/Text/Pandoc/Readers/Docx/Util.hs
+@@ -21,6 +21,15 @@ module Text.Pandoc.Readers.Docx.Util (
+                                       , findChildrenByName
+                                       , findElementByName
+                                       , findAttrByName
++                                      , isOpenXmlNamespace
++                                      , isWmlElem
++                                      , findWmlChild
++                                      , findWmlChildren
++                                      , findWmlAttr
++                                      , isDmlElem
++                                      , findDmlChild
++                                      , findDmlChildren
++                                      , findDmlAttr
+                                       , extractChildren
+                                       ) where
+ 
+@@ -28,7 +37,9 @@ import Data.List (partition)
+ import Text.Pandoc.XML.Light
+ import Text.Pandoc.Readers.OOXML.Shared
+   (NameSpaces, elemName, isElem, elemToNameSpaces,
+-   findChildByName, findChildrenByName, findElementByName, findAttrByName)
++   findChildByName, findChildrenByName, findElementByName, findAttrByName,
++   isOpenXmlNamespace, isWmlElem, findWmlChild, findWmlChildren, findWmlAttr,
++   isDmlElem, findDmlChild, findDmlChildren, findDmlAttr)
+ 
+ 
+ -- | Removes child elements that satisfy a given condition.
+diff --git a/src/Text/Pandoc/Readers/OOXML/Shared.hs b/src/Text/Pandoc/Readers/OOXML/Shared.hs
+index 0aa07a736..56d55eab6 100644
+--- a/src/Text/Pandoc/Readers/OOXML/Shared.hs
++++ b/src/Text/Pandoc/Readers/OOXML/Shared.hs
+@@ -26,8 +26,19 @@ module Text.Pandoc.Readers.OOXML.Shared
+   , findChildrenByName
+   , findElementByName
+   , findAttrByName
++    -- * URI-based OOXML matching (prefix-independent)
++  , isOpenXmlNamespace
++  , isWmlElem
++  , findWmlChild
++  , findWmlChildren
++  , findWmlAttr
++  , isDmlElem
++  , findDmlChild
++  , findDmlChildren
++  , findDmlAttr
+   ) where
+ 
++import Data.Maybe (listToMaybe)
+ import qualified Data.Map as M
+ import qualified Data.Text as T
+ import Data.Text (Text)
+@@ -93,3 +104,62 @@ findAttrByName :: NameSpaces -> Text -> Text -> Element -> Maybe Text
+ findAttrByName ns pref name el =
+   let ns' = ns <> elemToNameSpaces el
+   in  findAttr (elemName ns' pref name) el
++
++-- | Match an OOXML namespace URI (transitional or strict) without using
++-- the on-the-wire prefix. @primary@/@secondary@ follow the transitional
++-- path @http://schemas.openxmlformats.org/{primary}/2006/{secondary}@.
++isOpenXmlNamespace :: Text -> Text -> Text -> Bool
++isOpenXmlNamespace primary secondary url =
++  case T.stripPrefix "http://schemas.openxmlformats.org/" url of
++    Just path -> path == primary <> "/2006/" <> secondary
++    Nothing ->
++      case T.stripPrefix "http://purl.oclc.org/ooxml/" url of
++        Just path -> path == primary <> "/" <> snakeToCamel secondary
++        Nothing -> False
++ where
++   snakeToCamel "custom-properties" = "customProperties"
++   snakeToCamel "extended-properties" = "extendedProperties"
++   snakeToCamel x = x
++
++isWmlUri :: Text -> Bool
++isWmlUri = isOpenXmlNamespace "wordprocessingml" "main"
++
++isDmlUri :: Text -> Bool
++isDmlUri = isOpenXmlNamespace "drawingml" "main"
++
++-- | True if the element is WordprocessingML @local@, matched by URI.
++isWmlElem :: Text -> Element -> Bool
++isWmlElem local el =
++  qName (elName el) == local &&
++  maybe False isWmlUri (qURI (elName el))
++
++findWmlChild :: Text -> Element -> Maybe Element
++findWmlChild local el =
++  listToMaybe $ filterChildren (isWmlElem local) el
++
++findWmlChildren :: Text -> Element -> [Element]
++findWmlChildren local = filterChildren (isWmlElem local)
++
++-- | WordprocessingML attribute, or an unnamespaced attribute of the same
++-- local name (some producers omit the attribute namespace).
++findWmlAttr :: Text -> Element -> Maybe Text
++findWmlAttr local el =
++  findAttrBy (\qn -> qName qn == local &&
++                     maybe True isWmlUri (qURI qn)) el
++
++isDmlElem :: Text -> Element -> Bool
++isDmlElem local el =
++  qName (elName el) == local &&
++  maybe False isDmlUri (qURI (elName el))
++
++findDmlChild :: Text -> Element -> Maybe Element
++findDmlChild local el =
++  listToMaybe $ filterChildren (isDmlElem local) el
++
++findDmlChildren :: Text -> Element -> [Element]
++findDmlChildren local = filterChildren (isDmlElem local)
++
++findDmlAttr :: Text -> Element -> Maybe Text
++findDmlAttr local el =
++  findAttrBy (\qn -> qName qn == local &&
++                     maybe True isDmlUri (qURI qn)) el
+-- 
+2.39.5 (Apple Git-154)
+

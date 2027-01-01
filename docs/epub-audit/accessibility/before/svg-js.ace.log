@@ -1,0 +1,16 @@
+[32minfo[39m:    Processing /tmp/axsvg0/svg-js.epub
+[32minfo[39m:    Parsing EPUB
+[32minfo[39m:    Analyzing accessibility metadata
+[32minfo[39m:    Checking package...
+[32minfo[39m:    Checking documents...
+[32minfo[39m:    - Text/title_page.xhtml: No issues found
+[32minfo[39m:    - nav.xhtml: No issues found
+[32minfo[39m:    - Text/notes.xhtml: 1 issues found
+[32minfo[39m:    - Text/ch001.xhtml: No issues found
+[32minfo[39m:    - EPUB/content.opf: 5 issues found
+[32minfo[39m:    Consolidating results...
+[32minfo[39m:    Copying data
+[32minfo[39m:    Saving JSON report
+[32minfo[39m:    Saving HTML report
+[32minfo[39m:    Done.
+[32minfo[39m:    Closing logs.

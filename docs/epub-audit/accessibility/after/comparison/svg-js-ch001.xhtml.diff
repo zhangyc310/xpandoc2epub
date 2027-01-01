@@ -1,0 +1,9 @@
+--- before/unpacked/svg-js/EPUB/Text/ch001.xhtml
++++ after/unpacked/svg-js/EPUB/Text/ch001.xhtml
+@@ -12,3 +12,3 @@
+-<p class="docx-fmt-7fd63f10"><span class="docx-fmt-a723b8c4">图例</span><span class="docx-fmt-2865c26c" lang="en-US">02 </span><img alt="Shape 2" class="docx-drw-s-ba8f62aa" height="45" src="../Media/media_2.svg" width="60" /></p>
+-<p class="docx-fmt-7fd63f10"><span class="docx-fmt-a723b8c4">图例</span><span class="docx-fmt-2865c26c" lang="en-US">03 </span><img alt="Shape 3" class="docx-drw-s-ba8f62aa" height="45" src="../Media/media_3.svg" width="60" /></p>
+-<p class="docx-fmt-7fd63f10"><span class="docx-fmt-a723b8c4">图例</span><span class="docx-fmt-2865c26c" lang="en-US">04 </span><img alt="Shape 4" class="docx-drw-s-ba8f62aa" height="45" src="../Media/media_4.svg" width="60" /></p>
++<p class="docx-fmt-7fd63f10"><span class="docx-fmt-a723b8c4">图例</span><span class="docx-fmt-2865c26c" lang="en-US">02 </span><img alt="色卡 — 蓝色矩形" class="docx-drw-s-ba8f62aa" height="45" src="../Media/media_2.svg" width="60" /></p>
++<p class="docx-fmt-7fd63f10"><span class="docx-fmt-a723b8c4">图例</span><span class="docx-fmt-2865c26c" lang="en-US">03 </span><img alt="蓝色方块" class="docx-drw-s-ba8f62aa" height="45" src="../Media/media_3.svg" width="60" /></p>
++<p class="docx-fmt-7fd63f10"><span class="docx-fmt-a723b8c4">图例</span><span class="docx-fmt-2865c26c" lang="en-US">04 </span><img alt="图片（原稿未提供替代文字）" class="docx-drw-s-ba8f62aa" height="45" src="../Media/media_4.svg" width="60" /></p>

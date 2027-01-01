@@ -1,0 +1,9 @@
+book,story,run,reason,length,digest,status,members
+CAP-13-body-table-notes-del-js,body,p2/r1,delText,14,6dee7029dbc1d55f3e22812fdec328c0ae64614dd893fc6a1088e1b185db4dc8,absent,
+CAP-13-body-table-notes-del-go,body,p2/r1,delText,14,6dee7029dbc1d55f3e22812fdec328c0ae64614dd893fc6a1088e1b185db4dc8,absent,
+REG-12-track-changes-ins-del-js,body,p1/r3,delText,11,5c0207f9f56abd53c91025477aee4a5c243f66a4f068bfccbac6f32243751ca7,absent,
+REG-12-track-changes-ins-del-go,body,p1/r3,delText,11,5c0207f9f56abd53c91025477aee4a5c243f66a4f068bfccbac6f32243751ca7,absent,
+upstream-3.13-track_changes_edge_spaces-js,body,p1/r2,delText,5,923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf,selector,EPUB/Styles/styles.css
+upstream-3.13-track_changes_edge_spaces-js,body,p2/r2,delText,3,2a21fe6d592a19b7de898b50eb53c429608de1a66f3e9f62da19714a770553d1,absent,
+upstream-3.13-track_changes_edge_spaces-go,body,p1/r2,delText,5,923fe53966c6cd9343e11af776cd4b05be315ea4b200b02e4d5dfb0f929b73bf,absent,
+upstream-3.13-track_changes_edge_spaces-go,body,p2/r2,delText,3,2a21fe6d592a19b7de898b50eb53c429608de1a66f3e9f62da19714a770553d1,selector,EPUB/styles/stylesheet1.css

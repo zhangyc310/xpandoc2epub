@@ -1,0 +1,30 @@
+{
+  "id": "ST-02",
+  "input": "tests/fixtures/ST-02/paragraph-style-14pt.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L2",
+  "variable": "paragraph style rPr 14pt; run has no direct size; pPr/rPr not used for body",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "para-style-run"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "text": "ParaStyleFourteen",
+    "sourceSizeHalfPoints": null,
+    "paragraphMarkSizeHalfPoints": "96",
+    "effectiveSizePt": 14,
+    "provenance": {
+      "size": {
+        "layer": "paragraph-style",
+        "styleId": "Body14",
+        "sourceValue": "28"
+      }
+    },
+    "notFrom": "paragraph-mark"
+  }
+}

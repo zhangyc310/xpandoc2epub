@@ -1,0 +1,36 @@
+{
+  "id": "ST-13",
+  "file": "table-row-banding.docx",
+  "variable": "row banding on, header/first-col off; band1Horz odd rows, band2Horz even rows",
+  "layer": "L2",
+  "profile": null,
+  "generatedBy": "scripts/make-fixtures.mjs",
+  "objects": {
+    "b1c1": {
+      "sourceObjectId": "b1c1",
+      "part": "word/document.xml",
+      "text": "B1C1",
+      "tableIndex": 0,
+      "cell": {
+        "row": 0,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    },
+    "b2c1": {
+      "sourceObjectId": "b2c1",
+      "part": "word/document.xml",
+      "text": "B2C1",
+      "tableIndex": 0,
+      "cell": {
+        "row": 1,
+        "col": 0
+      },
+      "rPrFingerprint": {
+        "directRpr": false
+      }
+    }
+  }
+}

@@ -1,0 +1,25 @@
+{
+  "id": "REG-13",
+  "input": "tests/fixtures/REG-13/ref-field-and-visible-text.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "REF field with visible result text; do not invent Cite semantics",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "target"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "TargetPara",
+      "VisibleRefText"
+    ],
+    "astTypesMustNotInvent": [
+      "Cite"
+    ]
+  }
+}

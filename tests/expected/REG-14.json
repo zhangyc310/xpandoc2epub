@@ -1,0 +1,35 @@
+{
+  "id": "REG-14",
+  "input": "tests/fixtures/REG-14/semantic-toggles.docx",
+  "profile": null,
+  "baseSizePt": null,
+  "layer": "L4",
+  "variable": "bold, italic, strike, underline, code font, super and subscript",
+  "expectedSource": "fixture-design",
+  "notFromConverter": true,
+  "selector": {
+    "sourceObjectId": "b"
+  },
+  "expect": {
+    "noEmRemInRawAst": true,
+    "noBusinessCssInRawAst": true,
+    "rawAstMustNotContainCssFontSize": true,
+    "textOrder": [
+      "BoldRun",
+      "ItalicRun",
+      "StrikeRun",
+      "UnderRun",
+      "CodeRun",
+      "SuperRun",
+      "SubRun"
+    ],
+    "astTypesInclude": [
+      "Strong",
+      "Emph",
+      "Strikeout",
+      "Superscript",
+      "Subscript"
+    ],
+    "sourceFontAscii": "Courier New"
+  }
+}
